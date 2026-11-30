@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>06 · Master equation E = 𝒯 · c² — Wiki Espura</title>
+  <meta name="description" content="Espura / TUEP wiki: 06 · Master equation E = 𝒯 · c². Formalized hypothesis; not empirical validation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../../site-header.css" />
+  <link rel="stylesheet" href="../../css/wiki.css?v=9e802ef16a" />
+  
+</head>
+<body class="wiki-page" data-demo="master" data-lang="en">
+  <div id="site-header" data-base="../../../" data-active="wiki" data-menu="1" data-menu-label="Open index" data-lang="en" data-lang-es="../../pages/06-ecuacion-maestra.html" data-lang-en="#" data-pdf="../../pdf/en/06-ecuacion-maestra.pdf" data-pdf-label="PDF"></div>
+  <script type="module" src="../../../site-header.js"></script>
+  <div class="wiki-app">
+    <aside class="wiki-side" aria-label="Wiki index">
+      <div class="wiki-side-scroll">
+        <nav class="wiki-toc">
+<p class="wiki-toc-group">Start here</p>
+<ul>
+<li><a href="00-indice.html">Start here · the path</a></li>
+<li><a href="glosario.html">TUEP glossary</a> <span class="stub-tag">stub</span></li>
+</ul>
+<p class="wiki-toc-group">1 · Axioms (the ground)</p>
+<ul>
+<li><a href="I-sustancialidad.html">Axiom I · Single Substance</a></li>
+<li><a href="II-disfenoides.html">Axiom II · Rigid Disphenoids</a></li>
+<li><a href="III-sin-tiempo.html">Axiom III · No Dimensional Time</a></li>
+<li><a href="IV-ciclos.html">Axiom IV · Discrete Cycles</a></li>
+<li><a href="V-velocidad-c.html">Axiom V · Origin of c</a></li>
+<li><a href="VI-tensor-sigma.html">Axiom VI · Tensor σᵢⱼ</a></li>
+</ul>
+<p class="wiki-toc-group">2 · Sections (the build-up)</p>
+<ul>
+<li><a href="01-geometria-disfenoides.html">01 · Geometry of the disphenoid</a></li>
+<li><a href="02-cuantizacion-area-volumen.html">02 · Quantization of area and volume</a></li>
+<li><a href="03-dinamica-tension.html">03 · Tension / distension dynamics</a></li>
+<li><a href="04-ondas-hertzianas.html">04 · Hertzian waves</a></li>
+<li><a href="05-materia-atomos-espin.html">05 · Matter, atoms and spin ½</a></li>
+<li class="is-active"><a href="06-ecuacion-maestra.html">06 · Master equation E = 𝒯 · c²</a></li>
+<li><a href="07-unificacion-fuerzas.html">07 · Unification of forces</a></li>
+<li><a href="08-gravedad-subpresion.html">08 · Gravity by underpressure</a></li>
+<li><a href="09-dilatacion-mecanica.html">09 · Mechanical dilation</a></li>
+<li><a href="10-correlaciones-cuanticas.html">10 · Quantum correlations</a></li>
+<li><a href="11-falsabilidad-F1-F6.html">11 · Falsifiability F1–F6</a></li>
+<li><a href="12-limitaciones-contraste.html">12 · Limitations and contrast</a></li>
+</ul>
+<p class="wiki-toc-group">3 · Standard Model (consensus)</p>
+<ul>
+<li><a href="modelo-estandar-hoy.html">Standard Model · what it says today</a></li>
+<li><a href="particulas-y-fuerzas.html">Standard Model · particles and forces</a></li>
+<li><a href="limites-abiertos-del-me.html">Standard Model · what it does not cover</a></li>
+</ul>
+<p class="wiki-toc-group">4 · Physics contrast</p>
+<ul>
+<li><a href="eter-michelson-morley.html">Classical aether and Michelson–Morley</a></li>
+<li><a href="velocidad-luz-relatividad.html">c and relativity (measured vs TUEP)</a></li>
+<li><a href="masa-energia.html">E = mc² and the master equation</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Espura ↔ Standard Model comparison</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="constantes-h-G-ellP.html">Constants h, G, ℓ_P in TUEP</a></li>
+<li><a href="modelo-estandar-gravedad.html">Standard Model + gravity (open problem)</a></li>
+<li><a href="bell-correlaciones.html">Bell and correlations</a></li>
+<li><a href="ligo-ondas-gravitatorias.html">LIGO and gravitational waves</a></li>
+<li><a href="optica-dispersion.html">Continuous optics vs discrete network</a></li>
+</ul>
+<p class="wiki-toc-group">5 · Philosophy / ontology</p>
+<ul>
+<li><a href="sustancia-unica.html">Philosophy · Single substance</a></li>
+<li><a href="presente-global.html">Philosophy · Global present</a></li>
+<li><a href="determinismo-y-azar.html">Philosophy · Determinism and chance</a></li>
+<li><a href="bell-y-localidad.html">Philosophy · Bell and locality</a></li>
+<li><a href="eter-vs-sustancia.html">Philosophy · Ether vs substance</a></li>
+<li><a href="estatus-hipotetico.html">Philosophy · Hypothetical status</a></li>
+</ul>
+<p class="wiki-toc-group">Cited sources</p>
+<ul>
+<li><a href="ontologia-espacio-sustancia.html">Source · Space-as-substance ontology</a></li>
+<li><a href="sistema-hexa-numerico.html">Source · Hexa-numeric system</a></li>
+<li><a href="herencia-y-diferencias.html">Source · What TUEP formalizes</a></li>
+<li><a href="limites-afiliacion.html">Source · Affiliation limits</a></li>
+</ul>
+</nav>
+      </div>
+      <p class="wiki-side-foot">Formalized hypothesis · no empirical validation claimed</p>
+    </aside>
+
+    <main class="wiki-main">
+      <article class="wiki-article">
+        <header class="wiki-article-head">
+          <p class="wiki-kicker">2 · Sections (the build-up)</p>
+          <h1>06 · Master equation E = 𝒯 · c²</h1>
+          <p class="wiki-report">Canonical report: §9</p>
+        </header>
+        <div class="wiki-body">
+          <blockquote class="status-banner">Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation.</blockquote>
+<h2 id="the-simple-idea">The simple idea</h2>
+<p>After five sections, the picture is this: there is a single substance, Space, made of rigid cells, and the only thing that changes is its tension. Sometimes that tension <strong>travels</strong> (light); sometimes it <strong>stays trapped</strong> in knots (matter); sometimes it <strong>gently pushes</strong> neighboring cells (gravity). This section says that the three are the same thing seen in three ways, and gives them a common label: <strong>energy</strong> is the tension of Space measured with the maximum rhythm of the lattice.</p>
+<p>That label is the equation $E=\mathcal T\cdot c^2$. It looks a lot like the famous $E=mc^2$, on purpose: if we identify confined tension with mass, the numbers coincide. But the nuance matters: Espura does <strong>not prove</strong> $E=mc^2$; it offers a <strong>different reading</strong> of what that "mass" is. It is like reading a familiar sentence in another language: the measured physical meaning is the same, what changes is the story being told.</p>
+<p>It is best to be honest: this equation is an <strong>ontological synthesis</strong>, a conceptual summary. On its own it cannot be tested against an experiment; the tests arrive with the dynamical sections and with the falsifiability criteria F1–F6.</p>
+<h2 id="at-a-glance">At a glance</h2>
+<ul>
+<li>- <strong>Equation:</strong> $E=\mathcal T\cdot c^2=\mathcal T\cdot(\ell_P/\Delta\tau)^2$; energy is the tension of Space times $c^2$.</li>
+<li>- <strong>What $c$ is:</strong> $c\equiv\ell_P/\Delta\tau$, the maximum jump of one cell per cycle (Axiom V); not a parameter of a spacetime metric.</li>
+<li>- <strong>Relation to $E=mc^2$:</strong> with $\mathcal T\equiv m$ it matches in form; it is a <strong>reinterpretation, not a proof</strong>.</li>
+<li>- <strong>Three regimes of one and the same $\mathcal T$:</strong> it travels → radiation; it gets trapped → matter; it deforms the neighboring pressure → gravity.</li>
+<li>- <strong>Status:</strong> ontological synthesis, not testable on its own; the test bench is F1–F6 and sections 03–05 and 07–10.</li>
+</ul>
+<h2 id="where-it-sits-on-the-path">Where it sits on the path</h2>
+<p>This is the <strong>closing of the first block</strong>. It brings the whole thread together: geometry (<strong>01</strong>), discrete scale (<strong>02</strong>), the evolution rule (<strong>03</strong>), tension that travels as light (<strong>04</strong>) and tension that stays as matter (<strong>05</strong>). With that, the axioms that started from "Space is the only substance" lead to a formula that says what energy is in this framework.</p>
+<p>What it prepares: from here on, sections 07–10 open up, taking each regime in more detail: force unification, gravity by under-pressure, mechanical dilation and quantum correlations; then those on falsifiability and limits (11–12), which are the ones that put the theory to the test.</p>
+<p>Thread of the path: 01 geometry of cells → 02 quantized area/volume → 03 tension dynamics → 04 light waves → 05 matter knots → <strong>06 master equation $E=\mathcal T c^2$</strong>.</p>
+<h2 id="development">Development</h2>
+<h3 id="1-what-this-section-synthesizes">1. What this section synthesizes</h3>
+<p>Sections 01–05 build, separately: the <strong>geometry</strong> (rigid disphenoid), the <strong>spectrum</strong> (area/volume), the <strong>dynamics</strong> (tension/distension), <strong>light</strong> (wave train) and <strong>matter</strong> (knots). This section brings together the common thread: <strong>all physical content is tension of a single substance</strong>, and <strong>energy</strong> is that tension measured with the maximum rhythm of the lattice:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+E=\mathcal T\,c^{2}=\mathcal T\left(\frac{\ell_P}{\Delta\tau}\right)^{2}=\kappa\,\tau_{\text{nudo}}\,\frac{\ell_P^{2}}{\Delta\tau^{2}} .
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-master-network.en.svg" alt="E = 𝒯 · (ℓ_P/Δτ)² on the lattice" loading="lazy" /></figure><p class="formula-viz__cap">Energy = Space tension × (ℓ_P/Δτ)².</p></div></div>
+<p>The third equality is the "microscopic" form from the report: $\kappa$ is a normalization constant and $\tau_{\text{nudo}}$ the elementary tension of the knot. <strong>They are not yet defined with proper values</strong>: fixing them is part of the open work (see "Falsifiability and risks").</p>
+<h3 id="2-the-meaning-of-c-ell_p-delta-tau">2. The meaning of $c=\ell_P/\Delta\tau$</h3>
+<p>Axiom V establishes that no perturbation jumps more than one cell per cycle; $c$ is the ratio between that maximum jump $\ell_P$ and the cycle time $\Delta\tau$. Two clarifications:</p>
+<ul>
+<li>- If the measured value $c=299\,792\,458$ m/s is used, one <strong>obtains</strong> $\Delta\tau=\ell_P/c\approx5{,}39\times10^{-44}$ s (the Planck time). This is a <strong>consequence of the definition</strong>, not an independent prediction.</li>
+<li>- $\tau$ is a cycle counter; "time" in seconds is only the effective parameter $t\simeq\tau\,\Delta\tau$ (Axiom III). It is not a physical dimension.</li>
+</ul>
+<h3 id="3-conceptual-correspondences">3. Conceptual correspondences</h3>
+<div class="table-wrap"><table>
+<tr><th>Quantity</th><th>In Einstein / GR–QFT (accepted)</th><th>In TUEP–Espura (hypothesis)</th></tr>
+<tr><td>Mass $m$</td><td>Inertial and gravitational charge</td><td>$\mathcal T$: tension confined in a configuration (knot)</td></tr>
+<tr><td>$c$</td><td>Spacetime invariant</td><td>$\ell_P/\Delta\tau$: maximum jump per cycle</td></tr>
+<tr><td>Free energy</td><td>$E$ (e.g. a photon)</td><td><strong>Traveling</strong> tension (wave train)</td></tr>
+<tr><td>Confined energy</td><td>$mc^2$</td><td>Stationary knot, $\mathcal T c^2$</td></tr>
+<tr><td>Time</td><td>Coordinate $t$</td><td>Counter $\tau$ of the Global Present</td></tr>
+</table></div>
+<p>Unification in one line: if $\mathcal T$ <strong>propagates</strong> from cell to cell → radiation (section 04); if $\mathcal T$ is <strong>trapped in a closed cycle</strong> → matter (section 05); if $\mathcal T$ <strong>deforms the neighboring baseline pressure</strong> → gravity (section 08).</p>
+<h3 id="4-relation-to-e-mc-2-interpretation-not-demonstration">4. Relation to $E=mc^2$: interpretation, not demonstration</h3>
+<p>The relation $E=mc^2$ is <strong>widely tested</strong> in accepted physics (binding energies, pair annihilation, fission and fusion, accelerators). TUEP <strong>does not prove it</strong>: it <strong>takes it as given</strong> and proposes an <strong>ontological reading</strong> of $m$.</p>
+<p>What the master equation is in this context:</p>
+<ul>
+<li>- An <strong>operational definition</strong>: what accepted physics calls mass is called "confined tension" $\mathcal T$, and its energy equivalence is expressed with $c$ tied to the lattice.</li>
+<li>- A <strong>conceptual identification</strong> of $c$ as a bound on jumps per cycle.</li>
+</ul>
+<p>What it is <strong>not</strong>:</p>
+<ul>
+<li>- It is not a derivation of $E=mc^2$ from the lattice (such a derivation, if it existed, would have to recover $E^2=(pc)^2+m^2c^4$, that is, <strong>inertia</strong> and momentum, and not just the rest case).</li>
+<li>- It is not a new prediction: numerically, $\mathcal T c^2=mc^2$ gives the same as accepted physics.</li>
+<li>- Since $\mathcal T\equiv m$ by definition, the equation is a <strong>numerical tautology</strong> until $\mathcal T$ is computed independently from the lattice (section 6).</li>
+</ul>
+<p>Two cases to avoid misunderstandings:</p>
+<div class="table-wrap"><table>
+<tr><th>System</th><th>$\mathcal T$ in TUEP</th><th>Clarification</th></tr>
+<tr><td>Electron at rest</td><td>$\mathcal T_e=m_e\approx9{,}109\times10^{-31}$ kg</td><td>$E=\mathcal T c^2\approx8{,}19\times10^{-14}$ J $\approx0{,}511$ MeV</td></tr>
+<tr><td>Proton at rest</td><td>$\mathcal T_p=m_p\approx1{,}673\times10^{-27}$ kg</td><td>$E=\mathcal T c^2\approx1{,}50\times10^{-10}$ J $\approx938{,}27$ MeV</td></tr>
+<tr><td>Free photon</td><td>$\mathcal T_\gamma=h\nu/c^2$</td><td>It is the <strong>equivalent</strong> mass, not rest mass; the photon remains massless at rest</td></tr>
+</table></div>
+<p>These numbers are those of accepted physics re-expressed; they are <strong>not validation of TUEP</strong>.</p>
+<h3 id="5-what-it-contributes-and-what-it-does-not-to-public-discourse">5. What it contributes (and what it does not) to public discourse</h3>
+<p>It contributes a coherent <strong>narrative thread</strong>: mass, light and gravity as states of tension of the same thing. By itself it contributes no additional empirical evidence. Any public presentation must say so: <strong>ontological hypothesis</strong>, not experimental result.</p>
+<h3 id="6-what-is-needed-for-it-to-stop-being-a-tautology">6. What is needed for it to stop being a tautology</h3>
+<ol>
+<li>1. <strong>Normalize $\mathcal T$ against the kilogram</strong>: define $\kappa$ and $\tau_{\text{nudo}}$ with physical meaning and their own calculation.</li>
+<li>2. <strong>Derive inertia from the lattice</strong>: show that a knot translating with velocity $v$ satisfies $E=\gamma\,\mathcal T c^2$ and $p=\gamma\,\mathcal T v$, with $\gamma=(1-v^2/c^2)^{-1/2}$; section 09 proposes mechanical slowing $\nu(v)=\nu_0\sqrt{1-v^2/c^2}$, still without a complete derivation.</li>
+<li>3. <strong>Compute $\mathcal T$ of a concrete knot</strong> (e.g. the nucleon) from $\alpha$, $\beta$ and the lattice geometry, and compare it with $m_p$.</li>
+<li>4. <strong>Connect with gravity</strong>: that the same $\mathcal T$ produce the baseline-pressure deficit that reproduces $G$ (section 08).</li>
+</ol>
+<p>Until those steps exist, the master equation is a <strong>synthesis</strong>, not a predictive theory.</p>
+<h2 id="formulas">Formulas</h2>
+<p>Master equation (Eq. 1 of the report):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+E=\mathcal T\,c^{2}=\mathcal T\left(\frac{\ell_P}{\Delta\tau}\right)^{2}=\kappa\,\tau_{\text{nudo}}\,\frac{\ell_P^{2}}{\Delta\tau^{2}}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-master-network.en.svg" alt="E = 𝒯 · (ℓ_P/Δτ)² on the lattice" loading="lazy" /></figure><p class="formula-viz__cap">Three readings of \(\mathcal{T}\): travels, confines, deforms pressure. Conceptual illustration, not data.</p></div></div>
+<p>Definition of $c$ (Axiom V):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+c\equiv\frac{\ell_P}{\Delta\tau},\qquad \Delta\tau=\frac{\ell_P}{c}\approx5{,}39\times10^{-44}\ \mathrm{s}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-c-train.en.svg" alt="Cell train: c = ℓ_P/Δτ" loading="lazy" /></figure><p class="formula-viz__cap">At most 1 cell per cycle Δτ.</p></div></div>
+<p>Mass as confined tension and photon as traveling tension:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+m=\mathcal T_{\text{nudo}},\qquad h\nu=\mathcal T_\gamma\,c^{2}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-planck-quantum.en.svg" alt="Planck quantum E = hν" loading="lazy" /></figure><p class="formula-viz__cap">Same network; different \(\sigma_{ij}\) patterns.</p></div></div>
+<p>Contrast with the standard form (consensus, not demonstrated here):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+E=mc^{2}\quad\text{(at rest)},\qquad E^{2}=(pc)^{2}+m^{2}c^{4}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-master-rest.en.svg" alt="Rest / effective relativistic limit" loading="lazy" /></figure><p class="formula-viz__cap">If 𝒯 ≡ m at rest, E=mc² is recovered as an operational reading.</p></div></div>
+<h2 id="contrast-with-accepted-physics">Contrast with accepted physics</h2>
+<div class="table-wrap"><table>
+<tr><th>Line</th><th>Honest relation</th></tr>
+<tr><td>$E=mc^2$ (Einstein, 1905)</td><td><strong>Consensus</strong> on the numerical form. TUEP reinterprets it; it neither proves nor improves it.</td></tr>
+<tr><td>Mass in the Standard Model and GR</td><td>The mass of the nucleon arises largely from QCD dynamics and that of elementary particles from the Higgs mechanism; TUEP proposes another reading (<strong>confined tension</strong>). This is a contrast of <strong>interpretation</strong>, not of numbers.</td></tr>
+<tr><td>Relativity (invariance of $c$)</td><td>In TUEP $c$ is a bound of the lattice; Lorentz invariance should be <strong>emergent</strong>. Not demonstrated (F1, F6).</td></tr>
+<tr><td>Planck length and time</td><td>Standard natural scales of theoretical physics; TUEP turns them into lattice parameters by hypothesis (with no direct measurement).</td></tr>
+</table></div>
+<h2 id="falsifiability-and-risks">Falsifiability and risks</h2>
+<ul>
+<li>- <strong>Global coherence.</strong> The equation holds only if sections 03–05 and 07–10 support it: if the dynamics does not reproduce inertia, light and gravity compatible with what is measured, the equation remains a pedagogical analogy.</li>
+<li>- <strong>F1–F6</strong> (report §14). All of them bear on it indirectly: F1/F6 (isotropy and unidirectionality of $c$), F2 (dispersion), F3 (Holometer), F4 (LIGO/Virgo polarizations), F5 (gravitational entanglement, BMV).</li>
+<li>- <strong>Risk of overinterpretation.</strong> Presenting $E=\mathcal T c^2$ as a "discovery" or as a "proof of the theory" would be false: it is a known form with a new reading.</li>
+<li>- <strong>Open work.</strong> Normalize $\mathcal T$ against the kilogram; derive inertia from the lattice; compute $\mathcal T$ of concrete knots; reconcile with $E^2=(pc)^2+m^2c^4$.</li>
+<li>- <strong>Failure criterion.</strong> That no stable knot of the lattice reproduces the observed relativistic inertia, or that F1–F6 contradict the existence of a lattice with $c$ as a jump bound.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>- Scientific report v3, §9 (Eq. 1, correspondence table): <code>reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md</code>.</li>
+<li>- Defense memo: <a href="../../../studies/defense/apartados/06-ecuacion-maestra/memoria.md"><code>studies/defense/apartados/06-ecuacion-maestra/memoria.md</code></a>.</li>
+<li>- Related entries: <a href="04-ondas-hertzianas.md">04 · Hertzian waves</a>; <a href="05-materia-atomos-espin.md">05 · Matter, atoms and spin ½</a>; <a href="08-gravedad-subpresion.md">08 · Gravity by underpressure</a>; <a href="09-dilatacion-mecanica.md">09 · Mechanical dilation</a>; <a href="../axiomas/V-velocidad-c.md">Axioms V</a> and <a href="../axiomas/VI-tensor-sigma.md">VI</a>.</li>
+<li>- Context (contrast, not a TUEP source): A. Einstein, "Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?", <em>Annalen der Physik</em> 18 (1905).</li>
+</ul>
+        </div>
+        
+      <section class="wiki-demo" data-demo-root="master" aria-label="Graphic demonstration">
+        <h2>Graphic demonstration</h2>
+        <p class="wiki-demo-note">Didactic mini-demo — not a full physical engine.</p>
+        <div class="wiki-demo-stage" id="demo-stage"></div>
+      </section>
+        <nav class="wiki-pager" aria-label="Neighbors">
+          <a class="pager-prev" href="05-materia-atomos-espin.html"><span>Previous</span><strong>05 · Matter, atoms and spin ½</strong></a>
+<a class="pager-next" href="07-unificacion-fuerzas.html"><span>Next</span><strong>07 · Unification of forces</strong></a>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <div class="wiki-backdrop" data-wiki-backdrop hidden></div>
+
+  <div class="fig-modal" id="fig-modal" hidden>
+    <div class="fig-modal__backdrop" data-fig-close tabindex="-1"></div>
+    <div class="fig-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="fig-modal-title">
+      <button type="button" class="fig-modal__close" data-fig-close aria-label="Close"><span aria-hidden="true">×</span></button>
+      <h2 id="fig-modal-title" class="fig-modal__title"></h2>
+      <img class="fig-modal__img" alt="" />
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../../js/wiki.js?v=c4f7b887ea"></script>
+  <script defer src="../../js/demos/master.js"></script>
+</body>
+</html>

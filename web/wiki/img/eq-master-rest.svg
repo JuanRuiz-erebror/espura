@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-hidden="true">
+  <title>Límite de reposo / relativista efectivo</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
+  <text x="160" y="28" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="13" font-weight="600">E = mc²  ·  E² = (pc)² + m²c⁴</text>
+  <circle cx="90" cy="100" r="28" fill="rgba(212,163,90,0.2)" stroke="#d4a35a" stroke-width="1.8"/>
+  <text x="90" y="96" text-anchor="middle" fill="#d4a35a" font-family="system-ui,sans-serif" font-size="12">reposo</text>
+  <text x="90" y="112" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="11">p = 0</text>
+  <path d="M130 100 L175 100" stroke="#d4a35a" stroke-width="2" marker-end="url(#arr)"/>
+  <defs><marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#d4a35a"/></marker></defs>
+
+  <ellipse cx="230" cy="100" rx="50" ry="28" fill="rgba(126,182,201,0.15)" stroke="#7eb6c9" stroke-width="1.6"/>
+  <text x="230" y="96" text-anchor="middle" fill="#7eb6c9" font-family="system-ui,sans-serif" font-size="12">en movimiento</text>
+  <text x="230" y="112" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="11">p ≠ 0</text>
+  <text x="160" y="160" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="11">lectura efectiva · estatus hipotético</text>
+</svg>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Axioma III · Sin tiempo dimensional — Wiki Espura</title>
+  <meta name="description" content="Wiki Espura / TUEP: Axioma III · Sin tiempo dimensional. Hipótesis formalizada; no validación empírica." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../site-header.css" />
+  <link rel="stylesheet" href="../css/wiki.css?v=9e802ef16a" />
+  
+</head>
+<body class="wiki-page" data-demo="present" data-lang="es">
+  <div id="site-header" data-base="../../" data-active="wiki" data-menu="1" data-menu-label="Abrir índice" data-lang="es" data-lang-es="#" data-lang-en="../en/pages/III-sin-tiempo.html" data-pdf="../pdf/III-sin-tiempo.pdf" data-pdf-label="PDF"></div>
+  <script type="module" src="../../site-header.js"></script>
+  <div class="wiki-app">
+    <aside class="wiki-side" aria-label="Wiki index">
+      <div class="wiki-side-scroll">
+        <nav class="wiki-toc">
+<p class="wiki-toc-group">Empieza aquí</p>
+<ul>
+<li><a href="00-indice.html">Empieza aquí · el camino</a></li>
+<li><a href="glosario.html">Glosario TUEP</a> <span class="stub-tag">stub</span></li>
+</ul>
+<p class="wiki-toc-group">1 · Axiomas (la base)</p>
+<ul>
+<li><a href="I-sustancialidad.html">Axioma I · Sustancialidad única</a></li>
+<li><a href="II-disfenoides.html">Axioma II · Disfenoides rígidos</a></li>
+<li class="is-active"><a href="III-sin-tiempo.html">Axioma III · Sin tiempo dimensional</a></li>
+<li><a href="IV-ciclos.html">Axioma IV · Ciclos discretos</a></li>
+<li><a href="V-velocidad-c.html">Axioma V · Origen de c</a></li>
+<li><a href="VI-tensor-sigma.html">Axioma VI · Tensor σᵢⱼ</a></li>
+</ul>
+<p class="wiki-toc-group">2 · Apartados (el desarrollo)</p>
+<ul>
+<li><a href="01-geometria-disfenoides.html">01 · Geometría del disfenoides</a></li>
+<li><a href="02-cuantizacion-area-volumen.html">02 · Cuantización de área y volumen</a></li>
+<li><a href="03-dinamica-tension.html">03 · Dinámica de tensión / distensión</a></li>
+<li><a href="04-ondas-hertzianas.html">04 · Ondas hertzianas</a></li>
+<li><a href="05-materia-atomos-espin.html">05 · Materia, átomos y espín ½</a></li>
+<li><a href="06-ecuacion-maestra.html">06 · Ecuación maestra E = 𝒯 · c²</a></li>
+<li><a href="07-unificacion-fuerzas.html">07 · Unificación de fuerzas</a></li>
+<li><a href="08-gravedad-subpresion.html">08 · Gravedad por subpresión</a></li>
+<li><a href="09-dilatacion-mecanica.html">09 · Dilatación mecánica</a></li>
+<li><a href="10-correlaciones-cuanticas.html">10 · Correlaciones cuánticas</a></li>
+<li><a href="11-falsabilidad-F1-F6.html">11 · Falsabilidad F1–F6</a></li>
+<li><a href="12-limitaciones-contraste.html">12 · Limitaciones y contraste</a></li>
+</ul>
+<p class="wiki-toc-group">3 · Modelo Estándar (consenso)</p>
+<ul>
+<li><a href="modelo-estandar-hoy.html">Modelo Estándar · qué dice hoy</a></li>
+<li><a href="particulas-y-fuerzas.html">Modelo Estándar · partículas y fuerzas</a></li>
+<li><a href="limites-abiertos-del-me.html">Modelo Estándar · lo que no cubre</a></li>
+</ul>
+<p class="wiki-toc-group">4 · Física de contraste</p>
+<ul>
+<li><a href="eter-michelson-morley.html">Éter clásico y Michelson–Morley</a></li>
+<li><a href="velocidad-luz-relatividad.html">c y relatividad (lo medido vs TUEP)</a></li>
+<li><a href="masa-energia.html">E = mc² y la ecuación maestra</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Comparación Espura ↔ Modelo Estándar</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Correlación Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="constantes-h-G-ellP.html">Constantes h, G, ℓ_P en TUEP</a></li>
+<li><a href="modelo-estandar-gravedad.html">Modelo Estándar + gravedad (problema abierto)</a></li>
+<li><a href="bell-correlaciones.html">Bell y correlaciones</a></li>
+<li><a href="ligo-ondas-gravitatorias.html">LIGO y ondas gravitatorias</a></li>
+<li><a href="optica-dispersion.html">Óptica continua vs red discreta</a></li>
+</ul>
+<p class="wiki-toc-group">5 · Filosofía / ontología</p>
+<ul>
+<li><a href="sustancia-unica.html">Filosofía · Sustancia única</a></li>
+<li><a href="presente-global.html">Filosofía · Presente global</a></li>
+<li><a href="determinismo-y-azar.html">Filosofía · Determinismo y azar</a></li>
+<li><a href="bell-y-localidad.html">Filosofía · Bell y localidad</a></li>
+<li><a href="eter-vs-sustancia.html">Filosofía · Éter vs sustancia</a></li>
+<li><a href="estatus-hipotetico.html">Filosofía · Estatus hipotético</a></li>
+</ul>
+<p class="wiki-toc-group">Fuentes citadas</p>
+<ul>
+<li><a href="ontologia-espacio-sustancia.html">Fuente · Ontología del Espacio-sustancia</a></li>
+<li><a href="sistema-hexa-numerico.html">Fuente · Sistema hexa-numérico</a></li>
+<li><a href="herencia-y-diferencias.html">Fuente · Qué se formaliza en TUEP</a></li>
+<li><a href="limites-afiliacion.html">Fuente · Límites de afiliación</a></li>
+</ul>
+</nav>
+      </div>
+      <p class="wiki-side-foot">Hipótesis formalizada · sin validación empírica</p>
+    </aside>
+
+    <main class="wiki-main">
+      <article class="wiki-article">
+        <header class="wiki-article-head">
+          <p class="wiki-kicker">1 · Axiomas (la base)</p>
+          <h1>Axioma III · Sin tiempo dimensional</h1>
+          <p class="wiki-report">Informe canónico: §3, §12</p>
+        </header>
+        <div class="wiki-body">
+          <blockquote class="status-banner">Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica. La recuperación de las fórmulas relativistas es, hoy, un <strong>esquema de trabajo</strong>, no una derivación cerrada.</blockquote>
+<h2 id="la-idea-simple">La idea simple</h2>
+<p>Solemos imaginar el tiempo como un río por el que viajamos, o como una cuarta dimensión parecida a las tres del espacio. TUEP propone otra imagen: el universo se parece más a una película que se proyecta <strong>fotograma a fotograma</strong>. En cada fotograma, todo el Espacio tiene un estado definido, <strong>a la vez</strong>. Lo que llamamos «tiempo» sería simplemente <strong>contar fotogramas</strong>, no recorrer una dimensión.</p>
+<p>Un reloj, de hecho, no mide ningún río: cuenta oscilaciones. Si vamos rápido y nuestro reloj marca menos, TUEP busca explicarlo como un asunto mecánico: parte del «esfuerzo» del reloj se gasta en desplazar su patrón por el Espacio y le queda menos para hacer sus propios tics. Los datos de la relatividad (muones, GPS…) no se discuten: se trata de reproducirlos con otra interpretación.</p>
+<p>Que no haya tiempo como dimensión <strong>no significa que no haya cambio</strong>. Hay cambio, y está ordenado por un contador común. Esta parte es la más delicada de comparar con la relatividad y hoy es un <strong>esquema de trabajo</strong>, no una derivación cerrada.</p>
+<h2 id="en-una-mirada">En una mirada</h2>
+<ul>
+<li>- El tiempo <strong>no es una dimensión</strong> que se mezcle con el espacio.</li>
+<li>- Lo que existe es el <strong>Presente Global</strong>: la «foto» completa del Espacio en este instante.</li>
+<li>- El cambio se cuenta con un número entero de «fotogramas» (en las fórmulas, \(\tau\)).</li>
+<li>- Los relojes que van más lentos se explican como un efecto <strong>mecánico</strong> (menos tics por fotograma), no como geometría del tiempo.</li>
+<li>- Es el axioma más expuesto a la comparación con la relatividad.</li>
+</ul>
+<h2 id="dónde-encaja-en-el-camino">Dónde encaja en el camino</h2>
+<p>Ya conoces el Espacio único (I) y su malla rígida (II). Este axioma añade que la malla comparte un <strong>mismo contador de cambio</strong>, sin tiempo geométrico. Lo siguiente (Axioma IV) da la regla concreta que pasa de un fotograma al siguiente. Hilo general: <strong>Espacio → celdas → solo tensión → luz, materia y gravedad</strong>; aquí aparece el «reloj común» que hace posible la dinámica.</p>
+<h2 id="enunciado">Enunciado</h2>
+<p>El parámetro \(t\) de la relatividad no es una coordenada geométrica real mezclable con las coordenadas espaciales. Solo existe el Presente Global simultáneo: la configuración de tensiones de todas las celdas.</p>
+<p><strong>Formulación</strong> (informe v3, §3).</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+ds^{2}=-c^{2}dt^{2}+d\mathbf{x}^{2}\quad\text{(no fundamental en TUEP)},\qquad \text{existe } \mathcal{C}(\tau),\ \tau\in\mathbb{N}.
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-presente.svg" alt="Presente global frente a Minkowski" loading="lazy" /></figure><p class="formula-viz__cap">Lo fundamental es la foto 𝒞(τ) de la red, no una métrica 3+1.</p></div></div>
+<h2 id="desarrollo">Desarrollo</h2>
+<h3 id="primero-en-palabras-claras">Primero en palabras claras</h3>
+<p>Un pequeño vocabulario, sin fórmulas:</p>
+<ul>
+<li>- <strong>Presente Global:</strong> la fotografía completa de todas las celdas en un mismo instante.</li>
+<li>- <strong>Fotograma número τ:</strong> el número de orden de esa fotografía (1, 2, 3…). Es solo un contador.</li>
+<li>- <strong>Tiempo \(t\) de los relojes:</strong> una forma cómoda de medir ese contador en segundos; no es una dimensión.</li>
+<li>- <strong>Reloj lento:</strong> un reloj que, por moverse o por estar bajo gravedad, completa menos ciclos internos entre dos fotogramas.</li>
+</ul>
+<p>Las ecuaciones aparecen más abajo y son un esquema; entender la idea no las necesita.</p>
+<h3 id="el-argumento-paso-a-paso">El argumento, paso a paso</h3>
+<p>Si el Espacio es la única sustancia (Axioma I), añadir una dimensión temporal que se mezcle con las espaciales <strong>diluye</strong> esa sustancia en un «espacio-tiempo» de cuatro dimensiones. Para mantener la ontología limpia, TUEP prohíbe esa mezcla como entidad fundamental.</p>
+<p>En su lugar postula un <strong>Presente Global</strong>: en cada paso \(\tau\), toda la red tiene un estado definido y compartido, \(\mathcal{C}(\tau)\). No hay «pasado» ni «futuro» físicos que existan como regiones del universo; solo existe el estado actual y la regla que lo actualiza (Axioma IV). El cambio se <strong>cuenta</strong>, no se «recorre».</p>
+<h3 id="qué-se-prohíbe-y-qué-se-conserva">Qué se prohíbe y qué se conserva</h3>
+<ul>
+<li>- <strong>Prohibición ontológica.</strong> Se rechaza la métrica de Minkowski como «lo que hay». No se prohíbe usarla como <strong>herramienta efectiva</strong> si resulta recuperable.</li>
+<li>- <strong>Conservación operacional.</strong> Los relojes, las mediciones y los resultados experimentales relativistas son hechos a reproducir. TUEP no discute los datos (dilatación de muones, GPS, etc.), discute su interpretación ontológica.</li>
+<li>- <strong>Parámetro efectivo.</strong> \(t\) queda como una medida continua aproximada del conteo \(\tau\,\Delta\tau\); en la métrica emergente del informe (Eq. 17) \(t\) es «solo un parámetro de conteo continuo efectivo», no una dimensión.</li>
+</ul>
+<h3 id="dilatación-sin-dimensión-temporal-esquema-del-informe-12">Dilatación sin dimensión temporal (esquema del informe §12)</h3>
+<p>Si el Presente es global, ¿por qué un reloj en movimiento marca menos? El informe propone (Proposición 2) que un átomo —nudo más orbitales— que avanza con velocidad \(v\) respecto a la red <strong>gasta parte de su presupuesto de actualización</strong> por ciclo en trasladar su patrón de celda en celda; queda menos para su oscilación interna. Por un balance pitagórico de pasos de red:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\nu(v)=\nu_0\sqrt{1-\frac{v^{2}}{c^{2}}}.
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-nu-v.svg" alt="Dilatación por movimiento (datos)" loading="lazy" /></figure><p class="formula-viz__cap">Curva ν(v)/ν₀ = √(1−v²/c²) calculada.</p></div></div>
+<p>El tiempo no se dilata: el oscilador completa menos ciclos internos por pulso global \(\tau\). Análogamente, bajo subpresión gravitatoria la rigidez efectiva cae y la frecuencia local disminuye:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\nu_{\mathrm{local}}=\nu_0\sqrt{\frac{P_{\mathrm{esp}}}{P_0}}.
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-nu-local.svg" alt="Dilatación gravitatoria (datos)" loading="lazy" /></figure><p class="formula-viz__cap">Curva ν_local/ν₀ = √(P_esp/P₀) y aproximación 1+Φ/c².</p></div></div>
+<p><strong>Etiqueta de honestidad:</strong> esto reproduce las <em>fórmulas numéricas</em> relativistas como hipótesis de trabajo; no demuestra que la red implique invariancia de Lorentz efectiva ni elimina todas las dificultades (sincronización operacional, transformaciones entre observadores). Esas cuestiones siguen abiertas.</p>
+<h3 id="sincronización-presente-de-red-frente-a-sincronización-operacional">Sincronización: Presente de red frente a sincronización operacional</h3>
+<p>Existe una distinción delicada. La relatividad define simultaneidad operacionalmente (señales luminosas, convención de Einstein). TUEP postula una simultaneidad <strong>de la red</strong> (el mismo \(\tau\) para todas las celdas), potencialmente no accesible a un observador interno. Si esa simultaneidad fuera observable, equivaldría a un <strong>marco de reposo de la red</strong> (amenaza F6). Si no lo es, hay que mostrar <em>por qué</em> queda oculta sin ajuste fino.</p>
+<h3 id="encaje-en-el-sistema">Encaje en el sistema</h3>
+<div class="table-wrap"><table>
+<tr><th>Se apoya en</th><th>Sirve para</th></tr>
+<tr><td>Axiomas I–II</td><td>Ciclos (IV), \(c\) (V), dilatación mecánica (§12), correlaciones (§13)</td></tr>
+<tr><td>Shape Dynamics (inspiración)</td><td>Soporte conceptual de simultaneidad global posible</td></tr>
+</table></div>
+<h2 id="fórmulas">Fórmulas</h2>
+<p>La métrica de Minkowski <strong>no</strong> es fundamental; lo que existe es la foto global de la red \(\mathcal{C}(\tau)\):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+ds^{2}=-c^{2}dt^{2}+d\mathbf{x}^{2}\ \ (\text{no fundamental}),\qquad
+\mathcal{C}(\tau)=\{\,U_i(\tau),\ \mathcal{T}_{ij}(\tau),\ \psi_i(\tau)\,\}_{i}.
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-minkowski-reject.svg" alt="ds² no fundamental" loading="lazy" /></figure><p class="formula-viz__cap">La geometría no se mueve; viaja el patrón de presión ψ.</p></div></div>
+<p>Parámetro efectivo (el «tiempo» en segundos es solo un contador de fotogramas):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+t_{\mathrm{ef}}\approx\tau\,\Delta\tau.
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-tau-frames.svg" alt="Fotogramas τ y duración Δτ" loading="lazy" /></figure><p class="formula-viz__cap">Cada ciclo actualiza toda la red a la vez; \(t_{\mathrm{ef}}\) solo etiqueta el número de ciclos.</p></div></div>
+<p>Dilatación por movimiento (Proposición 2, esquema): parte del presupuesto del ciclo se gasta en saltar celdas:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\nu(v)=\nu_0\sqrt{1-\frac{v^{2}}{c^{2}}}.
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-nu-v.svg" alt="Dilatación por movimiento (datos)" loading="lazy" /></figure><p class="formula-viz__cap">Curva ν(v)/ν₀ = √(1−v²/c²) calculada.</p></div></div>
+<p>Dilatación por subpresión (y métrica débil efectiva, Eq. 17, solo esquema):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\nu_{\mathrm{local}}=\nu_0\sqrt{\frac{P_{\mathrm{esp}}}{P_0}},\qquad
+ds^{2}=-\Bigl(1+\tfrac{2\Phi}{c^{2}}\Bigr)c^{2}dt^{2}+\Bigl(1-\tfrac{2\Phi}{c^{2}}\Bigr)d\mathbf{x}^{2},\quad
+\Phi=-\frac{G\mathcal{T}}{r}.
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-nu-local.svg" alt="Dilatación gravitatoria (datos)" loading="lazy" /></figure><p class="formula-viz__cap">Curva ν_local/ν₀ = √(P_esp/P₀) y aproximación 1+Φ/c².</p></div></div>
+<h2 id="contraste-con-lo-aceptado">Contraste con lo aceptado</h2>
+<div class="table-wrap"><table>
+<tr><th>Línea</th><th>Relación honesta</th></tr>
+<tr><td>Relatividad especial y general</td><td>Consenso operacional contrastado con alta precisión; hay que <strong>reproducir</strong> sus predicciones (dilatación, corrimiento al rojo gravitatorio, lentes). TUEP las reinterpreta, no las niega.</td></tr>
+<tr><td>Espacio-tiempo de Minkowski</td><td>Aquí no es fundamental; sí podría ser un descriptor efectivo si se derivara.</td></tr>
+<tr><td>Shape Dynamics, tiempo emergente</td><td>Afinidad: simultaneidad global posible sin contradecir observaciones locales.</td></tr>
+<tr><td>Presentismo filosófico</td><td>Afinidad ontológica; no es argumento físico.</td></tr>
+<tr><td>QFT y fundamentos cuánticos</td><td>Un Presente global se vincula con la lectura de correlaciones (informe §13); aún especulativo.</td></tr>
+</table></div>
+<h2 id="falsabilidad-y-riesgos">Falsabilidad y riesgos</h2>
+<ul>
+<li>- <strong>Criterios implicados:</strong> F1 y F6 principalmente. F6 (unidireccionalidad de \(c\)): si se detectara un marco de reposo, el Presente de red tendría una firma observable; si no, la teoría debe explicar su ocultación sin ajuste fino.</li>
+<li>- <strong>Criterio de caída práctica:</strong> fallo en las dilataciones (movimiento y gravedad) ⇒ caída práctica del axioma.</li>
+<li>- <strong>Trabajo abierto:</strong></li>
+</ul>
+<p>  - Derivar Lorentz efectivo <strong>sin</strong> contrabandear un \(t\) geométrico.</p>
+<p>  - Aclarar la sincronización operacional frente al Presente de red.</p>
+<p>  - Reproducir la relatividad general más allá del campo débil.</p>
+<ul>
+<li>- <strong>Riesgo de lectura:</strong> «sin tiempo» no significa «sin cambio»: significa cambio indexado por un contador discreto, sin dimensión temporal geométrica.</li>
+</ul>
+<h2 id="referencias">Referencias</h2>
+<ul>
+<li>- Informe científico Espura / TUEP v3, §3 (Axioma III), §11.3 (Eq. 16–17), §12 (dilatación mecánica; Proposición 2), §13, §14.</li>
+<li>- Memoria técnica: <code>studies/defense/axiomas/III-sin-tiempo/memoria.md</code>.</li>
+<li>- Shape Dynamics (Barbour et al.); Einstein (1905); ver Apéndice E del informe.</li>
+</ul>
+        </div>
+        
+      <section class="wiki-demo" data-demo-root="present" aria-label="Demostración gráfica">
+        <h2>Demostración gráfica</h2>
+        <p class="wiki-demo-note">Mini-demo didáctica — no es un motor físico completo.</p>
+        <div class="wiki-demo-stage" id="demo-stage"></div>
+      </section>
+        <nav class="wiki-pager" aria-label="Neighbors">
+          <a class="pager-prev" href="II-disfenoides.html"><span>Anterior</span><strong>Axioma II · Disfenoides rígidos</strong></a>
+<a class="pager-next" href="IV-ciclos.html"><span>Siguiente</span><strong>Axioma IV · Ciclos discretos</strong></a>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <div class="wiki-backdrop" data-wiki-backdrop hidden></div>
+
+  <div class="fig-modal" id="fig-modal" hidden>
+    <div class="fig-modal__backdrop" data-fig-close tabindex="-1"></div>
+    <div class="fig-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="fig-modal-title">
+      <button type="button" class="fig-modal__close" data-fig-close aria-label="Close"><span aria-hidden="true">×</span></button>
+      <h2 id="fig-modal-title" class="fig-modal__title"></h2>
+      <img class="fig-modal__img" alt="" />
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../js/wiki.js?v=c4f7b887ea"></script>
+  <script defer src="../js/demos/present.js"></script>
+</body>
+</html>

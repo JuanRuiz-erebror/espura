@@ -1,0 +1,397 @@
+# Catálogo de la Wiki Espura / TUEP
+# status: complete | stub
+# demo: null | substance | present | disphenoid3d | wave | tension | quantize | knot | master | gravity | dilation
+
+banner: "Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica."
+brand: Espura
+formalism: TUEP
+
+entries:
+  - id: indice
+    path: 00-indice.md
+    title: Empieza aquí · el camino
+    group: meta
+    status: complete
+    report: null
+    demo: null
+
+  - id: ax-I
+    path: axiomas/I-sustancialidad.md
+    title: "Axioma I · Sustancialidad única"
+    group: axiomas
+    status: complete
+    report: "§3"
+    defense: axiomas/I-sustancialidad
+    demo: substance
+    fig: ../img/illustrations/ax-1.svg
+
+  - id: ax-II
+    path: axiomas/II-disfenoides.md
+    title: "Axioma II · Disfenoides rígidos"
+    group: axiomas
+    status: complete
+    report: "§3–4"
+    defense: axiomas/II-disfenoides
+    demo: disphenoid3d
+    fig: ../img/illustrations/ax-2.svg
+
+  - id: ax-III
+    path: axiomas/III-sin-tiempo.md
+    title: "Axioma III · Sin tiempo dimensional"
+    group: axiomas
+    status: complete
+    report: "§3, §12"
+    defense: axiomas/III-sin-tiempo
+    demo: present
+    fig: ../img/illustrations/ax-3.svg
+
+  - id: ax-IV
+    path: axiomas/IV-ciclos.md
+    title: "Axioma IV · Ciclos discretos"
+    group: axiomas
+    status: complete
+    report: "§3, §6"
+    defense: axiomas/IV-ciclos
+    demo: present
+    fig: ../img/illustrations/ax-4.svg
+
+  - id: ax-V
+    path: axiomas/V-velocidad-c.md
+    title: "Axioma V · Origen de c"
+    group: axiomas
+    status: complete
+    report: "§3, §6–7"
+    defense: axiomas/V-velocidad-c
+    demo: wave
+    fig: ../img/illustrations/ax-5.svg
+
+  - id: ax-VI
+    path: axiomas/VI-tensor-sigma.md
+    title: "Axioma VI · Tensor σᵢⱼ"
+    group: axiomas
+    status: complete
+    report: "§3, §10"
+    defense: axiomas/VI-tensor-sigma
+    demo: tension
+    fig: ../img/illustrations/ax-6.svg
+
+  - id: ap-01
+    path: apartados/01-geometria-disfenoides.md
+    title: "01 · Geometría del disfenoides"
+    group: apartados
+    status: complete
+    report: "§4"
+    defense: apartados/01-geometria-disfenoides
+    demo: disphenoid3d
+
+  - id: ap-02
+    path: apartados/02-cuantizacion-area-volumen.md
+    title: "02 · Cuantización de área y volumen"
+    group: apartados
+    status: complete
+    report: "§5"
+    defense: apartados/02-cuantizacion-area-volumen
+    demo: quantize
+
+  - id: ap-03
+    path: apartados/03-dinamica-tension.md
+    title: "03 · Dinámica de tensión / distensión"
+    group: apartados
+    status: complete
+    report: "§6"
+    defense: apartados/03-dinamica-tension
+    demo: tension
+
+  - id: ap-04
+    path: apartados/04-ondas-hertzianas.md
+    title: "04 · Ondas hertzianas"
+    group: apartados
+    status: complete
+    report: "§7"
+    defense: apartados/04-ondas-hertzianas
+    demo: wave
+
+  - id: ap-05
+    path: apartados/05-materia-atomos-espin.md
+    title: "05 · Materia, átomos y espín ½"
+    group: apartados
+    status: complete
+    report: "§8"
+    defense: apartados/05-materia-atomos-espin
+    demo: knot
+
+  - id: ap-06
+    path: apartados/06-ecuacion-maestra.md
+    title: "06 · Ecuación maestra E = 𝒯 · c²"
+    group: apartados
+    status: complete
+    report: "§9"
+    defense: apartados/06-ecuacion-maestra
+    demo: master
+    fig: ../img/illustrations/eq-master.svg
+
+  - id: ap-07
+    path: apartados/07-unificacion-fuerzas.md
+    title: "07 · Unificación de fuerzas"
+    group: apartados
+    status: complete
+    report: "§10"
+    defense: apartados/07-unificacion-fuerzas
+    demo: tension
+
+  - id: ap-08
+    path: apartados/08-gravedad-subpresion.md
+    title: "08 · Gravedad por subpresión"
+    group: apartados
+    status: complete
+    report: "§11"
+    defense: apartados/08-gravedad-subpresion
+    demo: gravity
+
+  - id: ap-09
+    path: apartados/09-dilatacion-mecanica.md
+    title: "09 · Dilatación mecánica"
+    group: apartados
+    status: complete
+    report: "§12"
+    defense: apartados/09-dilatacion-mecanica
+    demo: dilation
+
+  - id: ap-10
+    path: apartados/10-correlaciones-cuanticas.md
+    title: "10 · Correlaciones cuánticas"
+    group: apartados
+    status: complete
+    report: "§13"
+    defense: apartados/10-correlaciones-cuanticas
+    demo: null
+
+  - id: ap-11
+    path: apartados/11-falsabilidad-F1-F6.md
+    title: "11 · Falsabilidad F1–F6"
+    group: apartados
+    status: complete
+    report: "§14"
+    defense: apartados/11-falsabilidad-F1-F6
+    demo: null
+
+  - id: ap-12
+    path: apartados/12-limitaciones-contraste.md
+    title: "12 · Limitaciones y contraste"
+    group: apartados
+    status: complete
+    report: "§15–16"
+    defense: apartados/12-limitaciones-contraste
+    demo: null
+
+  # Consenso: qué dice el Modelo Estándar hoy (física aceptada)
+  - id: me-hoy
+    path: consenso/modelo-estandar-hoy.md
+    title: "Modelo Estándar · qué dice hoy"
+    group: consenso
+    status: complete
+    report: "§1–2"
+    demo: null
+
+  - id: me-espectro
+    path: consenso/particulas-y-fuerzas.md
+    title: "Modelo Estándar · partículas y fuerzas"
+    group: consenso
+    status: complete
+    report: "§1–2, §8, §10"
+    demo: null
+
+  - id: me-limites
+    path: consenso/limites-abiertos-del-me.md
+    title: "Modelo Estándar · lo que no cubre"
+    group: consenso
+    status: complete
+    report: "§1–2, §15"
+    demo: null
+
+  # Contraste: TUEP frente a física aceptada (ME / RG / experimentos)
+  - id: ct-eter
+    path: contraste/eter-michelson-morley.md
+    title: "Éter clásico y Michelson–Morley"
+    group: contraste
+    status: complete
+    report: "§2.1, §7, §14"
+    demo: null
+
+  - id: ct-c
+    path: contraste/velocidad-luz-relatividad.md
+    title: "c y relatividad (lo medido vs TUEP)"
+    group: contraste
+    status: complete
+    report: "§3, §12, §14"
+    demo: wave
+
+  - id: ct-emc2
+    path: contraste/masa-energia.md
+    title: "E = mc² y la ecuación maestra"
+    group: contraste
+    status: complete
+    report: "§9"
+    demo: null
+    fig: ../img/illustrations/eq-master.svg
+
+  - id: ct-cmp-sm
+    path: contraste/comparacion-espura-modelo-estandar.md
+    title: "Comparación Espura ↔ Modelo Estándar"
+    group: contraste
+    status: complete
+    report: "§1–2, §8, §10–11, §15–16"
+    demo: tension
+
+  - id: ct-npme
+    path: contraste/correlacion-newton-planck-maxwell-einstein.md
+    title: "Correlación Espura ↔ Newton · Planck · Maxwell · Einstein"
+    group: contraste
+    status: complete
+    report: "§3, §6–7, §9–12"
+    demo: tension
+
+  - id: ct-const
+    path: contraste/constantes-h-G-ellP.md
+    title: "Constantes h, G, ℓ_P en TUEP"
+    group: contraste
+    status: complete
+    report: "§2, §9, §11"
+    demo: null
+    fig: ../img/illustrations/eq-constants-status.svg
+    sims: "../../web/simulations/index.html#falsify"
+
+  - id: ct-sm
+    path: contraste/modelo-estandar-gravedad.md
+    title: "Modelo Estándar + gravedad (problema abierto)"
+    group: contraste
+    status: complete
+    report: "§1–2, §10–11"
+    demo: tension
+
+  - id: ct-bell
+    path: contraste/bell-correlaciones.md
+    title: "Bell y correlaciones"
+    group: contraste
+    status: complete
+    report: "§13"
+    demo: null
+
+  - id: ct-ligo
+    path: contraste/ligo-ondas-gravitatorias.md
+    title: "LIGO y ondas gravitatorias"
+    group: contraste
+    status: complete
+    report: "§11.5, §14"
+    demo: gravity
+
+  - id: ct-optica
+    path: contraste/optica-dispersion.md
+    title: "Óptica continua vs red discreta"
+    group: contraste
+    status: complete
+    report: "§6.4, §7, §14"
+    demo: wave
+    fig: ../img/illustrations/q-discrete.svg
+
+  # Fuentes citadas (inspiración; no contraste del modelo)
+  - id: sx-ontologia
+    path: spaxium/ontologia-espacio-sustancia.md
+    title: "Fuente · Ontología del Espacio-sustancia"
+    group: spaxium
+    status: complete
+    report: "§1–2"
+    demo: null
+
+  - id: sx-hexa
+    path: spaxium/sistema-hexa-numerico.md
+    title: "Fuente · Sistema hexa-numérico"
+    group: spaxium
+    status: complete
+    report: null
+    demo: null
+
+  - id: sx-herencia
+    path: spaxium/herencia-y-diferencias.md
+    title: "Fuente · Qué se formaliza en TUEP"
+    group: spaxium
+    status: complete
+    report: "§1–2, §15"
+    demo: null
+
+  - id: sx-limites
+    path: spaxium/limites-afiliacion.md
+    title: "Fuente · Límites de afiliación"
+    group: spaxium
+    status: complete
+    report: null
+    demo: null
+
+
+  # Filosofía / ontología (capa aparte del camino científico)
+  - id: ph-sustancia
+    path: filosofia/sustancia-unica.md
+    title: "Filosofía · Sustancia única"
+    group: filosofia
+    status: complete
+    report: "§3"
+    demo: null
+    fig: ../img/illustrations/ph-layers.svg
+
+  - id: ph-presente
+    path: filosofia/presente-global.md
+    title: "Filosofía · Presente global"
+    group: filosofia
+    status: complete
+    report: "§3, §12"
+    demo: null
+
+  - id: ph-azar
+    path: filosofia/determinismo-y-azar.md
+    title: "Filosofía · Determinismo y azar"
+    group: filosofia
+    status: complete
+    report: "§13"
+    demo: null
+
+  - id: ph-bell
+    path: filosofia/bell-y-localidad.md
+    title: "Filosofía · Bell y localidad"
+    group: filosofia
+    status: complete
+    report: "§13"
+    demo: null
+
+  - id: ph-eter
+    path: filosofia/eter-vs-sustancia.md
+    title: "Filosofía · Éter vs sustancia"
+    group: filosofia
+    status: complete
+    report: "§1–3, §6"
+    demo: null
+
+  - id: ph-estatus
+    path: filosofia/estatus-hipotetico.md
+    title: "Filosofía · Estatus hipotético"
+    group: filosofia
+    status: complete
+    report: "§14–15"
+    demo: null
+    fig: ../img/illustrations/ph-layers.svg
+
+  - id: glosario
+    path: glosario.md
+    title: Glosario TUEP
+    group: meta
+    status: stub
+    report: "Apéndice A"
+    demo: null
+
+groups:
+  meta: Empieza aquí
+  axiomas: 1 · Axiomas (la base)
+  apartados: 2 · Apartados (el desarrollo)
+  consenso: 3 · Modelo Estándar (consenso)
+  contraste: 4 · Física de contraste
+  filosofia: 5 · Filosofía / ontología
+  spaxium: Fuentes citadas

@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Espura — Una posible teoría de unificación de la física</title>
+  <meta name="description" content="Espura presenta TUEP (Teoría Unificada del Espacio Puro): una posible teoría de unificación de la física sobre espacio cuantizado en disfenoides. Hipótesis formalizada para análisis." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site-header.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="mesh-bg" class="mesh-bg" aria-hidden="true"></canvas>
+  <div class="mesh-veil" aria-hidden="true"></div>
+
+  <div id="site-header" data-base="./"></div>
+
+  <main>
+    <section class="hero">
+      <div class="shell hero-inner">
+        <div class="hero-visual settle" aria-hidden="true">
+          <svg class="tet-mark" viewBox="0 0 120 110" fill="none">
+            <path class="tet-face a" d="M60 8 L108 92 L12 92 Z" />
+            <path class="tet-face b" d="M60 8 L60 55 L12 92 Z" />
+            <path class="tet-face c" d="M60 8 L60 55 L108 92 Z" />
+            <path class="tet-edge" d="M60 8 L108 92 L12 92 Z M60 8 L60 55 M60 55 L12 92 M60 55 L108 92" />
+          </svg>
+        </div>
+        <div class="hero-copy settle-group">
+          <h1>Espura</h1>
+          <p class="formalismo" data-i18n="hero.formalismo">TUEP — Teoría Unificada del Espacio Puro</p>
+          <p class="lede" data-i18n="hero.lede">
+            Una posible teoría de unificación de la física: el universo como una sola
+            sustancia espacial — una red rígida de disfenoides — de cuya tensión y
+            distensión emergen la luz, la materia y la gravedad.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="#camino" data-i18n="hero.cta.start">Empieza aquí</a>
+            <a class="btn ghost" href="wiki/" data-i18n="hero.cta.wiki">Wiki</a>
+            <a class="btn ghost pdf-dl" href="public/informe-tuep-v3.1.pdf" download="informe-tuep-v3.1.pdf" data-i18n="hero.cta.report">Informe v3.1</a>
+          </div>
+          <p class="disclaimer" data-i18n="hero.disclaimer">Hipótesis formalizada para análisis. No constituye teoría experimentalmente validada.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="camino" class="block band path-section" data-reveal>
+      <div class="shell teach">
+        <h2 data-i18n="path.title">Empieza aquí</h2>
+        <p class="section-lede" data-i18n="path.lede">
+          Un solo recorrido: entender en minutos, profundizar en la wiki, jugar con la red, leer el informe.
+        </p>
+        <ol class="path-steps">
+          <li>
+            <a class="path-card" href="wiki/">
+              <span class="path-num">1</span>
+              <strong data-i18n="path.1.title">Wiki — el camino</strong>
+              <p data-i18n="path.1.body">Axiomas y apartados en orden, con lenguaje sencillo primero.</p>
+            </a>
+          </li>
+          <li>
+            <a class="path-card" href="simulations/">
+              <span class="path-num">2</span>
+              <strong data-i18n="path.2.title">Consola — la red en vivo</strong>
+              <p data-i18n="path.2.body">Malla rígida, tensión, orbitales y ondas. Didáctico, no un motor completo.</p>
+            </a>
+          </li>
+          <li>
+            <a class="path-card pdf-dl" href="public/informe-tuep-v3.1.pdf" download="informe-tuep-v3.1.pdf">
+              <span class="path-num">3</span>
+              <strong data-i18n="path.3.title">Informe v3.1</strong>
+              <p data-i18n="path.3.body">Formalismo, falsabilidad F1–F6 y contraste con la física aceptada.</p>
+            </a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="quien" class="block who-section" data-reveal>
+      <div class="shell teach">
+        <h2 data-i18n="who.title">De SpaXium a Espura</h2>
+        <p class="section-lede" data-i18n="who.lede" data-i18n-html>
+          Espura se inspira en la obra de <strong>SpaXium</strong>: la intuición del Espacio
+          como sustancia única. No la copia como dogma. La <strong>actualiza</strong> y le da
+          forma en el formalismo <strong>TUEP</strong> —axiomas, red de disfenoides, ecuación
+          maestra, criterios F1–F6— para poder <em>estudiar su validez</em> frente a todo el
+          avance científico acumulado en física, cosmología y cosmogonía.
+        </p>
+        <ul class="status-row who-row">
+          <li><strong data-i18n="who.1.l">Inspiración</strong> <span data-i18n="who.1.v">SpaXium · fuente citada, no marca</span></li>
+          <li><strong data-i18n="who.2.l">Formalismo</strong> <span data-i18n="who.2.v">TUEP · hipótesis auditable</span></li>
+          <li><strong data-i18n="who.3.l">Método</strong> <span data-i18n="who.3.v">contrastar con el consenso · corregir a la vista</span></li>
+        </ul>
+      </div>
+    </section>
+
+
+    <section id="idea" class="block" data-reveal>
+      <div class="shell teach">
+        <h2 data-i18n="idea.title">La idea en una mirada</h2>
+        <p class="section-lede" data-i18n="idea.lede">
+          En TUEP no hay «partículas en el vacío». Solo hay Espacio. Todo lo demás
+          es un patrón de presión en esa red.
+        </p>
+        <div class="idea-panel">
+          <ol class="chain" data-i18n-aria="idea.chain.aria" aria-label="Cadena causal del modelo">
+            <li>
+              <span class="chain-step">1</span>
+              <figure class="chain-fig-wrap">
+              <img class="chain-fig" data-fig="idea-1" src="img/illustrations/idea-1.svg" alt="" width="160" height="100" loading="lazy" decoding="async" />
+              <figcaption class="fig-cap" data-i18n="fig.idea-1.cap">Una sola sustancia</figcaption>
+            </figure>
+              <div class="chain-copy">
+                <strong data-i18n="idea.c1.title">Espacio = sustancia</strong>
+                <p data-i18n="idea.c1.body">Una sola entidad física. No hay vacío absoluto ni campos externos ajenos al medio.</p>
+              </div>
+            </li>
+            <li>
+              <span class="chain-step">2</span>
+              <figure class="chain-fig-wrap">
+              <img class="chain-fig" data-fig="idea-2" src="img/illustrations/idea-2.svg" alt="" width="160" height="100" loading="lazy" decoding="async" />
+              <figcaption class="fig-cap" data-i18n="fig.idea-2.cap">Cara–cara · vértices fijos</figcaption>
+            </figure>
+              <div class="chain-copy">
+                <strong data-i18n="idea.c2.title">Red de disfenoides</strong>
+                <p data-i18n="idea.c2.body">A escala de Planck el Espacio está particionado en celdas idénticas. Los vértices no se mueven.</p>
+              </div>
+            </li>
+            <li>
+              <span class="chain-step">3</span>
+              <figure class="chain-fig-wrap">
+              <img class="chain-fig" data-fig="idea-3" src="img/illustrations/idea-3.svg" alt="" width="160" height="100" loading="lazy" decoding="async" />
+              <figcaption class="fig-cap" data-i18n="fig.idea-3.cap">Geometría fija · solo σ</figcaption>
+            </figure>
+              <div class="chain-copy">
+                <strong data-i18n="idea.c3.title">Solo cambia la tensión</strong>
+                <p data-i18n="idea.c3.body">Cada cara y arista puede estar en sobrepresión (+) o subpresión (−). Eso es toda la dinámica.</p>
+              </div>
+            </li>
+            <li>
+              <span class="chain-step">4</span>
+              <figure class="chain-fig-wrap">
+              <img class="chain-fig" data-fig="idea-4" src="img/illustrations/idea-4.svg" alt="" width="160" height="100" loading="lazy" decoding="async" />
+              <figcaption class="fig-cap" data-i18n="fig.idea-4.cap">Mismos patrones de σ en la red</figcaption>
+            </figure>
+              <div class="chain-copy">
+                <strong data-i18n="idea.c4.title">De ahí sale el universo</strong>
+                <p data-i18n="idea.c4.body">Ondas viajeras → luz. Nudos confinados → materia. Gradientes de subpresión → gravedad.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="axiomas" class="block" data-reveal>
+      <div class="shell teach">
+        <h2 data-i18n="ax.title">Seis axiomas</h2>
+        <p class="section-lede" data-i18n="ax.lede">
+          El formalismo arranca de seis postulados. Si alguno falla, el modelo se cae:
+          por eso el informe incluye criterios de falsabilidad.
+        </p>
+        <p class="ax-geometry-note" data-i18n="ax.geometry">
+          Seis aristas, seis axiomas. Pasa el ratón por una arista para leerla.
+        </p>
+
+        <div class="axiom-stage" data-axiom-stage>
+          <div class="axiom-constellation">
+            <svg class="axiom-tet" viewBox="0 -2 120 116" role="img" data-i18n-aria="ax.title" aria-label="Seis axiomas">
+              <path class="tet-face a" d="M60 8 L108 92 L12 92 Z" pointer-events="none" />
+              <path class="tet-face b" d="M60 8 L60 55 L12 92 Z" pointer-events="none" />
+              <path class="tet-face c" d="M60 8 L60 55 L108 92 Z" pointer-events="none" />
+
+              <!-- I: apex → right base -->
+              <g class="ax-edge is-active" data-ax="1" tabindex="0" role="button" aria-label="I">
+                <title>I</title>
+                <path class="ax-edge-hit" d="M60 8 L108 92" />
+                <path class="ax-edge-line" d="M60 8 L108 92" />
+                <text class="ax-edge-num" x="88" y="46">I</text>
+              </g>
+              <!-- II: apex → left base -->
+              <g class="ax-edge" data-ax="2" tabindex="0" role="button" aria-label="II">
+                <title>II</title>
+                <path class="ax-edge-hit" d="M60 8 L12 92" />
+                <path class="ax-edge-line" d="M60 8 L12 92" />
+                <text class="ax-edge-num" x="28" y="46">II</text>
+              </g>
+              <!-- III: base -->
+              <g class="ax-edge" data-ax="3" tabindex="0" role="button" aria-label="III">
+                <title>III</title>
+                <path class="ax-edge-hit" d="M12 92 L108 92" />
+                <path class="ax-edge-line" d="M12 92 L108 92" />
+                <text class="ax-edge-num" x="60" y="104">III</text>
+              </g>
+              <!-- IV: apex → inner -->
+              <g class="ax-edge" data-ax="4" tabindex="0" role="button" aria-label="IV">
+                <title>IV</title>
+                <path class="ax-edge-hit" d="M60 8 L60 55" />
+                <path class="ax-edge-line" d="M60 8 L60 55" />
+                <text class="ax-edge-num" x="67" y="34">IV</text>
+              </g>
+              <!-- V: inner → left -->
+              <g class="ax-edge" data-ax="5" tabindex="0" role="button" aria-label="V">
+                <title>V</title>
+                <path class="ax-edge-hit" d="M60 55 L12 92" />
+                <path class="ax-edge-line" d="M60 55 L12 92" />
+                <text class="ax-edge-num" x="30" y="78">V</text>
+              </g>
+              <!-- VI: inner → right -->
+              <g class="ax-edge" data-ax="6" tabindex="0" role="button" aria-label="VI">
+                <title>VI</title>
+                <path class="ax-edge-hit" d="M60 55 L108 92" />
+                <path class="ax-edge-line" d="M60 55 L108 92" />
+                <text class="ax-edge-num" x="90" y="78">VI</text>
+              </g>
+
+              <circle class="tet-node" cx="60" cy="8" r="2.8" pointer-events="none" />
+              <circle class="tet-node" cx="12" cy="92" r="2.8" pointer-events="none" />
+              <circle class="tet-node" cx="108" cy="92" r="2.8" pointer-events="none" />
+              <circle class="tet-node" cx="60" cy="55" r="2.8" pointer-events="none" />
+            </svg>
+          </div>
+
+          <div class="axiom-focus">
+            <article class="ax-panel is-active" data-ax-panel="1">
+              <h3><span class="ax-num">I</span><span data-i18n="ax.1.title">Sustancia única</span></h3>
+              <figure class="ax-fig">
+                <img data-fig="ax-1" src="img/illustrations/ax-1.svg" alt="" width="280" height="180" loading="lazy" decoding="async" />
+                <figcaption class="fig-cap" data-i18n="fig.ax-1.cap">Espacio = única sustancia</figcaption>
+              </figure>
+              <p data-i18n="ax.1.body">El universo físico es un sustrato espacial tridimensional. Materia, luz y fuerzas no son «otra cosa»: son configuraciones de ese Espacio.</p>
+            </article>
+            <article class="ax-panel" data-ax-panel="2">
+              <h3><span class="ax-num">II</span><span data-i18n="ax.2.title">Disfenoides rígidos</span></h3>
+              <figure class="ax-fig">
+                <img data-fig="ax-2" src="img/illustrations/ax-2.svg" alt="" width="280" height="180" loading="lazy" decoding="async" />
+                <figcaption class="fig-cap" data-i18n="fig.ax-2.cap">Vértices fijos · malla rígida</figcaption>
+              </figure>
+              <p data-i18n="ax.2.body" data-i18n-html>A la escala ℓ<sub>P</sub> el Espacio se parte en disfenoides acoplados cara con cara. La malla no se estira: los vértices están fijos.</p>
+            </article>
+            <article class="ax-panel" data-ax-panel="3">
+              <h3><span class="ax-num">III</span><span data-i18n="ax.3.title">Sin tiempo dimensional</span></h3>
+              <figure class="ax-fig">
+                <img data-fig="ax-3" src="img/illustrations/ax-3.svg" alt="" width="280" height="180" loading="lazy" decoding="async" />
+                <figcaption class="fig-cap" data-i18n="fig.ax-3.cap">Solo el ahora de la red</figcaption>
+              </figure>
+              <p data-i18n="ax.3.body">El tiempo no es una coordenada mezclable con el espacio. Solo existe el Presente Global: el estado de tensión de toda la red a la vez.</p>
+            </article>
+            <article class="ax-panel" data-ax-panel="4">
+              <h3><span class="ax-num">IV</span><span data-i18n="ax.4.title">Ciclos discretos</span></h3>
+              <figure class="ax-fig">
+                <img data-fig="ax-4" src="img/illustrations/ax-4.svg" alt="" width="280" height="180" loading="lazy" decoding="async" />
+                <figcaption class="fig-cap" data-i18n="fig.ax-4.cap">Actualización global por ciclo</figcaption>
+              </figure>
+              <p data-i18n="ax.4.body">El cambio se cuenta con τ = 0, 1, 2… Cada ciclo actualiza la red de golpe. El «ahora» es la configuración C(τ).</p>
+            </article>
+            <article class="ax-panel" data-ax-panel="5">
+              <h3><span class="ax-num">V</span><span data-i18n="ax.5.title">Un salto por ciclo</span></h3>
+              <figure class="ax-fig">
+                <img data-fig="ax-5" src="img/illustrations/ax-5.svg" alt="" width="280" height="180" loading="lazy" decoding="async" />
+                <figcaption class="fig-cap" data-i18n="fig.ax-5.cap">Un salto por ciclo → velocidad límite</figcaption>
+              </figure>
+              <p data-i18n="ax.5.body" data-i18n-html>Ninguna perturbación salta más de una celda por ciclo. De ahí nace la velocidad límite: <em>c ≡ ℓ<sub>P</sub> / Δτ</em>.</p>
+            </article>
+            <article class="ax-panel" data-ax-panel="6">
+              <h3><span class="ax-num">VI</span><span data-i18n="ax.6.title">Un solo tensor</span></h3>
+              <figure class="ax-fig">
+                <img data-fig="ax-6" src="img/illustrations/ax-6.svg" alt="" width="280" height="180" loading="lazy" decoding="async" />
+                <figcaption class="fig-cap" data-i18n="fig.ax-6.cap">Cuatro regímenes · misma red</figcaption>
+              </figure>
+              <p data-i18n="ax.6.body" data-i18n-html>Todas las fuerzas son regímenes del mismo campo de esfuerzos σ<sub>ij</sub>: presión, dipolos, cizalladura y enclavamiento topológico.</p>
+            </article>
+          </div>
+        </div>
+
+        <ol class="axiom-index" data-i18n-aria="ax.title" aria-label="Seis axiomas">
+          <li data-ax-row="1">
+            <span class="ax-num">I</span>
+            <img class="ax-thumb" data-fig="ax-1" src="img/illustrations/ax-1.svg" alt="" width="168" height="108" loading="lazy" decoding="async" />
+            <div>
+              <strong data-i18n="ax.1.title">Sustancia única</strong>
+              <p data-i18n="ax.1.body">El universo físico es un sustrato espacial tridimensional. Materia, luz y fuerzas no son «otra cosa»: son configuraciones de ese Espacio.</p>
+            </div>
+          </li>
+          <li data-ax-row="2">
+            <span class="ax-num">II</span>
+            <img class="ax-thumb" data-fig="ax-2" src="img/illustrations/ax-2.svg" alt="" width="168" height="108" loading="lazy" decoding="async" />
+            <div>
+              <strong data-i18n="ax.2.title">Disfenoides rígidos</strong>
+              <p data-i18n="ax.2.body" data-i18n-html>A la escala ℓ<sub>P</sub> el Espacio se parte en disfenoides acoplados cara con cara. La malla no se estira: los vértices están fijos.</p>
+            </div>
+          </li>
+          <li data-ax-row="3">
+            <span class="ax-num">III</span>
+            <img class="ax-thumb" data-fig="ax-3" src="img/illustrations/ax-3.svg" alt="" width="168" height="108" loading="lazy" decoding="async" />
+            <div>
+              <strong data-i18n="ax.3.title">Sin tiempo dimensional</strong>
+              <p data-i18n="ax.3.body">El tiempo no es una coordenada mezclable con el espacio. Solo existe el Presente Global: el estado de tensión de toda la red a la vez.</p>
+            </div>
+          </li>
+          <li data-ax-row="4">
+            <span class="ax-num">IV</span>
+            <img class="ax-thumb" data-fig="ax-4" src="img/illustrations/ax-4.svg" alt="" width="168" height="108" loading="lazy" decoding="async" />
+            <div>
+              <strong data-i18n="ax.4.title">Ciclos discretos</strong>
+              <p data-i18n="ax.4.body">El cambio se cuenta con τ = 0, 1, 2… Cada ciclo actualiza la red de golpe. El «ahora» es la configuración C(τ).</p>
+            </div>
+          </li>
+          <li data-ax-row="5">
+            <span class="ax-num">V</span>
+            <img class="ax-thumb" data-fig="ax-5" src="img/illustrations/ax-5.svg" alt="" width="168" height="108" loading="lazy" decoding="async" />
+            <div>
+              <strong data-i18n="ax.5.title">Un salto por ciclo</strong>
+              <p data-i18n="ax.5.body" data-i18n-html>Ninguna perturbación salta más de una celda por ciclo. De ahí nace la velocidad límite: <em>c ≡ ℓ<sub>P</sub> / Δτ</em>.</p>
+            </div>
+          </li>
+          <li data-ax-row="6">
+            <span class="ax-num">VI</span>
+            <img class="ax-thumb" data-fig="ax-6" src="img/illustrations/ax-6.svg" alt="" width="168" height="108" loading="lazy" decoding="async" />
+            <div>
+              <strong data-i18n="ax.6.title">Un solo tensor</strong>
+              <p data-i18n="ax.6.body" data-i18n-html>Todas las fuerzas son regímenes del mismo campo de esfuerzos σ<sub>ij</sub>: presión, dipolos, cizalladura y enclavamiento topológico.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="cuantizado" class="block band" data-reveal>
+      <div class="shell teach">
+        <h2 data-i18n="q.title">Por qué el espacio está cuantizado</h2>
+        <p class="section-lede" data-i18n="q.lede">
+          No es un adorno matemático: sin celdas mínimas no hay velocidad límite ni ondas bien definidas en la red.
+        </p>
+
+        <figure class="teach-fig">
+          <img data-fig="q-discrete" src="img/illustrations/q-discrete.svg" alt="" width="420" height="220" loading="lazy" decoding="async" />
+          <figcaption class="fig-cap" data-i18n="fig.q-discrete.cap">Del continuo al cuantizado</figcaption>
+        </figure>
+
+        <div class="why-stack">
+          <article class="why-card">
+            <h3 data-i18n="q.1.title">El problema que resuelve</h3>
+            <p data-i18n="q.1.body" data-i18n-html>
+              Si el Espacio fuera continuo e indefinidamente divisible, no habría un «paso» máximo
+              por ciclo: la señal podría difundirse de forma arbitraria. Al fijar un tamaño mínimo ℓ<sub>P</sub>
+              (longitud de Planck), cada actualización solo puede afectar a vecinos inmediatos.
+            </p>
+          </article>
+          <article class="why-card">
+            <h3 data-i18n="q.2.title">Qué significa «cuantizado» aquí</h3>
+            <p data-i18n="q.2.body">
+              Significa que el volumen y el área están hechos de unidades de disfenoides.
+              El interior de cada celda no es un hueco: es sustancia espacial en un estado de tensión.
+              Sin tensión en las caras, no hay manifestación local de extensión física.
+            </p>
+          </article>
+          <article class="why-card">
+            <h3 data-i18n="q.3.title">Por qué la malla es rígida</h3>
+            <p data-i18n="q.3.body" data-i18n-html>
+              Los vértices no se desplazan (ẋ<sub>v</sub> = 0). Si la geometría se deformara como un gel,
+              mezclaríamos movimiento de puntos con dinámica de campo. En TUEP la geometría es el escenario fijo;
+              la física vive en los estados de cara y arista.
+            </p>
+          </article>
+          <article class="why-card highlight">
+            <h3 data-i18n="q.4.title">Consecuencia inmediata</h3>
+            <p data-i18n="q.4.body" data-i18n-html>
+              La luz no «viaja por el vacío»: es un tren de activaciones (+)↔(−) que avanza
+              como máximo una celda por ciclo. Por eso <strong>c = ℓ<sub>P</sub> / Δτ</strong> es a la vez
+              velocidad de la luz y ritmo máximo de la red.
+            </p>
+          </article>
+        </div>
+
+        <div id="simulaciones" class="wave-stage q-wave">
+          <h3 class="q-wave-title" data-i18n="sim.title">La red cuantizada en vivo</h3>
+          <p class="section-lede" data-i18n="sim.lede" data-i18n-html>
+            Misma idea, en movimiento: un tren de tensión–distensión sobre ~8&nbsp;000 disfenoides.
+            La malla no se deforma; solo pulsa el campo — <strong>c = ℓ<sub>P</sub>/Δτ</strong> en acción.
+          </p>
+          <div id="wave-demo" class="wave-demo" role="img" data-i18n-aria="sim.demo.aria" aria-label="Simulación de trenes de onda sobre malla de disfenoides">
+            <aside class="wave-formula" aria-live="polite">
+              <p class="wave-formula-eq">
+                c ≡ ℓ<sub>P</sub>/Δτ
+                <span class="wave-formula-sep">·</span>
+                𝒯(τ) = A&nbsp;cos(ωτ)
+              </p>
+              <p class="wave-formula-live">
+                τ&nbsp;=&nbsp;<span id="wave-tau">0</span>
+                <span class="wave-formula-sep">·</span>
+                𝒯&nbsp;=&nbsp;<span id="wave-tension">+0.00</span>
+                <span class="wave-formula-sep">·</span>
+                ω&nbsp;=&nbsp;<span id="wave-omega">2.80</span>
+                <span class="wave-formula-sep">·</span>
+                N&nbsp;=&nbsp;<span id="wave-demo-n">8&nbsp;000</span>
+              </p>
+            </aside>
+          </div>
+          <p class="wave-caption" data-i18n="sim.caption">Hipotético · malla fija · arrastra para orbitar</p>
+          <div class="cta center-cta">
+            <a class="btn primary" href="simulations/" data-i18n="sim.cta">Abrir consola de ondas</a>
+            <a class="btn ghost" href="#camino" data-i18n="sim.cta.back">Volver al camino</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="emerge" class="block" data-reveal>
+      <div class="shell teach">
+        <h2 data-i18n="em.title">Cómo emergen luz, materia y gravedad</h2>
+        <p class="section-lede" data-i18n="em.lede" data-i18n-html>
+          Misma red, mismos axiomas, distintos patrones de σ<sub>ij</sub>.
+        </p>
+
+        <div class="emerge-list">
+          <article class="emerge-item" id="luz">
+            <div class="emerge-label" data-i18n="em.light.label">Luz</div>
+            <h3 data-i18n="em.light.title">Ondas hertzianas = trenes de tensión–distensión</h3>
+            <p data-i18n="em.light.body" data-i18n-html>
+              Una onda electromagnética, en este modelo, es un patrón <em>dipolar</em> (espín 1)
+              que se propaga de cara en cara a velocidad <em>c</em>. La polarización es transversal
+              a la dirección de avance; la traza hidrostática media es nula.
+            </p>
+            <ul class="plain-list">
+              <li data-i18n="em.light.l1">No hace falta un «fotón puntual» distinto del medio: el paquete de ciclos es el fotón.</li>
+              <li data-i18n="em.light.l2" data-i18n-html>A longitudes de onda ≫ ℓ<sub>P</sub> se recupera la óptica continua (sin dispersión aparente).</li>
+              <li data-i18n="em.light.l3">La emisión atómica es la liberación de tensión confinada hacia un tren libre en la red.</li>
+            </ul>
+            <p class="callout" data-i18n="em.light.callout">Analogía útil: como una ola en el agua — pero aquí el «agua» no se mueve de sitio; solo cambia el estado de presión de cada celda.</p>
+          </article>
+
+          <article class="emerge-item" id="materia">
+            <div class="emerge-label" data-i18n="em.matter.label">Materia</div>
+            <h3 data-i18n="em.matter.title">Masa = tensión topológica confinada (𝒯)</h3>
+            <p data-i18n="em.matter.body">
+              Cuando la tensión se anuda y no puede dispersarse libremente, queda un solitón:
+              un paquete estable de 𝒯. Eso es la masa. El núcleo es el nudo; los orbitales son
+              modos estacionarios de onda alrededor de ese potencial.
+            </p>
+            <ul class="plain-list">
+              <li data-i18n="em.matter.l1">Protón / neutrón: patrones de sobrepresión (+) y subpresión (−) acoplados.</li>
+              <li data-i18n="em.matter.l2">Electrón / orbitales: estados de energía (n, ℓ) como ondas sobre la red fija.</li>
+              <li data-i18n="em.matter.l3">Espín ½: un nudo anclado a cuatro vecinos solo se «desenreda» tras 720°, no tras 360°.</li>
+            </ul>
+            <p class="callout" data-i18n="em.matter.callout">De ahí la ecuación maestra: la energía de esa tensión confinada es E = 𝒯 · c².</p>
+          </article>
+
+          <article class="emerge-item" id="gravedad">
+            <div class="emerge-label" data-i18n="em.grav.label">Gravedad</div>
+            <h3 data-i18n="em.grav.title">Subpresión espacial → atracción efectiva</h3>
+            <p data-i18n="em.grav.body" data-i18n-html>
+              Donde la red está en subpresión (−), el «empuje» hidrostático del entorno empuja
+              hacia esa región. Un gradiente de subpresión se lee, a gran escala, como gravedad.
+              Las ondas gravitatorias son la parte <em>cuadrupolar</em> (espín 2) del mismo tensor.
+            </p>
+            <ul class="plain-list">
+              <li data-i18n="em.grav.l1">No se curva la malla de vértices: se redistribuye la presión sobre una red fija.</li>
+              <li data-i18n="em.grav.l2">Un agujero negro, en la imagen didáctica, es un dominio donde la presión espacial efectiva tiende a cero (horizonte de la dinámica de la red).</li>
+              <li data-i18n="em.grav.l3">La materia oscura se interpreta como 𝒯 estéril: tensión sin canal electromagnético.</li>
+            </ul>
+            <p class="callout" data-i18n="em.grav.callout" data-i18n-html>Misma sustancia, otro régimen de σ<sub>ij</sub>: dipolo → luz; isótropo negativo → gravedad; nudo → masa.</p>
+          </article>
+
+          <article class="emerge-item" id="fuerzas">
+            <div class="emerge-label" data-i18n="em.force.label">Unificación</div>
+            <h3 data-i18n="em.force.title">Cuatro fuerzas, un solo campo de esfuerzos</h3>
+            <div class="force-table" role="table" data-i18n-aria="em.force.aria" aria-label="Regímenes del tensor">
+              <div class="force-row" role="row">
+                <span role="cell" data-i18n="em.force.em">Electromagnetismo</span>
+                <span role="cell" data-i18n="em.force.em.d" data-i18n-html>Modos dipolares transversales de σ<sub>ij</sub></span>
+              </div>
+              <div class="force-row" role="row">
+                <span role="cell" data-i18n="em.force.g">Gravedad</span>
+                <span role="cell" data-i18n="em.force.g.d">Gradiente de subpresión + cizalladura cuadrupolar</span>
+              </div>
+              <div class="force-row" role="row">
+                <span role="cell" data-i18n="em.force.sw">Fuerte / débil</span>
+                <span role="cell" data-i18n="em.force.sw.d">Enclavamiento y reconfiguración topológica local</span>
+              </div>
+              <div class="force-row" role="row">
+                <span role="cell" data-i18n="em.force.m">Masa / inercia</span>
+                <span role="cell" data-i18n="em.force.m.d">𝒯 confinada que resiste redistribuirse</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ecuacion" class="block band" data-reveal>
+      <div class="shell teach eq-block">
+        <h2 data-i18n="eq.title">Una ecuación que lo resume</h2>
+        <div class="eq-stage">
+          <figure class="eq-fig">
+            <img data-fig="eq-master" src="img/illustrations/eq-master.svg" alt="" width="420" height="180" loading="lazy" decoding="async" />
+            <figcaption class="fig-cap" data-i18n="fig.eq-master.cap">Masa · luz · red</figcaption>
+          </figure>
+          <p class="eq">E = 𝒯 · c² = 𝒯 · (ℓ<sub>P</sub> / Δτ)²</p>
+          <div class="eq-legend">
+            <div><span class="sym">𝒯</span><span data-i18n="eq.t">tensión topológica confinada (lo que llamamos masa)</span></div>
+            <div><span class="sym">c</span><span data-i18n="eq.c" data-i18n-html>ℓ<sub>P</sub> / Δτ — un salto de celda por ciclo</span></div>
+            <div><span class="sym">σ<sub>ij</sub></span><span data-i18n="eq.s">tensor de presión espacial: unifica las fuerzas</span></div>
+          </div>
+        </div>
+        <p class="section-lede" data-i18n="eq.lede">
+          Einstein unió masa y energía. TUEP interpreta la masa como tensión del propio Espacio
+          y escribe c como ritmo de la red cuantizada. Es la misma relación, con otra ontología.
+        </p>
+      </div>
+    </section>
+
+    <section id="criterio" class="block band crit-section" data-reveal>
+      <div class="shell crit-block">
+        <h2 data-i18n="crit.title">Por qué no bastan las teorías de moda</h2>
+        <p class="section-lede" data-i18n="crit.lede">
+          Supercuerdas, branas, multiversos y otros programas populares concentran talento
+          y matemáticas profundas. Espura no las «refuta» en el laboratorio — aún no puede —
+          pero las deja fuera como marco ontológico: prioriza coherencia, economía de postulados
+          y falsabilidad explícita.
+        </p>
+        <p class="stakes" data-i18n="crit.stakes" data-i18n-html>
+          El listón no es la moda académica. Es si un modelo puede decir, sin capas opcionales,
+          <strong>qué es el espacio</strong>, <strong>cómo emerge c</strong> y
+          <strong>cómo se cae si falla</strong>. Ahí TUEP se juega su estatus hipotético.
+        </p>
+
+        <div class="crit-list">
+          <article class="crit-item" data-n="I">
+            <h3 data-i18n="crit.1.title">Supercuerdas y el paisaje</h3>
+            <p data-i18n="crit.1.body">
+              Un programa con dimensiones extras, compactificaciones y un «paisaje» de vacíos
+              multiplica grados de libertad antes de contactar con la física de baja energía.
+              La unificación se vuelve aplazable: casi cualquier observación cabe en algún
+              rincón del paisaje. Espura exige lo contrario — un solo Espacio 3D, sin almacén
+              de mundos paralelos para salvar el ajuste.
+            </p>
+          </article>
+          <article class="crit-item" data-n="II">
+            <h3 data-i18n="crit.2.title">Entidades de más</h3>
+            <p data-i18n="crit.2.body" data-i18n-html>
+              Cuerdas, branas, campos de fondo, moduli, gravitones «aparte»… La ontología crece
+              más rápido que las predicciones únicas. TUEP arranca de una sustancia y un tensor
+              σ<sub>ij</sub>: luz, masa y gravedad son regímenes, no ingredientes nuevos.
+              Menos zoo, más disciplina.
+            </p>
+          </article>
+          <article class="crit-item" data-n="III">
+            <h3 data-i18n="crit.3.title">Falsabilidad aplazada</h3>
+            <p data-i18n="crit.3.body" data-i18n-html>
+              Muchas propuestas de moda posponen el choque con el experimento a escalas
+              inaccesibles o a efectos tan débiles que nunca cortan el programa. El informe
+              Espura fija criterios F1–F6: si fallan, el formalismo cae. Esa es la coherencia
+              que se pide a un candidato a unificación — no el brillo mediático.
+            </p>
+          </article>
+          <article class="crit-item" data-n="IV">
+            <h3 data-i18n="crit.4.title">Moda ≠ rigor</h3>
+            <p data-i18n="crit.4.body">
+              La comunidad puede sostener un programa décadas por inercia, estética o
+              infraestructura. Espura no niega el valor matemático de esas líneas; niega que
+              basten como teoría del Espacio. Prefiere axiomas I–VI auditables a un catálogo
+              de extensiones ad hoc.
+            </p>
+          </article>
+        </div>
+
+        <p class="callout" data-i18n="crit.callout">
+          Esto no es victoria empírica. Es un filtro metodológico: sin sustancia única,
+          sin c finita por ciclo y sin criterios de caída, Espura no adoptaría el marco —
+          por muy de moda que esté.
+        </p>
+      </div>
+    </section>
+
+
+    <section id="candidato" class="block band cand-section" data-reveal>
+      <div class="shell crit-block">
+        <h2 data-i18n="cand.title">Por qué Espura es candidata a la unificación</h2>
+        <p class="section-lede" data-i18n="cand.lede">
+          Unificar la física sigue abierto. Entre los programas que lo intentan, Espura
+          sostiene que TUEP reúne hoy el mejor fundamento: no porque esté demostrada, sino
+          porque concentra en un solo marco lo que otras líneas diluyen, multiplican o aplazan.
+        </p>
+        <p class="stakes" data-i18n="cand.stakes" data-i18n-html>
+          No es una probabilidad de laboratorio. Es un argumento de
+          <strong>economía ontológica</strong>, <strong>continuidad con lo ya medido</strong>
+          y <strong>falsabilidad explícita</strong>. Si otro marco cumple mejor esos tres
+          filtros, Espura cede el puesto.
+        </p>
+        <div class="crit-list">
+          <article class="crit-item" data-n="1">
+            <h3 data-i18n="cand.1.title">Una sola sustancia</h3>
+            <p data-i18n="cand.1.body" data-i18n-html>
+              Luz, masa y gravedad no son tres zoos: son regímenes del mismo tensor
+              σ<sub>ij</sub> sobre una red rígida. Menos entidades, más unificación real —
+              el criterio de Occam aplicado al Espacio mismo.
+            </p>
+          </article>
+          <article class="crit-item" data-n="2">
+            <h3 data-i18n="cand.2.title">Hereda lo contrastado</h3>
+            <p data-i18n="cand.2.body">
+              No parte de cero frente a Newton, Planck, Maxwell y Einstein: recupera sus
+              formas en el límite adecuado y aclara el medio donde viven. Unifica sin
+              tirar el siglo XX a la papelera.
+            </p>
+          </article>
+          <article class="crit-item" data-n="3">
+            <h3 data-i18n="cand.3.title">Puede caer</h3>
+            <p data-i18n="cand.3.body">
+              F1–F6 no son adorno: si fallan, el formalismo cae. Un candidato serio a
+              unificación debe arriesgarse a morir ante el dato — no refugiarse en un
+              paisaje de vacíos o en escalas inaccesibles.
+            </p>
+          </article>
+          <article class="crit-item" data-n="4">
+            <h3 data-i18n="cand.4.title">Gravedad y cuántica en el mismo tablero</h3>
+            <p data-i18n="cand.4.body">
+              El agujero del Modelo Estándar —la gravedad— es aquí el cuarto régimen de la
+              misma red, no un anexo. Eso es exactamente el problema que la unificación
+              promete cerrar.
+            </p>
+          </article>
+        </div>
+        <p class="callout" data-i18n="cand.callout">
+          Hipótesis formalizada, no veredicto. El fundamento se juega en el informe, la wiki
+          y el contraste experimental — no en el marketing de la unificación.
+        </p>
+      </div>
+    </section>
+
+
+    <section id="unificacion" class="block band" data-reveal>
+      <div class="shell teach">
+        <h2 data-i18n="uni.title">Una posible teoría de unificación</h2>
+        <p class="section-lede" data-i18n="uni.lede">
+          Unificar todas las fuerzas en un solo marco es el problema abierto más
+          profundo de la física fundamental. TUEP es una propuesta hipotética
+          para ese problema — ambiciosa, formalizada y abierta a crítica.
+        </p>
+        <p class="stakes" data-i18n="uni.stakes" data-i18n-html>
+          Si un marco de este tipo se contrastara con éxito, no sería un ajuste
+          menor: sería un cambio de paradigma sobre qué es el espacio, qué es la
+          masa y cómo se relacionan luz y gravedad. Por eso Espura lo presenta
+          con rigor — y con honestidad sobre su estatus: <strong>posible</strong>,
+          no demostrada.
+        </p>
+        <div class="uni-path">
+          <ol class="timeline" data-i18n-aria="uni.timeline.aria" aria-label="Hitos de unificación en la historia de la física">
+            <li class="uni-card">
+              <img class="who-photo" src="img/scientists/newton.jpg" alt="Isaac Newton" width="288" height="288" loading="lazy" decoding="async" />
+              <span class="when" data-i18n="uni.t1.when">siglo XVII</span>
+              <div class="who-copy">
+                <strong>Newton</strong>
+                <p data-i18n="uni.t1.body">Unifica cielo y Tierra: la misma gravedad rige manzanas y planetas.</p>
+              </div>
+            </li>
+            <li class="uni-card">
+              <img class="who-photo" src="img/scientists/maxwell.jpg" alt="James Clerk Maxwell" width="288" height="288" loading="lazy" decoding="async" />
+              <span class="when" data-i18n="uni.t2.when">siglo XIX</span>
+              <div class="who-copy">
+                <strong>Maxwell</strong>
+                <p data-i18n="uni.t2.body">Unifica electricidad, magnetismo y luz en un solo campo electromagnético.</p>
+              </div>
+            </li>
+            <li class="uni-card">
+              <img class="who-photo" src="img/scientists/planck.jpg" alt="Max Planck" width="288" height="288" loading="lazy" decoding="async" />
+              <span class="when" data-i18n="uni.t3.when">1900</span>
+              <div class="who-copy">
+                <strong>Planck</strong>
+                <p data-i18n="uni.t3.body">Introduce el cuanto de acción: la energía no es continua. Abre la puerta a un espacio con escala mínima.</p>
+              </div>
+            </li>
+            <li class="uni-card">
+              <img class="who-photo" src="img/scientists/einstein.jpg" alt="Albert Einstein" width="288" height="288" loading="lazy" decoding="async" />
+              <span class="when" data-i18n="uni.t4.when">siglo XX</span>
+              <div class="who-copy">
+                <strong data-i18n="uni.t4.title">Einstein · Modelo Estándar</strong>
+                <p data-i18n="uni.t4.body">Espacio-tiempo curvo para la gravedad; tres fuerzas cuánticas unificadas en el Modelo Estándar — pero gravedad y cuántica siguen sin un marco común.</p>
+              </div>
+            </li>
+          </ol>
+
+          <article class="uni-now">
+            <div class="uni-now-mark" aria-hidden="true">
+              <svg class="now-tet-mark" viewBox="0 0 120 110" fill="none">
+                <path class="tet-face a" d="M60 8 L108 92 L12 92 Z" />
+                <path class="tet-face b" d="M60 8 L60 55 L12 92 Z" />
+                <path class="tet-face c" d="M60 8 L60 55 L108 92 Z" />
+                <path class="tet-edge" d="M60 8 L108 92 L12 92 Z M60 8 L60 55 M60 55 L12 92 M60 55 L108 92" />
+              </svg>
+            </div>
+            <div class="uni-now-copy">
+              <span class="when" data-i18n="uni.t5.when">hoy</span>
+              <strong data-i18n="uni.t5.title">El problema abierto</strong>
+              <p data-i18n="uni.t5.body" data-i18n-html>No existe aún una teoría de unificación aceptada. TUEP propone una vía: un solo Espacio cuantizado cuyo tensor de presión σ<sub>ij</sub> genera las cuatro fuerzas.</p>
+            </div>
+          </article>
+
+          <p class="uni-note" data-i18n="uni.callout">
+            Espura no afirma haber cerrado ese capítulo. Afirma que merece examinarse
+            como candidata: con axiomas, ecuación maestra, falsabilidad y simulaciones didácticas.
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="informe" class="block band" data-reveal>
+      <div class="shell split">
+        <div>
+          <h2 data-i18n="rep.title">Informe científico</h2>
+          <p class="section-lede" data-i18n="rep.lede">
+            Memoria técnica para comité: axiomas, geometría del disfenoides, ondas hertzianas,
+            unificación y correspondencia con la mecánica cuántica aceptada, más falsabilidad F1–F6.
+          </p>
+          <div class="cta-row">
+            <a class="btn primary pdf-dl" href="public/informe-tuep-v3.1.pdf" download="informe-tuep-v3.1.pdf" data-i18n="rep.cta">Descargar PDF v3.1</a>
+            <a class="btn ghost" href="wiki/" data-i18n="rep.wiki">Abrir wiki</a>
+          </div>
+        </div>
+        <aside class="proof-panel" data-i18n-aria="rep.panel.aria" aria-label="Contenido del informe">
+          <p class="proof-title" data-i18n="rep.panel.title">Qué contiene</p>
+          <ol>
+            <li data-i18n="rep.panel.1">Axiomas I–VI del Espacio Puro</li>
+            <li data-i18n="rep.panel.2">Geometría del disfenoides tetragonal</li>
+            <li data-i18n="rep.panel.3">Dinámica de tensión / distensión</li>
+            <li data-i18n="rep.panel.4" data-i18n-html>Luz, materia, gravedad y σ<sub>ij</sub></li>
+            <li data-i18n="rep.panel.5">Criterios de falsabilidad F1–F6</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section id="estatus" class="block" data-reveal>
+      <div class="shell teach">
+        <h2 data-i18n="st.title">Ambición histórica, estatus claro</h2>
+        <p class="section-lede" data-i18n="st.lede">
+          Una teoría de unificación, si prosperara, sería un hito. Por eso el listón
+          debe ser alto: Espura distingue intuición de fuentes, formalismo TUEP y
+          consenso experimental. Las simulaciones son didácticas, no un motor físico completo.
+        </p>
+        <ul class="status-row">
+          <li><strong data-i18n="st.1.l">Pretensión</strong> <span data-i18n="st.1.v">posible unificación de la física</span></li>
+          <li><strong data-i18n="st.2.l">Estatus</strong> <span data-i18n="st.2.v">hipótesis formalizada · v3.1</span></li>
+          <li><strong data-i18n="st.3.l">Validación</strong> <span data-i18n="st.3.v">no reclamada</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="fuentes" class="block band" data-reveal>
+      <div class="shell">
+        <h2 data-i18n="src.title">Fuentes e inspiración</h2>
+        <p class="section-lede" data-i18n="src.lede">
+          TUEP se construye en Espura; SpaXium y otras líneas se citan como inspiración o
+          herramientas, no como aval institucional ni como marca del proyecto.
+        </p>
+        <ul class="sources">
+          <li>
+            <strong>SpaXium / Mágnum Astron</strong>
+            <span data-i18n="src.1.d">Ontología del espacio como sustancia — inspiración conceptual, no afiliación</span>
+          </li>
+          <li>
+            <strong data-i18n="src.2.title">LQG, Shape Dynamics, gravedad análoga</strong>
+            <span data-i18n="src.2.d">Herramientas matemáticas y analogías operativas citadas en el informe</span>
+          </li>
+          <li>
+            <strong data-i18n="src.3.title">Consenso experimental</strong>
+            <span data-i18n="src.3.d">Michelson–Morley, Bell, LIGO y el formalismo MQ aceptado como contraste</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section id="faq" class="block band" data-reveal>
+      <div class="shell faq-wrap">
+        <h2 data-i18n="faq.title">Preguntas frecuentes</h2>
+        <p class="section-lede" data-i18n="faq.lede">
+          Dudas habituales sobre TUEP: lo que el formalismo responde con claridad,
+          y lo que sigue abierto — sin maquillar el estatus hipotético.
+        </p>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary data-i18n="faq.q1">¿TUEP está demostrada o validada?</summary>
+            <div class="faq-a" data-i18n="faq.a1" data-i18n-html>
+              <strong>No.</strong> Es una hipótesis formalizada (axiomas, ecuaciones esquemáticas, F1–F6).
+              No sustituye al Modelo Estándar ni a la Relatividad General. Las simulaciones son didácticas, no evidencia.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q2">¿Por qué disfenoides y no tetraedros regulares?</summary>
+            <div class="faq-a" data-i18n="faq.a2">
+              El tetraedro regular no puede llenar el espacio euclídeo sin huecos. El disfenoides tetragonal sí forma un panal monohedral cerrado (cara–cara). Por eso TUEP lo elige como ladrillo: coherencia geométrica bajo los axiomas, no un gusto estético.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q3">¿Por qué existe el Espacio?</summary>
+            <div class="faq-a">
+              <span class="faq-tag" data-i18n="faq.tag.open">Pregunta abierta</span>
+              <p data-i18n="faq.a3">
+                TUEP no lo explica: el Espacio es el punto de partida (Axioma I), no una conclusión. La teoría describe cómo sería un universo hecho solo de Espacio; no por qué hay algo en lugar de nada.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q4">¿De dónde sale el «latido» o ciclo τ (el tiempo)?</summary>
+            <div class="faq-a">
+              <span class="faq-tag" data-i18n="faq.tag.postulate">Postulado</span>
+              <p data-i18n="faq.a4" data-i18n-html>
+                Tampoco hay cosmogonía del metrónomo. El cambio se indexa por τ ∈ ℕ (Presente global);
+                Δτ se calibra con c ≡ ℓ<sub>P</sub>/Δτ. El pulso es la gramática del cambio, no un objeto engendrado dentro de la foto.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q5">¿La gravedad es atracción o empuje del Espacio?</summary>
+            <div class="faq-a" data-i18n="faq.a5" data-i18n-html>
+              En TUEP (hipótesis): la materia es tensión confinada que deja un valle de <strong>subpresión</strong>;
+              el entorno a presión normal <strong>empuja</strong> los cuerpos hacia ese valle (−∇P). Reproduce la forma newtoniana en campo débil; no es aún RG completa.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q6">¿Qué es un átomo o la masa en este marco?</summary>
+            <div class="faq-a" data-i18n="faq.a6">
+              Lectura didáctica: la masa ≈ nudo de tensión que no se dispersa (subpresión local); los orbitales ≈ modos estacionarios / trenes enrollados a frecuencias de nivel. Es puente cualitativo a la MQ de un electrón, no un cálculo de espectro desde primeros principios.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q7">¿Qué es la «ley de los topes»?</summary>
+            <div class="faq-a" data-i18n="faq.a7" data-i18n-html>
+              Intuición de fuentes (SpaXium): ningún efecto natural corre al infinito — velocidad, capas atómicas, estados, alcance… presentan <strong>topes</strong>. En TUEP eso se formaliza en parte: salto ≤ 1 celda por ciclo → <em>c ≡ ℓ<sub>P</sub>/Δτ</em>; magnitudes de red en ℕ; sin continuum lineal hasta ∞. El resto (alcance finito de G, topes de capas) sigue como hipótesis cualitativa, no como tabla medida.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q8">¿Por qué una partícula no puede ir a la velocidad de la luz?</summary>
+            <div class="faq-a" data-i18n="faq.a8" data-i18n-html>
+              En el relato TUEP: un nudo de masa gasta presupuesto de actualización por ciclo en mantenerse y trasladarse; c es el máximo de un salto de celda por τ. Una configuración «enrollada» no puede usar todo el presupuesto solo en traslación como un tren libre. Es coherencia interna del modelo, no una prueba experimental nueva.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q9">¿Temperatura y cambios de estado: por qué hay saltos?</summary>
+            <div class="faq-a" data-i18n="faq.a9" data-i18n-html>
+              Lectura didáctica (inspiración SpaXium + red TUEP): la temperatura es agitación de patrones de materia; el calor no es un fluido que «viaja» por el vacío. Al acumular excitación, el régimen de tensión salta (líquido→gas, aislante→conductor…) cuando se cruza un <strong>tope</strong> de estabilidad — no un continuo de estados intermedios. El cero absoluto es un límite asintótico; en la red queda un suelo residual de actividad mínima. Hipótesis cualitativa, no termodinámica calibrada.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q10">¿Cómo explica TUEP la expansión del universo?</summary>
+            <div class="faq-a">
+              <span class="faq-tag" data-i18n="faq.tag.open">Pregunta abierta</span>
+              <p data-i18n="faq.a10">
+                Todavía no. El informe no desarrolla cosmología (energía oscura, CMB, nucleosíntesis). Una red de vértices rígidos plantea de golpe: ¿crece el número de celdas o la «expansión» es un patrón de tensión a gran escala? Hoy es un frente abierto, no una predicción.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q11">¿Qué es un agujero negro en este marco?</summary>
+            <div class="faq-a" data-i18n="faq.a11" data-i18n-html>
+              Lectura didáctica: un dominio de <strong>subpresión extrema</strong> donde la tensión confinada es tan densa que la luz (trenes libres) no escapa del valle −∇P. Las demos de la consola son visuales, no dinámica de horizontes ni termodinámica de Hawking. Falta el tratamiento RG completo.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q12">¿Y una estrella de neutrones?</summary>
+            <div class="faq-a" data-i18n="faq.a12">
+              Como hipótesis cualitativa: materia en un régimen de tensión casi al límite de colapso (nudo densísimo, no aún horizonte). TUEP no calcula masas de Tolman–Oppenheimer–Volkoff ni ecuaciones de estado nucleares; solo sitúa esos objetos en la misma escala de subpresión que la gravedad.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q13">¿Cómo encaja el entrelazamiento cuántico?</summary>
+            <div class="faq-a">
+              <span class="faq-tag" data-i18n="faq.tag.open">Pregunta abierta</span>
+              <p data-i18n="faq.a13" data-i18n-html>
+                Es el muro más alto junto a Lorentz. Bell y los experimentos (Nobel 2022) excluyen variables ocultas locales realistas. TUEP explora lecturas especulativas (onda colectiva, presente global τ, superdeterminismo de red); <strong>ninguna cierra Bell</strong>. No se comunica como explicación del entrelazamiento.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q14">¿Hay Big Bang o singularidad inicial en TUEP?</summary>
+            <div class="faq-a">
+              <span class="faq-tag" data-i18n="faq.tag.open">Pregunta abierta</span>
+              <p data-i18n="faq.a14">
+                No hay cosmogonía desarrollada. El Espacio (Axioma I) y el pulso τ se postulan; no se deduce un origen del tiempo ni un «antes» de la malla. Hablar de singularidad inicial sería proyectar RG estándar sobre un formalismo que aún no modela la expansión.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q15">¿La gravedad llega al infinito?</summary>
+            <div class="faq-a" data-i18n="faq.a15" data-i18n-html>
+              En el límite newtoniano débil TUEP recupera ~1/r² (esquema). SpaXium afirma además un <strong>tope de influencia</strong>: el valle de subpresión avanza a saltos y, bajo cierto umbral, no «engendra» la siguiente franja. Eso choca con el alcance infinito del potencial clásico; en Espura queda como hipótesis abierta — no hay radio de corte medido ni contraste cosmológico cerrado.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q16">¿El calor viaja por el vacío a la velocidad de la luz?</summary>
+            <div class="faq-a" data-i18n="faq.a16" data-i18n-html>
+              Distinción didáctica: la <strong>luz</strong> son trenes libres (ondas hertzianas) que sí se propagan a ≤ c. El <strong>calor</strong> es agitación mecánica de materia; sin moléculas/nudos que lo porten no atraviesa el vacío. Lo que llega del Sol como «calor radiante» es información electromagnética que, al absorberse, agita la materia local. Coherente con el tope de velocidad para patrones masivos; no sustituye la radiometría estándar.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q17">¿Cómo se representan los campos eléctrico y magnético?</summary>
+            <div class="faq-a">
+              <span class="faq-tag" data-i18n="faq.tag.postulate">Postulado</span>
+              <p data-i18n="faq.a17" data-i18n-html>
+                En la física aceptada, <strong>E</strong> y <strong>B</strong> son campos de Maxwell. En TUEP (hipótesis) no son sustancias aparte: el electromagnetismo sería el <strong>sector dipolar (espín 1)</strong> del tensor de tensión σ<sub>ij</sub> — un temblor transversal de caras a velocidad ≤ c. El «vacío» no está vacío: es el propio Espacio (Axioma I), pero no un éter mecánico clásico. Recuperar Maxwell completo (carga, U(1), ecuaciones de E y B) sigue abierto; ver wiki · ondas hertzianas.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q18">¿Qué «ven» los colisionadores si no hay partículas-bolita?</summary>
+            <div class="faq-a">
+              <span class="faq-tag" data-i18n="faq.tag.open">Pregunta abierta</span>
+              <p data-i18n="faq.a18" data-i18n-html>
+                En el Modelo Estándar, un colisionador (LHC…) crea y cataloga <strong>partículas</strong> como excitaciones de campos. SpaXium (fuente citada) lee otra cosa: al romper un átomo no salen corpúsculos nuevos, sino <strong>armónicos / tramos de onda</strong> del mismo patrón; lo que el ME lista como cientos de especies serían modos amortiguados que el átomo recicla en calor u otra radiación.<br><br>TUEP recoge esa intuición como hipótesis cualitativa: masa = nudo de tensión; un exceso de energía abre el nudo y libera <strong>trenes libres</strong> a distintas frecuencias. <strong>No</strong> deriva el espectro, las amplitudes de dispersión ni las simetrías gauge — ahí el ME gana por goleada empírica. Demo didáctica: consola → escala atómica → <a href="simulations/#atom">Colisión</a>.
+              </p>
+            </div>
+          </details>
+        </div>
+        <p class="faq-foot">
+          <a class="btn ghost" href="wiki/pages/12-limitaciones-contraste.html" data-i18n="faq.more">Leer limitaciones en la wiki</a>
+          <a class="btn ghost" href="wiki/pages/11-falsabilidad-F1-F6.html" data-i18n="faq.f">Criterios F1–F6</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="contacto" class="block band contact-section" data-reveal>
+      <div class="shell contact-wrap">
+        <h2 data-i18n="contact.title">Contacto</h2>
+        <p class="section-lede" data-i18n="contact.lede">
+          ¿Dudas, críticas o interés en el formalismo? Escribe aquí. Hipótesis formalizada — no validación empírica.
+        </p>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="contact-hp" aria-hidden="true">
+            <label for="contact-website">Website</label>
+            <input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off" />
+          </div>
+          <div class="contact-row">
+            <label class="contact-field">
+              <span data-i18n="contact.name">Nombre</span>
+              <input type="text" name="name" required maxlength="120" autocomplete="name" data-i18n-placeholder="contact.ph.name" placeholder="Tu nombre" />
+            </label>
+            <label class="contact-field">
+              <span data-i18n="contact.email">Correo</span>
+              <input type="email" name="email" required maxlength="200" autocomplete="email" data-i18n-placeholder="contact.ph.email" placeholder="tu@correo.org" />
+            </label>
+          </div>
+          <label class="contact-field">
+            <span data-i18n="contact.message">Mensaje</span>
+            <textarea name="message" required maxlength="4000" rows="6" data-i18n-placeholder="contact.ph.message" placeholder="Cuéntanos qué te interesa o qué no te convence…"></textarea>
+          </label>
+          <div class="contact-actions">
+            <button type="submit" class="btn primary" data-i18n="contact.submit">Enviar</button>
+            <p id="contact-status" class="contact-status" hidden role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="shell">
+      <p data-i18n="footer">Espura · investigación y divulgación · TUEP (Teoría Unificada del Espacio Puro)</p>
+    </div>
+  </footer>
+
+  <div class="fig-modal" id="fig-modal" hidden>
+    <div class="fig-modal__backdrop" data-fig-close tabindex="-1"></div>
+    <div class="fig-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="fig-modal-title">
+      <button type="button" class="fig-modal__close" data-fig-close data-i18n-aria="fig.close" aria-label="Cerrar">
+        <span aria-hidden="true">×</span>
+      </button>
+      <h2 id="fig-modal-title" class="fig-modal__title"></h2>
+      <img class="fig-modal__img" alt="" />
+    </div>
+  </div>
+
+  <script type="module" src="site-header.js"></script>
+  <script src="motion.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="contact.js" defer></script>
+  <script src="axioms.js" defer></script>
+  <script src="lightbox.js" defer></script>
+  <script src="mesh-bg.js" defer></script>
+  <script type="module" src="wave-demo.js"></script>
+</body>
+</html>

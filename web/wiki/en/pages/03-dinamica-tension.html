@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>03 · Tension / distension dynamics — Wiki Espura</title>
+  <meta name="description" content="Espura / TUEP wiki: 03 · Tension / distension dynamics. Formalized hypothesis; not empirical validation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../../site-header.css" />
+  <link rel="stylesheet" href="../../css/wiki.css?v=9e802ef16a" />
+  
+</head>
+<body class="wiki-page" data-demo="tension" data-lang="en">
+  <div id="site-header" data-base="../../../" data-active="wiki" data-menu="1" data-menu-label="Open index" data-lang="en" data-lang-es="../../pages/03-dinamica-tension.html" data-lang-en="#" data-pdf="../../pdf/en/03-dinamica-tension.pdf" data-pdf-label="PDF"></div>
+  <script type="module" src="../../../site-header.js"></script>
+  <div class="wiki-app">
+    <aside class="wiki-side" aria-label="Wiki index">
+      <div class="wiki-side-scroll">
+        <nav class="wiki-toc">
+<p class="wiki-toc-group">Start here</p>
+<ul>
+<li><a href="00-indice.html">Start here · the path</a></li>
+<li><a href="glosario.html">TUEP glossary</a> <span class="stub-tag">stub</span></li>
+</ul>
+<p class="wiki-toc-group">1 · Axioms (the ground)</p>
+<ul>
+<li><a href="I-sustancialidad.html">Axiom I · Single Substance</a></li>
+<li><a href="II-disfenoides.html">Axiom II · Rigid Disphenoids</a></li>
+<li><a href="III-sin-tiempo.html">Axiom III · No Dimensional Time</a></li>
+<li><a href="IV-ciclos.html">Axiom IV · Discrete Cycles</a></li>
+<li><a href="V-velocidad-c.html">Axiom V · Origin of c</a></li>
+<li><a href="VI-tensor-sigma.html">Axiom VI · Tensor σᵢⱼ</a></li>
+</ul>
+<p class="wiki-toc-group">2 · Sections (the build-up)</p>
+<ul>
+<li><a href="01-geometria-disfenoides.html">01 · Geometry of the disphenoid</a></li>
+<li><a href="02-cuantizacion-area-volumen.html">02 · Quantization of area and volume</a></li>
+<li class="is-active"><a href="03-dinamica-tension.html">03 · Tension / distension dynamics</a></li>
+<li><a href="04-ondas-hertzianas.html">04 · Hertzian waves</a></li>
+<li><a href="05-materia-atomos-espin.html">05 · Matter, atoms and spin ½</a></li>
+<li><a href="06-ecuacion-maestra.html">06 · Master equation E = 𝒯 · c²</a></li>
+<li><a href="07-unificacion-fuerzas.html">07 · Unification of forces</a></li>
+<li><a href="08-gravedad-subpresion.html">08 · Gravity by underpressure</a></li>
+<li><a href="09-dilatacion-mecanica.html">09 · Mechanical dilation</a></li>
+<li><a href="10-correlaciones-cuanticas.html">10 · Quantum correlations</a></li>
+<li><a href="11-falsabilidad-F1-F6.html">11 · Falsifiability F1–F6</a></li>
+<li><a href="12-limitaciones-contraste.html">12 · Limitations and contrast</a></li>
+</ul>
+<p class="wiki-toc-group">3 · Standard Model (consensus)</p>
+<ul>
+<li><a href="modelo-estandar-hoy.html">Standard Model · what it says today</a></li>
+<li><a href="particulas-y-fuerzas.html">Standard Model · particles and forces</a></li>
+<li><a href="limites-abiertos-del-me.html">Standard Model · what it does not cover</a></li>
+</ul>
+<p class="wiki-toc-group">4 · Physics contrast</p>
+<ul>
+<li><a href="eter-michelson-morley.html">Classical aether and Michelson–Morley</a></li>
+<li><a href="velocidad-luz-relatividad.html">c and relativity (measured vs TUEP)</a></li>
+<li><a href="masa-energia.html">E = mc² and the master equation</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Espura ↔ Standard Model comparison</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="constantes-h-G-ellP.html">Constants h, G, ℓ_P in TUEP</a></li>
+<li><a href="modelo-estandar-gravedad.html">Standard Model + gravity (open problem)</a></li>
+<li><a href="bell-correlaciones.html">Bell and correlations</a></li>
+<li><a href="ligo-ondas-gravitatorias.html">LIGO and gravitational waves</a></li>
+<li><a href="optica-dispersion.html">Continuous optics vs discrete network</a></li>
+</ul>
+<p class="wiki-toc-group">5 · Philosophy / ontology</p>
+<ul>
+<li><a href="sustancia-unica.html">Philosophy · Single substance</a></li>
+<li><a href="presente-global.html">Philosophy · Global present</a></li>
+<li><a href="determinismo-y-azar.html">Philosophy · Determinism and chance</a></li>
+<li><a href="bell-y-localidad.html">Philosophy · Bell and locality</a></li>
+<li><a href="eter-vs-sustancia.html">Philosophy · Ether vs substance</a></li>
+<li><a href="estatus-hipotetico.html">Philosophy · Hypothetical status</a></li>
+</ul>
+<p class="wiki-toc-group">Cited sources</p>
+<ul>
+<li><a href="ontologia-espacio-sustancia.html">Source · Space-as-substance ontology</a></li>
+<li><a href="sistema-hexa-numerico.html">Source · Hexa-numeric system</a></li>
+<li><a href="herencia-y-diferencias.html">Source · What TUEP formalizes</a></li>
+<li><a href="limites-afiliacion.html">Source · Affiliation limits</a></li>
+</ul>
+</nav>
+      </div>
+      <p class="wiki-side-foot">Formalized hypothesis · no empirical validation claimed</p>
+    </aside>
+
+    <main class="wiki-main">
+      <article class="wiki-article">
+        <header class="wiki-article-head">
+          <p class="wiki-kicker">2 · Sections (the build-up)</p>
+          <h1>03 · Tension / distension dynamics</h1>
+          <p class="wiki-report">Canonical report: §6</p>
+        </header>
+        <div class="wiki-body">
+          <blockquote class="status-banner">Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation.</blockquote>
+<h2 id="the-simple-idea">The simple idea</h2>
+<p>So far we had a fixed board and a scale. What is missing is what makes it alive: <strong>something has to happen</strong>. In Espura, "motion" does not mean pieces move around; it is like a huge screen of pixels where each cell changes its tension level at every "frame". At each cycle, all cells look at their four face neighbors and update their state at the same time, following one and the same rule.</p>
+<p>A <strong>wave</strong>, then, is not something travelling through empty space: it is the <strong>relay</strong> of a pattern of tension (+) and distension (−) passed from cell to cell, like a stadium wave, where nobody runs along the stands but the wave goes all the way around. The lattice never deforms and its vertices never move.</p>
+<p>Two things come out of this rule. First, a <strong>natural speed limit</strong>: since a disturbance can only advance one cell per cycle, there is a maximum speed $c$. Second, the rule has a nonlinear "spring" that allows <strong>stable knots</strong> of tension: they will be the seed of matter (section 05). This section is a <strong>proposed model</strong>: the parameters are not calibrated and one derivation remains to be completed.</p>
+<h2 id="at-a-glance">At a glance</h2>
+<ul>
+<li>- <strong>Time:</strong> discrete, simultaneous update $\mathcal{C}(\tau)\to\mathcal{C}(\tau+1)$ of all cells, with $\tau\in\mathbb N$ (Global Present); time is not a physical dimension.</li>
+<li>- <strong>What changes:</strong> not the vertices ($\dot{\mathbf x}_v=0$), but the state of each cell: phase $U_i$, face fluxes $\mathcal T_{ij}$, pressure deviation $\psi_i$.</li>
+<li>- <strong>Wave:</strong> a cascade of activation (+) ↔ (−) of faces and edges, not a displacement of the mesh.</li>
+<li>- <strong>Coupling:</strong> each cell with its 4 face neighbors (section 01); the periodic potential $\beta\sin\Theta_i$ admits <strong>solitons</strong> (the basis of 05).</li>
+<li>- <strong>Speed:</strong> linearizing gives a discrete wave equation with maximum $c=\ell_P/\Delta\tau$ (Axiom V); for $\lambda\gg\ell_P$, $\omega\approx ck$.</li>
+<li>- <strong>Status:</strong> proposed model; $\alpha,\beta,\omega_0$ uncalibrated and the derivation of Eq. 6 from Eq. 5 incomplete.</li>
+</ul>
+<h2 id="where-it-sits-on-the-path">Where it sits on the path</h2>
+<p>Here the "board" ends and the "game" begins. <strong>01</strong> gave the rigid lattice and <strong>02</strong> its discrete scale; this section adds the <strong>evolution rule</strong>, relying on Axioms <a href="../axiomas/IV-ciclos.md">IV</a> (discrete cycles), <a href="../axiomas/V-velocidad-c.md">V</a> (maximum jump, $c$) and <a href="../axiomas/VI-tensor-sigma.md">VI</a> (a single stress field).</p>
+<p>What it prepares, exactly what follows: <strong>04</strong> studies transverse-type waves (light) as one mode of this dynamics, and <strong>05</strong> studies stable knots as matter. Both are cases of the same rule.</p>
+<p>Thread of the path: 01 geometry of cells → 02 quantized area/volume → <strong>03 tension dynamics</strong> → 04 light waves → 05 matter knots → 06 master equation $E=\mathcal T c^2$.</p>
+<h2 id="development">Development</h2>
+<h3 id="1-what-the-axioms-do-here">1. What the axioms do here</h3>
+<p>This section "sets in motion" the lattice of section 01 using three axioms: <strong>IV</strong> (discrete sequential evolution, global conservation of tension), <strong>V</strong> (at most one cell jump per cycle; $c\equiv\ell_P/\Delta\tau$) and <strong>VI</strong> (all interactions are regimes of a single stress field $\sigma_{ij}$). Only the <strong>scalar</strong> (pressure) and <strong>phase</strong> sectors are worked here; the full tensor is treated in section 07.</p>
+<h3 id="2-state-variables-per-cell-i-at-present-tau">2. State variables (per cell $i$ at present $\tau$)</h3>
+<div class="table-wrap"><table>
+<tr><th>Variable</th><th>Meaning</th><th>Role</th></tr>
+<tr><td>$U_i(\tau)\in SU(2)$</td><td>Internal orientation / torsion (phase)</td><td>Supports matter (knots, spin ½)</td></tr>
+<tr><td>$\Theta_i(\tau)$</td><td>Associated scalar angle ($\arg$ of an invariant of $U_i$)</td><td>Enters the nonlinear potential</td></tr>
+<tr><td>$\mathcal{T}_{ij}(\tau)$</td><td>Tension flux through the shared face $\langle i,j\rangle$</td><td>Couples neighboring cells</td></tr>
+<tr><td>$\psi_i(\tau)$</td><td>Overpressure (+) / underpressure (−), trace of $\sigma$</td><td>Pressure waves; basis of gravity</td></tr>
+</table></div>
+<p>All of them are <strong>fields on the fixed lattice</strong>: they are not vertex positions.</p>
+<h3 id="3-update-rule-eq-5">3. Update rule (Eq. 5)</h3>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+U_i(\tau+1)=U_i(\tau)\cdot\exp\!\Big(-i\alpha\sum_{j\in\partial i}\mathcal{T}_{ij}(\tau)-i\beta\sin\Theta_i(\tau)\Big)
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-cycle-U.en.svg" alt="Local update of the internal phase" loading="lazy" /></figure><p class="formula-viz__cap">Neighbor face fluxes rotate U_i each cycle.</p></div></div>
+<ul>
+<li>- The sum $\sum_{j\in\partial i}$ runs over the 4 face-neighbor cells: it is the <strong>local coupling</strong>.</li>
+<li>- $\beta\sin\Theta_i$ is a <strong>nonlinear periodic potential</strong> (sine-Gordon type): it allows stable localized configurations (kinks, skyrmions) that model the confinement of tension.</li>
+<li>- The update is <strong>simultaneous</strong> across the whole lattice (Global Present), with global conservation of the total elastic tension, apart from bounded topological source terms.</li>
+</ul>
+<p><strong>Notation note (to be made precise).</strong> Since $U_i\in SU(2)$, the exponent of Eq. 5 must be read as an element of the algebra $\mathfrak{su}(2)$ (e.g. the scalar multiplied by a suitable generator); as written, the argument is a scalar and would give only a $U(1)$ phase. The explicit formulation in $\mathfrak{su}(2)$ is pending work and does not affect the qualitative argument.</p>
+<h3 id="4-discrete-pressure-wave-eq-6">4. Discrete pressure wave (Eq. 6)</h3>
+<p>Linearizing in the deviation $\psi_i$ from the baseline pressure $P_0$ gives a system of coupled oscillators:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\frac{\psi_i(\tau+1)-2\psi_i(\tau)+\psi_i(\tau-1)}{\Delta\tau^{2}}
+=\frac{c^{2}}{\ell_P^{2}}\sum_{j\in\partial i}\big(\psi_j(\tau)-\psi_i(\tau)\big)-\omega_0^{2}\sin\psi_i(\tau)
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-wave-sine.en.svg" alt="Continuous wave with nonlinear term" loading="lazy" /></figure><p class="formula-viz__cap">Geometry does not move; the pressure pattern ψ travels.</p></div></div>
+<p>The first term on the right-hand side is a <strong>discrete Laplacian</strong> over the lattice of cells; the second is a local nonlinear term (sine-Gordon type), with $\omega_0$ an "anchoring" frequency. For the electromagnetic mode and free light, the analysis of section 04 uses $\omega_0\to0$ (no frequency gap).</p>
+<p><strong>What is and is not proven.</strong> The report presents Eq. 6 as the result of linearizing the dynamics, but it <strong>does not show the derivation</strong> leading from Eq. 5 ($SU(2)$ phase) to Eq. 6 (scalar pressure). Here it is treated as a <strong>model equation</strong>, with the derivation pending. This is an honest point to declare before a committee.</p>
+<h3 id="5-dispersion-and-bragg-cutoff-eq-7">5. Dispersion and Bragg cutoff (Eq. 7)</h3>
+<p>For a chain of faces (effective 1D lattice) in the linear regime ($\sin\psi\approx\psi$, $\omega_0\to0$) and with time treated as continuous:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\omega(k)=\frac{2c}{\ell_P}\left|\sin\!\left(\frac{k\ell_P}{2}\right)\right|
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-dispersion.en.svg" alt="Lattice dispersion (data)" loading="lazy" /></figure><p class="formula-viz__cap">Computed ω(k) vs ck.</p></div></div>
+<div class="table-wrap"><table>
+<tr><th>Regime</th><th>Result</th><th>Reading</th></tr>
+<tr><td>$\lambda\gg\ell_P$ ($k\ell_P\ll1$)</td><td>$\omega\approx ck$</td><td>Continuum limit without dispersion: optics and radio</td></tr>
+<tr><td>$\lambda\to2\ell_P$</td><td>$\omega\to2c/\ell_P$, group velocity $\to0$</td><td><strong>Bragg cutoff</strong> of the lattice; there are no shorter modes</td></tr>
+</table></div>
+<p>The phase velocity for $\lambda\gg\ell_P$ is $c$; the <strong>maximum propagation speed</strong> of information is $c$ (Axiom V). The first-order correction is $\omega\approx ck\left[1-\tfrac{(k\ell_P)^2}{24}+\dots\right]$: <strong>quadratic</strong> in $k\ell_P$, which makes it extraordinarily small for any experimental wavelength (e.g. $k\ell_P\sim10^{-28}$ for visible light).</p>
+<h3 id="6-three-rigor-remarks-own-analysis-open-to-review">6. Three rigor remarks (own analysis, open to review)</h3>
+<ol>
+<li>1. <strong>Discrete vs. continuous in $\tau$.</strong> Eq. 7 assumes $\Delta\tau\to0$ (continuous time) with a fixed spatial step $\ell_P$. If time is kept <strong>discrete</strong> with $c\Delta\tau=\ell_P$ on a 1D chain, the scheme of Eq. 6 is exactly the centered-difference scheme of the wave equation with Courant number equal to 1, which turns out to be <strong>exact</strong> ($\omega=ck$ for every $k$, with no dispersion). That is, the dispersion of Eq. 7 depends on how $\tau$ is treated; the correct physical form (and hence the prediction for F2) <strong>is not fixed</strong> and must be decided.</li>
+<li>2. <strong>Isotropy.</strong> In a 3D lattice with four neighbors per cell, the continuum limit has the form $\omega^2\approx\tfrac{c^2}{\ell_P^2}\sum_\delta(\mathbf k\cdot\boldsymbol\delta)^2$. The global cubic symmetry of the honeycomb guarantees that the rank-2 tensor is isotropic (≈ equal $c$ in all directions at order $k^2$), but <strong>not at order $k^4$</strong>, where cubic anisotropies suppressed by $(k\ell_P)^2$ appear. This is a relevant risk for F1 and F2 (see below). It has not been proven for the full model.</li>
+<li>3. <strong>Source term.</strong> The exact global conservation under simultaneous update depends on the specific form of the rule (symplectic rules conserve a modified energy). A conservation proof for Eq. 5–6 is missing.</li>
+</ol>
+<h3 id="7-representation-the-mesh-does-not-move">7. Representation: the mesh does not move</h3>
+<pre><code>τ      :  ( + )   ( − )   ( + )   ( − )     ← per-face tension pattern
+τ + 1  :  ( − )   ( + )   ( − )   ( + )     ← same fixed base, shifted pattern
+          ┌───┐   ┌───┐   ┌───┐   ┌───┐
+          │ ▲ │───│ ▲ │───│ ▲ │───│ ▲ │     cells (disphenoids): fixed
+          └───┘   └───┘   └───┘   └───┘     vertices; only (+)/(−) changes</code></pre>
+<p>The site's <code>tension</code> demo (based on <code>web/simulations/js/fieldMesh.js</code>) visualizes this regime: faces and edges activate and relax, with the lattice geometry unchanged.</p>
+<h3 id="8-place-in-the-system">8. Place in the system</h3>
+<ul>
+<li>- It is the <strong>background dynamics</strong> for light (section 04), matter (05), the unification of forces (07) and gravity by underpressure (08).</li>
+<li>- It is where $\alpha$, $\beta$, $\omega_0$ would be <strong>calibrated</strong> with intermediate-scale simulations; today they are not.</li>
+</ul>
+<h2 id="formulas">Formulas</h2>
+<p>Phase update (Eq. 5) — neighbour-face tension rotates the local state:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+U_i(\tau+1)=U_i(\tau)\cdot\exp\!\Big(-i\alpha\sum_{j\in\partial i}\mathcal{T}_{ij}(\tau)-i\beta\sin\Theta_i(\tau)\Big)
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/ax-2.en.svg" alt="Rigid mesh: only tension changes" loading="lazy" /></figure><p class="formula-viz__cap">Fixed vertices; dynamics lives on faces and edges.</p></div></div>
+<p>Discrete pressure wave (Eq. 6):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\frac{\psi_i(\tau+1)-2\psi_i(\tau)+\psi_i(\tau-1)}{\Delta\tau^{2}}
+=\frac{c^{2}}{\ell_P^{2}}\sum_{j\in\partial i}\big(\psi_j-\psi_i\big)-\omega_0^{2}\sin\psi_i
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-wave-sine.en.svg" alt="Continuous wave with nonlinear term" loading="lazy" /></figure><p class="formula-viz__cap">Geometry does not move; the pressure pattern ψ travels.</p></div></div>
+<p>Dispersion (Eq. 7) and its low-energy expansion:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\omega(k)=\frac{2c}{\ell_P}\left|\sin\frac{k\ell_P}{2}\right|\simeq ck\left[1-\frac{(k\ell_P)^{2}}{24}\right]
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-dispersion.en.svg" alt="Lattice dispersion (data)" loading="lazy" /></figure><p class="formula-viz__cap">Computed ω(k) vs ck.</p></div></div>
+<p>Maximum speed of the lattice (Axiom V):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+c\equiv\frac{\ell_P}{\Delta\tau}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-c-train.en.svg" alt="Cell train: c = ℓ_P/Δτ" loading="lazy" /></figure><p class="formula-viz__cap">At most 1 cell per cycle Δτ.</p></div></div>
+<h2 id="contrast-with-accepted-physics">Contrast with accepted physics</h2>
+<div class="table-wrap"><table>
+<tr><th>Line</th><th>Honest relation</th></tr>
+<tr><td>Wave equation / elasticity</td><td>Continuum limit: the same form as a wave with speed $c$; this is <strong>consistency</strong>, not validation.</td></tr>
+<tr><td>Sine-Gordon / Skyrme model</td><td>Analogy of <strong>confinement</strong> and topological solitons; TUEP takes their mathematical structure (section 05).</td></tr>
+<tr><td>Cellular automata / oscillator networks</td><td>Structural affinity (local, simultaneous update).</td></tr>
+<tr><td>Lattice field theories (lattice QFT)</td><td>Kinship of method (lattice + continuum limit); there the lattice is a <strong>computational tool</strong>, here it is an ontological hypothesis.</td></tr>
+<tr><td>Special relativity</td><td>Lorentz invariance is an <strong>emergent symmetry</strong> at low energy in TUEP; it has not been shown that the lattice reproduces it (see F1, F6).</td></tr>
+<tr><td>Observed dispersion (GRB, Fermi-LAT)</td><td>Current limits on dispersion are strict; TUEP must show that Eq. 7 or its discrete variant is compatible (F2).</td></tr>
+</table></div>
+<h2 id="falsifiability-and-risks">Falsifiability and risks</h2>
+<ul>
+<li>- <strong>F2 (dispersion of $\gamma$ in GRB, Fermi-LAT).</strong> TUEP requires $\omega(k)\approx ck$ up to extreme energies or, if there is a correction, that it be compatible with the limits. The correction in Eq. 7 is quadratic in $k\ell_P$ (heavily suppressed), but remark 1 of section 6 shows that the form depends on the treatment of $\tau$.</li>
+<li>- <strong>F1 (isotropy of $c$).</strong> The lattice has privileged directions; it must be shown that the anisotropy at order $k^4$ is below the bounds.</li>
+<li>- <strong>Conservation.</strong> The conservation of total tension (Axiom IV) must be proven for the discrete rule.</li>
+<li>- <strong>Risks.</strong> Uncalibrated parameters; pending derivation of Eq. 6 from Eq. 5; $\mathfrak{su}(2)$ notation to be made precise; numerical stability of the intermediate-scale simulations.</li>
+<li>- <strong>Open work.</strong> Calibrate $\alpha,\beta,\omega_0$; intermediate-scale simulations (always with a rigid mesh, via <code>fieldMesh.js</code>); quantify the cubic anisotropy of the lattice.</li>
+<li>- <strong>Failure criterion.</strong> A dynamics that cannot reproduce the observed isotropy and absence of dispersion at low energy, without ad hoc adjustments.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>- Scientific report v3, §6 (Eq. 5–7, §6.1–6.4, Figure 2): <code>reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md</code>.</li>
+<li>- Defense memo: <a href="../../../studies/defense/apartados/03-dinamica-tension/memoria.md"><code>studies/defense/apartados/03-dinamica-tension/memoria.md</code></a>.</li>
+<li>- Related entries: <a href="01-geometria-disfenoides.md">01 · Geometry</a>; <a href="04-ondas-hertzianas.md">04 · Hertzian waves</a>; <a href="05-materia-atomos-espin.md">05 · Matter, atoms and spin ½</a>; <a href="../axiomas/IV-ciclos.md">Axioms IV–V</a>, <a href="../axiomas/V-velocidad-c.md">V</a>.</li>
+<li>- Context (contrast, not a TUEP source): sine-Gordon model and solitons; T. H. R. Skyrme (1961); lattice field theories (K. Wilson, 1974).</li>
+</ul>
+        </div>
+        
+      <section class="wiki-demo" data-demo-root="tension" aria-label="Graphic demonstration">
+        <h2>Graphic demonstration</h2>
+        <p class="wiki-demo-note">Didactic mini-demo — not a full physical engine.</p>
+        <div class="wiki-demo-stage" id="demo-stage"></div>
+      </section>
+        <nav class="wiki-pager" aria-label="Neighbors">
+          <a class="pager-prev" href="02-cuantizacion-area-volumen.html"><span>Previous</span><strong>02 · Quantization of area and volume</strong></a>
+<a class="pager-next" href="04-ondas-hertzianas.html"><span>Next</span><strong>04 · Hertzian waves</strong></a>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <div class="wiki-backdrop" data-wiki-backdrop hidden></div>
+
+  <div class="fig-modal" id="fig-modal" hidden>
+    <div class="fig-modal__backdrop" data-fig-close tabindex="-1"></div>
+    <div class="fig-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="fig-modal-title">
+      <button type="button" class="fig-modal__close" data-fig-close aria-label="Close"><span aria-hidden="true">×</span></button>
+      <h2 id="fig-modal-title" class="fig-modal__title"></h2>
+      <img class="fig-modal__img" alt="" />
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../../js/wiki.js?v=c4f7b887ea"></script>
+  <script defer src="../../js/demos/tension.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 110" role="img" aria-hidden="true">
+  <title>Ecuación maestra</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="8"/>
+
+  <text class="fig-label" x="120" y="48" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="18">E = 𝒯 · c²</text>
+  <text class="fig-label" x="120" y="72" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="11">tensión  ×  (ℓₚ / Δτ)²</text>
+  </svg>

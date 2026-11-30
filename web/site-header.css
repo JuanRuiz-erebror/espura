@@ -1,0 +1,360 @@
+/* Header compartido Espura — landing, wiki y sims (tamaño fijo en px) */
+
+:root {
+  --site-header-h: 56px;
+}
+
+/* Reserva de altura: el .top real va fixed encima */
+#site-header {
+  display: block;
+  height: var(--site-header-h);
+  flex-shrink: 0;
+}
+
+.top {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  height: var(--site-header-h);
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid transparent;
+  background:
+    linear-gradient(180deg, rgba(10, 18, 26, 0.97) 0%, rgba(7, 13, 18, 0.92) 100%);
+  backdrop-filter: blur(16px) saturate(1.15);
+  -webkit-backdrop-filter: blur(16px) saturate(1.15);
+  box-sizing: border-box;
+  /* Aísla el tamaño del html/body de cada página */
+  font-size: 18px;
+  line-height: 1.2;
+  box-shadow: 0 1px 0 rgba(180, 210, 230, 0.12), 0 10px 28px rgba(0, 0, 0, 0.22);
+  animation: top-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.top::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(126, 182, 201, 0.35) 18%,
+    rgba(212, 163, 90, 0.55) 50%,
+    rgba(126, 182, 201, 0.35) 82%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: top-line-drift 14s linear infinite;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+@keyframes top-in {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes top-line-drift {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* Tres columnas: marca | nav centrada | herramientas */
+.top-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: 16px;
+  width: min(1088px, calc(100% - 24px));
+  height: 100%;
+  margin-inline: auto;
+  padding-inline: 6px;
+  box-sizing: border-box;
+}
+
+.top-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-self: start;
+  min-width: 0;
+}
+
+.top-nav {
+  display: flex;
+  gap: 15px;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  justify-self: center;
+  min-width: 0;
+}
+
+.top-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+  justify-self: end;
+  min-width: 0;
+}
+
+.top .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-display, Outfit, "Segoe UI", sans-serif);
+  font-size: 23px;
+  font-weight: 500;
+  color: var(--ink, #e8eef4);
+  text-decoration: none;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  white-space: nowrap;
+  transition: color 0.25s var(--ease, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.top .brand-tet {
+  width: 1.05em;
+  height: auto;
+  flex-shrink: 0;
+  display: block;
+  transform-origin: 50% 58%;
+  animation: brand-tet-breathe 6.5s var(--ease, cubic-bezier(0.22, 1, 0.36, 1)) infinite;
+}
+
+.top .brand-tet-face {
+  stroke: none;
+}
+.top .brand-tet-face.a { fill: rgba(126, 182, 201, 0.22); }
+.top .brand-tet-face.b { fill: rgba(212, 163, 90, 0.28); }
+.top .brand-tet-face.c { fill: rgba(232, 238, 244, 0.08); }
+.top .brand-tet-edge {
+  fill: none;
+  stroke: rgba(232, 238, 244, 0.72);
+  stroke-width: 3.2;
+  stroke-linejoin: round;
+  transition: stroke 0.25s ease;
+}
+
+.top .brand-name {
+  display: inline-block;
+}
+
+.top .brand:hover {
+  color: var(--accent, #d4a35a);
+}
+.top .brand:hover .brand-tet-edge {
+  stroke: rgba(212, 163, 90, 0.95);
+}
+.top .brand:hover .brand-tet {
+  animation-duration: 2.8s;
+}
+
+@keyframes brand-tet-breathe {
+  0%, 100% { transform: rotate(0deg) scale(1); }
+  40% { transform: rotate(-4deg) scale(1.06); }
+  70% { transform: rotate(3deg) scale(1.02); }
+}
+
+.top-nav a {
+  position: relative;
+  color: var(--muted, #b7c9d8);
+  text-decoration: none;
+  font-family: var(--font-display, Outfit, "Segoe UI", sans-serif);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+  white-space: nowrap;
+  padding: 0.2em 0;
+  transition: color 0.22s var(--ease, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.top-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.15em;
+  height: 1.5px;
+  border-radius: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(212, 163, 90, 0.15),
+    var(--accent, #d4a35a) 45%,
+    rgba(126, 182, 201, 0.7)
+  );
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.28s var(--ease, cubic-bezier(0.22, 1, 0.36, 1));
+  opacity: 0.9;
+}
+
+.top-nav a:hover,
+.top-nav a:focus-visible,
+.top-nav a.is-active {
+  color: var(--accent, #d4a35a);
+}
+
+.top-nav a:hover::after,
+.top-nav a:focus-visible::after,
+.top-nav a.is-active::after {
+  transform: scaleX(1);
+}
+
+.top-nav a:focus-visible {
+  outline: 2px solid var(--accent-2, #7eb6c9);
+  outline-offset: 4px;
+}
+
+.top .lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  border: 1px solid var(--line, rgba(180, 210, 230, 0.2));
+  border-radius: 6px;
+  overflow: hidden;
+  background: rgba(7, 13, 18, 0.55);
+  flex-shrink: 0;
+  height: 30px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.top .lang-switch:hover {
+  border-color: rgba(126, 182, 201, 0.35);
+}
+
+.top .lang-btn {
+  appearance: none;
+  border: 0;
+  margin: 0;
+  padding: 0 10px;
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: var(--muted, #b7c9d8);
+  font-family: var(--font-display, Outfit, "Segoe UI", sans-serif);
+  font-size: 13.5px;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  text-decoration: none;
+  line-height: 1;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.top a.lang-btn { color: var(--muted, #b7c9d8); }
+.top .lang-btn:hover { color: var(--ink, #e8eef4); }
+.top .lang-btn.is-active {
+  background: rgba(126, 182, 201, 0.16);
+  color: var(--accent-2, #7eb6c9);
+}
+.top .lang-btn:focus-visible {
+  outline: 2px solid var(--accent-2, #7eb6c9);
+  outline-offset: 2px;
+  z-index: 1;
+}
+
+.top .header-pdf {
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 10px;
+  border: 1px solid rgba(212, 163, 90, 0.4);
+  border-radius: 6px;
+  background: rgba(212, 163, 90, 0.1);
+  color: var(--accent, #d4a35a);
+  font-family: var(--font-display, Outfit, "Segoe UI", sans-serif);
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+.top .header-pdf:hover {
+  background: rgba(212, 163, 90, 0.22);
+  color: var(--accent, #d4a35a);
+  border-color: rgba(212, 163, 90, 0.65);
+  transform: translateY(-1px);
+}
+
+.top .wiki-menu-btn {
+  display: none;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--line, rgba(180, 210, 230, 0.2));
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink, #e8eef4);
+  cursor: pointer;
+  font-size: 17px;
+  line-height: 1;
+  flex-shrink: 0;
+  place-items: center;
+  transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+}
+.top .wiki-menu-btn:hover {
+  border-color: rgba(212, 163, 90, 0.45);
+  color: var(--accent, #d4a35a);
+  background: rgba(212, 163, 90, 0.08);
+}
+
+@media (max-width: 900px) {
+  .top .wiki-menu-btn {
+    display: inline-grid;
+  }
+}
+
+@media (max-width: 720px) {
+  .top-shell {
+    width: calc(100% - 12px);
+    column-gap: 8px;
+    padding-inline: 2px;
+  }
+  .top-nav {
+    gap: 8px;
+    overflow-x: auto;
+    max-width: min(56vw, 260px);
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .top-nav::-webkit-scrollbar { display: none; }
+  .top-nav a { font-size: 14.5px; }
+  .top .brand { font-size: 20px; }
+  .top .brand-tet { width: 0.95em; }
+  .top-tools { gap: 6px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .top,
+  .top::after,
+  .top .brand-tet {
+    animation: none !important;
+  }
+  .top-nav a::after,
+  .top .header-pdf,
+  .top .brand {
+    transition: none !important;
+  }
+  .top .header-pdf:hover {
+    transform: none;
+  }
+}

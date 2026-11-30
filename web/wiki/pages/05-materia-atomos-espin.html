@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>05 · Materia, átomos y espín ½ — Wiki Espura</title>
+  <meta name="description" content="Wiki Espura / TUEP: 05 · Materia, átomos y espín ½. Hipótesis formalizada; no validación empírica." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../site-header.css" />
+  <link rel="stylesheet" href="../css/wiki.css?v=9e802ef16a" />
+  
+</head>
+<body class="wiki-page" data-demo="knot" data-lang="es">
+  <div id="site-header" data-base="../../" data-active="wiki" data-menu="1" data-menu-label="Abrir índice" data-lang="es" data-lang-es="#" data-lang-en="../en/pages/05-materia-atomos-espin.html" data-pdf="../pdf/05-materia-atomos-espin.pdf" data-pdf-label="PDF"></div>
+  <script type="module" src="../../site-header.js"></script>
+  <div class="wiki-app">
+    <aside class="wiki-side" aria-label="Wiki index">
+      <div class="wiki-side-scroll">
+        <nav class="wiki-toc">
+<p class="wiki-toc-group">Empieza aquí</p>
+<ul>
+<li><a href="00-indice.html">Empieza aquí · el camino</a></li>
+<li><a href="glosario.html">Glosario TUEP</a> <span class="stub-tag">stub</span></li>
+</ul>
+<p class="wiki-toc-group">1 · Axiomas (la base)</p>
+<ul>
+<li><a href="I-sustancialidad.html">Axioma I · Sustancialidad única</a></li>
+<li><a href="II-disfenoides.html">Axioma II · Disfenoides rígidos</a></li>
+<li><a href="III-sin-tiempo.html">Axioma III · Sin tiempo dimensional</a></li>
+<li><a href="IV-ciclos.html">Axioma IV · Ciclos discretos</a></li>
+<li><a href="V-velocidad-c.html">Axioma V · Origen de c</a></li>
+<li><a href="VI-tensor-sigma.html">Axioma VI · Tensor σᵢⱼ</a></li>
+</ul>
+<p class="wiki-toc-group">2 · Apartados (el desarrollo)</p>
+<ul>
+<li><a href="01-geometria-disfenoides.html">01 · Geometría del disfenoides</a></li>
+<li><a href="02-cuantizacion-area-volumen.html">02 · Cuantización de área y volumen</a></li>
+<li><a href="03-dinamica-tension.html">03 · Dinámica de tensión / distensión</a></li>
+<li><a href="04-ondas-hertzianas.html">04 · Ondas hertzianas</a></li>
+<li class="is-active"><a href="05-materia-atomos-espin.html">05 · Materia, átomos y espín ½</a></li>
+<li><a href="06-ecuacion-maestra.html">06 · Ecuación maestra E = 𝒯 · c²</a></li>
+<li><a href="07-unificacion-fuerzas.html">07 · Unificación de fuerzas</a></li>
+<li><a href="08-gravedad-subpresion.html">08 · Gravedad por subpresión</a></li>
+<li><a href="09-dilatacion-mecanica.html">09 · Dilatación mecánica</a></li>
+<li><a href="10-correlaciones-cuanticas.html">10 · Correlaciones cuánticas</a></li>
+<li><a href="11-falsabilidad-F1-F6.html">11 · Falsabilidad F1–F6</a></li>
+<li><a href="12-limitaciones-contraste.html">12 · Limitaciones y contraste</a></li>
+</ul>
+<p class="wiki-toc-group">3 · Modelo Estándar (consenso)</p>
+<ul>
+<li><a href="modelo-estandar-hoy.html">Modelo Estándar · qué dice hoy</a></li>
+<li><a href="particulas-y-fuerzas.html">Modelo Estándar · partículas y fuerzas</a></li>
+<li><a href="limites-abiertos-del-me.html">Modelo Estándar · lo que no cubre</a></li>
+</ul>
+<p class="wiki-toc-group">4 · Física de contraste</p>
+<ul>
+<li><a href="eter-michelson-morley.html">Éter clásico y Michelson–Morley</a></li>
+<li><a href="velocidad-luz-relatividad.html">c y relatividad (lo medido vs TUEP)</a></li>
+<li><a href="masa-energia.html">E = mc² y la ecuación maestra</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Comparación Espura ↔ Modelo Estándar</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Correlación Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="constantes-h-G-ellP.html">Constantes h, G, ℓ_P en TUEP</a></li>
+<li><a href="modelo-estandar-gravedad.html">Modelo Estándar + gravedad (problema abierto)</a></li>
+<li><a href="bell-correlaciones.html">Bell y correlaciones</a></li>
+<li><a href="ligo-ondas-gravitatorias.html">LIGO y ondas gravitatorias</a></li>
+<li><a href="optica-dispersion.html">Óptica continua vs red discreta</a></li>
+</ul>
+<p class="wiki-toc-group">5 · Filosofía / ontología</p>
+<ul>
+<li><a href="sustancia-unica.html">Filosofía · Sustancia única</a></li>
+<li><a href="presente-global.html">Filosofía · Presente global</a></li>
+<li><a href="determinismo-y-azar.html">Filosofía · Determinismo y azar</a></li>
+<li><a href="bell-y-localidad.html">Filosofía · Bell y localidad</a></li>
+<li><a href="eter-vs-sustancia.html">Filosofía · Éter vs sustancia</a></li>
+<li><a href="estatus-hipotetico.html">Filosofía · Estatus hipotético</a></li>
+</ul>
+<p class="wiki-toc-group">Fuentes citadas</p>
+<ul>
+<li><a href="ontologia-espacio-sustancia.html">Fuente · Ontología del Espacio-sustancia</a></li>
+<li><a href="sistema-hexa-numerico.html">Fuente · Sistema hexa-numérico</a></li>
+<li><a href="herencia-y-diferencias.html">Fuente · Qué se formaliza en TUEP</a></li>
+<li><a href="limites-afiliacion.html">Fuente · Límites de afiliación</a></li>
+</ul>
+</nav>
+      </div>
+      <p class="wiki-side-foot">Hipótesis formalizada · sin validación empírica</p>
+    </aside>
+
+    <main class="wiki-main">
+      <article class="wiki-article">
+        <header class="wiki-article-head">
+          <p class="wiki-kicker">2 · Apartados (el desarrollo)</p>
+          <h1>05 · Materia, átomos y espín ½</h1>
+          <p class="wiki-report">Informe canónico: §8</p>
+        </header>
+        <div class="wiki-body">
+          <blockquote class="status-banner">Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.</blockquote>
+<h2 id="la-idea-simple">La idea simple</h2>
+<p>Si la luz es tensión que <strong>viaja</strong>, la materia sería tensión que <strong>se queda</strong>. Imagina atar un nudo en una cuerda: no hace falta pegarlo a nada, y deshacerlo exige un esfuerzo. Con la regla de evolución del apartado 03, la red admite «nudos» de tensión que no se disipan y quedan confinados. Un protón o un neutrón sería uno de esos nudos, y lo que lo hace estable es un <strong>número entero</strong>, una especie de «número de vueltas» que no puede cambiar de forma suave.</p>
+<p>El electrón y los átomos entran como <strong>ondas estacionarias</strong>, igual que las notas de una cuerda de guitarra: solo ciertos patrones encajan alrededor del núcleo. Las formas de los orbitales ($s$ esférico, $p$ en forma de mancuerna…) serían esos patrones.</p>
+<p>Para el famoso <strong>espín ½</strong>, esta página usa una imagen: algo conectado a su entorno por hilos no queda igual tras una vuelta completa, sino tras <strong>dos</strong> (el truco del cinturón). La <strong>exclusión de Pauli</strong> aquí se <em>adopta</em>, no se deduce. Es la parte <strong>más especulativa</strong> de los apartados 01–06: masas, momentos magnéticos y átomos con varios electrones siguen abiertos. A escala atómica la red de celdas puede ocultarse en el dibujo, pero el campo sigue viviendo en ella, rígida.</p>
+<h2 id="en-una-mirada">En una mirada</h2>
+<ul>
+<li>- <strong>Nucleones:</strong> nudos topológicos (solitones tipo skyrmión) de la tensión; su identidad la fija el número bariónico $B\in\mathbb Z$. La masa es tensión confinada $\mathcal T_{\text{nudo}}$ (apartado 06).</li>
+<li>- <strong>Espín ½:</strong> por analogía de anclaje (cinturón de Dirac), el nudo recupera su estado tras $720^\circ$, no $360^\circ$; así $\Psi(\phi+2\pi)=-\Psi(\phi)$.</li>
+<li>- <strong>Orbitales:</strong> modos estacionarios 3D $\Psi_{n\ell m}=R_{n\ell}(r)\,Y_\ell^m$ de las excitaciones periféricas: $s$ (pulsación esférica), $p$ (dipolo), $d$, $f$.</li>
+<li>- <strong>Pauli:</strong> antisimetrización habitual; en TUEP <strong>se adopta</strong>, no se deduce.</li>
+<li>- <strong>Escala atómica:</strong> las celdas de Planck pueden ocultarse en la representación; el campo vive en la red fija.</li>
+<li>- <strong>Estatus:</strong> parte más especulativa del bloque 01–06.</li>
+</ul>
+<h2 id="dónde-encaja-en-el-camino">Dónde encaja en el camino</h2>
+<p>El <strong>03</strong> dejó dos posibilidades para la tensión: que viaje o que quede atrapada. El <strong>04</strong> exploró la primera (la luz); este apartado explora la <strong>segunda</strong>: nudos y ondas estacionarias que forman la materia y los átomos. Es la misma regla de evolución, en otro régimen.</p>
+<p>Lo que prepara: el <strong>06</strong> juntará todo el hilo. Aquí la masa aparece como «tensión confinada»; allí se verá que esa tensión, medida con el ritmo máximo de la red, da la energía, y que luz y materia son dos maneras de ser de la misma cosa.</p>
+<p>Hilo del camino: 01 geometría de celdas → 02 área/volumen cuantizados → 03 dinámica de tensión → 04 ondas de luz → <strong>05 nudos de materia</strong> → 06 ecuación maestra $E=\mathcal T c^2$.</p>
+<h2 id="desarrollo">Desarrollo</h2>
+<h3 id="1-sector-material-del-mapa-de-esfuerzos">1. Sector material del mapa de esfuerzos</h3>
+<p>Si todo es Espacio-sustancia (Axioma I), la <strong>materia</strong> debe ser un régimen del campo de tensiones: aquella configuración que <strong>no se disipa</strong> sino que queda confinada en un ciclo cerrado (apartado 06: «si $\mathcal T$ queda atrapada en ciclo cerrado → materia»). La dinámica no lineal del apartado 03 —con el potencial periódico $\beta\sin\Theta$— permite <strong>soluciones localizadas y estables</strong>.</p>
+<h3 id="2-nucleones-como-solitones-topológicos-eq-10">2. Nucleones como solitones topológicos (Eq. 10)</h3>
+<p>El potencial $\sin\Theta$ admite soluciones tipo <strong>kink / skyrmión</strong>. Con $U:\mathbb R^3\to SU(2)\cong S^3$ y condiciones de contorno adecuadas, el <strong>número bariónico</strong></p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+B=-\frac{1}{24\pi^{2}}\int_{\mathbb R^{3}}\epsilon_{ijk}\,\mathrm{Tr}\!\big[(U^\dagger\partial_iU)(U^\dagger\partial_jU)(U^\dagger\partial_kU)\big]\,d^{3}x\in\mathbb Z
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-knot-B.svg" alt="Nudo topológico (número bariónico)" loading="lazy" /></figure><p class="formula-viz__cap">Entero topológico; masa = tensión confinada en el nudo.</p></div></div>
+<p>es un invariante topológico (grado de la aplicación, $\pi_3(S^3)=\mathbb Z$). <strong>No puede cambiar</strong> por evolución continua: da <strong>estabilidad</strong> a la partícula y <strong>cuantiza</strong> su identidad. El signo global depende de la convención de orientación.</p>
+<p>La <strong>masa</strong> es energía de deformación confinada:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+m=\frac{1}{c^{2}}\sum_{i\in\text{solitón}}\mathcal H_i=\mathcal T_{\text{nudo}} .
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-mass-T.svg" alt="Masa como tensión confinada" loading="lazy" /></figure><p class="formula-viz__cap">El solitón no es una partícula puntual sobre el vacío.</p></div></div>
+<p><strong>Cautelas.</strong></p>
+<ul>
+<li>- En la red <strong>discreta</strong>, las derivadas se sustituyen por diferencias entre celdas vecinas; definir un $B$ entero <strong>en la red</strong> (y no solo en el continuo) requiere una versión discreta del grado, que no está desarrollada.</li>
+<li>- La lectura «la masa del nucleón es, en su mayor parte, energía de un campo confinado» es <strong>cualitativamente afín</strong> a lo que la QCD ya dice (la masa de los quarks de valencia es solo ~1 % de la del protón). Esto es <strong>contexto</strong>, no validación de TUEP.</li>
+<li>- No se ha calculado ninguna masa. Un test diferencial serio exigiría reproducir, por ejemplo, $m_p\approx938{,}27$ MeV$/c^2$, la razón $m_n/m_p\approx1{,}00138$ y la diferencia $m_n-m_p\approx1{,}293$ MeV; hoy es objetivo pendiente.</li>
+</ul>
+<h3 id="3-espín-½-por-torsión-de-720-circ">3. Espín ½ por torsión de $720^\circ$</h3>
+<p>Un disfenoides anclado a 4 vecinas no recupera su configuración de tensiones de enlace tras una rotación de $360^\circ$: las conexiones quedan <strong>retorcidas</strong>. Tras $720^\circ$ el retorcimiento se <strong>deshace</strong> (análogo del <em>cinturón de Dirac</em> o de la placa de Balinese). El estado natural de un nudo así anclado es de <strong>espín ½</strong>:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\Psi(\phi+2\pi)=-\Psi(\phi),\qquad \Psi(\phi+4\pi)=\Psi(\phi).
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-spin4pi.svg" alt="Espín ½: periodo 4π" loading="lazy" /></figure><p class="formula-viz__cap">Una vuelta de 2π cambia el signo; 4π recupera la identidad.</p></div></div>
+<p><strong>Qué muestra y qué no.</strong> La analogía ilustra que la <strong>estructura topológica</strong> $\pi_1(SO(3))=\mathbb Z_2$ es compatible con un sistema anclado a un entorno. Pero <strong>no deduce</strong> por sí sola que la función de onda adquiera el signo $-1$, ni la relación espín–estadística. En el modelo de Skyrme estándar, el carácter fermiónico de los skyrmiones se obtiene al <strong>cuantizar</strong> los modos colectivos con restricciones tipo Finkelstein–Rubinstein, no de una imagen geométrica; en TUEP esa cuantización específica <strong>no está hecha</strong>.</p>
+<h3 id="4-orbitales-como-modos-estacionarios-eq-11">4. Orbitales como modos estacionarios (Eq. 11)</h3>
+<p>El nudo nuclear impone un <strong>potencial efectivo de tensión</strong>; las excitaciones periféricas estables son modos estacionarios:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\Psi_{n\ell m}(r,\theta,\phi)=R_{n\ell}(r)\,Y_\ell^{m}(\theta,\phi)
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-orbital.svg" alt="Orbitales nℓ sobre la red" loading="lazy" /></figure><p class="formula-viz__cap">Modos estacionarios de tensión; no órbitas de puntos.</p></div></div>
+<div class="table-wrap"><table>
+<tr><th>$\ell$</th><th>Nombre</th><th>Forma</th><th>Nº de orbitales ($2\ell+1$)</th></tr>
+<tr><td>0</td><td>$s$</td><td>Pulsación esférica</td><td>1</td></tr>
+<tr><td>1</td><td>$p$</td><td>Dipolo: dos lóbulos</td><td>3</td></tr>
+<tr><td>2</td><td>$d$</td><td>Cuadrupolo</td><td>5</td></tr>
+<tr><td>3</td><td>$f$</td><td>Octupolo</td><td>7</td></tr>
+</table></div>
+<p>Con el espín ½ (dos estados), cada nivel $n$ tiene $2n^2$ estados, como en la tabla periódica habitual.</p>
+<p>En TUEP, $\Psi$ se interpreta como <strong>amplitud mecánica real</strong> de tensión–distensión del medio y no solo como amplitud de probabilidad. Es una <strong>hipótesis de trabajo etiquetada</strong>, con una consecuencia dura que hay que decir con claridad: la función de onda multi-electrón vive, en la teoría estándar, en un espacio de configuración de $3N$ dimensiones; un medio físico en 3D con un único campo $\Psi(\mathbf x)$ no reproduce directamente esos estados (en particular los <strong>entrelazados</strong>). Ese es un problema abierto central (ver apartado 10).</p>
+<h3 id="5-pauli-e-hibridación">5. Pauli e hibridación</h3>
+<p>Dos modos idénticos en el mismo estado espacial se anulan por antisimetría:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\Psi_{\text{total}}(\mathbf r_1,\mathbf r_2)=\frac{1}{\sqrt2}\big[\Psi_a(\mathbf r_1)\Psi_b(\mathbf r_2)-\Psi_b(\mathbf r_1)\Psi_a(\mathbf r_2)\big].
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-antisym.svg" alt="Antisimetría de dos electrones" loading="lazy" /></figure><p class="formula-viz__cap">Intercambio de argumentos → cambio de signo.</p></div></div>
+<p>Solo la <strong>torsión interna opuesta</strong> ($\uparrow\downarrow$) permite ocupación doble de un orbital espacial. Es el enunciado estándar; TUEP lo <strong>adopta</strong> (la antisimetría <strong>no</strong> se deduce de la red). La <strong>hibridación</strong> es una superposición lineal $\sum_kc_k\Psi_k$ (enlaces $\sigma$, $\pi$): es álgebra de modos, compatible con cualquier descripción ondulatoria.</p>
+<h3 id="6-escala-atómica-y-representación">6. Escala atómica y representación</h3>
+<p>A escala atómica ($\sim10^{-10}$ m $\sim10^{25}\,\ell_P$) hay del orden de $10^{75}$–$10^{76}$ celdas por volumen atómico. En la visualización, las celdas de Planck <strong>pueden ocultarse</strong>, pero el campo $\Psi$ vive en la <strong>red fija</strong>; la demo <code>knot</code> del sitio muestra un patrón de tensión sobre la malla rígida (<code>web/simulations/js/fieldMesh.js</code>), sin deformar vértices.</p>
+<h3 id="7-relación-con-la-emisión-de-luz">7. Relación con la emisión de luz</h3>
+<p>Los orbitales son los estados entre los que salta el átomo al emitir (apartado 04): el batido de dos modos actúa como fuente dipolar. La coherencia de ambos apartados es <strong>cualitativa</strong>; no hay aún tasas de transición.</p>
+<h2 id="fórmulas">Fórmulas</h2>
+<p>Número bariónico (Eq. 10):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+B=-\frac{1}{24\pi^{2}}\int_{\mathbb R^{3}}\epsilon_{ijk}\,\mathrm{Tr}\!\big[(U^\dagger\partial_iU)(U^\dagger\partial_jU)(U^\dagger\partial_kU)\big]\,d^{3}x\in\mathbb Z
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-knot-B.svg" alt="Nudo topológico (número bariónico)" loading="lazy" /></figure><p class="formula-viz__cap">Entero topológico; masa = tensión confinada en el nudo.</p></div></div>
+<p>Masa como tensión confinada:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+m=\frac{1}{c^{2}}\sum_{i\in\text{solitón}}\mathcal H_i=\mathcal T_{\text{nudo}}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-mass-T.svg" alt="Masa como tensión confinada" loading="lazy" /></figure><p class="formula-viz__cap">El solitón no es una partícula puntual sobre el vacío.</p></div></div>
+<p>Espín ½:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\Psi(\phi+2\pi)=-\Psi(\phi),\qquad \Psi(\phi+4\pi)=\Psi(\phi)
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-spin4pi.svg" alt="Espín ½: periodo 4π" loading="lazy" /></figure><p class="formula-viz__cap">Una vuelta de 2π cambia el signo; 4π recupera la identidad.</p></div></div>
+<p>Orbitales (Eq. 11):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\Psi_{n\ell m}(r,\theta,\phi)=R_{n\ell}(r)\,Y_\ell^{m}(\theta,\phi)
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-orbital.svg" alt="Orbitales nℓ sobre la red" loading="lazy" /></figure><p class="formula-viz__cap">Modos estacionarios de tensión; no órbitas de puntos.</p></div></div>
+<p>Antisimetrización de dos electrones:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\Psi_{\text{total}}(\mathbf r_1,\mathbf r_2)=\tfrac{1}{\sqrt2}\big[\Psi_a(\mathbf r_1)\Psi_b(\mathbf r_2)-\Psi_b(\mathbf r_1)\Psi_a(\mathbf r_2)\big]
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-antisym.svg" alt="Antisimetría de dos electrones" loading="lazy" /></figure><p class="formula-viz__cap">Intercambio de argumentos → cambio de signo.</p></div></div>
+<h2 id="figura">Figura</h2>
+<p>Las figuras van emparejadas con cada bloque de fórmulas arriba; la demo <code>knot</code> ilustra el nudo en vivo.</p>
+<h2 id="contraste-con-lo-aceptado">Contraste con lo aceptado</h2>
+<div class="table-wrap"><table>
+<tr><th>Línea</th><th>Relación honesta</th></tr>
+<tr><td>Mecánica cuántica / QFT</td><td>Fenomenología <strong>sólidamente contrastada</strong> que TUEP debe recuperar; aquí solo se reinterpreta cualitativamente.</td></tr>
+<tr><td>Modelo de Skyrme (1961; límite $N_c$ grande de QCD, Witten 1983)</td><td>Analogía <strong>matemática directa</strong>: baryones como solitones topológicos; modelo efectivo conocido, <strong>no</strong> equivalencia con TUEP.</td></tr>
+<tr><td>Cinturón de Dirac / placa de Balinese</td><td><strong>Analogía</strong> de espín ½ ($\pi_1(SO(3))=\mathbb Z_2$); no deducción de la relación espín–estadística.</td></tr>
+<tr><td>Modelo Estándar (quarks, gluones, espín de partículas)</td><td>TUEP no reproduce su estructura (colores, sabores). Cualquier sustitución exige igualar su precisión.</td></tr>
+<tr><td>Teoría de campos de nudos / ideas de «partículas como nudos» (Kelvin)</td><td>Contexto histórico de afinidad.</td></tr>
+</table></div>
+<h2 id="falsabilidad-y-riesgos">Falsabilidad y riesgos</h2>
+<ul>
+<li>- <strong>Si se exige una partícula puntual irreducible</strong> (por ejemplo, evidencia de componentes verdaderamente sin estructura a todas las escalas relevantes y no reinterpretables), habría tensión con el Axioma I (sustancialidad única).</li>
+<li>- <strong>Huecos de la mecánica cuántica.</strong> Debe reproducirse antisimetría multi-electrón, entrelazamiento y estadísticas sin ad hoc. Hoy no se logra.</li>
+<li>- <strong>Predicciones diferenciales pendientes.</strong> Espectro de masas, momentos magnéticos, tamaño del núcleo, razón $m_n/m_p$.</li>
+<li>- <strong>Riesgos.</strong> Interpretar $\Psi$ como mecánica real choca con los estados de configuración multi-partícula; la discretización del número bariónico no está desarrollada; el espín no está derivado.</li>
+<li>- <strong>Trabajo abierto.</strong> Masas y momentos; antisimetrización multi-electrón; cuantización de modos colectivos del nudo; versión discreta de $B$.</li>
+<li>- <strong>Criterios de caída.</strong> Coherencia con F1–F6 (informe §14) y con el contraste experimental de los apartados 04 y 10.</li>
+</ul>
+<h2 id="referencias">Referencias</h2>
+<ul>
+<li>- Informe científico v3, §8 (Eq. 10–11, §8.1–8.4) y §13 (correlaciones): <code>reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md</code>.</li>
+<li>- Memoria de defensa: <a href="../../studies/defense/apartados/05-materia-atomos-espin/memoria.md"><code>studies/defense/apartados/05-materia-atomos-espin/memoria.md</code></a>.</li>
+<li>- Entradas relacionadas: <a href="03-dinamica-tension.md">03 · Dinámica de tensión</a>; <a href="04-ondas-hertzianas.md">04 · Ondas hertzianas</a>; <a href="06-ecuacion-maestra.md">06 · Ecuación maestra</a>; <a href="10-correlaciones-cuanticas.md">10 · Correlaciones cuánticas</a>; <a href="../axiomas/VI-tensor-sigma.md">Axioma VI</a>.</li>
+<li>- Contexto (contraste, no fuente de TUEP): T. H. R. Skyrme (1961); E. Witten (1983); G. S. Adkins, C. R. Nappi y E. Witten (1983); D. Finkelstein y J. Rubinstein (1968).</li>
+</ul>
+        </div>
+        
+      <section class="wiki-demo" data-demo-root="knot" aria-label="Demostración gráfica">
+        <h2>Demostración gráfica</h2>
+        <p class="wiki-demo-note">Mini-demo didáctica — no es un motor físico completo.</p>
+        <div class="wiki-demo-stage" id="demo-stage"></div>
+      </section>
+        <nav class="wiki-pager" aria-label="Neighbors">
+          <a class="pager-prev" href="04-ondas-hertzianas.html"><span>Anterior</span><strong>04 · Ondas hertzianas</strong></a>
+<a class="pager-next" href="06-ecuacion-maestra.html"><span>Siguiente</span><strong>06 · Ecuación maestra E = 𝒯 · c²</strong></a>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <div class="wiki-backdrop" data-wiki-backdrop hidden></div>
+
+  <div class="fig-modal" id="fig-modal" hidden>
+    <div class="fig-modal__backdrop" data-fig-close tabindex="-1"></div>
+    <div class="fig-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="fig-modal-title">
+      <button type="button" class="fig-modal__close" data-fig-close aria-label="Close"><span aria-hidden="true">×</span></button>
+      <h2 id="fig-modal-title" class="fig-modal__title"></h2>
+      <img class="fig-modal__img" alt="" />
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../js/wiki.js?v=c4f7b887ea"></script>
+  <script defer src="../js/demos/knot.js"></script>
+</body>
+</html>

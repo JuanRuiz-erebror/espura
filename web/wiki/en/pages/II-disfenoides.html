@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Axiom II · Rigid Disphenoids — Wiki Espura</title>
+  <meta name="description" content="Espura / TUEP wiki: Axiom II · Rigid Disphenoids. Formalized hypothesis; not empirical validation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../../site-header.css" />
+  <link rel="stylesheet" href="../../css/wiki.css?v=9e802ef16a" />
+    <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body class="wiki-page" data-demo="disphenoid3d" data-lang="en">
+  <div id="site-header" data-base="../../../" data-active="wiki" data-menu="1" data-menu-label="Open index" data-lang="en" data-lang-es="../../pages/II-disfenoides.html" data-lang-en="#" data-pdf="../../pdf/en/II-disfenoides.pdf" data-pdf-label="PDF"></div>
+  <script type="module" src="../../../site-header.js"></script>
+  <div class="wiki-app">
+    <aside class="wiki-side" aria-label="Wiki index">
+      <div class="wiki-side-scroll">
+        <nav class="wiki-toc">
+<p class="wiki-toc-group">Start here</p>
+<ul>
+<li><a href="00-indice.html">Start here · the path</a></li>
+<li><a href="glosario.html">TUEP glossary</a> <span class="stub-tag">stub</span></li>
+</ul>
+<p class="wiki-toc-group">1 · Axioms (the ground)</p>
+<ul>
+<li><a href="I-sustancialidad.html">Axiom I · Single Substance</a></li>
+<li class="is-active"><a href="II-disfenoides.html">Axiom II · Rigid Disphenoids</a></li>
+<li><a href="III-sin-tiempo.html">Axiom III · No Dimensional Time</a></li>
+<li><a href="IV-ciclos.html">Axiom IV · Discrete Cycles</a></li>
+<li><a href="V-velocidad-c.html">Axiom V · Origin of c</a></li>
+<li><a href="VI-tensor-sigma.html">Axiom VI · Tensor σᵢⱼ</a></li>
+</ul>
+<p class="wiki-toc-group">2 · Sections (the build-up)</p>
+<ul>
+<li><a href="01-geometria-disfenoides.html">01 · Geometry of the disphenoid</a></li>
+<li><a href="02-cuantizacion-area-volumen.html">02 · Quantization of area and volume</a></li>
+<li><a href="03-dinamica-tension.html">03 · Tension / distension dynamics</a></li>
+<li><a href="04-ondas-hertzianas.html">04 · Hertzian waves</a></li>
+<li><a href="05-materia-atomos-espin.html">05 · Matter, atoms and spin ½</a></li>
+<li><a href="06-ecuacion-maestra.html">06 · Master equation E = 𝒯 · c²</a></li>
+<li><a href="07-unificacion-fuerzas.html">07 · Unification of forces</a></li>
+<li><a href="08-gravedad-subpresion.html">08 · Gravity by underpressure</a></li>
+<li><a href="09-dilatacion-mecanica.html">09 · Mechanical dilation</a></li>
+<li><a href="10-correlaciones-cuanticas.html">10 · Quantum correlations</a></li>
+<li><a href="11-falsabilidad-F1-F6.html">11 · Falsifiability F1–F6</a></li>
+<li><a href="12-limitaciones-contraste.html">12 · Limitations and contrast</a></li>
+</ul>
+<p class="wiki-toc-group">3 · Standard Model (consensus)</p>
+<ul>
+<li><a href="modelo-estandar-hoy.html">Standard Model · what it says today</a></li>
+<li><a href="particulas-y-fuerzas.html">Standard Model · particles and forces</a></li>
+<li><a href="limites-abiertos-del-me.html">Standard Model · what it does not cover</a></li>
+</ul>
+<p class="wiki-toc-group">4 · Physics contrast</p>
+<ul>
+<li><a href="eter-michelson-morley.html">Classical aether and Michelson–Morley</a></li>
+<li><a href="velocidad-luz-relatividad.html">c and relativity (measured vs TUEP)</a></li>
+<li><a href="masa-energia.html">E = mc² and the master equation</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Espura ↔ Standard Model comparison</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="constantes-h-G-ellP.html">Constants h, G, ℓ_P in TUEP</a></li>
+<li><a href="modelo-estandar-gravedad.html">Standard Model + gravity (open problem)</a></li>
+<li><a href="bell-correlaciones.html">Bell and correlations</a></li>
+<li><a href="ligo-ondas-gravitatorias.html">LIGO and gravitational waves</a></li>
+<li><a href="optica-dispersion.html">Continuous optics vs discrete network</a></li>
+</ul>
+<p class="wiki-toc-group">5 · Philosophy / ontology</p>
+<ul>
+<li><a href="sustancia-unica.html">Philosophy · Single substance</a></li>
+<li><a href="presente-global.html">Philosophy · Global present</a></li>
+<li><a href="determinismo-y-azar.html">Philosophy · Determinism and chance</a></li>
+<li><a href="bell-y-localidad.html">Philosophy · Bell and locality</a></li>
+<li><a href="eter-vs-sustancia.html">Philosophy · Ether vs substance</a></li>
+<li><a href="estatus-hipotetico.html">Philosophy · Hypothetical status</a></li>
+</ul>
+<p class="wiki-toc-group">Cited sources</p>
+<ul>
+<li><a href="ontologia-espacio-sustancia.html">Source · Space-as-substance ontology</a></li>
+<li><a href="sistema-hexa-numerico.html">Source · Hexa-numeric system</a></li>
+<li><a href="herencia-y-diferencias.html">Source · What TUEP formalizes</a></li>
+<li><a href="limites-afiliacion.html">Source · Affiliation limits</a></li>
+</ul>
+</nav>
+      </div>
+      <p class="wiki-side-foot">Formalized hypothesis · no empirical validation claimed</p>
+    </aside>
+
+    <main class="wiki-main">
+      <article class="wiki-article">
+        <header class="wiki-article-head">
+          <p class="wiki-kicker">1 · Axioms (the ground)</p>
+          <h1>Axiom II · Rigid Disphenoids</h1>
+          <p class="wiki-report">Canonical report: §3–4</p>
+        </header>
+        <div class="wiki-body">
+          <blockquote class="status-banner">Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation. The <strong>geometric</strong> realizability of the tessellation is demonstrated; its <strong>physical</strong> viability is not.</blockquote>
+<h2 id="the-simple-idea">The simple idea</h2>
+<p>If Space is a single substance, does it have a "grain"? Think of a wall of identical bricks: from afar it is a smooth surface, up close you see the pieces. TUEP proposes that, at a tiny scale (the Planck scale), Space is made of <strong>identical</strong> pieces called <strong>disphenoids</strong>: small blocks with four triangular faces that fit face to face and edge to edge, filling all of space.</p>
+<p>The most important point is that <strong>the pieces neither move nor deform</strong>. The mesh is like a wall whose bricks are welded in place. What changes is how "tight" or "relaxed" the faces and edges are. It is like the wave that a crowd makes in a stadium: nobody leaves their seat to travel, and yet the wave runs around the whole stand.</p>
+<p>This separates two things: the <strong>support</strong>, which is fixed, and the <strong>content</strong>, which is the tension that keeps changing on it. Almost everything that follows (light, matter, gravity) is a story about how that tension is distributed.</p>
+<h2 id="at-a-glance">At a glance</h2>
+<ul>
+<li>- Space is made of <strong>identical pieces</strong> (disphenoids) that fit together.</li>
+<li>- The pieces are <strong>fixed</strong>: the mesh does not stretch or move.</li>
+<li>- What changes is the <strong>tension</strong> (tighter, more relaxed) on faces and edges.</li>
+<li>- It answers "what bricks is Space built from?".</li>
+<li>- It is demonstrated that these pieces <strong>fit geometrically</strong>; that nature actually works this way is not demonstrated.</li>
+</ul>
+<h2 id="where-it-sits-on-the-path">Where it sits on the path</h2>
+<p>From Axiom I you already know that everything is Space. This axiom adds the <strong>structure</strong>: Space is made of rigid, identical cells. What follows (Axioms III and IV) explains how that mesh changes without needing a geometric "time". Remember the thread: <strong>Space → cells → tension only → light, matter and gravity</strong>; here we are at the "cells" step.</p>
+<h2 id="statement">Statement</h2>
+<p>At the Planck scale, Space is partitioned into identical cells shaped as tetragonal disphenoids, coupled face to face and edge to edge. The vertices are geometrically fixed: there is no stretching or contraction of the mesh.</p>
+<p><strong>Formulation</strong> (report v3, §3). Rigid monohedral tessellation of \(\mathcal{E}^3\) by tetragonal disphenoids of scale \(l_P\simeq1{,}616\times10^{-35}\,\mathrm{m}\), with</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\dot{\mathbf{x}}_v = 0\quad\forall\,\text{vértice } v.
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/ax-2.en.svg" alt="Rigid mesh: fixed vertices" loading="lazy" /></figure><p class="formula-viz__cap">Dynamics only in face/edge tension and distension.</p></div></div>
+<h2 id="development">Development</h2>
+<h3 id="first-in-plain-words">First, in plain words</h3>
+<p>Three ideas to keep before any geometry:</p>
+<ul>
+<li>- <strong>Identical pieces that fit together:</strong> a single type of brick, repeated, filling everything.</li>
+<li>- <strong>Fixed mesh:</strong> the vertices do not move; this is the golden rule of the project's simulations.</li>
+<li>- <strong>Tension on the mesh:</strong> what "happens" in the universe is the change of tension on faces and edges, not the movement of the pieces.</li>
+</ul>
+<p>The <code>mesh</code> demo in the simulation console shows exactly this. The angles and the honeycomb vocabulary appear further down; on a first read you can skip them.</p>
+<h3 id="the-argument-step-by-step">The argument, step by step</h3>
+<p>Axiom I says that Space is the only substance. To speak of tensions, volumes and propagation at the minimal scale, a <strong>structure</strong> is needed: a set of identical elementary pieces that couple to one another. TUEP chooses the <strong>tetragonal disphenoid</strong>: a polyhedron with 4 vertices, 6 edges and 4 congruent triangular faces. It is the minimal 3-simplex (the smallest number of vertices and faces that encloses a volume).</p>
+<p>Two central ideas:</p>
+<ol>
+<li>1. <strong>Closed tessellation.</strong> Every interior face belongs to exactly two cells; tension passes from one cell to the other through the shared face. It never crosses "nothing".</li>
+<li>2. <strong>Rigidity.</strong> The mesh neither stretches nor compresses. The dynamics is a <strong>tension field on a fixed mesh</strong>: a wave is a cascade of (+)↔(−) activation of faces and edges, not a displacement of vertices. The "shear" of Axiom VI is an anisotropic tension pattern on fixed geometry.</li>
+</ol>
+<h3 id="why-not-a-regular-tetrahedron">Why not a regular tetrahedron</h3>
+<p>A regular tetrahedron has dihedral angle</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\theta=\arccos\!\left(\tfrac13\right)\approx70{,}528779^\circ .
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-kuhn-close.en.svg" alt="Disphenoid dihedral closure" loading="lazy" /></figure><p class="formula-viz__cap">The regular tetrahedron leaves a gap; the disphenoid seals 360°.</p></div></div>
+<p>Five fit around an edge: \(5\theta\approx352{,}6439^\circ\neq360^\circ\), with deficit \(\Delta=360^\circ-5\theta\approx7{,}356^\circ\); six is too many. Therefore <strong>no monohedral Euclidean honeycomb of regular tetrahedra exists</strong> (Theorem 1 of the report). The tetrahedral–octahedral honeycomb does fill space, but it requires two distinct pieces (2:1 ratio) and violates the single-brick condition.</p>
+<h3 id="the-tetragonal-disphenoid-as-the-brick">The tetragonal disphenoid as the brick</h3>
+<p>According to the report (Definition 1 and §4.2), the tetragonal disphenoid admits a realization with edges in proportion</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+a:a:b,\qquad b=a\sqrt{2}\quad(\text{forma de Kuhn}),
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/ax-2.en.svg" alt="Rigid-lattice sketch" loading="lazy" /></figure><p class="formula-viz__cap">Didactic geometric support; not a measurement.</p></div></div>
+<p>and the tetragonal-disphenoid honeycomb is the only isohedral honeycomb of congruent tetrahedra. It satisfies the properties the axiom demands:</p>
+<ul>
+<li>- <strong>Topological minimality:</strong> 3-simplex.</li>
+<li>- <strong>Monohedrality:</strong> a single cell type.</li>
+<li>- <strong>Isohedrality:</strong> congruent faces; any face couples with any neighbouring face.</li>
+<li>- <strong>Full coverage:</strong> the union of cells is \(\mathbb{R}^3\).</li>
+<li>- <strong>Dihedral closure:</strong> combinations of \(60^\circ\) and \(90^\circ\) angles close exactly \(360^\circ\) around edges.</li>
+</ul>
+<h3 id="operational-construction">Operational construction</h3>
+<p>One concrete realization (§4.3): each auxiliary cubic cell of edge \(l_P\) is decomposed into 6 Kuhn tetrahedra (orthoschemes). Alternatively, the honeycomb is generated from the lattice</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\Lambda=\bigl\{(x,y,z)\in\mathbb{Z}^3:\; x+y+z\equiv0\pmod 2\bigr\},
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-bcc.en.svg" alt="BCC / Λ generator lattice" loading="lazy" /></figure><p class="formula-viz__cap">Fixed nodes; cells are disphenoids between them.</p></div></div>
+<p>with cells centred at points of \(\Lambda\) and vertices on the appropriate dual lattice. In both cases every interior face is shared by exactly two cells.</p>
+<p><strong>Theorem 2 (report §4.3).</strong> There exist Euclidean honeycombs formed exclusively of congruent disphenoids; the one made of tetragonal disphenoids is the only isohedral one. Hence Axiom II is <strong>geometrically realizable</strong>.</p>
+<h3 id="associated-quantization">Associated quantization</h3>
+<p>Each face \(f\) carries a quantum number \(j_f\) and the cell contributes a discrete volume. TUEP borrows the spectral structure of LQG as an <strong>operational analogy</strong> (it does not ontologically identify its lattice with LQG): see §5 of the report and the formulas section. The interior of the disphenoid does <strong>not</strong> contain another substance: it is Space in a state of tension. With \(j_f=0\) on all faces there is no locally excited extension: the disphenoid is the quantum of volume, not a hollow box.</p>
+<h3 id="fit-within-the-system">Fit within the system</h3>
+<div class="table-wrap"><table>
+<tr><th>Rests on</th><th>Serves for</th></tr>
+<tr><td>Axiom I (single substance)</td><td>Tension dynamics (IV), \(c\) (V), tensor \(\sigma_{ij}\) (VI), simulations</td></tr>
+<tr><td>3D geometry</td><td>All thematic sections</td></tr>
+</table></div>
+<p>In the project's simulations the mesh is always rigid and the field lives as a state on it; at atomic scale the cells may be hidden visually, but the field remains on the fixed lattice.</p>
+<h2 id="formulas">Formulas</h2>
+<p>Quantized area of a face (LQG analogy, Eq. 3 of the report):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+A(j)=8\pi\gamma\,l_P^{2}\sqrt{j(j+1)},\qquad j\in\{0,\tfrac12,1,\tfrac32,\dots\}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-area-j.en.svg" alt="A(j) spectrum (data)" loading="lazy" /></figure><p class="formula-viz__cap">Bars with γ=0.2375; A_min at j=1/2.</p></div></div>
+<p>with \(\gamma\) of Barbero–Immirzi type, a free constant to be fixed empirically. Minimum quantum (\(j=\tfrac12\)): \(A_{\min}\sim5\times10^{-70}\,\mathrm{m}^2\).</p>
+<p>Volume (schematic LQG-type form, Eq. 4):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+V=l_P^{3}\,\frac{\sqrt2}{3}\sqrt{\bigl|\epsilon_{ijk}\,\hat J_1^{\,i}\hat J_2^{\,j}\hat J_3^{\,k}\bigr|},\qquad V_0\sim\frac{1}{12}\,l_P^{3},
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-bell-CHSH.en.svg" alt="CHSH inequality" loading="lazy" /></figure><p class="formula-viz__cap">Planck scale; schematic LQG / disphenoid form.</p></div></div>
+<p>where the exact normalization of \(V_0\) depends on the internal metric of the chosen disphenoid.</p>
+<p>Generating lattice (Eq. 2): \(\Lambda=\{(x,y,z)\in\mathbb{Z}^3:x+y+z\equiv0\ (\mathrm{mod}\ 2)\}\).</p>
+<p>Rigidity: \(\dot{\mathbf{x}}_v=0\). The dynamics is described with \(\psi_i(\tau)\), \(\mathcal{T}_{ij}(\tau)\), \(U_i(\tau)\) defined on cells and faces of the fixed mesh (Axiom IV).</p>
+<h2 id="figure">Figure</h2>
+<p><figure class="wiki-fig"><img class="fig-zoom" src="../../img/ax-2.svg" alt="Disfenoides acoplados cara–cara; la malla es rígida y solo cambia la tensión" loading="lazy" /></figure></p>
+<p><em>Didactic sketch. The <code>mesh</code> demo in the simulation console shows the rigid mesh with a field on it.</em></p>
+<h2 id="contrast-with-accepted-physics">Contrast with accepted physics</h2>
+<div class="table-wrap"><table>
+<tr><th>Line</th><th>Honest relationship</th></tr>
+<tr><td>Tetrahedral–octahedral honeycomb</td><td>Fills space, but uses two pieces: it fails monohedrality.</td></tr>
+<tr><td>Honeycomb of regular tetrahedra</td><td>Does not exist (dihedral deficit \(\approx7{,}356^\circ\)).</td></tr>
+<tr><td>LQG (spin networks, quantized area and volume)</td><td>It also quantizes geometry; the ontology is different (here the mesh is rigid and the dynamics is tension on it). \(A(j)\), \(V\) are borrowed.</td></tr>
+<tr><td>Causal dynamical triangulations (CDT)</td><td>Related simplicial discretization; here 3D + a counter \(\tau\), with a fixed mesh.</td></tr>
+<tr><td>General Relativity / QFT</td><td>Continuous spacetime; no fixed lattice exists in the consensus. A fixed lattice is the main source of risk of observable anisotropy.</td></tr>
+</table></div>
+<h2 id="falsifiability-and-risks">Falsifiability and risks</h2>
+<ul>
+<li>- <strong>Geometric realizability:</strong> yes (Theorem 2). It is not the weak point.</li>
+<li>- <strong>Physical viability:</strong> depends on F1 (isotropy of \(c\)), F3 (Holometer / holographic noise: no simple detectable pixelation) and F6 (possible rest frame of the lattice). A fixed lattice may introduce privileged directions.</li>
+<li>- <strong>Open work:</strong></li>
+</ul>
+<p>  - Fix the exact disphenoid variant for numerical calculations.</p>
+<p>  - Demonstrate effective isotropy of light on that lattice, and quantify the residual anisotropy.</p>
+<p>  - Fix \(\gamma\) and the normalization of \(V_0\).</p>
+<ul>
+<li>- <strong>Failure:</strong> if it is shown that no dynamics on this lattice can reproduce the observed isotropy without fine-tuning, the axiom loses physical value and remains a pedagogical analogy.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>- Espura / TUEP scientific report v3, §3 (Axiom II), §4 (geometric proof; Theorems 1–2; Eq. 2), §5 (Eq. 3–4), §14.</li>
+<li>- Technical memorandum: <code>studies/defense/axiomas/II-disfenoides/memoria.md</code>.</li>
+<li>- Honeycomb literature: tetragonal disphenoid honeycomb (isohedral); Sommerville / Hill; Kuhn tetrahedra (orthoschemes).</li>
+<li>- LQG: area and volume operators (references in Appendix E of the report).</li>
+</ul>
+        </div>
+        
+      <section class="wiki-demo" data-demo-root="disphenoid3d" aria-label="Graphic demonstration">
+        <h2>Graphic demonstration</h2>
+        <p class="wiki-demo-note">Didactic mini-demo — not a full physical engine.</p>
+        <div class="wiki-demo-stage" id="demo-stage"></div>
+      </section>
+        <nav class="wiki-pager" aria-label="Neighbors">
+          <a class="pager-prev" href="I-sustancialidad.html"><span>Previous</span><strong>Axiom I · Single Substance</strong></a>
+<a class="pager-next" href="III-sin-tiempo.html"><span>Next</span><strong>Axiom III · No Dimensional Time</strong></a>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <div class="wiki-backdrop" data-wiki-backdrop hidden></div>
+
+  <div class="fig-modal" id="fig-modal" hidden>
+    <div class="fig-modal__backdrop" data-fig-close tabindex="-1"></div>
+    <div class="fig-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="fig-modal-title">
+      <button type="button" class="fig-modal__close" data-fig-close aria-label="Close"><span aria-hidden="true">×</span></button>
+      <h2 id="fig-modal-title" class="fig-modal__title"></h2>
+      <img class="fig-modal__img" alt="" />
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../../js/wiki.js?v=c4f7b887ea"></script>
+  <script type="module" src="../../js/demos/disphenoid3d.js"></script>
+</body>
+</html>

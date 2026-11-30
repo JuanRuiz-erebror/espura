@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>04 · Hertzian waves — Wiki Espura</title>
+  <meta name="description" content="Espura / TUEP wiki: 04 · Hertzian waves. Formalized hypothesis; not empirical validation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../../site-header.css" />
+  <link rel="stylesheet" href="../../css/wiki.css?v=9e802ef16a" />
+  
+</head>
+<body class="wiki-page" data-demo="wave" data-lang="en">
+  <div id="site-header" data-base="../../../" data-active="wiki" data-menu="1" data-menu-label="Open index" data-lang="en" data-lang-es="../../pages/04-ondas-hertzianas.html" data-lang-en="#" data-pdf="../../pdf/en/04-ondas-hertzianas.pdf" data-pdf-label="PDF"></div>
+  <script type="module" src="../../../site-header.js"></script>
+  <div class="wiki-app">
+    <aside class="wiki-side" aria-label="Wiki index">
+      <div class="wiki-side-scroll">
+        <nav class="wiki-toc">
+<p class="wiki-toc-group">Start here</p>
+<ul>
+<li><a href="00-indice.html">Start here · the path</a></li>
+<li><a href="glosario.html">TUEP glossary</a> <span class="stub-tag">stub</span></li>
+</ul>
+<p class="wiki-toc-group">1 · Axioms (the ground)</p>
+<ul>
+<li><a href="I-sustancialidad.html">Axiom I · Single Substance</a></li>
+<li><a href="II-disfenoides.html">Axiom II · Rigid Disphenoids</a></li>
+<li><a href="III-sin-tiempo.html">Axiom III · No Dimensional Time</a></li>
+<li><a href="IV-ciclos.html">Axiom IV · Discrete Cycles</a></li>
+<li><a href="V-velocidad-c.html">Axiom V · Origin of c</a></li>
+<li><a href="VI-tensor-sigma.html">Axiom VI · Tensor σᵢⱼ</a></li>
+</ul>
+<p class="wiki-toc-group">2 · Sections (the build-up)</p>
+<ul>
+<li><a href="01-geometria-disfenoides.html">01 · Geometry of the disphenoid</a></li>
+<li><a href="02-cuantizacion-area-volumen.html">02 · Quantization of area and volume</a></li>
+<li><a href="03-dinamica-tension.html">03 · Tension / distension dynamics</a></li>
+<li class="is-active"><a href="04-ondas-hertzianas.html">04 · Hertzian waves</a></li>
+<li><a href="05-materia-atomos-espin.html">05 · Matter, atoms and spin ½</a></li>
+<li><a href="06-ecuacion-maestra.html">06 · Master equation E = 𝒯 · c²</a></li>
+<li><a href="07-unificacion-fuerzas.html">07 · Unification of forces</a></li>
+<li><a href="08-gravedad-subpresion.html">08 · Gravity by underpressure</a></li>
+<li><a href="09-dilatacion-mecanica.html">09 · Mechanical dilation</a></li>
+<li><a href="10-correlaciones-cuanticas.html">10 · Quantum correlations</a></li>
+<li><a href="11-falsabilidad-F1-F6.html">11 · Falsifiability F1–F6</a></li>
+<li><a href="12-limitaciones-contraste.html">12 · Limitations and contrast</a></li>
+</ul>
+<p class="wiki-toc-group">3 · Standard Model (consensus)</p>
+<ul>
+<li><a href="modelo-estandar-hoy.html">Standard Model · what it says today</a></li>
+<li><a href="particulas-y-fuerzas.html">Standard Model · particles and forces</a></li>
+<li><a href="limites-abiertos-del-me.html">Standard Model · what it does not cover</a></li>
+</ul>
+<p class="wiki-toc-group">4 · Physics contrast</p>
+<ul>
+<li><a href="eter-michelson-morley.html">Classical aether and Michelson–Morley</a></li>
+<li><a href="velocidad-luz-relatividad.html">c and relativity (measured vs TUEP)</a></li>
+<li><a href="masa-energia.html">E = mc² and the master equation</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Espura ↔ Standard Model comparison</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="constantes-h-G-ellP.html">Constants h, G, ℓ_P in TUEP</a></li>
+<li><a href="modelo-estandar-gravedad.html">Standard Model + gravity (open problem)</a></li>
+<li><a href="bell-correlaciones.html">Bell and correlations</a></li>
+<li><a href="ligo-ondas-gravitatorias.html">LIGO and gravitational waves</a></li>
+<li><a href="optica-dispersion.html">Continuous optics vs discrete network</a></li>
+</ul>
+<p class="wiki-toc-group">5 · Philosophy / ontology</p>
+<ul>
+<li><a href="sustancia-unica.html">Philosophy · Single substance</a></li>
+<li><a href="presente-global.html">Philosophy · Global present</a></li>
+<li><a href="determinismo-y-azar.html">Philosophy · Determinism and chance</a></li>
+<li><a href="bell-y-localidad.html">Philosophy · Bell and locality</a></li>
+<li><a href="eter-vs-sustancia.html">Philosophy · Ether vs substance</a></li>
+<li><a href="estatus-hipotetico.html">Philosophy · Hypothetical status</a></li>
+</ul>
+<p class="wiki-toc-group">Cited sources</p>
+<ul>
+<li><a href="ontologia-espacio-sustancia.html">Source · Space-as-substance ontology</a></li>
+<li><a href="sistema-hexa-numerico.html">Source · Hexa-numeric system</a></li>
+<li><a href="herencia-y-diferencias.html">Source · What TUEP formalizes</a></li>
+<li><a href="limites-afiliacion.html">Source · Affiliation limits</a></li>
+</ul>
+</nav>
+      </div>
+      <p class="wiki-side-foot">Formalized hypothesis · no empirical validation claimed</p>
+    </aside>
+
+    <main class="wiki-main">
+      <article class="wiki-article">
+        <header class="wiki-article-head">
+          <p class="wiki-kicker">2 · Sections (the build-up)</p>
+          <h1>04 · Hertzian waves</h1>
+          <p class="wiki-report">Canonical report: §7</p>
+        </header>
+        <div class="wiki-body">
+          <blockquote class="status-banner">Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation.</blockquote>
+<h2 id="the-simple-idea">The simple idea</h2>
+<p>What is light if the only thing that exists is Space? Espura's answer is easy to picture: <strong>light is Space itself trembling in a very specific way</strong>. Think of a taut rope: if you shake it, a pulse runs along it, but the rope does not leave with the pulse. With light, the "rope" is the lattice of cells of Space, and what runs is a rhythmic pattern of tension (+) and distension (−).</p>
+<p>That tremor is <strong>transverse</strong>: it oscillates sideways with respect to the direction in which it advances, just like a rope shaken up and down while the pulse goes forward. This fits the fact that real light has two polarizations. And it always advances at the maximum speed of the lattice, $c$, the one that appeared in the previous section.</p>
+<p>A <strong>photon</strong> would not be a separate little ball, but a <strong>packet of cycles</strong>, a finite "train" of oscillations. And when an atom emits light, it releases tension it had confined and turns it into that free train. All this is a <strong>re-reading</strong> of what Maxwell and quantum electrodynamics already describe; their equations are not yet derived from the lattice.</p>
+<h2 id="at-a-glance">At a glance</h2>
+<ul>
+<li>- <strong>What it is:</strong> a hertzian wave (light, radio…) is a <strong>transverse (dipolar, spin 1)</strong> excitation of $\sigma_{ij}$ that propagates tension (+) / distension (−) at speed $c$ along a chain of faces.</li>
+<li>- <strong>What it is not:</strong> "something travelling through a vacuum"; it is rhythmic distension–compression of Space, with immobile vertices.</li>
+<li>- <strong>Photon:</strong> a packet of $N$ cycles, $E_\gamma=h\nu=\mathcal T_\gamma c^2$, with $\nu=1/(N\Delta\tau)$.</li>
+<li>- <strong>Atomic emission:</strong> confined tension (beating between orbitals) released as a free train; $\nu=(E_i-E_f)/h$, as in Bohr–Einstein.</li>
+<li>- <strong>Status:</strong> ontological reinterpretation; Maxwell, charge and the $U(1)$ group have <strong>not</strong> been derived.</li>
+</ul>
+<h2 id="where-it-sits-on-the-path">Where it sits on the path</h2>
+<p><strong>03</strong> gave the evolution rule and showed that disturbances travel as cascades at maximum speed $c$. This section takes the <strong>transverse mode</strong> of that dynamics and gives it a name: light. It is the first "recognizable" phenomenon to come out of the board in motion.</p>
+<p>What it prepares: <strong>05</strong> studies the opposite case of the same rule: instead of tension that travels, tension that <strong>stays trapped</strong> in knots (matter). And <strong>06</strong> will bring both together, the one that travels and the one that stays, under a single equation.</p>
+<p>Thread of the path: 01 geometry of cells → 02 quantized area/volume → 03 tension dynamics → <strong>04 light waves</strong> → 05 matter knots → 06 master equation $E=\mathcal T c^2$.</p>
+<h2 id="development">Development</h2>
+<h3 id="1-what-is-proposed-and-what-is-not">1. What is proposed and what is not</h3>
+<p>The question is: what is light if only Space-substance exists? TUEP's answer: <strong>a dynamical mode of Space itself</strong>. This derives (at the level of a <strong>working hypothesis</strong>) electromagnetism from two ingredients: (a) the <strong>dipolar</strong> sector of the tensor $\sigma_{ij}$ (Axiom VI) and (b) the propagation bound $c=\ell_P/\Delta\tau$ (Axiom V).</p>
+<p>It is not proposed that light "does not exist"; its measured properties are not under discussion. What is proposed is a <strong>different reading of the medium</strong> in which it propagates, distinct from the classical mechanical aether (see the "Contrast" section).</p>
+<h3 id="2-operational-definition-definition-2-of-the-report">2. Operational definition (Definition 2 of the report)</h3>
+<p>A Hertzian wave train is a transverse (dipolar, spin 1) excitation of the tensor $\sigma_{ij}$ that propagates a tension / distension pattern at speed $c$ along a chain of faces, with <strong>polarization orthogonal</strong> to the direction of propagation and <strong>zero hydrostatic trace on average</strong>.</p>
+<p>Each $(+)\leftrightarrow(-)$ cycle activates and relaxes consecutive faces and edges of the lattice: <strong>the mesh does not deform</strong>.</p>
+<h3 id="3-dipolar-mode-eq-8-schematic-form">3. Dipolar mode (Eq. 8, schematic form)</h3>
+<p>Let $\hat k$ be the direction of propagation and $\mathbf e\perp\hat k$ the polarization vector. The traceless part of $\sigma$ oscillates as</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\sigma_{ij}^{(\mathrm{EM})}(\mathbf x,\tau)=e_i\,k_j\,\mathcal A\cos(\mathbf k\cdot\mathbf x-\omega\tau)+\text{sim.}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-bell-CHSH.en.svg" alt="CHSH inequality" loading="lazy" /></figure><p class="formula-viz__cap">Polarization e ⊥ k; fixed lattice.</p></div></div>
+<ul>
+<li>- $\mathbf e$ encodes the <strong>polarization</strong> (two transverse degrees of freedom, as in real light).</li>
+<li>- $\mathcal A$ is the amplitude.</li>
+<li>- The condition of the type $\omega\approx ck$ comes from the dispersion of section 03 in the limit $\lambda\gg\ell_P$.</li>
+</ul>
+<p><strong>Point to be resolved (honestly).</strong> Report §10.1 places the dipolar (spin 1) modes in the <strong>antisymmetric / vector</strong> part of the face flux, while Eq. 8 is written "+ sym.", that is, with a <strong>symmetric</strong> tensor $e_ik_j+e_jk_i$. It remains to establish precisely which part of the field the EM mode belongs to and how it links to the shear sector (spin 2, gravity). This is one of the pending tasks of the formalism.</p>
+<h3 id="4-the-photon-as-a-packet-of-n-cycles-eq-9">4. The photon as a packet of $N$ cycles (Eq. 9)</h3>
+<p>A packet of $N$ spatial cycles of wavelength $\lambda=N\ell_P$ (with $N\gg1$) carries</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+E_\gamma=h\nu=\mathcal T_\gamma\,c^{2},\qquad \nu=\frac{c}{\lambda}=\frac{1}{N\Delta\tau},
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-photon-N.en.svg" alt="N-cycle packet (data)" loading="lazy" /></figure><p class="formula-viz__cap">Example N=8: λ=8ℓ_P, ν=1/(8Δτ).</p></div></div>
+<p>where $\mathcal T_\gamma$ is the <strong>total tension of the packet</strong> (traveling tension). The photon is thus a <strong>radiation soliton</strong> (a localized packet), not a point particle separate from Space.</p>
+<p>Orders of magnitude (direct calculation with $\ell_P=1{,}616\times10^{-35}\,\mathrm{m}$, $c=2{,}998\times10^{8}\,\mathrm{m/s}$, $\Delta\tau=\ell_P/c\approx5{,}39\times10^{-44}\,\mathrm{s}$):</p>
+<div class="table-wrap"><table>
+<tr><th>Radiation</th><th>$\lambda$</th><th>$N=\lambda/\ell_P$</th><th>$\nu$</th><th>$E_\gamma=h\nu$</th><th>$\mathcal T_\gamma=E_\gamma/c^2$</th></tr>
+<tr><td>Visible light</td><td>500 nm</td><td>$\approx3{,}1\times10^{28}$</td><td>$\approx6{,}0\times10^{14}$ Hz</td><td>$\approx4{,}0\times10^{-19}$ J</td><td>$\approx4{,}4\times10^{-36}$ kg</td></tr>
+<tr><td>FM radio</td><td>3 m</td><td>$\approx1{,}9\times10^{35}$</td><td>$\approx1{,}0\times10^{8}$ Hz</td><td>$\approx6{,}6\times10^{-26}$ J</td><td>$\approx7{,}4\times10^{-43}$ kg</td></tr>
+<tr><td>$\gamma$ rays</td><td>1 pm</td><td>$\approx6{,}2\times10^{22}$</td><td>$\approx3{,}0\times10^{20}$ Hz</td><td>$\approx2{,}0\times10^{-13}$ J</td><td>$\approx2{,}2\times10^{-30}$ kg</td></tr>
+</table></div>
+<p><strong>Necessary caveats.</strong></p>
+<ul>
+<li>- $E_\gamma=\mathcal T_\gamma c^2$ <strong>defines</strong> $\mathcal T_\gamma$ from $h\nu$: it is not an independent prediction, it is a re-expression. The content lies in the <strong>interpretation</strong> ("traveling tension") and in the identity $\nu=1/(N\Delta\tau)$.</li>
+<li>- That $\mathcal T_\gamma$ is the <strong>equivalent mass</strong> $E/c^2$ of a moving photon, <strong>not</strong> a rest mass. The photon remains massless at rest, as in accepted physics (the relation $E^2=(pc)^2+(mc^2)^2$ with $m=0$ gives $p=E/c$).</li>
+<li>- The report takes $h$ (Planck's constant) as given; it is <strong>not</strong> derived here from the lattice. It is one of the quantities that a complete formalism should explain.</li>
+</ul>
+<h3 id="5-atomic-emission-mode-jump-report-7-4">5. Atomic emission: mode jump (report §7.4)</h3>
+<p>When an excited orbital $\Psi_{n\ell m}$ and the ground one briefly coexist, the <strong>dipolar beating</strong> acts as the source of the mode in Eq. 8. The emitted frequency satisfies</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\nu=\frac{E_i-E_f}{h},
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-orbital.en.svg" alt="Emission as an orbital beat" loading="lazy" /></figure><p class="formula-viz__cap">Frequency = energy difference of stationary modes.</p></div></div>
+<p>identical in form to the Bohr–Einstein rule, interpreted in TUEP as the release of confined tension (orbitals, section 05) into a free train on the lattice.</p>
+<p>Here there are two observations:</p>
+<ul>
+<li>- It is <strong>consistency of form</strong>, not derivation: the frequency rule is <em>adopted</em>, not deduced from the lattice.</li>
+<li>- <strong>Quantitative rules</strong> for emission and absorption are missing (transition rates, selection rules, lifetimes), which are what would make the theory testable with spectroscopy.</li>
+</ul>
+<h3 id="6-rigidity-what-the-wave-is-and-is-not">6. Rigidity: what the "wave" is and is not</h3>
+<p>The correct picture: on a fixed tessellation of disphenoids, the wave is a <strong>cascade of activation</strong> of faces and edges with a $(+)/(-)$ pattern that shifts. There are <strong>no</strong> oscillating vertices, <strong>no</strong> "thing" vibrating on an empty background; the medium is the tension field of the lattice itself. The site's <code>wave</code> demo shows it with <code>web/simulations/js/fieldMesh.js</code>.</p>
+<h3 id="7-what-is-missing-to-call-it-electromagnetism">7. What is missing to call it electromagnetism</h3>
+<p>For the proposal to reach the status of a theory of electromagnetism, one would have to obtain, from the lattice:</p>
+<ol>
+<li>1. the <strong>Maxwell equations</strong> (or an effective $U(1)$ gauge theory) in the continuum limit;</li>
+<li>2. the <strong>electric charge</strong> and Coulomb's law ($\propto1/r^2$) as the static regime of the dipolar sector;</li>
+<li>3. the <strong>light–matter coupling</strong> (fine-structure constant, $g$-factors);</li>
+<li>4. emergent <strong>Lorentz invariance</strong> at low energy.</li>
+</ol>
+<p>None of this has been done; these are the goals of section 07 (unification) and of the open work.</p>
+<h2 id="formulas">Formulas</h2>
+<p>Transverse dipolar mode (Eq. 8, schematic):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\sigma_{ij}^{(\mathrm{EM})}(\mathbf x,\tau)=e_i\,k_j\,\mathcal A\cos(\mathbf k\cdot\mathbf x-\omega\tau)+\text{sim.},\qquad \mathbf e\cdot\mathbf k=0
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-bell-CHSH.en.svg" alt="CHSH inequality" loading="lazy" /></figure><p class="formula-viz__cap">Polarization e ⊥ k; fixed lattice.</p></div></div>
+<p>Photon as a packet of $N$ cycles (Eq. 9):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+E_\gamma=h\nu=\mathcal T_\gamma c^{2},\qquad \lambda=N\ell_P,\qquad \nu=\frac{c}{\lambda}=\frac{1}{N\Delta\tau}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-photon-N.en.svg" alt="N-cycle packet (data)" loading="lazy" /></figure><p class="formula-viz__cap">Example N=8: λ=8ℓ_P, ν=1/(8Δτ).</p></div></div>
+<p>Emission frequency rule (Bohr–Einstein form):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\nu=\frac{E_i-E_f}{h}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-orbital.en.svg" alt="Emission as an orbital beat" loading="lazy" /></figure><p class="formula-viz__cap">Frequency = energy difference of stationary modes.</p></div></div>
+<p>Lattice dispersion in the long-wavelength limit (section 03):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\omega\simeq ck\qquad(\lambda\gg\ell_P)
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-dispersion-long.en.svg" alt="Long-wave limit ω ≃ ck" loading="lazy" /></figure><p class="formula-viz__cap">kℓ_P≪1 regime of the same ω(k) curve.</p></div></div>
+<h2 id="figure">Figure</h2>
+<p>Figures are paired with each formula block above; the <code>wave</code> demo shows the Hertzian train live.</p>
+<h2 id="contrast-with-accepted-physics">Contrast with accepted physics</h2>
+<div class="table-wrap"><table>
+<tr><th>Line</th><th>Honest relation</th></tr>
+<tr><td>Maxwell / QED</td><td><strong>Well-tested</strong> phenomenology that TUEP must recover; today there is only a qualitative reinterpretation and the form $\omega\approx ck$.</td></tr>
+<tr><td>Classical aether (Michelson–Morley, 1887)</td><td>Historical contrast: a <strong>mechanical</strong> medium with velocity relative to the Earth was ruled out. TUEP proposes a lattice with $c$ as the lattice's own maximum, <strong>not</strong> a drag-able fluid; even so, it inherits the experimental pressure (F1, F6).</td></tr>
+<tr><td>Special relativity</td><td>Predicts isotropy of $c$ and no privileged frame; TUEP must show that a fixed lattice can <strong>hide</strong> this at low energy.</td></tr>
+<tr><td>Photon in QFT</td><td>A quantum of the electromagnetic field with no rest mass; the "packet of $N$ cycles" reading is an <strong>interpretation</strong>, not a different prediction (for now).</td></tr>
+<tr><td>Electrodynamics on a lattice / lattice gauge theory</td><td>Kinship of method, not of ontology.</td></tr>
+</table></div>
+<h2 id="falsifiability-and-risks">Falsifiability and risks</h2>
+<ul>
+<li>- <strong>F1 (isotropy of $c$ / modern Michelson–Morley).</strong> A lattice with privileged directions must produce zero anisotropy (or below the bounds) at low energy.</li>
+<li>- <strong>F2 (GRB dispersion, Fermi-LAT).</strong> TUEP requires $\omega\approx ck$ up to extreme energies or a delay compatible with the limits; the Bragg cutoff at $\lambda\sim2\ell_P$ lies far above any measured energy, but the <strong>form</strong> of the dispersion depends on the treatment of $\tau$ (section 03).</li>
+<li>- <strong>Risks.</strong></li>
+</ul>
+<p>  - Lack of a derivation of Maxwell, of the charge and of the $U(1)$ gauge group.</p>
+<p>  - Inconsistency to be resolved between the symmetric sector (Eq. 8) and the antisymmetric sector (§10.1).</p>
+<p>  - Without quantitative emission/absorption rules, the theory is not testable with spectroscopy.</p>
+<p>  - Constant $h$ not derived.</p>
+<ul>
+<li>- <strong>Open work.</strong> Quantitative rules for emission and absorption; effective $U(1)$ gauge; polarization and birefringence of the lattice.</li>
+<li>- <strong>Failure criterion.</strong> F1–F2: if the lattice model predicts anisotropy or dispersion incompatible with the bounds and cannot hide it without ad hoc adjustments.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>- Scientific report v3, §7 (Definition 2, Eq. 8–9, §7.1–7.4): <code>reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md</code>.</li>
+<li>- Defense memo: <a href="../../../studies/defense/apartados/04-ondas-hertzianas/memoria.md"><code>studies/defense/apartados/04-ondas-hertzianas/memoria.md</code></a>.</li>
+<li>- Related entries: <a href="03-dinamica-tension.md">03 · Tension dynamics</a>; <a href="05-materia-atomos-espin.md">05 · Matter, atoms and spin ½</a>; <a href="../axiomas/V-velocidad-c.md">Axioms V</a> and <a href="../axiomas/VI-tensor-sigma.md">VI</a>.</li>
+<li>- Context (contrast, not a TUEP source): J. C. Maxwell (1865); H. Hertz (1887); A. A. Michelson and E. W. Morley (1887); N. Bohr (1913).</li>
+</ul>
+        </div>
+        
+      <section class="wiki-demo" data-demo-root="wave" aria-label="Graphic demonstration">
+        <h2>Graphic demonstration</h2>
+        <p class="wiki-demo-note">Didactic mini-demo — not a full physical engine.</p>
+        <div class="wiki-demo-stage" id="demo-stage"></div>
+      </section>
+        <nav class="wiki-pager" aria-label="Neighbors">
+          <a class="pager-prev" href="03-dinamica-tension.html"><span>Previous</span><strong>03 · Tension / distension dynamics</strong></a>
+<a class="pager-next" href="05-materia-atomos-espin.html"><span>Next</span><strong>05 · Matter, atoms and spin ½</strong></a>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <div class="wiki-backdrop" data-wiki-backdrop hidden></div>
+
+  <div class="fig-modal" id="fig-modal" hidden>
+    <div class="fig-modal__backdrop" data-fig-close tabindex="-1"></div>
+    <div class="fig-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="fig-modal-title">
+      <button type="button" class="fig-modal__close" data-fig-close aria-label="Close"><span aria-hidden="true">×</span></button>
+      <h2 id="fig-modal-title" class="fig-modal__title"></h2>
+      <img class="fig-modal__img" alt="" />
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../../js/wiki.js?v=c4f7b887ea"></script>
+  <script defer src="../../js/demos/wave.js"></script>
+</body>
+</html>

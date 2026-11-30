@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Óptica continua vs red discreta — Wiki Espura</title>
+  <meta name="description" content="Wiki Espura / TUEP: Óptica continua vs red discreta. Hipótesis formalizada; no validación empírica." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../site-header.css" />
+  <link rel="stylesheet" href="../css/wiki.css?v=9e802ef16a" />
+  
+</head>
+<body class="wiki-page" data-demo="wave" data-lang="es">
+  <div id="site-header" data-base="../../" data-active="wiki" data-menu="1" data-menu-label="Abrir índice" data-lang="es" data-lang-es="#" data-lang-en="../en/pages/optica-dispersion.html" data-pdf="../pdf/optica-dispersion.pdf" data-pdf-label="PDF"></div>
+  <script type="module" src="../../site-header.js"></script>
+  <div class="wiki-app">
+    <aside class="wiki-side" aria-label="Wiki index">
+      <div class="wiki-side-scroll">
+        <nav class="wiki-toc">
+<p class="wiki-toc-group">Empieza aquí</p>
+<ul>
+<li><a href="00-indice.html">Empieza aquí · el camino</a></li>
+<li><a href="glosario.html">Glosario TUEP</a> <span class="stub-tag">stub</span></li>
+</ul>
+<p class="wiki-toc-group">1 · Axiomas (la base)</p>
+<ul>
+<li><a href="I-sustancialidad.html">Axioma I · Sustancialidad única</a></li>
+<li><a href="II-disfenoides.html">Axioma II · Disfenoides rígidos</a></li>
+<li><a href="III-sin-tiempo.html">Axioma III · Sin tiempo dimensional</a></li>
+<li><a href="IV-ciclos.html">Axioma IV · Ciclos discretos</a></li>
+<li><a href="V-velocidad-c.html">Axioma V · Origen de c</a></li>
+<li><a href="VI-tensor-sigma.html">Axioma VI · Tensor σᵢⱼ</a></li>
+</ul>
+<p class="wiki-toc-group">2 · Apartados (el desarrollo)</p>
+<ul>
+<li><a href="01-geometria-disfenoides.html">01 · Geometría del disfenoides</a></li>
+<li><a href="02-cuantizacion-area-volumen.html">02 · Cuantización de área y volumen</a></li>
+<li><a href="03-dinamica-tension.html">03 · Dinámica de tensión / distensión</a></li>
+<li><a href="04-ondas-hertzianas.html">04 · Ondas hertzianas</a></li>
+<li><a href="05-materia-atomos-espin.html">05 · Materia, átomos y espín ½</a></li>
+<li><a href="06-ecuacion-maestra.html">06 · Ecuación maestra E = 𝒯 · c²</a></li>
+<li><a href="07-unificacion-fuerzas.html">07 · Unificación de fuerzas</a></li>
+<li><a href="08-gravedad-subpresion.html">08 · Gravedad por subpresión</a></li>
+<li><a href="09-dilatacion-mecanica.html">09 · Dilatación mecánica</a></li>
+<li><a href="10-correlaciones-cuanticas.html">10 · Correlaciones cuánticas</a></li>
+<li><a href="11-falsabilidad-F1-F6.html">11 · Falsabilidad F1–F6</a></li>
+<li><a href="12-limitaciones-contraste.html">12 · Limitaciones y contraste</a></li>
+</ul>
+<p class="wiki-toc-group">3 · Modelo Estándar (consenso)</p>
+<ul>
+<li><a href="modelo-estandar-hoy.html">Modelo Estándar · qué dice hoy</a></li>
+<li><a href="particulas-y-fuerzas.html">Modelo Estándar · partículas y fuerzas</a></li>
+<li><a href="limites-abiertos-del-me.html">Modelo Estándar · lo que no cubre</a></li>
+</ul>
+<p class="wiki-toc-group">4 · Física de contraste</p>
+<ul>
+<li><a href="eter-michelson-morley.html">Éter clásico y Michelson–Morley</a></li>
+<li><a href="velocidad-luz-relatividad.html">c y relatividad (lo medido vs TUEP)</a></li>
+<li><a href="masa-energia.html">E = mc² y la ecuación maestra</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Comparación Espura ↔ Modelo Estándar</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Correlación Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="constantes-h-G-ellP.html">Constantes h, G, ℓ_P en TUEP</a></li>
+<li><a href="modelo-estandar-gravedad.html">Modelo Estándar + gravedad (problema abierto)</a></li>
+<li><a href="bell-correlaciones.html">Bell y correlaciones</a></li>
+<li><a href="ligo-ondas-gravitatorias.html">LIGO y ondas gravitatorias</a></li>
+<li class="is-active"><a href="optica-dispersion.html">Óptica continua vs red discreta</a></li>
+</ul>
+<p class="wiki-toc-group">5 · Filosofía / ontología</p>
+<ul>
+<li><a href="sustancia-unica.html">Filosofía · Sustancia única</a></li>
+<li><a href="presente-global.html">Filosofía · Presente global</a></li>
+<li><a href="determinismo-y-azar.html">Filosofía · Determinismo y azar</a></li>
+<li><a href="bell-y-localidad.html">Filosofía · Bell y localidad</a></li>
+<li><a href="eter-vs-sustancia.html">Filosofía · Éter vs sustancia</a></li>
+<li><a href="estatus-hipotetico.html">Filosofía · Estatus hipotético</a></li>
+</ul>
+<p class="wiki-toc-group">Fuentes citadas</p>
+<ul>
+<li><a href="ontologia-espacio-sustancia.html">Fuente · Ontología del Espacio-sustancia</a></li>
+<li><a href="sistema-hexa-numerico.html">Fuente · Sistema hexa-numérico</a></li>
+<li><a href="herencia-y-diferencias.html">Fuente · Qué se formaliza en TUEP</a></li>
+<li><a href="limites-afiliacion.html">Fuente · Límites de afiliación</a></li>
+</ul>
+</nav>
+      </div>
+      <p class="wiki-side-foot">Hipótesis formalizada · sin validación empírica</p>
+    </aside>
+
+    <main class="wiki-main">
+      <article class="wiki-article">
+        <header class="wiki-article-head">
+          <p class="wiki-kicker">4 · Física de contraste</p>
+          <h1>Óptica continua vs red discreta</h1>
+          <p class="wiki-report">Informe canónico: §6.4, §7, §14</p>
+        </header>
+        <div class="wiki-body">
+          <blockquote class="status-banner">Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.</blockquote>
+<h2 id="en-una-mirada">En una mirada</h2>
+<ul>
+<li>- La óptica y la QED aceptadas tratan el vacío como <strong>continuo</strong> a escalas accesibles: $\omega\approx ck$ sin dispersión anómala detectable.</li>
+<li>- TUEP afirma una red con paso $\ell_P$: a $\lambda\gg\ell_P$ debe <strong>parecer</strong> continua; cerca de $\lambda\sim\ell_P$ aparece corte de Bragg / dispersión de red.</li>
+<li>- Coherencia con el Modelo Estándar / QED: recuperar Maxwell efectivo y fotones sin masa en el límite largo.</li>
+<li>- Criterio <strong>F2</strong> (GRB / Fermi-LAT): cualquier dispersión lineal en $E/E_P$ está fuertemente acotada; bajo la Eq. 7 del informe la corrección es <strong>cuadrática</strong> y minúscula a GeV.</li>
+</ul>
+<h2 id="desarrollo">Desarrollo</h2>
+<h3 id="1-definiciones-consenso">1. Definiciones (consenso)</h3>
+<div class="table-wrap"><table>
+<tr><th>Concepto</th><th>Física aceptada</th></tr>
+<tr><td>Dispersión en vacío</td><td>$\omega=ck$ (fotón sin masa)</td></tr>
+<tr><td>GRB</td><td>Cotas sobre $\Delta t(E)$ entre fotones</td></tr>
+<tr><td>Óptica</td><td>Índice $n\approx1$ en vacío; sin birrefringencia del vacío a baja energía</td></tr>
+</table></div>
+<h3 id="2-definiciones-tuep">2. Definiciones (TUEP)</h3>
+<div class="table-wrap"><table>
+<tr><th>Concepto</th><th>Hipótesis</th></tr>
+<tr><td>Celda</td><td>Disfenoides de escala $\ell_P$</td></tr>
+<tr><td>Luz</td><td>Tren dipolar de $\sigma_{ij}$ (apartado 04)</td></tr>
+<tr><td>Límite continuo</td><td>$\lambda\gg\ell_P$</td></tr>
+<tr><td>Corte</td><td>$\lambda\sim 2\ell_P$ (Bragg de red)</td></tr>
+</table></div>
+<h3 id="3-cómo-se-cierra-el-vacío">3. Cómo se cierra el vacío</h3>
+<p>El vacío sería: «si hay red, la luz se dispersa y se ve». Espura responde:</p>
+<ol>
+<li>1. La relación $\omega(k)=\frac{2c}{\ell_P}|\sin(k\ell_P/2)|$ da $v_g\approx c[1-(k\ell_P)^2/8]$.</li>
+<li>2. Para $E\sim\mathrm{GeV}$, $E/E_P\sim10^{-19}$ ⇒ corrección $\sim10^{-37}$: <strong>indetectable</strong> con F2 actual.</li>
+<li>3. Por tanto F2 apenas discrimina hoy; el trabajo abierto es calcular la dispersión <strong>3D real</strong> de la red tetragonal (anisotropía de cristal).</li>
+</ol>
+<h2 id="fórmulas">Fórmulas</h2>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\omega(k)=\frac{2c}{\ell_P}\left|\sin\frac{k\ell_P}{2}\right|
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-dispersion.svg" alt="Dispersión de la red (datos)" loading="lazy" /></figure><p class="formula-viz__cap">Curva calculada ω(k) frente a ck.</p></div></div>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+v_g=\frac{\partial\omega}{\partial k}=c\cos\frac{k\ell_P}{2}
+\approx c\left(1-\frac{(k\ell_P)^{2}}{8}+\cdots\right)
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-vg.svg" alt="Velocidad de grupo (datos)" loading="lazy" /></figure><p class="formula-viz__cap">Curva calculada: v_g/c = cos(k ℓ_P/2).</p></div></div>
+<p><strong>Condición de óptica continua:</strong></p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+k\ell_P\ll 1\quad\Leftrightarrow\quad\lambda\gg\ell_P
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-dispersion-long.svg" alt="Límite de onda larga ω ≃ ck" loading="lazy" /></figure><p class="formula-viz__cap">Régimen kℓ_P≪1 de la misma curva ω(k).</p></div></div>
+<p><strong>Retraso acumulado (esquema, camino $L$):</strong></p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\Delta t\sim\frac{L}{c}\cdot\frac{(k\ell_P)^{2}}{8}
+\quad\text{(orden de magnitud bajo Eq. 7)}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-bell-CHSH.svg" alt="Desigualdad CHSH" loading="lazy" /></figure><p class="formula-viz__cap">k ℓ_P = E/E_P marca cuándo la red deja de ser «continua».</p></div></div>
+<h2 id="contraste-con-lo-aceptado">Contraste con lo aceptado</h2>
+<div class="table-wrap"><table>
+<tr><th>Línea</th><th>Relación honesta</th></tr>
+<tr><td>QED / óptica en vacío</td><td>$\omega=ck$; TUEP debe recuperarlo a baja $k$</td></tr>
+<tr><td>Fermi-LAT / GRB</td><td>Cotas fuertes a dispersión lineal; TUEP (Eq. 7) es cuadrática</td></tr>
+<tr><td>Red vs continuo</td><td>Hipótesis de granularidad ocultable a escalas humanas</td></tr>
+<tr><td>Modelo Estándar</td><td>No incluye $\ell_P$ en el Lagrangiano efectivo de baja energía</td></tr>
+</table></div>
+<h2 id="falsabilidad-y-riesgos">Falsabilidad y riesgos</h2>
+<ul>
+<li>- <strong>F2:</strong> si un cálculo 3D predice término lineal u anisotropía óptica por encima de cotas ⇒ falsación.</li>
+<li>- <strong>F1:</strong> birrefringencia / anisotropía de $c$ por la red tetragonal.</li>
+<li>- No afirmar que «la red ya está demostrada por la óptica».</li>
+</ul>
+<h2 id="referencias">Referencias</h2>
+<ul>
+<li>- Informe v3 §6.4, §7, §14; <a href="../apartados/03-dinamica-tension.md">03 · Dinámica</a>; <a href="../apartados/04-ondas-hertzianas.md">04 · Ondas</a>; <a href="../apartados/11-falsabilidad-F1-F6.md">11 · F1–F6</a>.</li>
+</ul>
+        </div>
+        
+      <section class="wiki-demo" data-demo-root="wave" aria-label="Demostración gráfica">
+        <h2>Demostración gráfica</h2>
+        <p class="wiki-demo-note">Mini-demo didáctica — no es un motor físico completo.</p>
+        <div class="wiki-demo-stage" id="demo-stage"></div>
+      </section>
+        <nav class="wiki-pager" aria-label="Neighbors">
+          <a class="pager-prev" href="ligo-ondas-gravitatorias.html"><span>Anterior</span><strong>LIGO y ondas gravitatorias</strong></a>
+<a class="pager-next" href="ontologia-espacio-sustancia.html"><span>Siguiente</span><strong>Fuente · Ontología del Espacio-sustancia</strong></a>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <div class="wiki-backdrop" data-wiki-backdrop hidden></div>
+
+  <div class="fig-modal" id="fig-modal" hidden>
+    <div class="fig-modal__backdrop" data-fig-close tabindex="-1"></div>
+    <div class="fig-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="fig-modal-title">
+      <button type="button" class="fig-modal__close" data-fig-close aria-label="Close"><span aria-hidden="true">×</span></button>
+      <h2 id="fig-modal-title" class="fig-modal__title"></h2>
+      <img class="fig-modal__img" alt="" />
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../js/wiki.js?v=c4f7b887ea"></script>
+  <script defer src="../js/demos/wave.js"></script>
+</body>
+</html>

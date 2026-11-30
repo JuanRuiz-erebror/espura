@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-labelledby="t d">
+  <title id="t">Camino científico y capa filosófica</title>
+  <desc id="d">Dos franjas: arriba axiomas–contraste; abajo ontología–estatus. Flechas cruzadas indican lectura, no demostración.</desc>
+  <defs>
+    <linearGradient id="gSci" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a4a5c"/>
+      <stop offset="100%" stop-color="#2d7a6f"/>
+    </linearGradient>
+    <linearGradient id="gPhil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5c4a1a"/>
+      <stop offset="100%" stop-color="#8a6b2d"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="280" fill="#0f1418"/>
+  <text x="36" y="36" fill="#c8d4dc" font-family="Georgia, serif" font-size="18">Dos capas · misma hipótesis</text>
+  <text x="36" y="58" fill="#7a8a94" font-family="system-ui,sans-serif" font-size="12">La filosofía no demuestra TUEP; aclara qué se afirma y qué no.</text>
+
+  <!-- scientific strip -->
+  <rect x="36" y="80" width="648" height="72" rx="8" fill="url(#gSci)" opacity="0.92"/>
+  <text x="52" y="104" fill="#e8f4f0" font-family="system-ui,sans-serif" font-size="11" font-weight="600">CAMINO CIENTÍFICO</text>
+  <text x="52" y="128" fill="#d0e8e0" font-family="system-ui,sans-serif" font-size="13">Axiomas → red → ondas/masa → F1–F6 → contraste</text>
+
+  <!-- philosophy strip -->
+  <rect x="36" y="172" width="648" height="72" rx="8" fill="url(#gPhil)" opacity="0.92"/>
+  <text x="52" y="196" fill="#f4efe0" font-family="system-ui,sans-serif" font-size="11" font-weight="600">CAPA FILOSÓFICA / ONTOLÓGICA</text>
+  <text x="52" y="220" fill="#ebe0c8" font-family="system-ui,sans-serif" font-size="13">Sustancia · tiempo · azar · Bell · éter · estatus hipotético</text>
+
+  <!-- cross links -->
+  <path d="M180 152 v20" stroke="#9ab0bc" stroke-width="1.5" fill="none" stroke-dasharray="3 3"/>
+  <path d="M360 152 v20" stroke="#9ab0bc" stroke-width="1.5" fill="none" stroke-dasharray="3 3"/>
+  <path d="M540 152 v20" stroke="#9ab0bc" stroke-width="1.5" fill="none" stroke-dasharray="3 3"/>
+  <text x="36" y="268" fill="#6a7a84" font-family="system-ui,sans-serif" font-size="11">Leer después del camino técnico · no sustituye falsabilidad</text>
+</svg>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>01 · Geometría del disfenoides — Wiki Espura</title>
+  <meta name="description" content="Wiki Espura / TUEP: 01 · Geometría del disfenoides. Hipótesis formalizada; no validación empírica." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../site-header.css" />
+  <link rel="stylesheet" href="../css/wiki.css?v=9e802ef16a" />
+    <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body class="wiki-page" data-demo="disphenoid3d" data-lang="es">
+  <div id="site-header" data-base="../../" data-active="wiki" data-menu="1" data-menu-label="Abrir índice" data-lang="es" data-lang-es="#" data-lang-en="../en/pages/01-geometria-disfenoides.html" data-pdf="../pdf/01-geometria-disfenoides.pdf" data-pdf-label="PDF"></div>
+  <script type="module" src="../../site-header.js"></script>
+  <div class="wiki-app">
+    <aside class="wiki-side" aria-label="Wiki index">
+      <div class="wiki-side-scroll">
+        <nav class="wiki-toc">
+<p class="wiki-toc-group">Empieza aquí</p>
+<ul>
+<li><a href="00-indice.html">Empieza aquí · el camino</a></li>
+<li><a href="glosario.html">Glosario TUEP</a> <span class="stub-tag">stub</span></li>
+</ul>
+<p class="wiki-toc-group">1 · Axiomas (la base)</p>
+<ul>
+<li><a href="I-sustancialidad.html">Axioma I · Sustancialidad única</a></li>
+<li><a href="II-disfenoides.html">Axioma II · Disfenoides rígidos</a></li>
+<li><a href="III-sin-tiempo.html">Axioma III · Sin tiempo dimensional</a></li>
+<li><a href="IV-ciclos.html">Axioma IV · Ciclos discretos</a></li>
+<li><a href="V-velocidad-c.html">Axioma V · Origen de c</a></li>
+<li><a href="VI-tensor-sigma.html">Axioma VI · Tensor σᵢⱼ</a></li>
+</ul>
+<p class="wiki-toc-group">2 · Apartados (el desarrollo)</p>
+<ul>
+<li class="is-active"><a href="01-geometria-disfenoides.html">01 · Geometría del disfenoides</a></li>
+<li><a href="02-cuantizacion-area-volumen.html">02 · Cuantización de área y volumen</a></li>
+<li><a href="03-dinamica-tension.html">03 · Dinámica de tensión / distensión</a></li>
+<li><a href="04-ondas-hertzianas.html">04 · Ondas hertzianas</a></li>
+<li><a href="05-materia-atomos-espin.html">05 · Materia, átomos y espín ½</a></li>
+<li><a href="06-ecuacion-maestra.html">06 · Ecuación maestra E = 𝒯 · c²</a></li>
+<li><a href="07-unificacion-fuerzas.html">07 · Unificación de fuerzas</a></li>
+<li><a href="08-gravedad-subpresion.html">08 · Gravedad por subpresión</a></li>
+<li><a href="09-dilatacion-mecanica.html">09 · Dilatación mecánica</a></li>
+<li><a href="10-correlaciones-cuanticas.html">10 · Correlaciones cuánticas</a></li>
+<li><a href="11-falsabilidad-F1-F6.html">11 · Falsabilidad F1–F6</a></li>
+<li><a href="12-limitaciones-contraste.html">12 · Limitaciones y contraste</a></li>
+</ul>
+<p class="wiki-toc-group">3 · Modelo Estándar (consenso)</p>
+<ul>
+<li><a href="modelo-estandar-hoy.html">Modelo Estándar · qué dice hoy</a></li>
+<li><a href="particulas-y-fuerzas.html">Modelo Estándar · partículas y fuerzas</a></li>
+<li><a href="limites-abiertos-del-me.html">Modelo Estándar · lo que no cubre</a></li>
+</ul>
+<p class="wiki-toc-group">4 · Física de contraste</p>
+<ul>
+<li><a href="eter-michelson-morley.html">Éter clásico y Michelson–Morley</a></li>
+<li><a href="velocidad-luz-relatividad.html">c y relatividad (lo medido vs TUEP)</a></li>
+<li><a href="masa-energia.html">E = mc² y la ecuación maestra</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Comparación Espura ↔ Modelo Estándar</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Correlación Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="constantes-h-G-ellP.html">Constantes h, G, ℓ_P en TUEP</a></li>
+<li><a href="modelo-estandar-gravedad.html">Modelo Estándar + gravedad (problema abierto)</a></li>
+<li><a href="bell-correlaciones.html">Bell y correlaciones</a></li>
+<li><a href="ligo-ondas-gravitatorias.html">LIGO y ondas gravitatorias</a></li>
+<li><a href="optica-dispersion.html">Óptica continua vs red discreta</a></li>
+</ul>
+<p class="wiki-toc-group">5 · Filosofía / ontología</p>
+<ul>
+<li><a href="sustancia-unica.html">Filosofía · Sustancia única</a></li>
+<li><a href="presente-global.html">Filosofía · Presente global</a></li>
+<li><a href="determinismo-y-azar.html">Filosofía · Determinismo y azar</a></li>
+<li><a href="bell-y-localidad.html">Filosofía · Bell y localidad</a></li>
+<li><a href="eter-vs-sustancia.html">Filosofía · Éter vs sustancia</a></li>
+<li><a href="estatus-hipotetico.html">Filosofía · Estatus hipotético</a></li>
+</ul>
+<p class="wiki-toc-group">Fuentes citadas</p>
+<ul>
+<li><a href="ontologia-espacio-sustancia.html">Fuente · Ontología del Espacio-sustancia</a></li>
+<li><a href="sistema-hexa-numerico.html">Fuente · Sistema hexa-numérico</a></li>
+<li><a href="herencia-y-diferencias.html">Fuente · Qué se formaliza en TUEP</a></li>
+<li><a href="limites-afiliacion.html">Fuente · Límites de afiliación</a></li>
+</ul>
+</nav>
+      </div>
+      <p class="wiki-side-foot">Hipótesis formalizada · sin validación empírica</p>
+    </aside>
+
+    <main class="wiki-main">
+      <article class="wiki-article">
+        <header class="wiki-article-head">
+          <p class="wiki-kicker">2 · Apartados (el desarrollo)</p>
+          <h1>01 · Geometría del disfenoides</h1>
+          <p class="wiki-report">Informe canónico: §4</p>
+        </header>
+        <div class="wiki-body">
+          <blockquote class="status-banner">Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.</blockquote>
+<h2 id="la-idea-simple">La idea simple</h2>
+<p>Imagina que quieres embaldosar el suelo, pero en tres dimensiones: llenar una habitación entera con bloques idénticos, sin dejar rendijas y sin que dos bloques se pisen. La pregunta de este apartado es muy concreta: <strong>¿qué forma de bloque sirve?</strong> La respuesta intuitiva (la pirámide de cuatro caras perfectamente iguales) parece la candidata obvia, pero al apilarla alrededor de una arista siempre queda una pequeña rendija. Es como intentar cerrar un abanico de cinco gajos cuando necesitas un poco más.</p>
+<p>Existe, sin embargo, un bloque de cuatro caras que sí encaja exactamente: el <strong>disfenoides tetragonal</strong>. Sus caras son cuatro triángulos iguales entre sí (isósceles, algo «achatados»), y los ángulos entre caras valen justo lo necesario para sumar una vuelta completa alrededor de cada arista. Es la pieza con la que Espura propone pensar el Espacio: una malla de celdas todas iguales, pegadas cara con cara y arista con arista.</p>
+<p>Lo más importante para el resto del camino: esa malla es <strong>rígida</strong>. Los vértices no se mueven nunca. Lo que cambia con el tiempo no es la forma de la red, sino cuán «tensas» o «distendidas» están sus celdas, como una trama de cuerda fija sobre la que se propagan temblores. Aquí solo hacemos geometría elemental, que puedes comprobar con lápiz y papel. Que la naturaleza use de verdad esta red a escala de Planck es una <strong>hipótesis</strong>, sin respaldo empírico.</p>
+<h2 id="en-una-mirada">En una mirada</h2>
+<ul>
+<li>- <strong>Problema:</strong> hallar un único bloque que llene el espacio euclidiano sin rendijas ni solapes.</li>
+<li>- <strong>Lo que no sirve:</strong> el tetraedro regular. Cinco copias alrededor de una arista dejan un hueco de $\approx 7{,}356^\circ$ (diedro $\arccos(1/3)\approx 70{,}5288^\circ$); seis se solapan.</li>
+<li>- <strong>Lo que sí sirve:</strong> el disfenoides tetragonal, con 4 caras isósceles iguales y diedros de $90^\circ$ y $60^\circ$ que cierran $360^\circ$ en cada arista.</li>
+<li>- <strong>Consecuencia para TUEP:</strong> el Axioma II (un solo ladrillo, acoplado cara–cara y arista–arista) es <strong>geométricamente realizable</strong>.</li>
+<li>- <strong>Malla rígida</strong> ($\dot{\mathbf x}_v=0$): toda la dinámica posterior (03–10) es tensión (+) / distensión (−) sobre esta red fija.</li>
+<li>- <strong>Estatus:</strong> resultado de geometría comprobable; que la naturaleza lo use es hipótesis.</li>
+</ul>
+<h2 id="dónde-encaja-en-el-camino">Dónde encaja en el camino</h2>
+<p>Es el <strong>primer escalón</strong> tras los axiomas. Los Axiomas <a href="../axiomas/I-sustancialidad.md">I</a> y <a href="../axiomas/II-disfenoides.md">II</a> dicen <em>qué</em> hay (una sola sustancia, el Espacio, partida en celdas idénticas); este apartado responde <em>cómo puede ser esa celda</em> de forma consistente. Todavía no hay fuerzas, partículas ni luz: solo el tablero.</p>
+<p>Lo que prepara: el <strong>02</strong> pondrá números discretos al tamaño de las caras y de las celdas, y el <strong>03</strong> hará «jugar» a esas celdas con reglas de tensión. Sin esta geometría, los apartados siguientes no tendrían dónde ocurrir.</p>
+<p>Hilo del camino: <strong>01 geometría de celdas</strong> → 02 área/volumen cuantizados → 03 dinámica de tensión → 04 ondas de luz → 05 nudos de materia → 06 ecuación maestra $E=\mathcal T c^2$.</p>
+<h2 id="desarrollo">Desarrollo</h2>
+<h3 id="1-el-problema-ontológico-y-su-traducción-geométrica">1. El problema ontológico y su traducción geométrica</h3>
+<p>El Axioma I (sustancialidad única) exige que el Espacio sea la única sustancia, sin vacío absoluto; el Axioma II pide que, a escala $\ell_P$, esté partido en <strong>celdas idénticas</strong> acopladas sin huecos ni solapes. Esa aspiración ontológica («un solo ladrillo») se traduce en una pregunta geométrica precisa:</p>
+<blockquote class="status-banner">¿Qué poliedro, repetido por isometrías, llena $\mathbb{R}^3$ sin huecos ni solapes, con el mínimo de vértices posible?</blockquote>
+<p>El mínimo topológico en 3D es el <strong>tetraedro</strong> (3-símplex: 4 vértices, 6 aristas, 4 caras). La candidata «obvia» sería el tetraedro regular. No sirve.</p>
+<h3 id="2-por-qué-falla-el-tetraedro-regular-hueco-diedral">2. Por qué falla el tetraedro regular (hueco diedral)</h3>
+<p>Alrededor de una arista común, las celdas vecinas deben sumar exactamente $360^\circ$ de ángulo diedro. Para el tetraedro regular, el diedro interior $\theta$ se obtiene así. Tomemos los vértices $v_1=(1,1,1)$, $v_2=(1,-1,-1)$, $v_3=(-1,1,-1)$, $v_4=(-1,-1,1)$ (aristas todas iguales a $2\sqrt2$). La normal exterior de la cara opuesta a $v_i$ es $n_i=-v_i/\sqrt3$. Entonces</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+n_i\cdot n_j=\frac{v_i\cdot v_j}{3}=-\frac13\quad(i\ne j)
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/ax-2.svg" alt="Esquema de la malla rígida" loading="lazy" /></figure><p class="formula-viz__cap">Apoyo geométrico didáctico; no es una medida.</p></div></div>
+<p>y como el diedro interior es el suplementario del ángulo entre normales exteriores,</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\cos\theta=\frac13\quad\Rightarrow\quad\theta=\arccos\frac13\approx 70{,}528779^\circ .
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-kuhn-close.svg" alt="Cierre diedral del disfenoides" loading="lazy" /></figure><p class="formula-viz__cap">El tetraedro regular deja hueco; el disfenoides sella 360°.</p></div></div>
+<p>Con esto:</p>
+<div class="table-wrap"><table>
+<tr><th>Nº de tetraedros regulares alrededor de una arista</th><th>Suma de diedros</th><th>Resultado</th></tr>
+<tr><td>5</td><td>$5\theta\approx 352{,}644^\circ$</td><td><strong>Hueco</strong> de $\approx 7{,}356^\circ$</td></tr>
+<tr><td>6</td><td>$6\theta\approx 423{,}173^\circ$</td><td><strong>Solape</strong> de $\approx 63{,}17^\circ$</td></tr>
+</table></div>
+<p>No hay valor entero $n$ con $n\theta=360^\circ$ (porque $\theta/\pi$ es irracional, resultado clásico; el informe se apoya solo en la inspección de $n=5,6$). No existe deformación continua que cierre el hueco <strong>conservando la regularidad</strong>. De ahí el <strong>Teorema 1</strong> del informe: el tetraedro regular no admite un panal euclidiano monohedral.</p>
+<p>Dos notas de contexto histórico y geométrico, que no son parte del formalismo TUEP pero ayudan a situar el resultado:</p>
+<ul>
+<li>- Aristóteles creyó que el tetraedro regular llenaba el espacio; es un error clásico, hoy bien conocido.</li>
+<li>- Los 5 tetraedros alrededor de una arista <strong>sí cierran</strong> en curvatura positiva: son el caso del politopo $\{3,3,5\}$ (600-celdas) sobre la 3-esfera $S^3$. En $\mathbb{R}^3$ plano ese cierre es imposible. Esto es coherente con que la malla de TUEP sea <strong>plana</strong> y no necesite curvatura geométrica para existir: la «curvatura» efectiva aparece como gradiente de presión (apartado 08), no como deformación de la red.</li>
+</ul>
+<p>La única forma de llenar $\mathbb{R}^3$ con tetraedros regulares es intercalar <strong>octaedros regulares</strong> (panal tetraédrico–octaédrico, proporción 2:1). Eso son <strong>dos</strong> tipos de celda, y viola el desiderátum de ladrillo único.</p>
+<h3 id="3-el-disfenoides-tetragonal-como-ladrillo">3. El disfenoides tetragonal como ladrillo</h3>
+<p><strong>Definición 1 (informe).</strong> Un disfenoides tetragonal es un tetraedro con 4 caras triangulares isósceles congruentes. Tiene dos aristas opuestas de una longitud y cuatro de otra.</p>
+<p>Para tener una construcción verificable (y no depender de una convención), la derivamos de la red cúbica centrada en el cuerpo (BCC). Sea el cubo de lado $a$, con nodos en $\mathbb{Z}^3 a$ y en los centros de los cubos $\left(\tfrac12,\tfrac12,\tfrac12\right)a$. El tetraedro</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+A=(0,0,0),\quad B=(1,0,0),\quad C=\left(\tfrac12,\tfrac12,\tfrac12\right),\quad D=\left(\tfrac12,-\tfrac12,\tfrac12\right)\quad(\text{en unidades de }a)
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-knot-B.svg" alt="Nudo topológico (número bariónico)" loading="lazy" /></figure><p class="formula-viz__cap">Entero topológico; masa = tensión confinada en el nudo.</p></div></div>
+<p>es una arista de cara cúbica ($AB$) más los centros de los dos cubos que comparten esa cara ($C$, $D$). Sus propiedades se comprueban con álgebra elemental:</p>
+<div class="table-wrap"><table>
+<tr><th>Propiedad</th><th>Valor (lado del cubo $a$)</th></tr>
+<tr><td>Aristas opuestas $AB$ y $CD$</td><td>$a$ cada una</td></tr>
+<tr><td>Aristas restantes $AC,AD,BC,BD$</td><td>$\dfrac{\sqrt3}{2}\,a$ cada una</td></tr>
+<tr><td>Caras (4)</td><td>triángulos isósceles congruentes, lados $a,\ \tfrac{\sqrt3}{2}a,\ \tfrac{\sqrt3}{2}a$</td></tr>
+<tr><td>Área de cada cara</td><td>$\dfrac{\sqrt2}{4}\,a^2$</td></tr>
+<tr><td>Volumen</td><td>$V=\dfrac16\cdot a\cdot a\cdot\dfrac a2\cdot\sin 90^\circ=\dfrac{a^3}{12}$</td></tr>
+<tr><td>Diedros en $AB$ y $CD$</td><td>$90^\circ$</td></tr>
+<tr><td>Diedros en $AC,AD,BC,BD$</td><td>$60^\circ$</td></tr>
+</table></div>
+<p>La razón longitud larga : corta es $2:\sqrt3$; normalizando ($\times 2$) se obtiene la forma «aristas $2,2,\sqrt3,\sqrt3,\sqrt3,\sqrt3$» que el informe llama «de aristas $\sqrt3,\sqrt3,2$». Los diedros $90^\circ$ y $60^\circ$ son exactamente los que el informe cita como «compatibles».</p>
+<blockquote class="status-banner"><strong>Matiz de consistencia con el informe.</strong> El informe §4.2 también escribe una parametrización $a:a:b$ con $b=a\sqrt2$ «forma de Kuhn». La construcción BCC de arriba es la que hemos verificado aquí paso a paso; la equivalencia exacta entre ambas parametrizaciones (y la elección de la <strong>métrica interna canónica</strong> para la numérica) queda como trabajo abierto, ya señalado en la memoria de defensa.</blockquote>
+<h3 id="4-teselación-cierre-de-aristas-y-vecindad-de-caras">4. Teselación: cierre de aristas y vecindad de caras</h3>
+<p>La red BCC se triangula (triangulación de Delaunay) en tetraedros <strong>todos congruentes</strong> al anterior: el panal de disfenoides tetragonales. El cierre se verifica por tipo de arista:</p>
+<div class="table-wrap"><table>
+<tr><th>Tipo de arista</th><th>Longitud</th><th>Diedro de cada celda</th><th>Celdas alrededor</th><th>Suma</th></tr>
+<tr><td>Aristas de cubo ($AB$-tipo)</td><td>$a$</td><td>$90^\circ$</td><td>4</td><td>$4\cdot 90^\circ=360^\circ$</td></tr>
+<tr><td>Aristas vértice–centro ($AC$-tipo)</td><td>$\tfrac{\sqrt3}{2}a$</td><td>$60^\circ$</td><td>6</td><td>$6\cdot 60^\circ=360^\circ$</td></tr>
+</table></div>
+<p>Es decir, <strong>todas</strong> las aristas cierran exactamente. Como cada cubo de lado $a$ contiene 12 celdas por unidad de volumen unitario ($12\times a^3/12=a^3$), la compacidad es del 100 %: no queda volumen residual.</p>
+<p>Cada cara triangular interior es compartida por <strong>exactamente dos</strong> celdas, y cada celda tiene <strong>4 vecinas por cara</strong>, que es lo que usa el acoplo de la Eq. 5 (apartado 03). Cada arista es compartida por 4 o 6 celdas: de ahí el acoplo arista–arista.</p>
+<p><strong>Teorema 2 (informe).</strong> Existen panales euclidianos formados exclusivamente por tetraedros congruentes (disfenoides); el panal de disfenoides tetragonales es el isohedral conocido. Por tanto, el Axioma II es geométricamente realizable. (La unicidad isohedral la toma el informe de la literatura de panales; aquí no la demostramos.)</p>
+<p>Dos aclaraciones para no sobreafirmar:</p>
+<ul>
+<li>- El <strong>panal de disfenoides tetragonales</strong> no es lo mismo que la partición de Kuhn de un cubo en 6 ortoesquemas (§4.3 del informe). La partición de Kuhn es un <strong>andamio auxiliar</strong> de cómputo: sus 6 piezas son congruentes entre sí, pero no son disfenoides con caras congruentes.</li>
+<li>- Cada cara es isósceles, no equilátera, así que dos celdas vecinas se acoplan por una cara con <strong>una orientación concreta</strong> (no cualquier cara con cualquier cara en cualquier orientación). Lo que sí es cierto es que las 4 caras de una celda son congruentes.</li>
+</ul>
+<h3 id="5-qué-implica-para-la-física-de-tuep">5. Qué implica para la física de TUEP</h3>
+<ul>
+<li>- <strong>Minimalidad.</strong> Es un 3-símplex: el mínimo para un volumen 3D.</li>
+<li>- <strong>Monohedralidad / isohedralidad.</strong> Un solo tipo de celda; caras congruentes.</li>
+<li>- <strong>Rigidez.</strong> La geometría es fija: $\dot{\mathbf{x}}_v=0$ para todo vértice $v$. No hay estiramiento ni contracción de la malla.</li>
+<li>- <strong>Canal de tensión sin vacío.</strong> Cada cara interior es una interfaz compartida por dos celdas: la tensión pasa de celda a celda sin atravesar vacío. Los «campos» no están sobre la malla como cosas ajenas: son <strong>patrones de tensión (+) / distensión (−)</strong> de la propia sustancia.</li>
+<li>- <strong>Seis aristas, cuatro caras por celda.</strong> Ofrecen el esquema de variables (flujos $\mathcal{T}_{ij}$ por cara; modos de arista) que usa la dinámica.</li>
+</ul>
+<h3 id="6-visualización-conceptual">6. Visualización conceptual</h3>
+<pre><code>Tetraedro regular            Disfenoides tetragonal
+alrededor de una arista:     alrededor de una arista:
+
+  5 × 70,53° = 352,64°         4 × 90° = 360°  (aristas tipo AB)
+  hueco 7,36°  ✗               6 × 60° = 360°  (aristas tipo AC)
+                               cierre exacto  ✓</code></pre>
+<p>La demo <code>mesh</code> del sitio (<code>web/simulations/js/fieldMesh.js</code>) muestra la malla rígida y la actividad de caras/aristas; <strong>no</strong> deforma vértices.</p>
+<h2 id="fórmulas">Fórmulas</h2>
+<p>Diedro del tetraedro regular y hueco de cinco celdas:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\theta=\arccos\frac13\approx 70{,}528779^\circ,\qquad
+\Delta=360^\circ-5\theta\approx 7{,}356^\circ
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-kuhn-close.svg" alt="Cierre diedral del disfenoides" loading="lazy" /></figure><p class="formula-viz__cap">El tetraedro regular deja hueco; el disfenoides sella 360°.</p></div></div>
+<p>Cierre en el disfenoides tetragonal (aristas de los dos tipos):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+4\cdot 90^\circ=360^\circ,\qquad 6\cdot 60^\circ=360^\circ
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-kuhn-close.svg" alt="Cierre diedral del disfenoides" loading="lazy" /></figure><p class="formula-viz__cap">El tetraedro regular deja hueco; el disfenoides sella 360°.</p></div></div>
+<p>Datos del ladrillo (arista de cubo $a$):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+V_{\text{cel}}=\frac{a^{3}}{12},\qquad
+A_{\text{cara}}=\frac{\sqrt2}{4}\,a^{2},\qquad
+\text{aristas}:\ a,a,\tfrac{\sqrt3}{2}a\ (\times4)
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-volume-V0.svg" alt="Volumen elemental V₀" loading="lazy" /></figure><p class="formula-viz__cap">Escala Planck; forma esquemática tipo LQG / disfenoides.</p></div></div>
+<p>Red generadora citada por el informe (Eq. 2; su relación con la construcción BCC verificada arriba debe unificarse al fijar la métrica canónica):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\Lambda=\left\{(x,y,z)\in\mathbb{Z}^{3}\;:\; x+y+z\equiv 0\pmod 2\right\}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-bcc.svg" alt="Red generadora BCC / Λ" loading="lazy" /></figure><p class="formula-viz__cap">Nodos fijos; las celdas son disfenoides entre ellos.</p></div></div>
+<p>Con $a=\ell_P$, $V_0=\ell_P^{3}/12$, coherente con el apartado 02.</p>
+<h2 id="figura">Figura</h2>
+<p>Las figuras van emparejadas con cada bloque de fórmulas arriba; la demo <code>mesh</code> es la versión interactiva.</p>
+<h2 id="contraste-con-lo-aceptado">Contraste con lo aceptado</h2>
+<div class="table-wrap"><table>
+<tr><th>Línea</th><th>Relación honesta</th></tr>
+<tr><td>Geometría de panales (Coxeter, tablas de teselaciones)</td><td>El resultado geométrico es <strong>consenso matemático</strong>: el tetraedro regular no tesela $\mathbb{R}^3$; existen teselaciones por disfenoides. Aquí se usa, no se discute.</td></tr>
+<tr><td>Panal tetraédrico–octaédrico</td><td>Contraste: llena el espacio, pero con <strong>dos</strong> piezas; no cumple el ladrillo único.</td></tr>
+<tr><td>Red BCC / Delaunay</td><td>Herramienta clásica de cristalografía; aquí da una construcción verificable del ladrillo.</td></tr>
+<tr><td>Triangulaciones dinámicas causales (CDT), spin foams</td><td>Contexto de «espacio como símplices»; difieren en que allí la geometría es dinámica y en TUEP es <strong>rígida</strong>. Afinidad de motivo, no equivalencia.</td></tr>
+<tr><td>Física de partículas / relatividad</td><td>No se deduce nada de ellas en este apartado. Que la red sea física a escala de Planck es hipótesis de TUEP.</td></tr>
+</table></div>
+<h2 id="falsabilidad-y-riesgos">Falsabilidad y riesgos</h2>
+<ul>
+<li>- <strong>Consistencia geométrica interna.</strong> El apartado cae si se halla un error en el cierre diedral o en la congruencia de caras (comprobación elemental, abierta a revisión).</li>
+<li>- <strong>Riesgo físico principal — isotropía.</strong> Una red fija tiene <strong>direcciones privilegiadas</strong>. Eso presiona F1 (Michelson–Morley moderno), F2 (dispersión en GRB) y F6 (unidireccionalidad de $c$) del informe §14. TUEP debe explicar cómo la red oculta su anisotropía a baja energía; es objetivo diferencial pendiente, no un hecho.</li>
+<li>- <strong>F3 (Holometer / ruido holográfico).</strong> Una pixelación 3D simple a escala de Planck está restringida por experimentos; los modelos simples ya están excluidos según el informe §14.</li>
+<li>- <strong>Trabajo abierto.</strong> Fijar la métrica interna canónica del disfenoides para la numérica; reconciliar las parametrizaciones de §4.2; justificar o refinar la unicidad isohedral.</li>
+<li>- <strong>No afirmamos</strong> que la naturaleza esté efectivamente teselada así; afirmamos que la hipótesis es <strong>geométricamente posible</strong>.</li>
+</ul>
+<h2 id="referencias">Referencias</h2>
+<ul>
+<li>- Informe científico v3, §3 (Axioma II) y §4 (Teoremas 1–2, Definición 1, Eq. 2, Figura 1): <code>reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md</code>.</li>
+<li>- Memoria de defensa: <a href="../../studies/defense/apartados/01-geometria-disfenoides/memoria.md"><code>studies/defense/apartados/01-geometria-disfenoides/memoria.md</code></a>.</li>
+<li>- Entradas relacionadas: <a href="../axiomas/II-disfenoides.md">Axioma II · Disfenoides rígidos</a>; <a href="02-cuantizacion-area-volumen.md">02 · Cuantización de área y volumen</a>; <a href="03-dinamica-tension.md">03 · Dinámica de tensión</a>.</li>
+<li>- Literatura de panales (contraste, no fuente primaria de TUEP): H. S. M. Coxeter, <em>Regular Polytopes</em>; tablas de teselaciones uniformes y de sus duales (el panal de disfenoides tetragonales es el dual del panal cúbico bitruncado).</li>
+</ul>
+        </div>
+        
+      <section class="wiki-demo" data-demo-root="disphenoid3d" aria-label="Demostración gráfica">
+        <h2>Demostración gráfica</h2>
+        <p class="wiki-demo-note">Mini-demo didáctica — no es un motor físico completo.</p>
+        <div class="wiki-demo-stage" id="demo-stage"></div>
+      </section>
+        <nav class="wiki-pager" aria-label="Neighbors">
+          <a class="pager-prev" href="VI-tensor-sigma.html"><span>Anterior</span><strong>Axioma VI · Tensor σᵢⱼ</strong></a>
+<a class="pager-next" href="02-cuantizacion-area-volumen.html"><span>Siguiente</span><strong>02 · Cuantización de área y volumen</strong></a>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <div class="wiki-backdrop" data-wiki-backdrop hidden></div>
+
+  <div class="fig-modal" id="fig-modal" hidden>
+    <div class="fig-modal__backdrop" data-fig-close tabindex="-1"></div>
+    <div class="fig-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="fig-modal-title">
+      <button type="button" class="fig-modal__close" data-fig-close aria-label="Close"><span aria-hidden="true">×</span></button>
+      <h2 id="fig-modal-title" class="fig-modal__title"></h2>
+      <img class="fig-modal__img" alt="" />
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../js/wiki.js?v=c4f7b887ea"></script>
+  <script type="module" src="../js/demos/disphenoid3d.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-hidden="true">
+  <title>F4 · h₊/hₓ vs respiración escalar</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
+  <text x="180" y="22" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600">F4 · h₊/hₓ vs respiración escalar</text>
+  <ellipse cx="110" cy="110" rx="48" ry="22" fill="none" stroke="#d4a35a" stroke-width="2">
+    <animate attributeName="rx" values="48;28;48" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="ry" values="22;38;22" dur="2.4s" repeatCount="indefinite"/>
+  </ellipse>
+  <text x="110" y="170" text-anchor="middle" fill="#d4a35a" font-size="11" font-family="system-ui,sans-serif">h₊</text>
+  <ellipse cx="250" cy="110" rx="36" ry="36" fill="none" stroke="#7eb6c9" stroke-width="1.6" stroke-dasharray="5 4">
+    <animate attributeName="rx" values="36;44;36" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="ry" values="36;28;36" dur="2.4s" repeatCount="indefinite"/>
+  </ellipse>
+  <text x="250" y="170" text-anchor="middle" fill="#7eb6c9" font-size="11" font-family="system-ui,sans-serif">escalar P</text>
+  <text x="180" y="48" text-anchor="middle" fill="#8aa0b4" font-size="10.5" font-family="system-ui,sans-serif">Escalar reprimido</text>
+</svg>

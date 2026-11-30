@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" role="img" aria-hidden="true">
+  <title>Red de disfenoides</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="8"/>
+
+  <!-- Two disphenoids sharing a face (face–face coupling) -->
+  <!-- Left cell -->
+  <g fill="rgba(126,182,201,0.12)" stroke="#7eb6c9" stroke-width="1.15" stroke-linejoin="round">
+    <path d="M28 58 L52 22 L88 38 L64 74 Z"/>
+    <path d="M52 22 L88 38 L76 18 Z" fill="rgba(126,182,201,0.22)"/>
+  </g>
+  <!-- Shared face (highlighted) -->
+  <path d="M52 22 L88 38 L64 74 Z" fill="rgba(212,163,90,0.22)" stroke="#d4a35a" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Right cell -->
+  <g fill="rgba(126,182,201,0.1)" stroke="#7eb6c9" stroke-width="1.15" stroke-linejoin="round">
+    <path d="M88 38 L124 24 L140 60 L64 74 Z"/>
+    <path d="M88 38 L124 24 L110 48 Z" fill="rgba(126,182,201,0.2)"/>
+  </g>
+
+  <!-- Fixed vertices (ẋ_v = 0) -->
+  <g fill="#d4a35a">
+    <circle cx="28" cy="58" r="2.6"/>
+    <circle cx="52" cy="22" r="2.6"/>
+    <circle cx="88" cy="38" r="2.6"/>
+    <circle cx="64" cy="74" r="2.6"/>
+    <circle cx="124" cy="24" r="2.6"/>
+    <circle cx="140" cy="60" r="2.6"/>
+  </g>
+  <!-- Pin marks on vertices -->
+  <g stroke="#d4a35a" stroke-width="1" fill="none" opacity="0.7">
+    <path d="M52 16 v-5 M49 13 h6"/>
+    <path d="M124 18 v-5 M121 15 h6"/>
+    <path d="M140 66 v5 M137 69 h6"/>
+  </g>
+
+  <text class="fig-label" x="80" y="58" text-anchor="middle" fill="#d4a35a" font-family="system-ui,sans-serif" font-size="8">face–face</text>
+</svg>

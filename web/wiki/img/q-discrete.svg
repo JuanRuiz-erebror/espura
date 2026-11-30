@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100" role="img" aria-hidden="true">
+  <title>Cuantizado</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="8"/>
+
+  <text class="fig-label" x="50" y="22" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="10">continuo</text>
+  <text class="fig-label" x="150" y="22" text-anchor="middle" fill="#d4a35a" font-family="system-ui,sans-serif" font-size="10">cuantizado</text>
+  <line x1="20" y1="55" x2="80" y2="55" stroke="#8aa0b4" stroke-width="1.5"/>
+  <g fill="#d4a35a">
+    <rect x="110" y="42" width="16" height="26" rx="2"/><rect x="130" y="42" width="16" height="26" rx="2"/>
+    <rect x="150" y="42" width="16" height="26" rx="2"/><rect x="170" y="42" width="16" height="26" rx="2"/>
+  </g>
+  <path d="M85 55 L105 55" stroke="#7eb6c9" stroke-width="1.2" marker-end="url(#qarr)"/>
+  <defs><marker id="qarr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#7eb6c9"/></marker></defs>
+
+</svg>

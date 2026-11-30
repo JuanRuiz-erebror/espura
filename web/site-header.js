@@ -1,0 +1,209 @@
+/**
+ * Header de sitio Espura — único componente para landing, wiki y sims.
+ *
+ * mountSiteHeader(el, opts)
+ *   base, active
+ *   menu, menuLabel          — botón ☰ (wiki)
+ *   lang, langEs, langEn     — si hay langEs/langEn → enlaces; si no → botones i18n
+ *   pdf, pdfLabel            — enlace PDF (wiki)
+ */
+export function mountSiteHeader(el, opts = {}) {
+  if (!el) return;
+  const base = opts.base == null ? "./" : opts.base;
+  const active = opts.active || null;
+  const root = normalizeBase(base);
+  const lang = opts.lang || document.documentElement.lang || "es";
+
+  const link = (path, hash) => {
+    if (root === "./" || root === "") {
+      return hash ? `#${hash}` : path;
+    }
+    if (hash) return `${root}index.html#${hash}`;
+    return `${root}${path}`;
+  };
+
+  const brandHref = root === "./" || root === "" ? "./" : root;
+  const cls = (id) => (active === id ? ' class="is-active"' : "");
+  const labels =
+    lang === "en"
+      ? {
+          start: "Start",
+          idea: "Idea",
+          physics: "Physics",
+          report: "Report",
+          faq: "FAQ",
+          contact: "Contact",
+          wiki: "Wiki",
+          sims: "Simulation",
+        }
+      : {
+          start: "Empieza",
+          idea: "Idea",
+          physics: "Física",
+          report: "Informe",
+          faq: "FAQ",
+          contact: "Contacto",
+          wiki: "Wiki",
+          sims: "Simulación",
+        };
+
+  const menuBtn = opts.menu
+    ? `<button type="button" class="wiki-menu-btn" data-wiki-menu aria-label="${escapeAttr(opts.menuLabel || "Menú")}" aria-expanded="false">☰</button>`
+    : "";
+
+  const useLangLinks = opts.langEs != null || opts.langEn != null;
+  const esHref = opts.langEs || "#";
+  const enHref = opts.langEn || "#";
+  const esActive = lang === "es" ? " is-active" : "";
+  const enActive = lang === "en" ? " is-active" : "";
+
+  const langSwitch = useLangLinks
+    ? `<div class="lang-switch" role="group" aria-label="Language">
+        <a class="lang-btn${esActive}" href="${escapeAttr(esHref)}" hreflang="es">ES</a>
+        <a class="lang-btn${enActive}" href="${escapeAttr(enHref)}" hreflang="en">EN</a>
+      </div>`
+    : `<div class="lang-switch" role="group" data-i18n-aria="lang.label" aria-label="Idioma">
+        <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>`;
+
+  const pdf =
+    opts.pdf
+      ? `<a class="header-pdf" href="${escapeAttr(opts.pdf)}" download="${escapeAttr(filenameFrom(opts.pdf))}" rel="noopener">${escapeHtml(opts.pdfLabel || "PDF")}</a>`
+      : "";
+
+  el.innerHTML = `
+<header class="top">
+  <div class="top-shell">
+    <div class="top-brand">
+      ${menuBtn}
+      <a class="brand" href="${brandHref}">
+        <svg class="brand-tet" viewBox="0 0 120 110" width="22" height="20" aria-hidden="true" focusable="false">
+          <path class="brand-tet-face a" d="M60 8 L108 92 L12 92 Z" />
+          <path class="brand-tet-face b" d="M60 8 L60 55 L12 92 Z" />
+          <path class="brand-tet-face c" d="M60 8 L60 55 L108 92 Z" />
+          <path class="brand-tet-edge" d="M60 8 L108 92 L12 92 Z M60 8 L60 55 M60 55 L12 92 M60 55 L108 92" />
+        </svg>
+        <span class="brand-name">Espura</span>
+      </a>
+    </div>
+    <nav class="top-nav" aria-label="Espura">
+      <a href="${link("", "camino")}" data-i18n="nav.start">${labels.start}</a>
+      <a href="${link("", "idea")}" data-i18n="nav.foundations">${labels.idea}</a>
+      <a href="${link("", "emerge")}" data-i18n="nav.physics">${labels.physics}</a>
+      <a href="${link("", "informe")}" data-i18n="nav.report">${labels.report}</a>
+      <a href="${link("", "faq")}" data-i18n="nav.faq">${labels.faq}</a>
+      <a href="${link("", "contacto")}" data-i18n="nav.contact">${labels.contact}</a>
+      <a href="${link("wiki/")}"${cls("wiki")} data-i18n="nav.wiki">${labels.wiki}</a>
+      <a href="${link("simulations/")}"${cls("sims")} data-i18n="nav.sims">${labels.sims}</a>
+    </nav>
+    <div class="top-tools">
+      ${langSwitch}
+      ${pdf}
+    </div>
+  </div>
+</header>`.trim();
+}
+
+function normalizeBase(base) {
+  if (!base || base === "./") return "./";
+  return base.endsWith("/") ? base : `${base}/`;
+}
+
+function filenameFrom(href) {
+  try {
+    const clean = String(href).split(/[?#]/)[0];
+    const parts = clean.split("/");
+    return parts[parts.length - 1] || "download.pdf";
+  } catch {
+    return "download.pdf";
+  }
+}
+
+function escapeAttr(s) {
+  return String(s)
+    .replace(/&/g, "&amp;")
+    .replace(/"/g, "&quot;")
+    .replace(/</g, "&lt;");
+}
+
+function escapeHtml(s) {
+  return String(s)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+}
+
+/** Automonte si hay #site-header con data-attrs */
+export function autoMount() {
+  const el = document.getElementById("site-header");
+  if (!el) return;
+  const d = el.dataset;
+  mountSiteHeader(el, {
+    base: d.base || "./",
+    active: d.active || null,
+    menu: d.menu === "1" || d.menu === "true",
+    menuLabel: d.menuLabel || null,
+    lang: d.lang || document.documentElement.lang || "es",
+    langEs: d.langEs,
+    langEn: d.langEn,
+    pdf: d.pdf || null,
+    pdfLabel: d.pdfLabel || null,
+  });
+}
+
+autoMount();
+
+/**
+ * Fuerza descarga de PDFs (informe, wiki) sin abrir el viewer del navegador.
+ * Cubre: .pdf-dl, .header-pdf, .wiki-pdf-btn, .pdf-mini y cualquier a[download] a .pdf
+ */
+function initPdfForceDownload() {
+  if (typeof document === "undefined") return;
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest?.(
+      "a.pdf-dl, a.header-pdf, a.wiki-pdf-btn, a.pdf-mini, a[download][href*='.pdf']"
+    );
+    if (!a || !a.href) return;
+    const href = a.getAttribute("href") || "";
+    if (!/\.pdf($|[?#])/i.test(href)) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const name =
+      a.getAttribute("download") ||
+      filenameFrom(href) ||
+      "espura.pdf";
+    fetch(a.href)
+      .then((r) => {
+        if (!r.ok) throw new Error(String(r.status));
+        return r.blob();
+      })
+      .then((blob) => {
+        const url = URL.createObjectURL(blob);
+        const tmp = document.createElement("a");
+        tmp.href = url;
+        tmp.download = name;
+        tmp.rel = "noopener";
+        document.body.appendChild(tmp);
+        tmp.click();
+        tmp.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+      })
+      .catch(() => {
+        // Fallback: navegación directa (algunos orígenes bloquean fetch)
+        const tmp = document.createElement("a");
+        tmp.href = a.href;
+        tmp.download = name;
+        tmp.rel = "noopener";
+        document.body.appendChild(tmp);
+        tmp.click();
+        tmp.remove();
+      });
+  });
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initPdfForceDownload);
+} else {
+  initPdfForceDownload();
+}

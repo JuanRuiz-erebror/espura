@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>01 · Geometry of the disphenoid — Wiki Espura</title>
+  <meta name="description" content="Espura / TUEP wiki: 01 · Geometry of the disphenoid. Formalized hypothesis; not empirical validation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../../site-header.css" />
+  <link rel="stylesheet" href="../../css/wiki.css?v=9e802ef16a" />
+    <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body class="wiki-page" data-demo="disphenoid3d" data-lang="en">
+  <div id="site-header" data-base="../../../" data-active="wiki" data-menu="1" data-menu-label="Open index" data-lang="en" data-lang-es="../../pages/01-geometria-disfenoides.html" data-lang-en="#" data-pdf="../../pdf/en/01-geometria-disfenoides.pdf" data-pdf-label="PDF"></div>
+  <script type="module" src="../../../site-header.js"></script>
+  <div class="wiki-app">
+    <aside class="wiki-side" aria-label="Wiki index">
+      <div class="wiki-side-scroll">
+        <nav class="wiki-toc">
+<p class="wiki-toc-group">Start here</p>
+<ul>
+<li><a href="00-indice.html">Start here · the path</a></li>
+<li><a href="glosario.html">TUEP glossary</a> <span class="stub-tag">stub</span></li>
+</ul>
+<p class="wiki-toc-group">1 · Axioms (the ground)</p>
+<ul>
+<li><a href="I-sustancialidad.html">Axiom I · Single Substance</a></li>
+<li><a href="II-disfenoides.html">Axiom II · Rigid Disphenoids</a></li>
+<li><a href="III-sin-tiempo.html">Axiom III · No Dimensional Time</a></li>
+<li><a href="IV-ciclos.html">Axiom IV · Discrete Cycles</a></li>
+<li><a href="V-velocidad-c.html">Axiom V · Origin of c</a></li>
+<li><a href="VI-tensor-sigma.html">Axiom VI · Tensor σᵢⱼ</a></li>
+</ul>
+<p class="wiki-toc-group">2 · Sections (the build-up)</p>
+<ul>
+<li class="is-active"><a href="01-geometria-disfenoides.html">01 · Geometry of the disphenoid</a></li>
+<li><a href="02-cuantizacion-area-volumen.html">02 · Quantization of area and volume</a></li>
+<li><a href="03-dinamica-tension.html">03 · Tension / distension dynamics</a></li>
+<li><a href="04-ondas-hertzianas.html">04 · Hertzian waves</a></li>
+<li><a href="05-materia-atomos-espin.html">05 · Matter, atoms and spin ½</a></li>
+<li><a href="06-ecuacion-maestra.html">06 · Master equation E = 𝒯 · c²</a></li>
+<li><a href="07-unificacion-fuerzas.html">07 · Unification of forces</a></li>
+<li><a href="08-gravedad-subpresion.html">08 · Gravity by underpressure</a></li>
+<li><a href="09-dilatacion-mecanica.html">09 · Mechanical dilation</a></li>
+<li><a href="10-correlaciones-cuanticas.html">10 · Quantum correlations</a></li>
+<li><a href="11-falsabilidad-F1-F6.html">11 · Falsifiability F1–F6</a></li>
+<li><a href="12-limitaciones-contraste.html">12 · Limitations and contrast</a></li>
+</ul>
+<p class="wiki-toc-group">3 · Standard Model (consensus)</p>
+<ul>
+<li><a href="modelo-estandar-hoy.html">Standard Model · what it says today</a></li>
+<li><a href="particulas-y-fuerzas.html">Standard Model · particles and forces</a></li>
+<li><a href="limites-abiertos-del-me.html">Standard Model · what it does not cover</a></li>
+</ul>
+<p class="wiki-toc-group">4 · Physics contrast</p>
+<ul>
+<li><a href="eter-michelson-morley.html">Classical aether and Michelson–Morley</a></li>
+<li><a href="velocidad-luz-relatividad.html">c and relativity (measured vs TUEP)</a></li>
+<li><a href="masa-energia.html">E = mc² and the master equation</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Espura ↔ Standard Model comparison</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="constantes-h-G-ellP.html">Constants h, G, ℓ_P in TUEP</a></li>
+<li><a href="modelo-estandar-gravedad.html">Standard Model + gravity (open problem)</a></li>
+<li><a href="bell-correlaciones.html">Bell and correlations</a></li>
+<li><a href="ligo-ondas-gravitatorias.html">LIGO and gravitational waves</a></li>
+<li><a href="optica-dispersion.html">Continuous optics vs discrete network</a></li>
+</ul>
+<p class="wiki-toc-group">5 · Philosophy / ontology</p>
+<ul>
+<li><a href="sustancia-unica.html">Philosophy · Single substance</a></li>
+<li><a href="presente-global.html">Philosophy · Global present</a></li>
+<li><a href="determinismo-y-azar.html">Philosophy · Determinism and chance</a></li>
+<li><a href="bell-y-localidad.html">Philosophy · Bell and locality</a></li>
+<li><a href="eter-vs-sustancia.html">Philosophy · Ether vs substance</a></li>
+<li><a href="estatus-hipotetico.html">Philosophy · Hypothetical status</a></li>
+</ul>
+<p class="wiki-toc-group">Cited sources</p>
+<ul>
+<li><a href="ontologia-espacio-sustancia.html">Source · Space-as-substance ontology</a></li>
+<li><a href="sistema-hexa-numerico.html">Source · Hexa-numeric system</a></li>
+<li><a href="herencia-y-diferencias.html">Source · What TUEP formalizes</a></li>
+<li><a href="limites-afiliacion.html">Source · Affiliation limits</a></li>
+</ul>
+</nav>
+      </div>
+      <p class="wiki-side-foot">Formalized hypothesis · no empirical validation claimed</p>
+    </aside>
+
+    <main class="wiki-main">
+      <article class="wiki-article">
+        <header class="wiki-article-head">
+          <p class="wiki-kicker">2 · Sections (the build-up)</p>
+          <h1>01 · Geometry of the disphenoid</h1>
+          <p class="wiki-report">Canonical report: §4</p>
+        </header>
+        <div class="wiki-body">
+          <blockquote class="status-banner">Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation.</blockquote>
+<h2 id="the-simple-idea">The simple idea</h2>
+<p>Imagine tiling a floor, but in three dimensions: filling an entire room with identical blocks, leaving no cracks and with no two blocks overlapping. The question of this section is very concrete: <strong>which block shape works?</strong> The intuitive answer (the four-faced pyramid with perfectly equal faces) looks like the obvious candidate, but when stacked around an edge it always leaves a small crack. It is like trying to close a fan of five slats when you need a little more.</p>
+<p>There is, however, a four-faced block that does fit exactly: the <strong>tetragonal disphenoid</strong>. Its faces are four triangles equal to one another (isosceles, slightly "flattened"), and the angles between faces are exactly what is needed to add up to one full turn around every edge. It is the piece with which Espura proposes to think about Space: a mesh of identical cells glued face to face and edge to edge.</p>
+<p>The most important thing for the rest of the path: that mesh is <strong>rigid</strong>. The vertices never move. What changes over time is not the shape of the lattice, but how "tense" or "relaxed" its cells are, like a fixed web of cord along which tremors propagate. Here we only do elementary geometry, which you can check with pencil and paper. Whether nature really uses this lattice at the Planck scale is a <strong>hypothesis</strong>, with no empirical support.</p>
+<h2 id="at-a-glance">At a glance</h2>
+<ul>
+<li>- <strong>Problem:</strong> find a single block that fills Euclidean space with no cracks or overlaps.</li>
+<li>- <strong>What does not work:</strong> the regular tetrahedron. Five copies around an edge leave a gap of $\approx 7{,}356^\circ$ (dihedral angle $\arccos(1/3)\approx 70{,}5288^\circ$); six overlap.</li>
+<li>- <strong>What works:</strong> the tetragonal disphenoid, with 4 equal isosceles faces and dihedral angles of $90^\circ$ and $60^\circ$ that close $360^\circ$ at every edge.</li>
+<li>- <strong>Consequence for TUEP:</strong> Axiom II (a single brick, coupled face-to-face and edge-to-edge) is <strong>geometrically realizable</strong>.</li>
+<li>- <strong>Rigid mesh</strong> ($\dot{\mathbf x}_v=0$): all the later dynamics (03–10) is tension (+) / distension (−) on this fixed lattice.</li>
+<li>- <strong>Status:</strong> a checkable geometric result; whether nature uses it is a hypothesis.</li>
+</ul>
+<h2 id="where-it-sits-on-the-path">Where it sits on the path</h2>
+<p>This is the <strong>first step</strong> after the axioms. Axioms <a href="../axiomas/I-sustancialidad.md">I</a> and <a href="../axiomas/II-disfenoides.md">II</a> say <em>what</em> there is (a single substance, Space, divided into identical cells); this section answers <em>how that cell can be</em> in a consistent way. There are no forces, particles or light yet: only the board.</p>
+<p>What it prepares: <strong>02</strong> will attach discrete numbers to the size of faces and cells, and <strong>03</strong> will make those cells "play" by tension rules. Without this geometry, the following sections would have nowhere to happen.</p>
+<p>Thread of the path: <strong>01 geometry of cells</strong> → 02 quantized area/volume → 03 tension dynamics → 04 light waves → 05 matter knots → 06 master equation $E=\mathcal T c^2$.</p>
+<h2 id="development">Development</h2>
+<h3 id="1-the-ontological-problem-and-its-geometric-translation">1. The ontological problem and its geometric translation</h3>
+<p>Axiom I (single substantiality) requires Space to be the only substance, with no absolute vacuum; Axiom II asks that, at the scale $\ell_P$, it be divided into <strong>identical cells</strong> coupled with no gaps or overlaps. That ontological aspiration ("a single brick") translates into a precise geometric question:</p>
+<blockquote class="status-banner">Which polyhedron, repeated by isometries, fills $\mathbb{R}^3$ with no gaps or overlaps, using the fewest possible vertices?</blockquote>
+<p>The topological minimum in 3D is the <strong>tetrahedron</strong> (3-simplex: 4 vertices, 6 edges, 4 faces). The "obvious" candidate would be the regular tetrahedron. It does not work.</p>
+<h3 id="2-why-the-regular-tetrahedron-fails-dihedral-gap">2. Why the regular tetrahedron fails (dihedral gap)</h3>
+<p>Around a common edge, the neighboring cells must add up to exactly $360^\circ$ of dihedral angle. For the regular tetrahedron, the interior dihedral angle $\theta$ is obtained as follows. Take the vertices $v_1=(1,1,1)$, $v_2=(1,-1,-1)$, $v_3=(-1,1,-1)$, $v_4=(-1,-1,1)$ (all edges equal to $2\sqrt2$). The outward normal of the face opposite $v_i$ is $n_i=-v_i/\sqrt3$. Then</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+n_i\cdot n_j=\frac{v_i\cdot v_j}{3}=-\frac13\quad(i\ne j)
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/ax-2.en.svg" alt="Rigid-lattice sketch" loading="lazy" /></figure><p class="formula-viz__cap">Didactic geometric support; not a measurement.</p></div></div>
+<p>and since the interior dihedral angle is the supplement of the angle between outward normals,</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\cos\theta=\frac13\quad\Rightarrow\quad\theta=\arccos\frac13\approx 70{,}528779^\circ .
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-kuhn-close.en.svg" alt="Disphenoid dihedral closure" loading="lazy" /></figure><p class="formula-viz__cap">The regular tetrahedron leaves a gap; the disphenoid seals 360°.</p></div></div>
+<p>With this:</p>
+<div class="table-wrap"><table>
+<tr><th>Number of regular tetrahedra around an edge</th><th>Sum of dihedral angles</th><th>Result</th></tr>
+<tr><td>5</td><td>$5\theta\approx 352{,}644^\circ$</td><td><strong>Gap</strong> of $\approx 7{,}356^\circ$</td></tr>
+<tr><td>6</td><td>$6\theta\approx 423{,}173^\circ$</td><td><strong>Overlap</strong> of $\approx 63{,}17^\circ$</td></tr>
+</table></div>
+<p>There is no integer $n$ with $n\theta=360^\circ$ (because $\theta/\pi$ is irrational, a classical result; the report relies only on inspecting $n=5,6$). No continuous deformation closes the gap <strong>while preserving regularity</strong>. Hence <strong>Theorem 1</strong> of the report: the regular tetrahedron does not admit a monohedral Euclidean honeycomb.</p>
+<p>Two notes of historical and geometric context, which are not part of the TUEP formalism but help place the result:</p>
+<ul>
+<li>- Aristotle believed that the regular tetrahedron filled space; this is a classical error, now well known.</li>
+<li>- Five tetrahedra around an edge <strong>do close</strong> in positive curvature: this is the case of the polytope $\{3,3,5\}$ (the 600-cell) on the 3-sphere $S^3$. In flat $\mathbb{R}^3$ that closure is impossible. This is consistent with the TUEP mesh being <strong>flat</strong> and needing no geometric curvature to exist: the effective "curvature" appears as a pressure gradient (section 08), not as a deformation of the lattice.</li>
+</ul>
+<p>The only way to fill $\mathbb{R}^3$ with regular tetrahedra is to interleave <strong>regular octahedra</strong> (the tetrahedral–octahedral honeycomb, in a 2:1 ratio). That makes <strong>two</strong> cell types, and violates the single-brick desideratum.</p>
+<h3 id="3-the-tetragonal-disphenoid-as-the-brick">3. The tetragonal disphenoid as the brick</h3>
+<p><strong>Definition 1 (report).</strong> A tetragonal disphenoid is a tetrahedron with 4 congruent isosceles triangular faces. It has two opposite edges of one length and four of another.</p>
+<p>To have a verifiable construction (and not depend on a convention), we derive it from the body-centered cubic (BCC) lattice. Let the cube have side $a$, with nodes at $\mathbb{Z}^3 a$ and at the cube centers $\left(\tfrac12,\tfrac12,\tfrac12\right)a$. The tetrahedron</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+A=(0,0,0),\quad B=(1,0,0),\quad C=\left(\tfrac12,\tfrac12,\tfrac12\right),\quad D=\left(\tfrac12,-\tfrac12,\tfrac12\right)\quad(\text{en unidades de }a)
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-knot-B.en.svg" alt="Topological knot (baryon number)" loading="lazy" /></figure><p class="formula-viz__cap">Topological integer; mass = tension trapped in the knot.</p></div></div>
+<p>consists of an edge of a cube face ($AB$) plus the centers of the two cubes that share that face ($C$, $D$). Its properties are checked with elementary algebra:</p>
+<div class="table-wrap"><table>
+<tr><th>Property</th><th>Value (cube side $a$)</th></tr>
+<tr><td>Opposite edges $AB$ and $CD$</td><td>$a$ each</td></tr>
+<tr><td>Remaining edges $AC,AD,BC,BD$</td><td>$\dfrac{\sqrt3}{2}\,a$ each</td></tr>
+<tr><td>Faces (4)</td><td>congruent isosceles triangles, sides $a,\ \tfrac{\sqrt3}{2}a,\ \tfrac{\sqrt3}{2}a$</td></tr>
+<tr><td>Area of each face</td><td>$\dfrac{\sqrt2}{4}\,a^2$</td></tr>
+<tr><td>Volume</td><td>$V=\dfrac16\cdot a\cdot a\cdot\dfrac a2\cdot\sin 90^\circ=\dfrac{a^3}{12}$</td></tr>
+<tr><td>Dihedral angles at $AB$ and $CD$</td><td>$90^\circ$</td></tr>
+<tr><td>Dihedral angles at $AC,AD,BC,BD$</td><td>$60^\circ$</td></tr>
+</table></div>
+<p>The long : short length ratio is $2:\sqrt3$; normalizing ($\times 2$) gives the form "edges $2,2,\sqrt3,\sqrt3,\sqrt3,\sqrt3$" which the report calls "of edges $\sqrt3,\sqrt3,2$". The dihedral angles $90^\circ$ and $60^\circ$ are exactly the ones the report cites as "compatible".</p>
+<blockquote class="status-banner"><strong>Consistency caveat with the report.</strong> Report §4.2 also writes an $a:a:b$ parametrization with $b=a\sqrt2$, the "Kuhn form". The BCC construction above is the one we have verified here step by step; the exact equivalence between the two parametrizations (and the choice of the <strong>canonical internal metric</strong> for the numerics) remains open work, already flagged in the defense memo.</blockquote>
+<h3 id="4-tessellation-edge-closure-and-face-adjacency">4. Tessellation: edge closure and face adjacency</h3>
+<p>The BCC lattice is triangulated (Delaunay triangulation) into tetrahedra that are <strong>all congruent</strong> to the one above: the tetragonal disphenoid honeycomb. Closure is checked by edge type:</p>
+<div class="table-wrap"><table>
+<tr><th>Edge type</th><th>Length</th><th>Dihedral angle of each cell</th><th>Cells around the edge</th><th>Sum</th></tr>
+<tr><td>Cube edges ($AB$-type)</td><td>$a$</td><td>$90^\circ$</td><td>4</td><td>$4\cdot 90^\circ=360^\circ$</td></tr>
+<tr><td>Vertex–center edges ($AC$-type)</td><td>$\tfrac{\sqrt3}{2}a$</td><td>$60^\circ$</td><td>6</td><td>$6\cdot 60^\circ=360^\circ$</td></tr>
+</table></div>
+<p>That is, <strong>all</strong> edges close exactly. Since each cube of side $a$ contains 12 cells per unit volume ($12\times a^3/12=a^3$), the packing is 100%: no residual volume is left.</p>
+<p>Each interior triangular face is shared by <strong>exactly two</strong> cells, and each cell has <strong>4 neighbors, one per face</strong>, which is what the coupling in Eq. 5 (section 03) uses. Each edge is shared by 4 or 6 cells: hence the edge-to-edge coupling.</p>
+<p><strong>Theorem 2 (report).</strong> There exist Euclidean honeycombs made exclusively of congruent tetrahedra (disphenoids); the tetragonal disphenoid honeycomb is the known isohedral one. Therefore, Axiom II is geometrically realizable. (The report takes the isohedral uniqueness from the honeycomb literature; we do not prove it here.)</p>
+<p>Two clarifications to avoid overclaiming:</p>
+<ul>
+<li>- The <strong>tetragonal disphenoid honeycomb</strong> is not the same as the Kuhn partition of a cube into 6 orthoschemes (§4.3 of the report). The Kuhn partition is an <strong>auxiliary computational scaffold</strong>: its 6 pieces are congruent to one another, but they are not disphenoids with congruent faces.</li>
+<li>- Each face is isosceles, not equilateral, so two neighboring cells couple through a face with <strong>a specific orientation</strong> (not any face with any face in any orientation). What is true is that the 4 faces of a cell are congruent.</li>
+</ul>
+<h3 id="5-what-this-implies-for-tuep-physics">5. What this implies for TUEP physics</h3>
+<ul>
+<li>- <strong>Minimality.</strong> It is a 3-simplex: the minimum for a 3D volume.</li>
+<li>- <strong>Monohedrality / isohedrality.</strong> A single cell type; congruent faces.</li>
+<li>- <strong>Rigidity.</strong> The geometry is fixed: $\dot{\mathbf{x}}_v=0$ for every vertex $v$. There is no stretching or contraction of the mesh.</li>
+<li>- <strong>Tension channel without void.</strong> Each interior face is an interface shared by two cells: tension passes from cell to cell without crossing a void. The "fields" do not sit on the mesh as foreign things: they are <strong>patterns of tension (+) / distension (−)</strong> of the substance itself.</li>
+<li>- <strong>Six edges, four faces per cell.</strong> They provide the scheme of variables (fluxes $\mathcal{T}_{ij}$ per face; edge modes) used by the dynamics.</li>
+</ul>
+<h3 id="6-conceptual-visualization">6. Conceptual visualization</h3>
+<pre><code>Regular tetrahedron          Tetragonal disphenoid
+around an edge:              around an edge:
+
+  5 × 70.53° = 352.64°         4 × 90° = 360°  (AB-type edges)
+  gap 7.36°  ✗                 6 × 60° = 360°  (AC-type edges)
+                               exact closure  ✓</code></pre>
+<p>The site's <code>mesh</code> demo (<code>web/simulations/js/fieldMesh.js</code>) shows the rigid mesh and the face/edge activity; it does <strong>not</strong> deform vertices.</p>
+<h2 id="formulas">Formulas</h2>
+<p>Dihedral angle of the regular tetrahedron and the gap of five cells:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\theta=\arccos\frac13\approx 70{,}528779^\circ,\qquad
+\Delta=360^\circ-5\theta\approx 7{,}356^\circ
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-kuhn-close.en.svg" alt="Disphenoid dihedral closure" loading="lazy" /></figure><p class="formula-viz__cap">The regular tetrahedron leaves a gap; the disphenoid seals 360°.</p></div></div>
+<p>Closure in the tetragonal disphenoid (edges of both types):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+4\cdot 90^\circ=360^\circ,\qquad 6\cdot 60^\circ=360^\circ
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-kuhn-close.en.svg" alt="Disphenoid dihedral closure" loading="lazy" /></figure><p class="formula-viz__cap">The regular tetrahedron leaves a gap; the disphenoid seals 360°.</p></div></div>
+<p>Brick data (cube edge $a$):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+V_{\text{cel}}=\frac{a^{3}}{12},\qquad
+A_{\text{cara}}=\frac{\sqrt2}{4}\,a^{2},\qquad
+\text{aristas}:\ a,a,\tfrac{\sqrt3}{2}a\ (\times4)
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-volume-V0.en.svg" alt="Elementary volume V₀" loading="lazy" /></figure><p class="formula-viz__cap">Planck scale; schematic LQG / disphenoid form.</p></div></div>
+<p>Generating lattice cited by the report (Eq. 2; its relation to the BCC construction verified above must be unified when the canonical metric is fixed):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\Lambda=\left\{(x,y,z)\in\mathbb{Z}^{3}\;:\; x+y+z\equiv 0\pmod 2\right\}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-bcc.en.svg" alt="BCC / Λ generator lattice" loading="lazy" /></figure><p class="formula-viz__cap">Fixed nodes; cells are disphenoids between them.</p></div></div>
+<p>With $a=\ell_P$, $V_0=\ell_P^{3}/12$, consistent with section 02.</p>
+<h2 id="figure">Figure</h2>
+<p>Figures are paired with each formula block above; the <code>mesh</code> demo is the interactive version.</p>
+<h2 id="contrast-with-accepted-physics">Contrast with accepted physics</h2>
+<div class="table-wrap"><table>
+<tr><th>Line</th><th>Honest relation</th></tr>
+<tr><td>Honeycomb geometry (Coxeter, tessellation tables)</td><td>The geometric result is <strong>mathematical consensus</strong>: the regular tetrahedron does not tile $\mathbb{R}^3$; tessellations by disphenoids exist. Here it is used, not disputed.</td></tr>
+<tr><td>Tetrahedral–octahedral honeycomb</td><td>Contrast: it fills space, but with <strong>two</strong> pieces; it does not satisfy the single-brick requirement.</td></tr>
+<tr><td>BCC lattice / Delaunay</td><td>A classical crystallography tool; here it provides a verifiable construction of the brick.</td></tr>
+<tr><td>Causal dynamical triangulations (CDT), spin foams</td><td>Context of "space as simplices"; they differ in that there the geometry is dynamical and in TUEP it is <strong>rigid</strong>. Affinity of motive, not equivalence.</td></tr>
+<tr><td>Particle physics / relativity</td><td>Nothing is deduced from them in this section. That the lattice is physical at the Planck scale is a TUEP hypothesis.</td></tr>
+</table></div>
+<h2 id="falsifiability-and-risks">Falsifiability and risks</h2>
+<ul>
+<li>- <strong>Internal geometric consistency.</strong> The section falls if an error is found in the dihedral closure or in the congruence of faces (an elementary check, open to review).</li>
+<li>- <strong>Main physical risk — isotropy.</strong> A fixed lattice has <strong>privileged directions</strong>. This puts pressure on F1 (modern Michelson–Morley), F2 (GRB dispersion) and F6 (unidirectionality of $c$) of report §14. TUEP must explain how the lattice hides its anisotropy at low energy; this is a pending differential goal, not an established fact.</li>
+<li>- <strong>F3 (Holometer / holographic noise).</strong> A simple 3D pixelation at the Planck scale is constrained by experiments; simple models are already excluded according to report §14.</li>
+<li>- <strong>Open work.</strong> Fix the canonical internal metric of the disphenoid for the numerics; reconcile the parametrizations of §4.2; justify or refine the isohedral uniqueness.</li>
+<li>- <strong>We do not claim</strong> that nature is actually tessellated this way; we claim that the hypothesis is <strong>geometrically possible</strong>.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>- Scientific report v3, §3 (Axiom II) and §4 (Theorems 1–2, Definition 1, Eq. 2, Figure 1): <code>reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md</code>.</li>
+<li>- Defense memo: <a href="../../../studies/defense/apartados/01-geometria-disfenoides/memoria.md"><code>studies/defense/apartados/01-geometria-disfenoides/memoria.md</code></a>.</li>
+<li>- Related entries: <a href="../axiomas/II-disfenoides.md">Axiom II · Rigid disphenoids</a>; <a href="02-cuantizacion-area-volumen.md">02 · Quantization of area and volume</a>; <a href="03-dinamica-tension.md">03 · Tension dynamics</a>.</li>
+<li>- Honeycomb literature (contrast, not a primary source for TUEP): H. S. M. Coxeter, <em>Regular Polytopes</em>; tables of uniform tessellations and their duals (the tetragonal disphenoid honeycomb is the dual of the bitruncated cubic honeycomb).</li>
+</ul>
+        </div>
+        
+      <section class="wiki-demo" data-demo-root="disphenoid3d" aria-label="Graphic demonstration">
+        <h2>Graphic demonstration</h2>
+        <p class="wiki-demo-note">Didactic mini-demo — not a full physical engine.</p>
+        <div class="wiki-demo-stage" id="demo-stage"></div>
+      </section>
+        <nav class="wiki-pager" aria-label="Neighbors">
+          <a class="pager-prev" href="VI-tensor-sigma.html"><span>Previous</span><strong>Axiom VI · Tensor σᵢⱼ</strong></a>
+<a class="pager-next" href="02-cuantizacion-area-volumen.html"><span>Next</span><strong>02 · Quantization of area and volume</strong></a>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <div class="wiki-backdrop" data-wiki-backdrop hidden></div>
+
+  <div class="fig-modal" id="fig-modal" hidden>
+    <div class="fig-modal__backdrop" data-fig-close tabindex="-1"></div>
+    <div class="fig-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="fig-modal-title">
+      <button type="button" class="fig-modal__close" data-fig-close aria-label="Close"><span aria-hidden="true">×</span></button>
+      <h2 id="fig-modal-title" class="fig-modal__title"></h2>
+      <img class="fig-modal__img" alt="" />
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../../js/wiki.js?v=c4f7b887ea"></script>
+  <script type="module" src="../../js/demos/disphenoid3d.js"></script>
+</body>
+</html>

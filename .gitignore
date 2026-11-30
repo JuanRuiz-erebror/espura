@@ -1,0 +1,32 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Node / web build
+node_modules/
+dist/
+.web-build/
+.next/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local secrets
+.env
+.env.*
+
+# Contact form SQLite (keep data/ folder; ignore DB contents)
+data/*.db
+data/*.db-*
+
+# Large binaries (keep PDFs of reports tracked intentionally)
+*.blend1
+*.tmp

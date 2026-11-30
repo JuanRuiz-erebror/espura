@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-hidden="true">
+  <title>F2 · carrera fotón blando vs duro</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
+  <text x="180" y="22" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600">F2 · carrera fotón blando vs duro</text>
+  <circle cx="48" cy="100" r="16" fill="none" stroke="#7eb6c9" stroke-width="1.5"/>
+  <text x="48" y="104" text-anchor="middle" fill="#7eb6c9" font-size="10" font-family="system-ui,sans-serif">GRB</text>
+  <line x1="70" y1="100" x2="300" y2="100" stroke="#2a3a48" stroke-width="1"/>
+  <circle r="5" fill="#d4a35a"><animateMotion dur="3.2s" repeatCount="indefinite" path="M70,88 L300,88"/></circle>
+  <text x="310" y="92" fill="#d4a35a" font-size="10" font-family="system-ui,sans-serif">E↓</text>
+  <circle r="5" fill="#e85a9a"><animateMotion dur="3.35s" repeatCount="indefinite" path="M70,112 L300,112"/></circle>
+  <text x="310" y="116" fill="#e85a9a" font-size="10" font-family="system-ui,sans-serif">E↑</text>
+  <text x="180" y="160" text-anchor="middle" fill="#8aa0b4" font-size="11" font-family="system-ui,sans-serif">Δt (techo Fermi) · Eq. 7 cuadrática</text>
+  <text x="180" y="178" text-anchor="middle" fill="#8aa0b4" font-size="10" font-family="system-ui,sans-serif">hipotético · no validación</text>
+</svg>

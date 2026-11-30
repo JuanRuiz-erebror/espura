@@ -1,0 +1,39 @@
+# Espura — Project Intelligence
+
+## Marca pública
+- Proyecto, carpeta y web: **Espura** (`/home/erebror/Projects/Espura`).
+- Formalismo: **TUEP** (Teoría Unificada del Espacio Puro).
+- **SpaXium / Mágnum Astron** y otras líneas se citan como fuentes o inspiración, nunca como nombre propio del proyecto.
+
+## Ontología canónica
+- Espacio = única sustancia; sin vacío absoluto.
+- Ladrillo primordial = **disfenoides tetragonal**.
+- Malla geométricamente **rígida**: vértices fijos; dinámica = tensión (+) / distensión (−) en caras y aristas.
+- En copy pública y docs: decir **disfenoides**; no añadir coletillas del tipo «sin huecos» o «no tetraedro regular».
+- Tiempo no es dimensión física; existe Presente Global indexado por τ ∈ ℕ.
+- c ≡ l_P / Δτ (salto máximo de una celda por ciclo).
+- Ecuación maestra: E = 𝒯 · c² = 𝒯 · (l_P/Δτ)².
+- Cuatro fuerzas = regímenes del tensor σ_ij (presión P + h₊, hₓ + modos dipolares).
+
+## Comunicación científica
+- Siempre declarar estatus **hipotético** frente a comité o web pública.
+- Distinguir: intuición de fuentes (p. ej. SpaXium) vs formalismo TUEP (Espura) vs consenso experimental.
+- No afirmar validación empírica inexistente.
+- Criterios de falsabilidad (F1–F6) al hablar de viabilidad.
+
+## Organización del repo
+- Informes → `reports/scientific/` (finales) o `reports/drafts/`.
+- Sims → `simulations/<nombre>/`.
+- Estudios → `studies/<tema>/`.
+- Web → `web/`.
+- Actualizar `memory-bank/activeContext.md` y `progress.md` tras cambios significativos.
+- Al pedir **update memory bank**, revisar TODOS los archivos del memory bank.
+
+## Preferencias del autor
+- Idioma de trabajo: español.
+- Quiere simulaciones 3D con disfenoides acoplados, sin deformar la malla.
+- **VITAL en sims:** disfenoides acoplados cara–cara y arista–arista (teselación cerrada).
+- **VITAL:** malla siempre rígida (`ẋ_v=0`); dinámica solo tensión/distensión. Todas las sims vía `web/simulations/js/fieldMesh.js`.
+- Átomo = ondas (p/n/e, orbitales nℓ); a escala atómica las celdas Planck pueden ocultarse, pero el campo vive en la red fija.
+- Informes formales para comité científico, lo más completos posible.
+- Interés en mapear MQ aceptada, agujeros negros, entrelazamiento, materia oscura, velocidad de la luz.

@@ -1,0 +1,826 @@
+(() => {
+  const STRINGS = {
+    es: {
+      "meta.title": "Espura — Una posible teoría de unificación de la física",
+      "meta.description":
+        "Espura presenta TUEP (Teoría Unificada del Espacio Puro): una posible teoría de unificación de la física sobre espacio cuantizado en disfenoides. Hipótesis formalizada para análisis.",
+      "nav.start": "Empieza",
+      "nav.foundations": "Idea",
+      "nav.physics": "Física",
+      "nav.unification": "Unificación",
+      "nav.report": "Informe",
+      "nav.faq": "FAQ",
+      "nav.wiki": "Wiki",
+      "nav.sims": "Simulación",
+      "sims.badge": "hipotético · didáctico",
+      "sims.scale.min.kicker": "Escala de Planck",
+      "sims.scale.min.title": "Tren de ondas",
+      "sims.scale.min.hint": "muelle helicoidal · c = ℓ_P/Δτ",
+      "sims.scale.atom.kicker": "Escala atómica",
+      "sims.scale.atom.title": "Átomo",
+      "sims.scale.atom.hint": "ondas en órbitas · nudo = masa",
+      "sims.scale.macro.kicker": "Macroescala",
+      "sims.scale.macro.title": "Gravedad",
+      "sims.scale.macro.hint": "empuje · agujero · ondas G",
+      "sims.scale.falsify.kicker": "Contraste empírico",
+      "sims.scale.falsify.title": "F1–F6",
+      "sims.scale.falsify.hint": "modelos · cotas · huecos",
+      "lang.label": "Idioma",
+      "hero.formalismo": "TUEP — Teoría Unificada del Espacio Puro",
+      "hero.lede":
+        "Una posible teoría de unificación de la física: el universo como una sola sustancia espacial — una red rígida de disfenoides — de cuya tensión y distensión emergen la luz, la materia y la gravedad.",
+      "hero.cta.start": "Empieza aquí",
+      "hero.cta.wiki": "Wiki",
+      "hero.cta.sims": "Simulaciones",
+      "hero.cta.why": "Por qué importa",
+      "hero.cta.report": "Informe v3.1",
+      "hero.disclaimer":
+        "Hipótesis formalizada para análisis. No constituye teoría experimentalmente validada.",
+      "path.title": "Empieza aquí",
+      "path.lede":
+        "Un solo recorrido: entender en minutos, profundizar en la wiki, jugar con la red, leer el informe.",
+      "path.1.title": "Wiki — el camino",
+      "path.1.body": "Axiomas y apartados en orden, con lenguaje sencillo primero.",
+      "path.2.title": "Consola — la red en vivo",
+      "path.2.body": "Malla rígida, tensión, orbitales y ondas. Didáctico, no un motor completo.",
+      "path.3.title": "Informe v3.1",
+      "path.3.body": "Formalismo, falsabilidad F1–F6 y contraste con la física aceptada.",
+      "who.title": "De SpaXium a Espura",
+      "who.lede":
+        "Espura se inspira en la obra de <strong>SpaXium</strong>: la intuición del Espacio como sustancia única. No la copia como dogma. La <strong>actualiza</strong> y le da forma en el formalismo <strong>TUEP</strong> —axiomas, red de disfenoides, ecuación maestra, criterios F1–F6— para poder <em>estudiar su validez</em> frente a todo el avance científico acumulado en física, cosmología y cosmogonía.",
+      "who.1.l": "Inspiración",
+      "who.1.v": "SpaXium · fuente citada, no marca",
+      "who.2.l": "Formalismo",
+      "who.2.v": "TUEP · hipótesis auditable",
+      "who.3.l": "Método",
+      "who.3.v": "contrastar con el consenso · corregir a la vista",
+      "sim.cta.back": "Volver al camino",
+      "uni.title": "Una posible teoría de unificación",
+      "uni.lede":
+        "Unificar todas las fuerzas en un solo marco es el problema abierto más profundo de la física fundamental. TUEP es una propuesta hipotética para ese problema — ambiciosa, formalizada y abierta a crítica.",
+      "uni.stakes":
+        "TUEP propone un marco único para espacio, masa, luz y gravedad. Espura lo presenta con rigor formal — y con honestidad sobre su estatus: <strong>posible</strong>, no demostrada.",
+      "uni.timeline.aria": "Hitos de unificación en la historia de la física",
+      "uni.t1.when": "siglo XVII",
+      "uni.t1.body": "Unifica cielo y Tierra: la misma gravedad rige manzanas y planetas.",
+      "uni.t2.when": "siglo XIX",
+      "uni.t2.body":
+        "Unifica electricidad, magnetismo y luz en un solo campo electromagnético.",
+      "uni.t3.when": "1900",
+      "uni.t3.body":
+        "Introduce el cuanto de acción: la energía no es continua. Abre la puerta a un espacio con escala mínima.",
+      "uni.t4.when": "siglo XX",
+      "uni.t4.title": "Einstein · Modelo Estándar",
+      "uni.t4.body":
+        "Espacio-tiempo curvo para la gravedad; tres fuerzas cuánticas unificadas en el Modelo Estándar — pero gravedad y cuántica siguen sin un marco común.",
+      "uni.t5.when": "hoy",
+      "uni.t5.title": "El problema abierto",
+      "uni.t5.body":
+        "No existe aún una teoría de unificación aceptada. TUEP propone una vía: un solo Espacio cuantizado cuyo tensor de presión σ<sub>ij</sub> genera las cuatro fuerzas.",
+      "uni.callout":
+        "Espura no afirma haber cerrado ese capítulo. Afirma que merece examinarse como candidata: con axiomas, ecuación maestra, falsabilidad y simulaciones didácticas.",
+      "idea.title": "La idea en una mirada",
+      "idea.lede":
+        "En TUEP no hay «partículas en el vacío». Solo hay Espacio. Todo lo demás es un patrón de presión en esa red.",
+      "idea.chain.aria": "Cadena causal del modelo",
+      "idea.c1.title": "Espacio = sustancia",
+      "idea.c1.body":
+        "Una sola entidad física. No hay vacío absoluto ni campos externos ajenos al medio.",
+      "idea.c2.title": "Red de disfenoides",
+      "idea.c2.body":
+        "A escala de Planck el Espacio está particionado en celdas idénticas. Los vértices no se mueven.",
+      "idea.c3.title": "Solo cambia la tensión",
+      "idea.c3.body":
+        "Cada cara y arista puede estar en sobrepresión (+) o subpresión (−). Eso es toda la dinámica.",
+      "idea.c4.title": "De ahí sale el universo",
+      "idea.c4.body":
+        "Ondas viajeras → luz. Nudos confinados → materia. Gradientes de subpresión → gravedad.",
+      "fig.close": "Cerrar",
+      "fig.open": "Ver ilustración ampliada",
+      "fig.ax-1.cap": "Espacio = única sustancia",
+      "fig.ax-2.cap": "Vértices fijos · malla rígida",
+      "fig.ax-3.cap": "Solo el ahora de la red",
+      "fig.ax-4.cap": "Actualización global por ciclo",
+      "fig.ax-5.cap": "Un salto por ciclo → velocidad límite",
+      "fig.ax-6.cap": "Cuatro regímenes · misma red",
+      "fig.idea-1.cap": "Una sola sustancia",
+      "fig.idea-2.cap": "Cara–cara · vértices fijos",
+      "fig.idea-3.cap": "Geometría fija · solo σ",
+      "fig.idea-4.cap": "Mismos patrones de σ en la red",
+      "fig.q-discrete.cap": "Del continuo al cuantizado",
+      "fig.eq-master.cap": "Masa · luz · red",
+      "ax.title": "Seis axiomas",
+      "ax.lede":
+        "El formalismo arranca de seis postulados. Si alguno falla, el modelo se cae: por eso el informe incluye criterios de falsabilidad.",
+      "ax.geometry":
+        "Seis aristas, seis axiomas. Pasa el ratón por una arista para leerla.",
+      "ax.1.title": "Sustancia única",
+      "ax.1.body":
+        "El universo físico es un sustrato espacial tridimensional. Materia, luz y fuerzas no son «otra cosa»: son configuraciones de ese Espacio.",
+      "ax.2.title": "Disfenoides rígidos",
+      "ax.2.body":
+        "A la escala ℓ<sub>P</sub> el Espacio se parte en disfenoides acoplados cara con cara. La malla no se estira: los vértices están fijos.",
+      "ax.3.title": "Sin tiempo dimensional",
+      "ax.3.body":
+        "El tiempo no es una coordenada mezclable con el espacio. Solo existe el Presente Global: el estado de tensión de toda la red a la vez.",
+      "ax.4.title": "Ciclos discretos",
+      "ax.4.body":
+        "El cambio se cuenta con τ = 0, 1, 2… Cada ciclo actualiza la red de golpe. El «ahora» es la configuración C(τ).",
+      "ax.5.title": "Un salto por ciclo",
+      "ax.5.body":
+        "Ninguna perturbación salta más de una celda por ciclo. De ahí nace la velocidad límite: <em>c ≡ ℓ<sub>P</sub> / Δτ</em>.",
+      "ax.6.title": "Un solo tensor",
+      "ax.6.body":
+        "Todas las fuerzas son regímenes del mismo campo de esfuerzos σ<sub>ij</sub>: presión, dipolos, cizalladura y enclavamiento topológico.",
+      "q.title": "Por qué el espacio está cuantizado",
+      "q.lede":
+        "No es un adorno matemático: sin celdas mínimas no hay velocidad límite ni ondas bien definidas en la red.",
+      "q.1.title": "El problema que resuelve",
+      "q.1.body":
+        "Si el Espacio fuera continuo e indefinidamente divisible, no habría un «paso» máximo por ciclo: la señal podría difundirse de forma arbitraria. Al fijar un tamaño mínimo ℓ<sub>P</sub> (longitud de Planck), cada actualización solo puede afectar a vecinos inmediatos.",
+      "q.2.title": "Qué significa «cuantizado» aquí",
+      "q.2.body":
+        "Significa que el volumen y el área están hechos de unidades de disfenoides. El interior de cada celda no es un hueco: es sustancia espacial en un estado de tensión. Sin tensión en las caras, no hay manifestación local de extensión física.",
+      "q.3.title": "Por qué la malla es rígida",
+      "q.3.body":
+        "Los vértices no se desplazan (ẋ<sub>v</sub> = 0). Si la geometría se deformara como un gel, mezclaríamos movimiento de puntos con dinámica de campo. En TUEP la geometría es el escenario fijo; la física vive en los estados de cara y arista.",
+      "q.4.title": "Consecuencia inmediata",
+      "q.4.body":
+        "La luz no «viaja por el vacío»: es un tren de activaciones (+)↔(−) que avanza como máximo una celda por ciclo. Por eso <strong>c = ℓ<sub>P</sub> / Δτ</strong> es a la vez velocidad de la luz y ritmo máximo de la red.",
+      "em.title": "Cómo emergen luz, materia y gravedad",
+      "em.lede": "Misma red, mismos axiomas, distintos patrones de σ<sub>ij</sub>.",
+      "em.light.label": "Luz",
+      "em.light.title": "Ondas hertzianas = trenes de tensión–distensión",
+      "em.light.body":
+        "Una onda electromagnética, en este modelo, es un patrón <em>dipolar</em> (espín 1) que se propaga de cara en cara a velocidad <em>c</em>. La polarización es transversal a la dirección de avance; la traza hidrostática media es nula.",
+      "em.light.l1":
+        "No hace falta un «fotón puntual» distinto del medio: el paquete de ciclos es el fotón.",
+      "em.light.l2":
+        "A longitudes de onda ≫ ℓ<sub>P</sub> se recupera la óptica continua (sin dispersión aparente).",
+      "em.light.l3":
+        "La emisión atómica es la liberación de tensión confinada hacia un tren libre en la red.",
+      "em.light.callout":
+        "Analogía útil: como una ola en el agua — pero aquí el «agua» no se mueve de sitio; solo cambia el estado de presión de cada celda.",
+      "em.matter.label": "Materia",
+      "em.matter.title": "Masa = tensión topológica confinada (𝒯)",
+      "em.matter.body":
+        "Cuando la tensión se anuda y no puede dispersarse libremente, queda un solitón: un paquete estable de 𝒯. Eso es la masa. El núcleo es el nudo; los orbitales son modos estacionarios de onda alrededor de ese potencial.",
+      "em.matter.l1":
+        "Protón / neutrón: patrones de sobrepresión (+) y subpresión (−) acoplados.",
+      "em.matter.l2":
+        "Electrón / orbitales: estados de energía (n, ℓ) como ondas sobre la red fija.",
+      "em.matter.l3":
+        "Espín ½: un nudo anclado a cuatro vecinos solo se «desenreda» tras 720°, no tras 360°.",
+      "em.matter.callout":
+        "De ahí la ecuación maestra: la energía de esa tensión confinada es E = 𝒯 · c².",
+      "em.grav.label": "Gravedad",
+      "em.grav.title": "Subpresión espacial → atracción efectiva",
+      "em.grav.body":
+        "Donde la red está en subpresión (−), el «empuje» hidrostático del entorno empuja hacia esa región. Un gradiente de subpresión se lee, a gran escala, como gravedad. Las ondas gravitatorias son la parte <em>cuadrupolar</em> (espín 2) del mismo tensor.",
+      "em.grav.l1":
+        "No se curva la malla de vértices: se redistribuye la presión sobre una red fija.",
+      "em.grav.l2":
+        "Un agujero negro, en la imagen didáctica, es un dominio donde la presión espacial efectiva tiende a cero (horizonte de la dinámica de la red).",
+      "em.grav.l3":
+        "La materia oscura se interpreta como 𝒯 estéril: tensión sin canal electromagnético.",
+      "em.grav.callout":
+        "Misma sustancia, otro régimen de σ<sub>ij</sub>: dipolo → luz; isótropo negativo → gravedad; nudo → masa.",
+      "em.force.label": "Unificación",
+      "em.force.title": "Cuatro fuerzas, un solo campo de esfuerzos",
+      "em.force.aria": "Regímenes del tensor",
+      "em.force.em": "Electromagnetismo",
+      "em.force.em.d": "Modos dipolares transversales de σ<sub>ij</sub>",
+      "em.force.g": "Gravedad",
+      "em.force.g.d": "Gradiente de subpresión + cizalladura cuadrupolar",
+      "em.force.sw": "Fuerte / débil",
+      "em.force.sw.d": "Enclavamiento y reconfiguración topológica local",
+      "em.force.m": "Masa / inercia",
+      "em.force.m.d": "𝒯 confinada que resiste redistribuirse",
+      "eq.title": "Una ecuación que lo resume",
+      "eq.t": "tensión topológica confinada (lo que llamamos masa)",
+      "eq.c": "ℓ<sub>P</sub> / Δτ — un salto de celda por ciclo",
+      "eq.s": "tensor de presión espacial: unifica las fuerzas",
+      "eq.lede":
+        "Einstein unió masa y energía. TUEP interpreta la masa como tensión del propio Espacio y escribe c como ritmo de la red cuantizada. Es la misma relación, con otra ontología.",
+      "crit.title": "Por qué no bastan las teorías de moda",
+      "crit.lede":
+        "Supercuerdas, branas, multiversos y otros programas populares concentran talento y matemáticas profundas. Espura no las «refuta» en el laboratorio — aún no puede — pero las deja fuera como marco ontológico: prioriza coherencia, economía de postulados y falsabilidad explícita.",
+      "crit.stakes":
+        "El listón no es la moda académica. Es si un modelo puede decir, sin capas opcionales, <strong>qué es el espacio</strong>, <strong>cómo emerge c</strong> y <strong>cómo se cae si falla</strong>. Ahí TUEP se juega su estatus hipotético.",
+      "crit.1.title": "Supercuerdas y el paisaje",
+      "crit.1.body":
+        "Un programa con dimensiones extras, compactificaciones y un «paisaje» de vacíos multiplica grados de libertad antes de contactar con la física de baja energía. La unificación se vuelve aplazable: casi cualquier observación cabe en algún rincón del paisaje. Espura exige lo contrario — un solo Espacio 3D, sin almacén de mundos paralelos para salvar el ajuste.",
+      "crit.2.title": "Entidades de más",
+      "crit.2.body":
+        "Cuerdas, branas, campos de fondo, moduli, gravitones «aparte»… La ontología crece más rápido que las predicciones únicas. TUEP arranca de una sustancia y un tensor σ<sub>ij</sub>: luz, masa y gravedad son regímenes, no ingredientes nuevos. Menos zoo, más disciplina.",
+      "crit.3.title": "Falsabilidad aplazada",
+      "crit.3.body":
+        "Muchas propuestas de moda posponen el choque con el experimento a escalas inaccesibles o a efectos tan débiles que nunca cortan el programa. El informe Espura fija criterios F1–F6: si fallan, el formalismo cae. Esa es la coherencia que se pide a un candidato a unificación — no el brillo mediático.",
+      "crit.4.title": "Moda ≠ rigor",
+      "crit.4.body":
+        "La comunidad puede sostener un programa décadas por inercia, estética o infraestructura. Espura no niega el valor matemático de esas líneas; niega que basten como teoría del Espacio. Prefiere axiomas I–VI auditables a un catálogo de extensiones ad hoc.",
+      "crit.callout":
+        "Esto no es victoria empírica. Es un filtro metodológico: sin sustancia única, sin c finita por ciclo y sin criterios de caída, Espura no adoptaría el marco — por muy de moda que esté.",
+      "cand.title": "Por qué Espura es candidata a la unificación",
+      "cand.lede":
+        "Unificar la física sigue abierto. Entre los programas que lo intentan, Espura sostiene que TUEP reúne hoy el mejor fundamento: no porque esté demostrada, sino porque concentra en un solo marco lo que otras líneas diluyen, multiplican o aplazan.",
+      "cand.stakes":
+        "No es una probabilidad de laboratorio. Es un argumento de <strong>economía ontológica</strong>, <strong>continuidad con lo ya medido</strong> y <strong>falsabilidad explícita</strong>. Si otro marco cumple mejor esos tres filtros, Espura cede el puesto.",
+      "cand.1.title": "Una sola sustancia",
+      "cand.1.body":
+        "Luz, masa y gravedad no son tres zoos: son regímenes del mismo tensor σ<sub>ij</sub> sobre una red rígida. Menos entidades, más unificación real — el criterio de Occam aplicado al Espacio mismo.",
+      "cand.2.title": "Hereda lo contrastado",
+      "cand.2.body":
+        "No parte de cero frente a Newton, Planck, Maxwell y Einstein: recupera sus formas en el límite adecuado y aclara el medio donde viven. Unifica sin tirar el siglo XX a la papelera.",
+      "cand.3.title": "Puede caer",
+      "cand.3.body":
+        "F1–F6 no son adorno: si fallan, el formalismo cae. Un candidato serio a unificación debe arriesgarse a morir ante el dato — no refugiarse en un paisaje de vacíos o en escalas inaccesibles.",
+      "cand.4.title": "Gravedad y cuántica en el mismo tablero",
+      "cand.4.body":
+        "El agujero del Modelo Estándar —la gravedad— es aquí el cuarto régimen de la misma red, no un anexo. Eso es exactamente el problema que la unificación promete cerrar.",
+      "cand.callout":
+        "Hipótesis formalizada, no veredicto. El fundamento se juega en el informe, la wiki y el contraste experimental — no en el marketing de la unificación.",
+      "rep.title": "Informe científico",
+      "rep.lede":
+        "Memoria técnica para comité: axiomas, geometría del disfenoides, ondas hertzianas, unificación y correspondencia con la mecánica cuántica aceptada, más falsabilidad F1–F6.",
+      "rep.cta": "Descargar PDF v3.1",
+      "rep.wiki": "Abrir wiki",
+      "rep.panel.aria": "Contenido del informe",
+      "rep.panel.title": "Qué contiene",
+      "rep.panel.1": "Axiomas I–VI del Espacio Puro",
+      "rep.panel.2": "Geometría del disfenoides tetragonal",
+      "rep.panel.3": "Dinámica de tensión / distensión",
+      "rep.panel.4": "Luz, materia, gravedad y σ<sub>ij</sub>",
+      "rep.panel.5": "Criterios de falsabilidad F1–F6",
+      "faq.title": "Preguntas frecuentes",
+      "faq.lede":
+        "Dudas habituales sobre TUEP: lo que el formalismo responde con claridad, y lo que sigue abierto — sin maquillar el estatus hipotético.",
+      "faq.tag.open": "Pregunta abierta",
+      "faq.tag.postulate": "Postulado",
+      "faq.q1": "¿TUEP está demostrada o validada?",
+      "faq.a1":
+        "<strong>No.</strong> Es una hipótesis formalizada (axiomas, ecuaciones esquemáticas, F1–F6). No sustituye al Modelo Estándar ni a la Relatividad General. Las simulaciones son didácticas, no evidencia.",
+      "faq.q2": "¿Por qué disfenoides y no tetraedros regulares?",
+      "faq.a2":
+        "El tetraedro regular no puede llenar el espacio euclídeo sin huecos. El disfenoides tetragonal sí forma un panal monohedral cerrado (cara–cara). Por eso TUEP lo elige como ladrillo: coherencia geométrica bajo los axiomas, no un gusto estético.",
+      "faq.q3": "¿Por qué existe el Espacio?",
+      "faq.a3":
+        "TUEP no lo explica: el Espacio es el punto de partida (Axioma I), no una conclusión. La teoría describe cómo sería un universo hecho solo de Espacio; no por qué hay algo en lugar de nada.",
+      "faq.q4": "¿De dónde sale el «latido» o ciclo τ (el tiempo)?",
+      "faq.a4":
+        "Tampoco hay cosmogonía del metrónomo. El cambio se indexa por τ ∈ ℕ (Presente global); Δτ se calibra con c ≡ ℓ<sub>P</sub>/Δτ. El pulso es la gramática del cambio, no un objeto engendrado dentro de la foto.",
+      "faq.q5": "¿La gravedad es atracción o empuje del Espacio?",
+      "faq.a5":
+        "En TUEP (hipótesis): la materia es tensión confinada que deja un valle de <strong>subpresión</strong>; el entorno a presión normal <strong>empuja</strong> los cuerpos hacia ese valle (−∇P). Reproduce la forma newtoniana en campo débil; no es aún RG completa.",
+      "faq.q6": "¿Qué es un átomo o la masa en este marco?",
+      "faq.a6":
+        "Lectura didáctica: la masa ≈ nudo de tensión que no se dispersa (subpresión local); los orbitales ≈ modos estacionarios / trenes enrollados a frecuencias de nivel. Es puente cualitativo a la MQ de un electrón, no un cálculo de espectro desde primeros principios.",
+      "faq.q7": "¿Qué es la «ley de los topes»?",
+      "faq.a7":
+        "Intuición de fuentes (SpaXium): ningún efecto natural corre al infinito — velocidad, capas atómicas, estados, alcance… presentan <strong>topes</strong>. En TUEP eso se formaliza en parte: salto ≤ 1 celda por ciclo → <em>c ≡ ℓ<sub>P</sub>/Δτ</em>; magnitudes de red en ℕ; sin continuum lineal hasta ∞. El resto (alcance finito de G, topes de capas) sigue como hipótesis cualitativa, no como tabla medida.",
+      "faq.q8": "¿Por qué una partícula no puede ir a la velocidad de la luz?",
+      "faq.a8":
+        "En el relato TUEP: un nudo de masa gasta presupuesto de actualización por ciclo en mantenerse y trasladarse; c es el máximo de un salto de celda por τ. Una configuración «enrollada» no puede usar todo el presupuesto solo en traslación como un tren libre. Es coherencia interna del modelo, no una prueba experimental nueva.",
+      "faq.q9": "¿Temperatura y cambios de estado: por qué hay saltos?",
+      "faq.a9":
+        "Lectura didáctica (inspiración SpaXium + red TUEP): la temperatura es agitación de patrones de materia; el calor no es un fluido que «viaja» por el vacío. Al acumular excitación, el régimen de tensión salta (líquido→gas, aislante→conductor…) cuando se cruza un <strong>tope</strong> de estabilidad — no un continuo de estados intermedios. El cero absoluto es un límite asintótico; en la red queda un suelo residual de actividad mínima. Hipótesis cualitativa, no termodinámica calibrada.",
+      "faq.q10": "¿Cómo explica TUEP la expansión del universo?",
+      "faq.a10":
+        "Todavía no. El informe no desarrolla cosmología (energía oscura, CMB, nucleosíntesis). Una red de vértices rígidos plantea de golpe: ¿crece el número de celdas o la «expansión» es un patrón de tensión a gran escala? Hoy es un frente abierto, no una predicción.",
+      "faq.q11": "¿Qué es un agujero negro en este marco?",
+      "faq.a11":
+        "Lectura didáctica: un dominio de <strong>subpresión extrema</strong> donde la tensión confinada es tan densa que la luz (trenes libres) no escapa del valle −∇P. Las demos de la consola son visuales, no dinámica de horizontes ni termodinámica de Hawking. Falta el tratamiento RG completo.",
+      "faq.q12": "¿Y una estrella de neutrones?",
+      "faq.a12":
+        "Como hipótesis cualitativa: materia en un régimen de tensión casi al límite de colapso (nudo densísimo, no aún horizonte). TUEP no calcula masas de Tolman–Oppenheimer–Volkoff ni ecuaciones de estado nucleares; solo sitúa esos objetos en la misma escala de subpresión que la gravedad.",
+      "faq.q13": "¿Cómo encaja el entrelazamiento cuántico?",
+      "faq.a13":
+        "Es el muro más alto junto a Lorentz. Bell y los experimentos (Nobel 2022) excluyen variables ocultas locales realistas. TUEP explora lecturas especulativas (onda colectiva, presente global τ, superdeterminismo de red); <strong>ninguna cierra Bell</strong>. No se comunica como explicación del entrelazamiento.",
+      "faq.q14": "¿Hay Big Bang o singularidad inicial en TUEP?",
+      "faq.a14":
+        "No hay cosmogonía desarrollada. El Espacio (Axioma I) y el pulso τ se postulan; no se deduce un origen del tiempo ni un «antes» de la malla. Hablar de singularidad inicial sería proyectar RG estándar sobre un formalismo que aún no modela la expansión.",
+      "faq.q15": "¿La gravedad llega al infinito?",
+      "faq.a15":
+        "En el límite newtoniano débil TUEP recupera ~1/r² (esquema). SpaXium afirma además un <strong>tope de influencia</strong>: el valle de subpresión avanza a saltos y, bajo cierto umbral, no «engendra» la siguiente franja. Eso choca con el alcance infinito del potencial clásico; en Espura queda como hipótesis abierta — no hay radio de corte medido ni contraste cosmológico cerrado.",
+      "faq.q16": "¿El calor viaja por el vacío a la velocidad de la luz?",
+      "faq.a16":
+        "Distinción didáctica: la <strong>luz</strong> son trenes libres (ondas hertzianas) que sí se propagan a ≤ c. El <strong>calor</strong> es agitación mecánica de materia; sin moléculas/nudos que lo porten no atraviesa el vacío. Lo que llega del Sol como «calor radiante» es información electromagnética que, al absorberse, agita la materia local. Coherente con el tope de velocidad para patrones masivos; no sustituye la radiometría estándar.",
+      "faq.q17": "¿Cómo se representan los campos eléctrico y magnético?",
+      "faq.a17":
+        "En la física aceptada, <strong>E</strong> y <strong>B</strong> son campos de Maxwell. En TUEP (hipótesis) <strong>no</strong> son dos fluidos que «inundan» el vacío como entidades independientes: el electromagnetismo sería el <strong>sector dipolar (espín 1)</strong> del mismo tensor de tensión σ<sub>ij</sub> — un patrón transversal de tensión (+) / distensión (−) que viaja por las caras a ≤ c (Axiomas V–VI; ondas hertzianas). La polarización de la onda es el vector transversal e ⊥ k; el fotón, un tren finito de ciclos.<br><br>Hay intuiciones afines —«el vacío no está vacío; está lleno de campos oscilantes que fijan cómo se propaga la luz»—: TUEP comparte que el medio es el <strong>Espacio-sustancia</strong>, y que c es un tope de propagación (c ≡ ℓ<sub>P</sub>/Δτ), no una propiedad de la nada. Pero no asigna a E «la velocidad» y a B «la dirección» como dos roles ontológicos separados; ambos serían lecturas efectivas del mismo modo de σ<sub>ij</sub>. Que un medio material (agua, vidrio, aire) ralentice la luz encaja cualitativamente con interferencia local al patrón de tensión; no hay aún un índice n(ω) derivado desde la red.<br><br><strong>Límite honesto:</strong> aún no se han derivado las ecuaciones de Maxwell, la carga ni el grupo U(1). Es reinterpretación ontológica, no electrodinámica completa.",
+      "faq.q18": "¿Qué «ven» los colisionadores si no hay partículas-bolita?",
+      "faq.a18":
+        "En el Modelo Estándar, un colisionador (LHC…) crea y cataloga <strong>partículas</strong> como excitaciones de campos. SpaXium (fuente citada) lee otra cosa: al romper un átomo no salen corpúsculos nuevos, sino <strong>armónicos / tramos de onda</strong> del mismo patrón; lo que el ME lista como cientos de especies serían modos amortiguados que el átomo recicla en calor u otra radiación.<br><br>TUEP recoge esa intuición como hipótesis cualitativa: masa = nudo de tensión; un exceso de energía abre el nudo y libera <strong>trenes libres</strong> a distintas frecuencias. <strong>No</strong> deriva el espectro, las amplitudes de dispersión ni las simetrías gauge — ahí el ME gana por goleada empírica. Demo didáctica: consola → escala atómica → <a href=\"simulations/#atom\">Colisión</a>.",
+      "faq.more": "Leer limitaciones en la wiki",
+      "faq.f": "Criterios F1–F6",
+      "nav.contact": "Contacto",
+      "contact.title": "Contacto",
+      "contact.lede":
+        "¿Dudas, críticas o interés en el formalismo? Escribe aquí. Hipótesis formalizada — no validación empírica.",
+      "contact.name": "Nombre",
+      "contact.email": "Correo",
+      "contact.message": "Mensaje",
+      "contact.ph.name": "Tu nombre",
+      "contact.ph.email": "tu@correo.org",
+      "contact.ph.message": "Cuéntanos qué te interesa o qué no te convence…",
+      "contact.submit": "Enviar",
+      "contact.sending": "Enviando…",
+      "contact.ok": "Mensaje guardado. Gracias.",
+      "contact.err.required": "Rellena nombre, correo y mensaje.",
+      "contact.err.name": "Revisa el nombre.",
+      "contact.err.email": "Revisa el correo.",
+      "contact.err.message": "Revisa el mensaje (máx. 4000 caracteres).",
+      "contact.err.server": "No se pudo guardar. Inténtalo de nuevo.",
+      "contact.err.network": "Sin conexión con el servidor local (¿serve.sh con API?).",
+      "sim.title": "La red cuantizada en vivo",
+      "sim.lede":
+        "Misma idea, en movimiento: un tren de tensión–distensión sobre ~8&nbsp;000 disfenoides. La malla no se deforma; solo pulsa el campo — <strong>c = ℓ<sub>P</sub>/Δτ</strong> en acción.",
+      "sim.demo.aria": "Simulación de trenes de onda sobre malla de disfenoides",
+      "sim.caption": "Hipotético · malla fija · arrastra para orbitar",
+      "sim.cta": "Abrir consola de ondas",
+      "sim.mesh": "Malla",
+      "sim.mesh.d": "Disfenoides cara–cara; tensión en vivo.",
+      "sim.atom": "Átomo",
+      "sim.atom.d": "p(+)/n(−) como ondas; orbitales n,ℓ.",
+      "sim.bh": "Agujero negro",
+      "sim.bh.d": "Dominio de subpresión extrema.",
+      "sim.dm": "Materia oscura",
+      "sim.dm.d": "𝒯 sin canal electromagnético.",
+      "st.title": "Ambición histórica, estatus claro",
+      "st.lede":
+        "Una teoría de unificación, si prosperara, sería un hito. Por eso el listón debe ser alto: Espura distingue intuición de fuentes, formalismo TUEP y consenso experimental. Las simulaciones son didácticas, no un motor físico completo.",
+      "st.1.l": "Pretensión",
+      "st.1.v": "posible unificación de la física",
+      "st.2.l": "Estatus",
+      "st.2.v": "hipótesis formalizada · v3.1",
+      "st.3.l": "Validación",
+      "st.3.v": "no reclamada",
+      "src.title": "Fuentes e inspiración",
+      "src.lede":
+        "TUEP se construye en Espura; SpaXium y otras líneas se citan como inspiración o herramientas, no como aval institucional ni como marca del proyecto.",
+      "src.1.d":
+        "Ontología del espacio como sustancia — inspiración conceptual, no afiliación"
+      "src.2.title": "LQG, Shape Dynamics, gravedad análoga",
+      "src.2.d":
+        "Herramientas matemáticas y analogías operativas citadas en el informe",
+      "src.3.title": "Consenso experimental",
+      "src.3.d":
+        "Michelson–Morley, Bell, LIGO y el formalismo MQ aceptado como contraste",
+      "footer":
+        "Espura · investigación y divulgación · TUEP (Teoría Unificada del Espacio Puro)",
+    },
+    en: {
+      "meta.title": "Espura — A possible unification theory of physics",
+      "meta.description":
+        "Espura presents TUEP (Unified Theory of Pure Space): a possible unification theory of physics based on space quantized into disphenoids. A formalized hypothesis for analysis.",
+      "nav.start": "Start",
+      "nav.foundations": "Idea",
+      "nav.physics": "Physics",
+      "nav.unification": "Unification",
+      "nav.report": "Report",
+      "nav.faq": "FAQ",
+      "nav.wiki": "Wiki",
+      "nav.sims": "Simulation",
+      "sims.badge": "hypothetical · didactic",
+      "sims.scale.min.kicker": "Planck scale",
+      "sims.scale.min.title": "Wave train",
+      "sims.scale.min.hint": "helical spring · c = ℓ_P/Δτ",
+      "sims.scale.atom.kicker": "Atomic scale",
+      "sims.scale.atom.title": "Atom",
+      "sims.scale.atom.hint": "orbital waves · knot = mass",
+      "sims.scale.macro.kicker": "Macro scale",
+      "sims.scale.macro.title": "Gravity",
+      "sims.scale.macro.hint": "push · hole · G-waves",
+      "sims.scale.falsify.kicker": "Empirical contrast",
+      "sims.scale.falsify.title": "F1–F6",
+      "sims.scale.falsify.hint": "models · bounds · gaps",
+      "lang.label": "Language",
+      "hero.formalismo": "TUEP — Unified Theory of Pure Space",
+      "hero.lede":
+        "A possible unification theory of physics: the universe as a single spatial substance — a rigid network of disphenoids — from whose tension and distension emerge light, matter, and gravity.",
+      "hero.cta.start": "Start here",
+      "hero.cta.wiki": "Wiki",
+      "hero.cta.sims": "Simulations",
+      "hero.cta.why": "Why it matters",
+      "hero.cta.report": "Report v3.1",
+      "hero.disclaimer":
+        "A formalized hypothesis for analysis. It does not constitute an experimentally validated theory.",
+      "path.title": "Start here",
+      "path.lede":
+        "One path: understand in minutes, go deeper in the wiki, play with the lattice, read the report.",
+      "path.1.title": "Wiki — the path",
+      "path.1.body": "Axioms and sections in order, plain language first.",
+      "path.2.title": "Console — the live lattice",
+      "path.2.body": "Rigid mesh, tension, orbitals, and waves. Didactic, not a full engine.",
+      "path.3.title": "Report v3.1",
+      "path.3.body": "Formalism, falsifiability F1–F6, and contrast with accepted physics.",
+      "who.title": "From SpaXium to Espura",
+      "who.lede":
+        "Espura is inspired by the work of <strong>SpaXium</strong>: the intuition of Space as a single substance. It does not copy it as dogma. It <strong>updates</strong> that vision and gives it form in the <strong>TUEP</strong> formalism —axioms, disphenoid mesh, master equation, criteria F1–F6— so its validity can be <em>studied</em> against the full scientific advance accumulated in physics, cosmology, and cosmogony.",
+      "who.1.l": "Inspiration",
+      "who.1.v": "SpaXium · cited source, not the brand",
+      "who.2.l": "Formalism",
+      "who.2.v": "TUEP · auditable hypothesis",
+      "who.3.l": "Method",
+      "who.3.v": "contrast with consensus · correct in the open",
+      "sim.cta.back": "Back to the path",
+      "uni.title": "A possible unification theory",
+      "uni.lede":
+        "Unifying all forces in a single framework is the deepest open problem in fundamental physics. TUEP is a hypothetical proposal for that problem — ambitious, formalized, and open to critique.",
+      "uni.stakes":
+        "TUEP proposes a single framework for space, mass, light, and gravity. Espura presents it with formal rigor — and with honesty about its status: <strong>possible</strong>, not proven.",
+      "uni.timeline.aria": "Milestones of unification in the history of physics",
+      "uni.t1.when": "17th c.",
+      "uni.t1.body":
+        "Unifies heaven and Earth: the same gravity governs apples and planets.",
+      "uni.t2.when": "19th c.",
+      "uni.t2.body":
+        "Unifies electricity, magnetism, and light in a single electromagnetic field.",
+      "uni.t3.when": "1900",
+      "uni.t3.body":
+        "Introduces the quantum of action: energy is not continuous. Opens the door to space with a minimum scale.",
+      "uni.t4.when": "20th c.",
+      "uni.t4.title": "Einstein · Standard Model",
+      "uni.t4.body":
+        "Curved spacetime for gravity; three quantum forces unified in the Standard Model — yet gravity and quantum theory still lack a common framework.",
+      "uni.t5.when": "today",
+      "uni.t5.title": "The open problem",
+      "uni.t5.body":
+        "There is still no accepted unification theory. TUEP proposes a path: a single quantized Space whose pressure tensor σ<sub>ij</sub> generates the four forces.",
+      "uni.callout":
+        "Espura does not claim to have closed that chapter. It claims the idea deserves scrutiny as a candidate: with axioms, a master equation, falsifiability, and didactic simulations.",
+      "idea.title": "The idea at a glance",
+      "idea.lede":
+        "In TUEP there are no “particles in the void.” There is only Space. Everything else is a pressure pattern in that network.",
+      "idea.chain.aria": "Causal chain of the model",
+      "idea.c1.title": "Space = substance",
+      "idea.c1.body":
+        "A single physical entity. No absolute vacuum and no external fields alien to the medium.",
+      "idea.c2.title": "Network of disphenoids",
+      "idea.c2.body":
+        "At the Planck scale, Space is partitioned into identical cells. The vertices do not move.",
+      "idea.c3.title": "Only tension changes",
+      "idea.c3.body":
+        "Each face and edge can be in overpressure (+) or underpressure (−). That is the entire dynamics.",
+      "idea.c4.title": "From that, the universe",
+      "idea.c4.body":
+        "Traveling waves → light. Confined knots → matter. Underpressure gradients → gravity.",
+      "fig.close": "Close",
+      "fig.open": "View larger illustration",
+      "fig.ax-1.cap": "Space = sole substance",
+      "fig.ax-2.cap": "Fixed vertices · rigid mesh",
+      "fig.ax-3.cap": "Only the network’s now",
+      "fig.ax-4.cap": "Global update per cycle",
+      "fig.ax-5.cap": "One hop per cycle → speed limit",
+      "fig.ax-6.cap": "Four regimes · same network",
+      "fig.idea-1.cap": "A single substance",
+      "fig.idea-2.cap": "Face–face · fixed vertices",
+      "fig.idea-3.cap": "Fixed geometry · σ only",
+      "fig.idea-4.cap": "Same σ patterns on the network",
+      "fig.q-discrete.cap": "From continuous to quantized",
+      "fig.eq-master.cap": "Mass · light · network",
+      "ax.title": "Six axioms",
+      "ax.lede":
+        "The formalism starts from six postulates. If any fails, the model falls: that is why the report includes falsifiability criteria.",
+      "ax.geometry":
+        "Six edges, six axioms. Hover an edge to read it.",
+      "ax.1.title": "Single substance",
+      "ax.1.body":
+        "The physical universe is a three-dimensional spatial substrate. Matter, light, and forces are not “something else”: they are configurations of that Space.",
+      "ax.2.title": "Rigid disphenoids",
+      "ax.2.body":
+        "At scale ℓ<sub>P</sub>, Space is partitioned into face-coupled disphenoids. The mesh does not stretch: vertices are fixed.",
+      "ax.3.title": "No dimensional time",
+      "ax.3.body":
+        "Time is not a coordinate mixable with space. Only the Global Present exists: the tension state of the whole network at once.",
+      "ax.4.title": "Discrete cycles",
+      "ax.4.body":
+        "Change is counted with τ = 0, 1, 2… Each cycle updates the network at once. The “now” is the configuration C(τ).",
+      "ax.5.title": "One hop per cycle",
+      "ax.5.body":
+        "No perturbation jumps more than one cell per cycle. From that comes the limiting speed: <em>c ≡ ℓ<sub>P</sub> / Δτ</em>.",
+      "ax.6.title": "A single tensor",
+      "ax.6.body":
+        "All forces are regimes of the same stress field σ<sub>ij</sub>: pressure, dipoles, shear, and topological locking.",
+      "q.title": "Why space is quantized",
+      "q.lede":
+        "It is not a mathematical ornament: without minimal cells there is no limiting speed and no well-defined waves on the network.",
+      "q.1.title": "The problem it solves",
+      "q.1.body":
+        "If Space were continuous and indefinitely divisible, there would be no maximum “step” per cycle: the signal could spread arbitrarily. By fixing a minimal size ℓ<sub>P</sub> (Planck length), each update can only affect immediate neighbors.",
+      "q.2.title": "What “quantized” means here",
+      "q.2.body":
+        "It means volume and area are built from disphenoid units. The interior of each cell is not a void: it is spatial substance in a state of tension. Without tension on the faces, there is no local manifestation of physical extent.",
+      "q.3.title": "Why the mesh is rigid",
+      "q.3.body":
+        "Vertices do not displace (ẋ<sub>v</sub> = 0). If the geometry deformed like a gel, we would mix point motion with field dynamics. In TUEP geometry is the fixed stage; physics lives in face and edge states.",
+      "q.4.title": "Immediate consequence",
+      "q.4.body":
+        "Light does not “travel through vacuum”: it is a train of (+)↔(−) activations advancing at most one cell per cycle. That is why <strong>c = ℓ<sub>P</sub> / Δτ</strong> is both the speed of light and the network’s maximum pace.",
+      "em.title": "How light, matter, and gravity emerge",
+      "em.lede": "Same network, same axioms, different patterns of σ<sub>ij</sub>.",
+      "em.light.label": "Light",
+      "em.light.title": "Hertzian waves = tension–distension trains",
+      "em.light.body":
+        "An electromagnetic wave, in this model, is a <em>dipolar</em> pattern (spin 1) that propagates face to face at speed <em>c</em>. Polarization is transverse to the direction of travel; the mean hydrostatic trace is zero.",
+      "em.light.l1":
+        "No need for a “pointlike photon” apart from the medium: the packet of cycles is the photon.",
+      "em.light.l2":
+        "At wavelengths ≫ ℓ<sub>P</sub>, continuous optics is recovered (no apparent dispersion).",
+      "em.light.l3":
+        "Atomic emission is the release of confined tension into a free train on the network.",
+      "em.light.callout":
+        "Useful analogy: like a wave in water — but here the “water” does not move elsewhere; only each cell’s pressure state changes.",
+      "em.matter.label": "Matter",
+      "em.matter.title": "Mass = confined topological tension (𝒯)",
+      "em.matter.body":
+        "When tension knots and cannot disperse freely, a soliton remains: a stable packet of 𝒯. That is mass. The nucleus is the knot; orbitals are stationary wave modes around that potential.",
+      "em.matter.l1":
+        "Proton / neutron: coupled overpressure (+) and underpressure (−) patterns.",
+      "em.matter.l2":
+        "Electron / orbitals: energy states (n, ℓ) as waves on the fixed network.",
+      "em.matter.l3":
+        "Spin ½: a knot anchored to four neighbors only “unwinds” after 720°, not after 360°.",
+      "em.matter.callout":
+        "Hence the master equation: the energy of that confined tension is E = 𝒯 · c².",
+      "em.grav.label": "Gravity",
+      "em.grav.title": "Spatial underpressure → effective attraction",
+      "em.grav.body":
+        "Where the network is in underpressure (−), the hydrostatic “push” of the surroundings drives toward that region. An underpressure gradient reads, at large scale, as gravity. Gravitational waves are the <em>quadrupolar</em> (spin 2) part of the same tensor.",
+      "em.grav.l1":
+        "The vertex mesh is not curved: pressure is redistributed on a fixed network.",
+      "em.grav.l2":
+        "A black hole, in the didactic picture, is a domain where effective spatial pressure tends to zero (horizon of the network dynamics).",
+      "em.grav.l3":
+        "Dark matter is interpreted as sterile 𝒯: tension without an electromagnetic channel.",
+      "em.grav.callout":
+        "Same substance, another regime of σ<sub>ij</sub>: dipole → light; isotropic negative → gravity; knot → mass.",
+      "em.force.label": "Unification",
+      "em.force.title": "Four forces, one stress field",
+      "em.force.aria": "Regimes of the tensor",
+      "em.force.em": "Electromagnetism",
+      "em.force.em.d": "Transverse dipolar modes of σ<sub>ij</sub>",
+      "em.force.g": "Gravity",
+      "em.force.g.d": "Underpressure gradient + quadrupolar shear",
+      "em.force.sw": "Strong / weak",
+      "em.force.sw.d": "Local topological locking and reconfiguration",
+      "em.force.m": "Mass / inertia",
+      "em.force.m.d": "Confined 𝒯 that resists redistribution",
+      "eq.title": "One equation that sums it up",
+      "eq.t": "confined topological tension (what we call mass)",
+      "eq.c": "ℓ<sub>P</sub> / Δτ — one cell hop per cycle",
+      "eq.s": "spatial pressure tensor: unifies the forces",
+      "eq.lede":
+        "Einstein united mass and energy. TUEP reads mass as tension of Space itself and writes c as the pace of the quantized network. Same relation, different ontology.",
+      "crit.title": "Why fashionable theories are not enough",
+      "crit.lede":
+        "Superstrings, branes, multiverses and other popular programs concentrate talent and deep mathematics. Espura does not “refute” them in the lab — it cannot yet — but sets them aside as an ontological frame: it prioritizes coherence, economy of postulates, and explicit falsifiability.",
+      "crit.stakes":
+        "The bar is not academic fashion. It is whether a model can say, without optional layers, <strong>what space is</strong>, <strong>how c emerges</strong>, and <strong>how it falls if it fails</strong>. That is where TUEP stakes its hypothetical status.",
+      "crit.1.title": "Superstrings and the landscape",
+      "crit.1.body":
+        "A program with extra dimensions, compactifications, and a “landscape” of vacua multiplies degrees of freedom before contacting low-energy physics. Unification becomes deferrable: almost any observation fits some corner of the landscape. Espura demands the opposite — a single 3D Space, with no warehouse of parallel worlds to rescue the fit.",
+      "crit.2.title": "Too many entities",
+      "crit.2.body":
+        "Strings, branes, background fields, moduli, gravitons “on the side”… Ontology grows faster than unique predictions. TUEP starts from one substance and one tensor σ<sub>ij</sub>: light, mass, and gravity are regimes, not new ingredients. Less zoo, more discipline.",
+      "crit.3.title": "Deferred falsifiability",
+      "crit.3.body":
+        "Many fashionable proposals postpone contact with experiment to inaccessible scales or effects so weak they never cut the program. The Espura report fixes criteria F1–F6: if they fail, the formalism falls. That is the coherence asked of a unification candidate — not media shine.",
+      "crit.4.title": "Fashion ≠ rigor",
+      "crit.4.body":
+        "A community can sustain a program for decades by inertia, aesthetics, or infrastructure. Espura does not deny the mathematical value of those lines; it denies that they suffice as a theory of Space. It prefers auditable axioms I–VI to a catalog of ad hoc extensions.",
+      "crit.callout":
+        "This is not empirical victory. It is a methodological filter: without a single substance, without finite c per cycle, and without fall-down criteria, Espura would not adopt the frame — however fashionable it is.",
+      "cand.title": "Why Espura is a unification candidate",
+      "cand.lede":
+        "Unifying physics remains open. Among programs that attempt it, Espura holds that TUEP gathers the strongest foundation today: not because it is proven, but because it concentrates in one frame what other lines dilute, multiply, or defer.",
+      "cand.stakes":
+        "This is not a lab probability. It is an argument of <strong>ontological economy</strong>, <strong>continuity with what is already measured</strong>, and <strong>explicit falsifiability</strong>. If another frame meets those three filters better, Espura yields the seat.",
+      "cand.1.title": "A single substance",
+      "cand.1.body":
+        "Light, mass, and gravity are not three zoos: they are regimes of the same tensor σ<sub>ij</sub> on a rigid mesh. Fewer entities, more real unification — Occam’s razor applied to Space itself.",
+      "cand.2.title": "It inherits what is tested",
+      "cand.2.body":
+        "It does not start from scratch against Newton, Planck, Maxwell, and Einstein: it recovers their forms in the proper limit and clarifies the medium they live in. Unification without throwing the twentieth century in the bin.",
+      "cand.3.title": "It can fall",
+      "cand.3.body":
+        "F1–F6 are not decoration: if they fail, the formalism falls. A serious unification candidate must risk dying by the data — not hide in a landscape of vacua or inaccessible scales.",
+      "cand.4.title": "Gravity and quantum on the same board",
+      "cand.4.body":
+        "The Standard Model’s gap —gravity— is here the fourth regime of the same mesh, not an annex. That is exactly the problem unification promises to close.",
+      "cand.callout":
+        "Formalized hypothesis, not a verdict. The foundation is fought in the report, the wiki, and experimental contrast — not in unification marketing.",
+      "rep.title": "Scientific report",
+      "rep.lede":
+        "Technical brief for a committee: axioms, disphenoid geometry, Hertzian waves, unification and correspondence with accepted quantum mechanics, plus falsifiability F1–F6.",
+      "rep.cta": "Download PDF v3.1",
+      "rep.wiki": "Open wiki",
+      "rep.panel.aria": "Report contents",
+      "rep.panel.title": "What’s inside",
+      "rep.panel.1": "Axioms I–VI of Pure Space",
+      "rep.panel.2": "Geometry of the tetragonal disphenoid",
+      "rep.panel.3": "Tension / distension dynamics",
+      "rep.panel.4": "Light, matter, gravity, and σ<sub>ij</sub>",
+      "rep.panel.5": "Falsifiability criteria F1–F6",
+      "faq.title": "Frequently asked questions",
+      "faq.lede":
+        "Common doubts about TUEP: what the formalism answers clearly, and what remains open — without dressing up its hypothetical status.",
+      "faq.tag.open": "Open question",
+      "faq.tag.postulate": "Postulate",
+      "faq.q1": "Is TUEP proven or validated?",
+      "faq.a1":
+        "<strong>No.</strong> It is a formalized hypothesis (axioms, schematic equations, F1–F6). It does not replace the Standard Model or General Relativity. The simulations are didactic, not evidence.",
+      "faq.q2": "Why disphenoids and not regular tetrahedra?",
+      "faq.a2":
+        "A regular tetrahedron cannot fill Euclidean space without gaps. The tetragonal disphenoid does form a closed monohedral honeycomb (face-to-face). That is why TUEP chooses it as the brick: geometric coherence under the axioms, not aesthetic taste.",
+      "faq.q3": "Why does Space exist?",
+      "faq.a3":
+        "TUEP does not explain that: Space is the starting point (Axiom I), not a conclusion. The theory describes what a universe made only of Space would be like; not why there is something rather than nothing.",
+      "faq.q4": "Where does the “heartbeat” or cycle τ (time) come from?",
+      "faq.a4":
+        "There is no cosmogony of the metronome either. Change is indexed by τ ∈ ℕ (global Present); Δτ is calibrated with c ≡ ℓ<sub>P</sub>/Δτ. The pulse is the grammar of change, not an object born inside the frame.",
+      "faq.q5": "Is gravity attraction or a push from Space?",
+      "faq.a5":
+        "In TUEP (hypothesis): matter is confined tension that leaves an <strong>underpressure</strong> well; the surroundings at normal pressure <strong>push</strong> bodies toward that well (−∇P). It recovers the Newtonian form in the weak field; it is not full GR yet.",
+      "faq.q6": "What is an atom or mass in this frame?",
+      "faq.a6":
+        "Didactic reading: mass ≈ a tension knot that cannot disperse (local underpressure); orbitals ≈ stationary modes / coiled trains at level frequencies. A qualitative bridge to one-electron QM, not a first-principles spectrum.",
+      "faq.q7": "What is the “law of caps”?",
+      "faq.a7":
+        "Source intuition (SpaXium): no natural effect runs to infinity — speed, atomic shells, phases, range… show <strong>caps</strong>. TUEP formalizes part of this: hop ≤ 1 cell per cycle → <em>c ≡ ℓ<sub>P</sub>/Δτ</em>; lattice magnitudes in ℕ; no linear continuum to ∞. The rest (finite range of G, shell caps) stays qualitative hypothesis, not a measured table.",
+      "faq.q8": "Why can’t a particle travel at the speed of light?",
+      "faq.a8":
+        "In the TUEP story: a mass knot spends update budget each cycle on holding itself and translating; c is the maximum of one cell hop per τ. A “coiled” pattern cannot spend the whole budget on translation alone like a free train. Internal coherence of the model, not a new experimental proof.",
+      "faq.q9": "Temperature and phase changes: why the jumps?",
+      "faq.a9":
+        "Didactic reading (SpaXium inspiration + TUEP lattice): temperature is agitation of matter patterns; heat is not a fluid that “travels” through vacuum. As excitation builds, the tension regime jumps (liquid→gas, insulator→conductor…) when a stability <strong>cap</strong> is crossed — not a continuum of intermediate states. Absolute zero is an asymptotic limit; the mesh keeps a residual activity floor. Qualitative hypothesis, not calibrated thermodynamics.",
+      "faq.q10": "How does TUEP explain the expansion of the universe?",
+      "faq.a10":
+        "It doesn’t yet. The report does not develop cosmology (dark energy, CMB, nucleosynthesis). A rigid-vertex mesh raises the question at once: do cell counts grow, or is “expansion” a large-scale tension pattern? An open front, not a prediction.",
+      "faq.q11": "What is a black hole in this frame?",
+      "faq.a11":
+        "Didactic reading: a domain of <strong>extreme underpressure</strong> where confined tension is so dense that light (free trains) cannot leave the −∇P well. Console demos are visual — not horizon dynamics or Hawking thermodynamics. Full GR treatment is still missing.",
+      "faq.q12": "And a neutron star?",
+      "faq.a12":
+        "As a qualitative hypothesis: matter in a near-collapse tension regime (a very dense knot, not yet a horizon). TUEP does not compute Tolman–Oppenheimer–Volkoff masses or nuclear equations of state; it only places those objects on the same underpressure scale as gravity.",
+      "faq.q13": "How does quantum entanglement fit?",
+      "faq.a13":
+        "It is the highest wall alongside Lorentz. Bell and the experiments (Nobel 2022) rule out local realistic hidden variables. TUEP explores speculative readings (collective wave, global Present τ, network superdeterminism); <strong>none closes Bell</strong>. This is not communicated as an explanation of entanglement.",
+      "faq.q14": "Is there a Big Bang or initial singularity in TUEP?",
+      "faq.a14":
+        "No developed cosmogony. Space (Axiom I) and the pulse τ are postulated; there is no derived origin of time or an “before” the mesh. Talking about an initial singularity would project standard GR onto a formalism that still does not model expansion.",
+      "faq.q15": "Does gravity reach infinity?",
+      "faq.a15":
+        "In the weak Newtonian limit TUEP recovers ~1/r² (schematic). SpaXium also claims an <strong>influence cap</strong>: the underpressure well advances in jumps and, below a threshold, does not “spawn” the next fringe. That clashes with the classical infinite-range potential; in Espura it remains an open hypothesis — no measured cutoff radius or closed cosmological contrast.",
+      "faq.q16": "Does heat travel through vacuum at the speed of light?",
+      "faq.a16":
+        "Didactic distinction: <strong>light</strong> is free trains (Hertzian waves) that do propagate at ≤ c. <strong>Heat</strong> is mechanical agitation of matter; without molecules/knots carrying it, it does not cross vacuum. What arrives from the Sun as “radiant heat” is electromagnetic information that, when absorbed, agitates local matter. Consistent with the speed cap for massive patterns; it does not replace standard radiometry.",
+      "faq.q17": "How are electric and magnetic fields represented?",
+      "faq.a17":
+        "In accepted physics, <strong>E</strong> and <strong>B</strong> are Maxwell fields. In TUEP (hypothesis) they are <strong>not</strong> two fluids that “flood” the vacuum as independent entities: electromagnetism would be the <strong>dipolar (spin-1) sector</strong> of the same stress tensor σ<sub>ij</sub> — a transverse tension (+) / distension (−) pattern that travels along faces at ≤ c (Axioms V–VI; Hertzian waves). Wave polarization is the transverse vector e ⊥ k; the photon, a finite train of cycles.<br><br>Related intuitions —“the vacuum is not empty; it is filled with oscillating fields that set how light propagates”—: TUEP agrees the medium is <strong>Space-as-substance</strong>, and that c is a propagation cap (c ≡ ℓ<sub>P</sub>/Δτ), not a property of nothing. But it does not assign to E “the speed” and to B “the direction” as two separate ontological roles; both would be effective readings of the same σ<sub>ij</sub> mode. That a material medium (water, glass, air) slows light fits qualitatively with local interference to the tension pattern; there is not yet an n(ω) derived from the lattice.<br><br><strong>Honest limit:</strong> Maxwell’s equations, charge, and the U(1) group have not been derived. Ontological reinterpretation, not full electrodynamics.",
+      "faq.q18": "What do colliders “see” if there are no little-ball particles?",
+      "faq.a18":
+        "In the Standard Model, a collider (LHC…) creates and catalogs <strong>particles</strong> as field excitations. SpaXium (cited source) reads it differently: breaking an atom does not yield new corpuscles, but <strong>harmonics / wave segments</strong> of the same pattern; what the SM lists as hundreds of species would be damped modes the atom recycles as heat or other radiation.<br><br>TUEP takes that intuition as a qualitative hypothesis: mass = a tension knot; excess energy opens the knot and frees <strong>wave trains</strong> at different frequencies. It does <strong>not</strong> derive the spectrum, scattering amplitudes, or gauge symmetries — there the SM wins by empirical knockout. Didactic demo: console → atomic scale → <a href=\"simulations/#atom\">Collision</a>.",
+      "faq.more": "Read limitations in the wiki",
+      "faq.f": "Criteria F1–F6",
+      "nav.contact": "Contact",
+      "contact.title": "Contact",
+      "contact.lede":
+        "Questions, critique, or interest in the formalism? Write here. Formalized hypothesis — not empirical validation.",
+      "contact.name": "Name",
+      "contact.email": "Email",
+      "contact.message": "Message",
+      "contact.ph.name": "Your name",
+      "contact.ph.email": "you@email.org",
+      "contact.ph.message": "What interests you — or what doesn’t convince you…",
+      "contact.submit": "Send",
+      "contact.sending": "Sending…",
+      "contact.ok": "Message saved. Thank you.",
+      "contact.err.required": "Please fill in name, email and message.",
+      "contact.err.name": "Check the name.",
+      "contact.err.email": "Check the email.",
+      "contact.err.message": "Check the message (max 4000 characters).",
+      "contact.err.server": "Could not save. Try again.",
+      "contact.err.network": "No connection to the local server (is serve.sh running with the API?).",
+      "sim.title": "The quantized mesh, live",
+      "sim.lede":
+        "Same idea, in motion: a tension–distension train on ~8,000 disphenoids. The mesh does not deform; only the field pulses — <strong>c = ℓ<sub>P</sub>/Δτ</strong> in action.",
+      "sim.demo.aria": "Wave-train simulation on a disphenoid mesh",
+      "sim.caption": "Hypothetical · fixed mesh · drag to orbit",
+      "sim.cta": "Open wave console",
+      "sim.mesh": "Mesh",
+      "sim.mesh.d": "Face-to-face disphenoids; live tension.",
+      "sim.atom": "Atom",
+      "sim.atom.d": "p(+)/n(−) as waves; orbitals n,ℓ.",
+      "sim.bh": "Black hole",
+      "sim.bh.d": "Domain of extreme underpressure.",
+      "sim.dm": "Dark matter",
+      "sim.dm.d": "𝒯 without an electromagnetic channel.",
+      "st.title": "Historical ambition, clear status",
+      "st.lede":
+        "A unification theory, if it succeeded, would be a milestone. That is why the bar must be high: Espura distinguishes source intuition, TUEP formalism, and experimental consensus. The simulations are didactic, not a full physical engine.",
+      "st.1.l": "Claim",
+      "st.1.v": "possible unification of physics",
+      "st.2.l": "Status",
+      "st.2.v": "formalized hypothesis · v3.1",
+      "st.3.l": "Validation",
+      "st.3.v": "not claimed",
+      "src.title": "Sources and inspiration",
+      "src.lede":
+        "TUEP is built in Espura; SpaXium and other lines are cited as inspiration or tools, not as institutional endorsement or as the project brand.",
+      "src.1.d":
+        "Ontology of space as substance — conceptual inspiration, not affiliation",
+      "src.2.title": "LQG, Shape Dynamics, analogue gravity",
+      "src.2.d":
+        "Mathematical tools and operational analogies cited in the report",
+      "src.3.title": "Experimental consensus",
+      "src.3.d":
+        "Michelson–Morley, Bell, LIGO, and accepted QM formalism as contrast",
+      "footer":
+        "Espura · research and outreach · TUEP (Unified Theory of Pure Space)",
+    },
+  };
+
+  const STORAGE_KEY = "espura-lang";
+  const supported = Object.keys(STRINGS);
+
+  function detectLang() {
+    const stored = localStorage.getItem(STORAGE_KEY);
+    if (stored && supported.includes(stored)) return stored;
+    const nav = (navigator.language || "es").slice(0, 2).toLowerCase();
+    return nav === "en" ? "en" : "es";
+  }
+
+  function apply(lang) {
+    const dict = STRINGS[lang] || STRINGS.es;
+    document.documentElement.lang = lang;
+
+    if (!document.body?.hasAttribute("data-preserve-title")) {
+      document.title = dict["meta.title"];
+      const meta = document.querySelector('meta[name="description"]');
+      if (meta) meta.setAttribute("content", dict["meta.description"]);
+    }
+
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const key = el.getAttribute("data-i18n");
+      const value = dict[key];
+      if (value == null) return;
+      if (el.hasAttribute("data-i18n-html")) el.innerHTML = value;
+      else el.textContent = value;
+    });
+
+    document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-aria");
+      const value = dict[key];
+      if (value != null) el.setAttribute("aria-label", value);
+    });
+
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-placeholder");
+      const value = dict[key];
+      if (value != null) el.setAttribute("placeholder", value);
+    });
+
+    const status = document.getElementById("contact-status");
+    if (status && status.dataset.i18n && !status.hidden) {
+      const sk = status.dataset.i18n;
+      if (dict[sk] != null) status.textContent = dict[sk];
+    }
+
+    document.querySelectorAll("[data-lang]").forEach((btn) => {
+      const active = btn.getAttribute("data-lang") === lang;
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+      btn.classList.toggle("is-active", active);
+    });
+
+    document.querySelectorAll("[data-fig]").forEach((img) => {
+      const id = img.getAttribute("data-fig");
+      if (!id) return;
+      const base = `img/illustrations/${id}`;
+      img.src = lang === "en" ? `${base}.en.svg` : `${base}.svg`;
+    });
+
+    localStorage.setItem(STORAGE_KEY, lang);
+    window.dispatchEvent(new CustomEvent("espura:lang", { detail: { lang } }));
+  }
+
+  function init() {
+    const lang = detectLang();
+    apply(lang);
+
+    document.querySelectorAll("[data-lang]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const next = btn.getAttribute("data-lang");
+        if (supported.includes(next)) apply(next);
+      });
+    });
+  }
+
+  window.ESPURA_I18N = STRINGS;
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();

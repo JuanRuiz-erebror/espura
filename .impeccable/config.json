@@ -1,0 +1,41 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "instrument serif",
+        "createdAt": "2026-11-28T15:45:52.915Z",
+        "reason": "legacy ignore from previous face; project now uses system Georgia"
+      },
+      {
+        "rule": "all-caps-body",
+        "value": "*",
+        "files": [
+          "reports/scientific/**"
+        ],
+        "createdAt": "2026-11-30T14:55:52.038Z",
+        "reason": "portada informe: badge uppercase es convención de memorias técnicas"
+      },
+      {
+        "rule": "oversized-h1",
+        "value": "*",
+        "files": [
+          "reports/scientific/**"
+        ],
+        "createdAt": "2026-11-30T14:55:52.045Z",
+        "reason": "portada A4: título largo intencional para comité"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "web/simulations/**"
+        ],
+        "createdAt": "2026-11-30T15:01:34.063Z",
+        "reason": "consola de sims: chips con glow sutil ya establecidos en el design system de la consola"
+      }
+    ]
+  }
+}

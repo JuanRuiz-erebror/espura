@@ -1,0 +1,71 @@
+# Progress — Espura
+
+## Qué funciona
+- [x] Repo `Projects/Espura` con git
+- [x] Memory bank completo
+- [x] Informes v3/v3.1 en `reports/scientific/` (revisión 30/11/2026: marca Espura + §1.5 candidatura)
+- [x] Borradores v1/v2 en `reports/drafts/`
+- [x] Web pública **Espura** con recorrido didáctico (axiomas, cuantización, luz/gravedad)
+- [x] PDF servible en `web/public/informe-tuep-v3.1.pdf`
+- [x] Stubs de simulations/ y studies/
+- [x] README, AGENTS.md, WORKFLOW, .cursorrules
+- [x] Consola admin de simulaciones (`web/simulations/`)
+- [x] Landing bilingüe ES/EN (`web/i18n.js`)
+- [x] Demo trenes de onda embebida (~8k) en landing con fórmula en vivo por ciclo τ
+- [x] Consola reducida a malla de espacio
+- [x] Consola ondas 3 escalas (sin sidebar; serpentín / orbitales / gwaves)
+- [x] Honeycomb disfenoides acoplados cara–cara (`js/honeycomb.js`)
+- [x] Átomo por ondas p(+)/n(−) + Ψ (sin partículas puntuales)
+- [x] Agujero negro, materia oscura, ondas gravitatorias
+- [x] Fórmulas en vivo (KaTeX) en cada sim
+- [x] Malla global persistente configurable (25k–2M) `worldMesh.js`
+- [x] Campo GPU por sim sin reconstruir tetraedros
+- [x] Átomo / ondas / gravedad / BN / MO / gwaves sobre la misma red
+- [x] Ilustraciones SVG en landing (`web/img/illustrations/`: ax-1…6, idea-1…4, q-discrete, eq-master)
+- [x] Tipografía base web 112.5%; axiomas I–VI redibujados (didáctica + tamaño)
+- [x] Wiki Espura (`wiki/` → `web/wiki/`, 30 HTML + PDF por entrada)
+- [x] Mini-demos wiki (mesh, tension, wave, gravity, knot)
+
+## Fuente SpaXium
+- [x] `docs/Spaxium.txt` — edición «Completo y Ordenado» sin cromo de Scribd (~3.4k líneas). Estatus: referencia hipotética, no formalismo TUEP.
+- [x] Wiki fuentes: ontología, hexa-numérico (H-hexa), herencia/mapa de huecos, límites (ES+EN, complete)
+- [x] Rebuild wiki (fuentes SpaXium + sección ME consenso)
+
+## En curso
+- [x] Dossiers de defensa `studies/defense/` (axiomas I–VI + apartados 01–12, guión+memoria)
+- [x] Export PDF batería (`build_pdfs.py` → completa + 36 piezas + espejo web)
+- [x] Wiki PDF: fórmulas tipográficas + PDF por apartado + PDF completo ES/EN
+- [x] Wiki física de contraste completa + sin «SpaXium vs TUEP»
+- [x] Pedagogía wiki completa: camino + «La idea simple» (axiomas/apartados ES+EN)
+- [x] Wiki comparación exhaustiva Espura ↔ Modelo Estándar (ES+EN)
+- [x] Wiki correlación Espura ↔ Newton · Planck · Maxwell · Einstein (ES+EN)
+- [x] Wiki: fórmulas largas sin scroll horizontal (columna + zoom KaTeX + ?v= cache-bust)
+- [x] Wiki sección **Modelo Estándar (consenso)** (3 páginas ES+EN); contraste = grupo 4
+- [x] Wiki tono académico (ideas primero; atribución en Referencias); `.formula-viz` + SVGs hexa/onda/dispersión
+- [x] Axioma III + apartado 09: SVGs Presente / τ / dilatación v·g emparejados con fórmulas (ES+EN)
+- [x] Fórmula+figura en **todas** las entradas con `$$` (axiomas I–VI, apartados 01–12, contraste, consenso; ES+EN)
+- [x] SVG data-driven alineados a cada fórmula (plots numéricos) + demos gravedad/dilatación con datos
+- [x] Variedad visual wiki: SVG específicos por formulación (anti-reuso genérico) + contraste Newton–Planck–Maxwell–Einstein con figuras propias; rebuild HTML/PDF ES+EN
+- [x] Consola F1–F6: modelos matemáticos interactivos (F1/F2/F4 calculadoras; F3/F5/F6 huecos declarados) + wiki §11 banco de modelos ES+EN
+- [x] F1–F6 fichas de validación + ilustraciones animadas (sims + wiki) + esquema de contraste
+- [x] Ficha constantes h, G, ℓ_P (estatus + pipeline hipotético) wiki ES/EN + consola
+- [x] Wiki grupo **Filosofía / ontología** (6 fichas ES+EN + `ph-layers`; paso 7 del índice)
+- [x] Contacto landing → SQLite (`data/contact.db`) + `serve.py` / `scripts/list_contacts.py`
+- [x] Sim AH: zooms 2D/3D independientes; lapso α en horizonte 2D; RT lente 3D esquemático (`horizonWell.js`)
+- [x] Escala Puentes TUEP: tope c, dilatación τ, σᵢⱼ, entrelazo, materia oscura (`tuepBridges.js`)
+- [x] Puentes +4: inercia E=𝒯·c², Michelson–Morley, cascada escalas, h₊/hₓ+detector (F2)
+- [x] Puentes · Universo: contraste expansión a(τ) vs red fija indefinida (frente abierto, no predicción)
+- [x] Consola: chrome de escalas (pasos 1–5) + sidebar por bloques (Ahora/Acciones/Opciones/Leyenda/En vivo)
+- [ ] Completar stub wiki del glosario
+
+## Pendiente
+- [ ] Deploy web
+- [ ] Ampliar informe (BN, materia oscura) si se pide
+- [ ] Cotas numéricas diferenciales F1–F6 (propias TUEP; la consola ya muestra contrastes de orden de magnitud)
+- [ ] Commit (esperar petición del usuario)
+
+## Issues conocidos
+- Sims del panel son didácticas (no motor físico completo)
+- Muro teórico MQ multipartícula / Lorentz (F6)
+- PDFs wiki: algunos glifos matemáticos (ℓ, 𝒯) faltan en DejaVu → revisar sanitización
+- Apartados 07–12 incluyen lecturas críticas propias del agente; contrastar con informe v3 antes de comité

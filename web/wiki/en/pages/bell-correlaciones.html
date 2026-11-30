@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bell and correlations — Wiki Espura</title>
+  <meta name="description" content="Espura / TUEP wiki: Bell and correlations. Formalized hypothesis; not empirical validation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../../site-header.css" />
+  <link rel="stylesheet" href="../../css/wiki.css?v=9e802ef16a" />
+  
+</head>
+<body class="wiki-page" data-demo="" data-lang="en">
+  <div id="site-header" data-base="../../../" data-active="wiki" data-menu="1" data-menu-label="Open index" data-lang="en" data-lang-es="../../pages/bell-correlaciones.html" data-lang-en="#" data-pdf="../../pdf/en/bell-correlaciones.pdf" data-pdf-label="PDF"></div>
+  <script type="module" src="../../../site-header.js"></script>
+  <div class="wiki-app">
+    <aside class="wiki-side" aria-label="Wiki index">
+      <div class="wiki-side-scroll">
+        <nav class="wiki-toc">
+<p class="wiki-toc-group">Start here</p>
+<ul>
+<li><a href="00-indice.html">Start here · the path</a></li>
+<li><a href="glosario.html">TUEP glossary</a> <span class="stub-tag">stub</span></li>
+</ul>
+<p class="wiki-toc-group">1 · Axioms (the ground)</p>
+<ul>
+<li><a href="I-sustancialidad.html">Axiom I · Single Substance</a></li>
+<li><a href="II-disfenoides.html">Axiom II · Rigid Disphenoids</a></li>
+<li><a href="III-sin-tiempo.html">Axiom III · No Dimensional Time</a></li>
+<li><a href="IV-ciclos.html">Axiom IV · Discrete Cycles</a></li>
+<li><a href="V-velocidad-c.html">Axiom V · Origin of c</a></li>
+<li><a href="VI-tensor-sigma.html">Axiom VI · Tensor σᵢⱼ</a></li>
+</ul>
+<p class="wiki-toc-group">2 · Sections (the build-up)</p>
+<ul>
+<li><a href="01-geometria-disfenoides.html">01 · Geometry of the disphenoid</a></li>
+<li><a href="02-cuantizacion-area-volumen.html">02 · Quantization of area and volume</a></li>
+<li><a href="03-dinamica-tension.html">03 · Tension / distension dynamics</a></li>
+<li><a href="04-ondas-hertzianas.html">04 · Hertzian waves</a></li>
+<li><a href="05-materia-atomos-espin.html">05 · Matter, atoms and spin ½</a></li>
+<li><a href="06-ecuacion-maestra.html">06 · Master equation E = 𝒯 · c²</a></li>
+<li><a href="07-unificacion-fuerzas.html">07 · Unification of forces</a></li>
+<li><a href="08-gravedad-subpresion.html">08 · Gravity by underpressure</a></li>
+<li><a href="09-dilatacion-mecanica.html">09 · Mechanical dilation</a></li>
+<li><a href="10-correlaciones-cuanticas.html">10 · Quantum correlations</a></li>
+<li><a href="11-falsabilidad-F1-F6.html">11 · Falsifiability F1–F6</a></li>
+<li><a href="12-limitaciones-contraste.html">12 · Limitations and contrast</a></li>
+</ul>
+<p class="wiki-toc-group">3 · Standard Model (consensus)</p>
+<ul>
+<li><a href="modelo-estandar-hoy.html">Standard Model · what it says today</a></li>
+<li><a href="particulas-y-fuerzas.html">Standard Model · particles and forces</a></li>
+<li><a href="limites-abiertos-del-me.html">Standard Model · what it does not cover</a></li>
+</ul>
+<p class="wiki-toc-group">4 · Physics contrast</p>
+<ul>
+<li><a href="eter-michelson-morley.html">Classical aether and Michelson–Morley</a></li>
+<li><a href="velocidad-luz-relatividad.html">c and relativity (measured vs TUEP)</a></li>
+<li><a href="masa-energia.html">E = mc² and the master equation</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Espura ↔ Standard Model comparison</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="constantes-h-G-ellP.html">Constants h, G, ℓ_P in TUEP</a></li>
+<li><a href="modelo-estandar-gravedad.html">Standard Model + gravity (open problem)</a></li>
+<li class="is-active"><a href="bell-correlaciones.html">Bell and correlations</a></li>
+<li><a href="ligo-ondas-gravitatorias.html">LIGO and gravitational waves</a></li>
+<li><a href="optica-dispersion.html">Continuous optics vs discrete network</a></li>
+</ul>
+<p class="wiki-toc-group">5 · Philosophy / ontology</p>
+<ul>
+<li><a href="sustancia-unica.html">Philosophy · Single substance</a></li>
+<li><a href="presente-global.html">Philosophy · Global present</a></li>
+<li><a href="determinismo-y-azar.html">Philosophy · Determinism and chance</a></li>
+<li><a href="bell-y-localidad.html">Philosophy · Bell and locality</a></li>
+<li><a href="eter-vs-sustancia.html">Philosophy · Ether vs substance</a></li>
+<li><a href="estatus-hipotetico.html">Philosophy · Hypothetical status</a></li>
+</ul>
+<p class="wiki-toc-group">Cited sources</p>
+<ul>
+<li><a href="ontologia-espacio-sustancia.html">Source · Space-as-substance ontology</a></li>
+<li><a href="sistema-hexa-numerico.html">Source · Hexa-numeric system</a></li>
+<li><a href="herencia-y-diferencias.html">Source · What TUEP formalizes</a></li>
+<li><a href="limites-afiliacion.html">Source · Affiliation limits</a></li>
+</ul>
+</nav>
+      </div>
+      <p class="wiki-side-foot">Formalized hypothesis · no empirical validation claimed</p>
+    </aside>
+
+    <main class="wiki-main">
+      <article class="wiki-article">
+        <header class="wiki-article-head">
+          <p class="wiki-kicker">4 · Physics contrast</p>
+          <h1>Bell and correlations</h1>
+          <p class="wiki-report">Canonical report: §13</p>
+        </header>
+        <div class="wiki-body">
+          <blockquote class="status-banner">Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation.</blockquote>
+<h2 id="at-a-glance">At a glance</h2>
+<ul>
+<li>- Bell-type experiments (Nobel 2022) <strong>rule out</strong> classical local realism with measurement independence.</li>
+<li>- The Standard Model / accepted QM reproduces $E(a,b)=-\cos(a-b)$ and $|S|\le 2\sqrt2$.</li>
+<li>- TUEP sketches three readings (single wave, network superdeterminism, Global Present) <strong>without</strong> closing Bell: there is not yet a network model with CHSH statistics or the Born rule.</li>
+<li>- Consistency: the <strong>gap</strong> (multiparticle wall) is declared; it is not sold as a solution.</li>
+</ul>
+<h2 id="development">Development</h2>
+<h3 id="1-definitions-consensus">1. Definitions (consensus)</h3>
+<p><strong>Bell premises:</strong> (i) locality, (ii) realism (predefined values), (iii) measurement independence.</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+|S|=|E(a,b)-E(a,b')+E(a',b)+E(a',b')|\le 2
+\quad\text{(local-realist)}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-bell-CHSH.en.svg" alt="CHSH inequality" loading="lazy" /></figure><p class="formula-viz__cap">One shared frame \(\mathcal{C}(\tau)\); no superluminal signal.</p></div></div>
+<p><strong>QM:</strong> $|S|_{\max}=2\sqrt2$, $E(a,b)=-\cos(a-b)$ (singlet).</p>
+<h3 id="2-definitions-tuep">2. Definitions (TUEP)</h3>
+<div class="table-wrap"><table>
+<tr><th>Reading</th><th>Premise loosened</th><th>Status</th></tr>
+<tr><td>$\Psi_{AB}[\mathcal C(\tau)]$ collective mode</td><td>Pair separability / realism</td><td>Sketch</td></tr>
+<tr><td>Network superdeterminism</td><td>Measurement independence</td><td>Speculative</td></tr>
+<tr><td>Simultaneous present $\tau$</td><td>Dynamical locality (global state)</td><td>Speculative</td></tr>
+</table></div>
+<h3 id="3-how-espura-sits-before-the-gap">3. How Espura sits before the gap</h3>
+<p>The gap is: “a local 3D network cannot carry entanglement”. Espura does <strong>not</strong> deny that as a theorem; it proposes reinterpretation lines and requires, to close them:</p>
+<ol>
+<li>1. Explicit model with $E(a,b)=-\cos(a-b)$.</li>
+<li>2. Born rule.</li>
+<li>3. Measurement problem.</li>
+<li>4. No signalling >$c$ (Axiom V).</li>
+</ol>
+<p>Until then, section 10 is a <strong>working hypothesis</strong>, not a result.</p>
+<h2 id="formulas">Formulas</h2>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\Psi_{AB}=\Psi_{AB}\big[\mathcal{C}(\tau)\big]
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-bell-CHSH.en.svg" alt="CHSH inequality" loading="lazy" /></figure><p class="formula-viz__cap">One shared frame \(\mathcal{C}(\tau)\); no superluminal signal.</p></div></div>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+E(a,b)=-\cos(a-b),\qquad |S|_{\max}^{\mathrm{QM}}=2\sqrt2
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-bell-CHSH.en.svg" alt="CHSH inequality" loading="lazy" /></figure><p class="formula-viz__cap">One shared frame \(\mathcal{C}(\tau)\); no superluminal signal.</p></div></div>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+c=\frac{\ell_P}{\Delta\tau}
+\quad\Rightarrow\quad
+\text{no perturbation > 1 cell/cycle (no signalling FTL)}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-c-train.en.svg" alt="Cell train: c = ℓ_P/Δτ" loading="lazy" /></figure><p class="formula-viz__cap">At most 1 cell per cycle Δτ.</p></div></div>
+<h2 id="contrast-with-the-accepted">Contrast with the accepted</h2>
+<div class="table-wrap"><table>
+<tr><th>Line</th><th>Honest relation</th></tr>
+<tr><td>QM / Bell experiments</td><td>Consensus: violation of local-realist inequalities</td></tr>
+<tr><td>Local hidden variables</td><td>Ruled out (loopholes closed in essentials)</td></tr>
+<tr><td>TUEP</td><td>Does not yet reproduce CHSH; three open readings</td></tr>
+<tr><td>Standard Model</td><td>Uses QM; does not “explain” the interpretation; neither does TUEP</td></tr>
+</table></div>
+<h2 id="falsifiability-and-risks">Falsifiability and risks</h2>
+<ul>
+<li>- Practical failure criterion: requiring a naive local-realist network model <strong>without</strong> dropping any Bell premise ⇒ incompatible with experiment.</li>
+<li>- Communication risk: never present this topic as “Espura explains entanglement”.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>- Report v3 §13; <a href="../apartados/10-correlaciones-cuanticas.md">10 · Quantum correlations</a>; <a href="../apartados/12-limitaciones-contraste.md">12 · Limitations</a>.</li>
+</ul>
+        </div>
+        
+        <nav class="wiki-pager" aria-label="Neighbors">
+          <a class="pager-prev" href="modelo-estandar-gravedad.html"><span>Previous</span><strong>Standard Model + gravity (open problem)</strong></a>
+<a class="pager-next" href="ligo-ondas-gravitatorias.html"><span>Next</span><strong>LIGO and gravitational waves</strong></a>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <div class="wiki-backdrop" data-wiki-backdrop hidden></div>
+
+  <div class="fig-modal" id="fig-modal" hidden>
+    <div class="fig-modal__backdrop" data-fig-close tabindex="-1"></div>
+    <div class="fig-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="fig-modal-title">
+      <button type="button" class="fig-modal__close" data-fig-close aria-label="Close"><span aria-hidden="true">×</span></button>
+      <h2 id="fig-modal-title" class="fig-modal__title"></h2>
+      <img class="fig-modal__img" alt="" />
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../../js/wiki.js?v=c4f7b887ea"></script>
+  
+</body>
+</html>

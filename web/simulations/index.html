@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Espura — Ondas en la red</title>
+  <meta name="description" content="Consola didáctica Espura / TUEP: malla esférica de disfenoides. Tres escalas de onda. Hipótesis formalizada, no validada." />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../site-header.css" />
+  <link rel="stylesheet" href="panel.css?v=plain-copy" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body data-preserve-title="1">
+  <div id="site-header" data-base="../" data-active="sims"></div>
+
+  <div class="scale-bar">
+    <div class="scale-bar__lead">
+      <span class="scale-bar__eyebrow">Consola TUEP</span>
+      <span class="scale-bar__title">Elige la escala</span>
+    </div>
+    <nav class="scale-nav" aria-label="Escala de onda">
+      <button type="button" class="scale-btn is-active" data-scale="min" id="btn-min">
+        <span class="scale-step" aria-hidden="true">1</span>
+        <span class="scale-thumb" aria-hidden="true">
+          <svg viewBox="0 0 72 44" width="72" height="44">
+            <defs>
+              <linearGradient id="g-beam" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#f5fbff"/>
+                <stop offset="40%" stop-color="#9ad7ff"/>
+                <stop offset="100%" stop-color="#e85a9a"/>
+              </linearGradient>
+            </defs>
+            <rect width="72" height="44" rx="6" fill="#070c11"/>
+            <path d="M6 22 C18 10, 28 34, 40 22 S58 10, 68 22" fill="none" stroke="url(#g-beam)" stroke-width="3.4" stroke-linecap="round"/>
+            <path d="M10 22 C20 30, 30 14, 40 22 S56 30, 64 22" fill="none" stroke="#ff6aa8" stroke-width="1.8" opacity="0.95" stroke-linecap="round"/>
+            <circle cx="8" cy="22" r="2.6" fill="#f5fbff"/>
+          </svg>
+        </span>
+        <span class="scale-copy">
+          <span class="scale-kicker" data-i18n="sims.scale.min.kicker">Escala de Planck</span>
+          <strong data-i18n="sims.scale.min.title">Tren de ondas</strong>
+          <span class="scale-hint" data-i18n="sims.scale.min.hint">muelle helicoidal · c = ℓ_P/Δτ</span>
+        </span>
+      </button>
+      <button type="button" class="scale-btn" data-scale="atom" id="btn-atom">
+        <span class="scale-step" aria-hidden="true">2</span>
+        <span class="scale-thumb" aria-hidden="true">
+          <svg viewBox="0 0 72 44" width="72" height="44">
+            <rect width="72" height="44" rx="6" fill="#070c11"/>
+            <ellipse cx="36" cy="22" rx="8" ry="17" fill="none" stroke="#e8a45a" stroke-width="2.2"/>
+            <ellipse cx="36" cy="22" rx="17" ry="8" fill="none" stroke="#c46ad0" stroke-width="2.2" transform="rotate(55 36 22)"/>
+            <ellipse cx="36" cy="22" rx="17" ry="8" fill="none" stroke="#8ec4d6" stroke-width="2.2" transform="rotate(-55 36 22)"/>
+            <circle cx="36" cy="22" r="3.4" fill="#fff0c8"/>
+          </svg>
+        </span>
+        <span class="scale-copy">
+          <span class="scale-kicker" data-i18n="sims.scale.atom.kicker">Escala atómica</span>
+          <strong data-i18n="sims.scale.atom.title">Átomo</strong>
+          <span class="scale-hint" data-i18n="sims.scale.atom.hint">ondas en órbitas · nudo = masa</span>
+        </span>
+      </button>
+      <button type="button" class="scale-btn" data-scale="macro" id="btn-macro">
+        <span class="scale-step" aria-hidden="true">3</span>
+        <span class="scale-thumb" aria-hidden="true">
+          <svg viewBox="0 0 72 44" width="72" height="44">
+            <rect width="72" height="44" rx="6" fill="#070c11"/>
+            <circle cx="28" cy="22" r="14" fill="none" stroke="#5ec4e0" stroke-width="2" opacity="0.55"/>
+            <circle cx="28" cy="22" r="8" fill="none" stroke="#7ad4f0" stroke-width="1.6" opacity="0.75"/>
+            <circle cx="28" cy="22" r="3.4" fill="#e8a45a"/>
+            <path d="M48 12 L40 20 M52 22 L42 22 M48 32 L40 24" stroke="#c9b08a" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/>
+          </svg>
+        </span>
+        <span class="scale-copy">
+          <span class="scale-kicker" data-i18n="sims.scale.macro.kicker">Macroescala</span>
+          <strong data-i18n="sims.scale.macro.title">Gravedad</strong>
+          <span class="scale-hint" data-i18n="sims.scale.macro.hint">empuje · agujero · ondas G</span>
+        </span>
+      </button>
+      <button type="button" class="scale-btn" data-scale="bridges" id="btn-bridges">
+        <span class="scale-step" aria-hidden="true">4</span>
+        <span class="scale-thumb" aria-hidden="true">
+          <svg viewBox="0 0 72 44" width="72" height="44">
+            <rect width="72" height="44" rx="6" fill="#070c11"/>
+            <rect x="8" y="28" width="10" height="6" rx="1" fill="#3a6a80"/>
+            <rect x="20" y="28" width="10" height="6" rx="1" fill="#8ec4d6"/>
+            <rect x="32" y="28" width="10" height="6" rx="1" fill="#2a3a48"/>
+            <circle cx="18" cy="14" r="5" fill="none" stroke="#e8a45a" stroke-width="1.8"/>
+            <circle cx="52" cy="14" r="5" fill="none" stroke="#5ec4e0" stroke-width="1.8"/>
+            <path d="M24 14 H46" stroke="#6a8090" stroke-width="1.4" stroke-dasharray="3 2"/>
+            <circle cx="36" cy="6" r="2.2" fill="#ffe8b0"/>
+          </svg>
+        </span>
+        <span class="scale-copy">
+          <span class="scale-kicker">Puentes TUEP</span>
+          <strong>Fundamentos</strong>
+          <span class="scale-hint">c · τ · σ · Bell · MO</span>
+        </span>
+      </button>
+      <button type="button" class="scale-btn" data-scale="falsify" id="btn-falsify">
+        <span class="scale-step" aria-hidden="true">5</span>
+        <span class="scale-thumb" aria-hidden="true">
+          <svg viewBox="0 0 72 44" width="72" height="44">
+            <rect width="72" height="44" rx="6" fill="#070c11"/>
+            <path d="M10 32 L22 18 L34 26 L48 12 L62 22" fill="none" stroke="#d4a35a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="10" y1="34" x2="62" y2="34" stroke="#2a3a48" stroke-width="1"/>
+            <line x1="10" y1="12" x2="10" y2="34" stroke="#2a3a48" stroke-width="1"/>
+            <line x1="8" y1="20" x2="64" y2="20" stroke="#e85a9a" stroke-width="1" stroke-dasharray="3 3" opacity="0.85"/>
+          </svg>
+        </span>
+        <span class="scale-copy">
+          <span class="scale-kicker" data-i18n="sims.scale.falsify.kicker">Contraste empírico</span>
+          <strong data-i18n="sims.scale.falsify.title">F1–F6</strong>
+          <span class="scale-hint" data-i18n="sims.scale.falsify.hint">modelos · cotas · huecos</span>
+        </span>
+      </button>
+    </nav>
+    <div class="scale-meta">
+      <span class="badge" data-i18n="sims.badge">hipotético · didáctico</span>
+      <span class="badge tau" id="tau-badge">τ = 0</span>
+    </div>
+  </div>
+
+  <main class="stage" aria-label="Consola de simulaciones">
+    <aside class="sim-sidebar" id="sim-sidebar" aria-label="Controles y leyendas">
+      <header class="side-head hud" aria-live="polite">
+        <p class="side-label">Ahora</p>
+        <h1 id="hud-title">Escala de Planck</h1>
+        <p id="hud-line" class="hud-line">Tren de onda · malla fija</p>
+      </header>
+
+      <section class="side-section" id="sec-tools" hidden>
+        <h2 class="side-label">Acciones</h2>
+        <div class="atom-tools" id="atom-tools">
+          <button type="button" class="chip chip--accent" data-atom-tool="collide">Colisión</button>
+          <button type="button" class="chip chip--pause" id="atom-pause-btn" aria-pressed="false">Pausa</button>
+        </div>
+      </section>
+
+      <section class="side-section" id="sec-opts" hidden>
+        <h2 class="side-label" id="sec-opts-label">Elegir modo</h2>
+        <div class="dock-opts" id="dock-opts"></div>
+      </section>
+
+      <section class="side-section side-section--sub" id="sec-bridge-sub" hidden>
+        <div class="bridge-sub" id="bridge-sub">
+          <p class="bridge-sub__kicker" id="bridge-sub-kicker">Régimen del tensor</p>
+          <p class="bridge-sub__hint" id="bridge-sub-hint">Elige cómo se lee la misma tensión σᵢⱼ</p>
+          <div class="bridge-sub__opts" id="bridge-sub-opts"></div>
+        </div>
+      </section>
+
+      <section class="side-section" id="sec-collide" hidden>
+        <div class="collide-side" id="collide-side">
+          <button type="button" class="chip chip--vista" data-atom-tool="atom" id="atom-tool-back">
+            Vista inicial
+          </button>
+          <aside class="collide-legend" id="collide-legend" aria-live="polite">
+            <p class="collide-legend__phase" id="collide-phase">—</p>
+            <p class="collide-legend__detail" id="collide-detail"></p>
+            <ul class="collide-legend__list" id="collide-products"></ul>
+            <p class="collide-legend__note">Didáctico · no es un LHC real · armónicos ≠ catálogo PDG</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="side-section side-section--live" id="sec-live" hidden>
+        <aside class="sim-live-eq" id="sim-live-eq" aria-label="Ecuaciones en vivo">
+          <p class="sim-live-eq__kicker">En vivo · hipotético</p>
+          <div class="sim-live-eq__body" id="sim-live-eq-body"></div>
+        </aside>
+      </section>
+
+      <section class="side-section side-section--legend" id="sec-legend">
+        <aside class="sim-legend" id="sim-legend" aria-label="Leyenda de la simulación">
+          <p class="sim-legend__kicker">En pocas palabras</p>
+          <p class="sim-legend__what" id="sim-legend-what"></p>
+          <ul class="sim-legend__keys" id="sim-legend-keys"></ul>
+          <p class="sim-legend__note" id="sim-legend-note">Hipótesis TUEP · didáctico · no validado</p>
+        </aside>
+      </section>
+    </aside>
+
+    <section class="sim-main" id="sim-main" aria-label="Vista de simulación">
+      <div id="viewport" class="viewport"></div>
+      <div class="split-labels" id="split-labels" hidden aria-hidden="true">
+        <span class="split-label split-label--macro">Planck · red 2D / línea-horizonte</span>
+        <span class="split-label split-label--inset">Macro · disco espiral + vectores</span>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="../site-header.js"></script>
+  <script src="../i18n.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

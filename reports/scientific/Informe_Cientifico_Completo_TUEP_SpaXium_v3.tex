@@ -1,0 +1,31 @@
+% Fuente LaTeX (esqueleto) — TUEP-SpaXium v3.0
+% Para compilación completa use el HTML/PDF generado o convierta el .md con pandoc:
+%   pandoc Informe_Cientifico_Completo_TUEP_SpaXium_v3.md -o informe.pdf --pdf-engine=xelatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{geometry,hyperref,booktabs,graphicx}
+\geometry{margin=2.2cm}
+\title{Teoría Unificada del Espacio Puro (TUEP--SpaXium)\\Informe Científico Completo v3.0}
+\author{Memoria para comité científico}
+\date{28 de noviembre de 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Formalización de un sustrato espacial tridimensional cuantizado en disfenoides tetragonales a escala de Planck, sin dimensión temporal física, con unificación de las cuatro fuerzas mediante el tensor de presión espacial $\sigma_{ij}$. Ecuación maestra: $E=\mathcal{T}(l_P/\Delta\tau)^2\equiv\mathcal{T}c^2$.
+\end{abstract}
+\section*{Nota}
+El contenido exhaustivo (16 secciones + apéndices A--E) está en el PDF/HTML hermano de este archivo:
+\texttt{Informe\_Cientifico\_Completo\_TUEP\_SpaXium\_v3.pdf}.
+Recompile desde el Markdown con pandoc para obtener un \LaTeX{} expandido sección a sección.
+\section{Ecuación maestra}
+\begin{equation}
+E=\mathcal{T}\left(\frac{l_P}{\Delta\tau}\right)^{2}\equiv\mathcal{T}\,c^{2}
+\end{equation}
+\section{Tensor unificado}
+\begin{equation}
+\sigma_{ij}=\begin{pmatrix}P+h_{+} & h_{\times} & 0 \\ h_{\times} & P-h_{+} & 0 \\ 0 & 0 & P\end{pmatrix}
+\end{equation}
+\end{document}

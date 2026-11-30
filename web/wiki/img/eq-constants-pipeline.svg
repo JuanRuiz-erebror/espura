@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" role="img" aria-hidden="true">
+  <title>Pipeline hipotético para explicar valores</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
+  <text x="180" y="22" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600">Pipeline hipotético para explicar valores</text>
+  <rect x="16" y="55" width="72" height="44" rx="6" fill="rgba(212,163,90,0.15)" stroke="#d4a35a"/>
+  <text x="52" y="82" text-anchor="middle" fill="#d4a35a" font-size="11" font-family="system-ui,sans-serif">σ · P₀</text>
+  <path d="M92 77 L108 77" stroke="#8aa0b4" stroke-width="1.5"/>
+  <rect x="112" y="55" width="72" height="44" rx="6" fill="rgba(232,90,154,0.12)" stroke="#e85a9a"/>
+  <text x="148" y="82" text-anchor="middle" fill="#e85a9a" font-size="11" font-family="system-ui,sans-serif">G_eff</text>
+  <path d="M188 77 L204 77" stroke="#8aa0b4" stroke-width="1.5"/>
+  <rect x="208" y="55" width="72" height="44" rx="6" fill="rgba(201,176,138,0.15)" stroke="#c9b08a"/>
+  <text x="244" y="82" text-anchor="middle" fill="#c9b08a" font-size="11" font-family="system-ui,sans-serif">ℏ_eff</text>
+  <path d="M284 77 L300 77" stroke="#8aa0b4" stroke-width="1.5"/>
+  <rect x="304" y="55" width="40" height="44" rx="6" fill="rgba(126,182,201,0.15)" stroke="#7eb6c9"/>
+  <text x="324" y="82" text-anchor="middle" fill="#7eb6c9" font-size="11" font-family="system-ui,sans-serif">ℓ_P</text>
+  <text x="180" y="130" text-anchor="middle" fill="#8aa0b4" font-size="11" font-family="system-ui,sans-serif">hoy el círculo está abierto: ℓ_P y c medido son inputs</text>
+  <text x="180" y="155" text-anchor="middle" fill="#8aa0b4" font-size="11" font-family="system-ui,sans-serif">criterio: número sin ajustar a G o h de entrada</text>
+  <text x="180" y="180" text-anchor="middle" fill="#d4a35a" font-size="10.5" font-family="system-ui,sans-serif">+ exclusión por F1–F6</text>
+  <text x="180" y="198" text-anchor="middle" fill="#8aa0b4" font-size="10" font-family="system-ui,sans-serif">estatus: pendiente · no afirmado</text>
+</svg>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Axioma IV · Ciclos discretos — Wiki Espura</title>
+  <meta name="description" content="Wiki Espura / TUEP: Axioma IV · Ciclos discretos. Hipótesis formalizada; no validación empírica." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../site-header.css" />
+  <link rel="stylesheet" href="../css/wiki.css?v=9e802ef16a" />
+  
+</head>
+<body class="wiki-page" data-demo="present" data-lang="es">
+  <div id="site-header" data-base="../../" data-active="wiki" data-menu="1" data-menu-label="Abrir índice" data-lang="es" data-lang-es="#" data-lang-en="../en/pages/IV-ciclos.html" data-pdf="../pdf/IV-ciclos.pdf" data-pdf-label="PDF"></div>
+  <script type="module" src="../../site-header.js"></script>
+  <div class="wiki-app">
+    <aside class="wiki-side" aria-label="Wiki index">
+      <div class="wiki-side-scroll">
+        <nav class="wiki-toc">
+<p class="wiki-toc-group">Empieza aquí</p>
+<ul>
+<li><a href="00-indice.html">Empieza aquí · el camino</a></li>
+<li><a href="glosario.html">Glosario TUEP</a> <span class="stub-tag">stub</span></li>
+</ul>
+<p class="wiki-toc-group">1 · Axiomas (la base)</p>
+<ul>
+<li><a href="I-sustancialidad.html">Axioma I · Sustancialidad única</a></li>
+<li><a href="II-disfenoides.html">Axioma II · Disfenoides rígidos</a></li>
+<li><a href="III-sin-tiempo.html">Axioma III · Sin tiempo dimensional</a></li>
+<li class="is-active"><a href="IV-ciclos.html">Axioma IV · Ciclos discretos</a></li>
+<li><a href="V-velocidad-c.html">Axioma V · Origen de c</a></li>
+<li><a href="VI-tensor-sigma.html">Axioma VI · Tensor σᵢⱼ</a></li>
+</ul>
+<p class="wiki-toc-group">2 · Apartados (el desarrollo)</p>
+<ul>
+<li><a href="01-geometria-disfenoides.html">01 · Geometría del disfenoides</a></li>
+<li><a href="02-cuantizacion-area-volumen.html">02 · Cuantización de área y volumen</a></li>
+<li><a href="03-dinamica-tension.html">03 · Dinámica de tensión / distensión</a></li>
+<li><a href="04-ondas-hertzianas.html">04 · Ondas hertzianas</a></li>
+<li><a href="05-materia-atomos-espin.html">05 · Materia, átomos y espín ½</a></li>
+<li><a href="06-ecuacion-maestra.html">06 · Ecuación maestra E = 𝒯 · c²</a></li>
+<li><a href="07-unificacion-fuerzas.html">07 · Unificación de fuerzas</a></li>
+<li><a href="08-gravedad-subpresion.html">08 · Gravedad por subpresión</a></li>
+<li><a href="09-dilatacion-mecanica.html">09 · Dilatación mecánica</a></li>
+<li><a href="10-correlaciones-cuanticas.html">10 · Correlaciones cuánticas</a></li>
+<li><a href="11-falsabilidad-F1-F6.html">11 · Falsabilidad F1–F6</a></li>
+<li><a href="12-limitaciones-contraste.html">12 · Limitaciones y contraste</a></li>
+</ul>
+<p class="wiki-toc-group">3 · Modelo Estándar (consenso)</p>
+<ul>
+<li><a href="modelo-estandar-hoy.html">Modelo Estándar · qué dice hoy</a></li>
+<li><a href="particulas-y-fuerzas.html">Modelo Estándar · partículas y fuerzas</a></li>
+<li><a href="limites-abiertos-del-me.html">Modelo Estándar · lo que no cubre</a></li>
+</ul>
+<p class="wiki-toc-group">4 · Física de contraste</p>
+<ul>
+<li><a href="eter-michelson-morley.html">Éter clásico y Michelson–Morley</a></li>
+<li><a href="velocidad-luz-relatividad.html">c y relatividad (lo medido vs TUEP)</a></li>
+<li><a href="masa-energia.html">E = mc² y la ecuación maestra</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Comparación Espura ↔ Modelo Estándar</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Correlación Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="constantes-h-G-ellP.html">Constantes h, G, ℓ_P en TUEP</a></li>
+<li><a href="modelo-estandar-gravedad.html">Modelo Estándar + gravedad (problema abierto)</a></li>
+<li><a href="bell-correlaciones.html">Bell y correlaciones</a></li>
+<li><a href="ligo-ondas-gravitatorias.html">LIGO y ondas gravitatorias</a></li>
+<li><a href="optica-dispersion.html">Óptica continua vs red discreta</a></li>
+</ul>
+<p class="wiki-toc-group">5 · Filosofía / ontología</p>
+<ul>
+<li><a href="sustancia-unica.html">Filosofía · Sustancia única</a></li>
+<li><a href="presente-global.html">Filosofía · Presente global</a></li>
+<li><a href="determinismo-y-azar.html">Filosofía · Determinismo y azar</a></li>
+<li><a href="bell-y-localidad.html">Filosofía · Bell y localidad</a></li>
+<li><a href="eter-vs-sustancia.html">Filosofía · Éter vs sustancia</a></li>
+<li><a href="estatus-hipotetico.html">Filosofía · Estatus hipotético</a></li>
+</ul>
+<p class="wiki-toc-group">Fuentes citadas</p>
+<ul>
+<li><a href="ontologia-espacio-sustancia.html">Fuente · Ontología del Espacio-sustancia</a></li>
+<li><a href="sistema-hexa-numerico.html">Fuente · Sistema hexa-numérico</a></li>
+<li><a href="herencia-y-diferencias.html">Fuente · Qué se formaliza en TUEP</a></li>
+<li><a href="limites-afiliacion.html">Fuente · Límites de afiliación</a></li>
+</ul>
+</nav>
+      </div>
+      <p class="wiki-side-foot">Hipótesis formalizada · sin validación empírica</p>
+    </aside>
+
+    <main class="wiki-main">
+      <article class="wiki-article">
+        <header class="wiki-article-head">
+          <p class="wiki-kicker">1 · Axiomas (la base)</p>
+          <h1>Axioma IV · Ciclos discretos</h1>
+          <p class="wiki-report">Informe canónico: §3, §6</p>
+        </header>
+        <div class="wiki-body">
+          <blockquote class="status-banner">Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica. Las ecuaciones de actualización son un modelo propuesto; su estabilidad numérica y su medida de «tensión total» siguen por fijar.</blockquote>
+<h2 id="la-idea-simple">La idea simple</h2>
+<p>Si el universo avanza fotograma a fotograma (Axioma III), hace falta una <strong>regla</strong> que convierta un fotograma en el siguiente. Imagina una enorme cuadrícula de bombillas donde, a cada golpe de un metrónomo universal, cada bombilla decide su nuevo estado mirando <strong>solo a sus vecinas más próximas</strong>. Todas deciden a la vez. Ese golpe de metrónomo es un <strong>ciclo</strong>.</p>
+<p>Como cada celda solo se entera de lo que pasa justo a su lado, un empujón en un punto se transmite de vecina en vecina, igual que una ola se abre paso en un estanque. Así nacen las ondas. Además, la regla admite «nudos»: patrones que se quedan atrapados y no se deshacen, y que más adelante serán la materia.</p>
+<p>Hay un detalle de contabilidad: la tensión total no se crea ni se destruye de un ciclo al siguiente, solo se reparte, como el dinero que pasa de una cuenta a otra. La malla, recuerda, sigue siendo rígida: lo que se actualiza es la tensión, no la geometría.</p>
+<h2 id="en-una-mirada">En una mirada</h2>
+<ul>
+<li>- Todo el Espacio se actualiza <strong>a la vez</strong>, en pasos o <strong>ciclos</strong>.</li>
+<li>- Cada celda solo mira a sus <strong>vecinas</strong> (las que comparten cara con ella).</li>
+<li>- De esta regla salen <strong>ondas</strong> que se propagan de celda en celda.</li>
+<li>- La regla permite <strong>nudos estables</strong>: candidatos a ser la materia.</li>
+<li>- La tensión total se <strong>conserva</strong>; la malla sigue <strong>fija</strong>.</li>
+</ul>
+<h2 id="dónde-encaja-en-el-camino">Dónde encaja en el camino</h2>
+<p>Ya sabes que todo es Espacio (I), hecho de celdas rígidas (II) y ordenado por un contador común (III). Este axioma pone la <strong>regla del juego</strong>: lo que cambia de un ciclo al siguiente, siempre con información local. Lo siguiente (Axioma V) muestra una consecuencia inmediata: si la información solo salta de celda en celda, existe una velocidad máxima, la de la luz. Hilo general: <strong>Espacio → celdas → solo tensión → luz, materia y gravedad</strong>.</p>
+<h2 id="enunciado">Enunciado</h2>
+<p>El cambio se indexa por \(\tau\in\mathbb{N}\). La transición del Presente \(\tau\) al \(\tau+1\) es una actualización simultánea de toda la red, sujeta a conservación global de la tensión elástica total (salvo términos fuente topológicos acotados).</p>
+<p><strong>Formulación</strong> (informe v3, §3).</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\mathcal{C}(\tau)\longmapsto\mathcal{C}(\tau+1)\ \text{(simultánea)},\qquad \sum_i\mathcal{H}_i(\tau+1)=\sum_i\mathcal{H}_i(\tau)+S_{\mathrm{top}}.
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-presente.svg" alt="Presente global frente a Minkowski" loading="lazy" /></figure><p class="formula-viz__cap">Lo fundamental es la foto 𝒞(τ) de la red, no una métrica 3+1.</p></div></div>
+<p>Aquí \(\mathcal{H}_i\) es la tensión elástica local de la celda \(i\) y \(S_{\mathrm{top}}\) el término fuente topológico acotado. La segunda igualdad es la forma esquemática del enunciado: la definición precisa de \(\mathcal{H}\) es trabajo abierto.</p>
+<h2 id="desarrollo">Desarrollo</h2>
+<h3 id="primero-en-palabras-claras">Primero en palabras claras</h3>
+<p>La regla de cada ciclo, en tres pasos:</p>
+<ol>
+<li>1. <strong>Mirar:</strong> cada celda lee lo que le llega de sus cuatro vecinas por cara.</li>
+<li>2. <strong>Combinar:</strong> suma esas aportaciones y añade un efecto «recuperador» que, cuando es lo bastante fuerte, permite que se formen nudos estables.</li>
+<li>3. <strong>Actualizar:</strong> todas las celdas escriben su nuevo estado al mismo tiempo.</li>
+</ol>
+<p>Las ecuaciones de más abajo son la versión precisa de estos tres pasos. Con ellas todavía hay trabajo abierto (por ejemplo, la estabilidad numérica), y conviene decirlo ya: es un modelo propuesto, no uno ajustado a datos.</p>
+<h3 id="el-argumento-paso-a-paso">El argumento, paso a paso</h3>
+<p>El Axioma III elimina el tiempo como dimensión. Pero un universo sin tiempo geométrico necesita <strong>algún generador de cambio</strong>. Ese generador es el contador \(\tau\): cada «tic» global actualiza a la vez todas las celdas. No hay una flecha que viaja por una dimensión; hay una regla que transforma un estado en el siguiente.</p>
+<p>La regla es <strong>local</strong>: cada celda se actualiza solo con información de sus vecinas inmediatas (las 4 que comparten cara). La <strong>simultaneidad</strong> es de la red (todas las celdas se actualizan con el mismo \(\tau\)); la <strong>localidad</strong> es de la información (nada llega más lejos que una celda por ciclo; Axioma V).</p>
+<h3 id="variables-de-estado">Variables de estado</h3>
+<p>Para cada celda \(i\) en el Presente \(\tau\) (informe §6.1):</p>
+<ul>
+<li>- \(U_i(\tau)\in SU(2)\): orientación / torsión interna (fase).</li>
+<li>- \(\Theta_i(\tau)\): ángulo escalar de torsión asociado.</li>
+<li>- \(\mathcal{T}_{ij}(\tau)\): flujo de tensión por la cara compartida \(\langle i,j\rangle\).</li>
+<li>- \(\psi_i(\tau)\): sobrepresión (+) / subpresión (−) escalar (traza de \(\sigma\)).</li>
+</ul>
+<h3 id="regla-de-actualización">Regla de actualización</h3>
+<p>La <strong>ecuación maestra de actualización</strong> (Eq. 5 del informe) es</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+U_i(\tau+1)=U_i(\tau)\cdot\exp\!\Big(-i\alpha\sum_{j\in\partial i}\mathcal{T}_{ij}(\tau)-i\beta\sin\Theta_i(\tau)\Big).
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-cycle-U.svg" alt="Actualización local de la fase interna" loading="lazy" /></figure><p class="formula-viz__cap">Los flujos de las caras vecinas giran U_i en cada ciclo.</p></div></div>
+<p>El primer término suma el flujo recibido por las caras de la celda; el segundo es un potencial periódico no lineal que permite <strong>confinamiento de solitones</strong> (nudos, que luego son la materia: Axioma I, \(m\leftrightarrow\mathcal{T}_{\text{nudo}}\)). \(\alpha\) y \(\beta\) son constantes de acoplo y de no linealidad.</p>
+<h3 id="ondas">Ondas</h3>
+<p>Linealizando en \(\psi_i\) respecto a la presión basal \(P_0\) se obtiene (Eq. 6) el sistema de osciladores acoplados</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\frac{\psi_i(\tau+1)-2\psi_i(\tau)+\psi_i(\tau-1)}{\Delta\tau^{2}}=\frac{c^{2}}{l_P^{2}}\sum_{j\in\partial i}\bigl(\psi_j(\tau)-\psi_i(\tau)\bigr)-\omega_0^{2}\sin\psi_i(\tau).
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-wave-sine.svg" alt="Onda continua con término no lineal" loading="lazy" /></figure><p class="formula-viz__cap">La geometría no se mueve; viaja el patrón de presión ψ.</p></div></div>
+<p>Como \(c=l_P/\Delta\tau\), el factor \(c^{2}/l_P^{2}=1/\Delta\tau^{2}\). Despejando se obtiene un paso explícito:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\psi_i(\tau+1)=2\psi_i(\tau)-\psi_i(\tau-1)+\sum_{j\in\partial i}\bigl(\psi_j(\tau)-\psi_i(\tau)\bigr)-\Delta\tau^{2}\omega_0^{2}\sin\psi_i(\tau).
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-wave-update.svg" alt="Actualización discreta ψ(τ+1)" loading="lazy" /></figure><p class="formula-viz__cap">La geometría no se mueve; viaja el patrón de presión ψ.</p></div></div>
+<p>Observaciones:</p>
+<ul>
+<li>- La ecuación es de segundo orden en \(\tau\): el estado \(\mathcal{C}(\tau)\) debe incluir \(\psi_i(\tau-1)\) (o una variable conjugada) para que la transición sea de primer orden.</li>
+<li>- La malla no se mueve: la «onda» es la cascada de activación de caras y aristas.</li>
+<li>- <em>Nota de esta wiki (a verificar):</em> con coeficiente de acoplo unidad y grado 4 por celda, un esquema explícito de este tipo puede situarse en el borde o más allá del límite de estabilidad tipo CFL. Por eso la normalización exacta (geometría del disfenoides frente a \(c=l_P/\Delta\tau\)) y la estabilidad numérica figuran como riesgos abiertos.</li>
+</ul>
+<h3 id="conservación">Conservación</h3>
+<p>Sin fuentes topológicas la tensión total se mantiene ciclo a ciclo. Con fuentes, la variación está acotada por \(S_{\mathrm{top}}\). En código, una violación de conservación sin topología se interpreta como <strong>bug</strong>, no como física.</p>
+<h3 id="encaje-en-el-sistema">Encaje en el sistema</h3>
+<div class="table-wrap"><table>
+<tr><th>Se apoya en</th><th>Sirve para</th></tr>
+<tr><td>Axiomas I–III</td><td>Velocidad \(c\) (V), dinámica de tensión (§6), ondas hertzianas (§7), ecuación maestra \(E=\mathcal{T}c^2\)</td></tr>
+<tr><td>Vecindad por caras (II)</td><td>Propagación acotada</td></tr>
+</table></div>
+<h2 id="fórmulas">Fórmulas</h2>
+<p>Actualización de la fase interna (Eq. 5):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+U_i(\tau+1)=U_i(\tau)\cdot\exp\!\Big(-i\alpha\sum_{j\in\partial i}\mathcal{T}_{ij}(\tau)-i\beta\sin\Theta_i(\tau)\Big).
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-cycle-U.svg" alt="Actualización local de la fase interna" loading="lazy" /></figure><p class="formula-viz__cap">Los flujos de las caras vecinas giran U_i en cada ciclo.</p></div></div>
+<p>Ecuación de onda discreta (Eq. 6) y relación de dispersión lineal (Eq. 7):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\omega(k)=\frac{2c}{l_P}\left|\sin\!\left(\frac{k\,l_P}{2}\right)\right|.
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-dispersion.svg" alt="Dispersión de la red (datos)" loading="lazy" /></figure><p class="formula-viz__cap">Curva calculada ω(k) frente a ck.</p></div></div>
+<p>Límite de ondas largas (\(k\,l_P\ll1\)): \(\omega\approx ck\), sin dispersión. Para \(\lambda\to2l_P\): corte de Bragg y velocidad de grupo \(\to0\).</p>
+<p>Escala del ciclo (valor de referencia derivado de \(c=l_P/\Delta\tau\), con \(l_P\simeq1{,}616\times10^{-35}\,\mathrm{m}\)):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\Delta\tau=\frac{l_P}{c}\approx5{,}39\times10^{-44}\,\mathrm{s}.
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/ax-2.svg" alt="Esquema de la malla rígida" loading="lazy" /></figure><p class="formula-viz__cap">Apoyo geométrico didáctico; no es una medida.</p></div></div>
+<p>(El valor numérico de \(\Delta\tau\) es una consecuencia de adoptar \(c\) medida y \(l_P\) de Planck; el ciclo no es un tiempo físico medible directamente.)</p>
+<h2 id="figura">Figura</h2>
+<p><figure class="wiki-fig"><img class="fig-zoom" src="../img/ax-4.svg" alt="Ciclos τ: actualización simultánea de toda la red" loading="lazy" /></figure></p>
+<p><em>Esquema didáctico de la actualización por ciclos. No es una medida ni una simulación.</em></p>
+<h2 id="contraste-con-lo-aceptado">Contraste con lo aceptado</h2>
+<div class="table-wrap"><table>
+<tr><th>Línea</th><th>Relación honesta</th></tr>
+<tr><td>Autómatas celulares / superdeterminismo ('t Hooft)</td><td>Afinidad determinista: universo como regla local discreta. Compartir estructura no implica compartir validez.</td></tr>
+<tr><td>Teoría de campos continua (QFT, RG)</td><td>Contraste: el consenso usa ecuaciones continuas; aquí se busca el <strong>límite de ondas largas</strong> de la red que las reproduzca.</td></tr>
+<tr><td>Redes de espín, CDT</td><td>Discretizaciones afines; en TUEP el tiempo no es una dimensión de la red.</td></tr>
+<tr><td>Skyrme / solitones bariónicos</td><td>Herramienta: el potencial \(\sin\Theta\) admite kinks y skyrmiones.</td></tr>
+<tr><td>Sine-Gordon</td><td>Modelo de referencia para el término no lineal.</td></tr>
+</table></div>
+<h2 id="falsabilidad-y-riesgos">Falsabilidad y riesgos</h2>
+<ul>
+<li>- <strong>Criterio implicado:</strong> F2 (dispersión de rayos gamma de GRB, Fermi-LAT): la red predice \(\omega(k)\approx ck\) a baja energía con correcciones de orden \((k\,l_P)^2\); si la fenomenología observada es más restrictiva que lo que permite la red, la elección de red/regla cae.</li>
+<li>- <strong>Relación con F1/F3:</strong> cualquier red discreta fija puede dejar rastros (anisotropía, pixelación) que deben ser compatibles con las cotas actuales.</li>
+<li>- <strong>Trabajo abierto:</strong></li>
+</ul>
+<p>  - Estabilidad numérica de la actualización y fijación de \(\alpha\), \(\beta\), \(\omega_0\) y \(\Delta\tau\).</p>
+<p>  - Definir bien la medida de «tensión total» \(\mathcal{H}\).</p>
+<p>  - Mostrar que el límite continuo es el esperado (Apéndice C.1 del informe).</p>
+<ul>
+<li>- <strong>Criterio de bug:</strong> violación de conservación sin topología es error de implementación.</li>
+</ul>
+<h2 id="referencias">Referencias</h2>
+<ul>
+<li>- Informe científico Espura / TUEP v3, §3 (Axioma IV), §6 (Eq. 5–7), §8.1 (solitones), Apéndice C.1 (límite continuo), §14.</li>
+<li>- Memoria técnica: <code>studies/defense/axiomas/IV-ciclos/memoria.md</code>.</li>
+<li>- 't Hooft (superdeterminismo, autómatas celulares); Skyrme; ver Apéndice E del informe.</li>
+</ul>
+        </div>
+        
+      <section class="wiki-demo" data-demo-root="present" aria-label="Demostración gráfica">
+        <h2>Demostración gráfica</h2>
+        <p class="wiki-demo-note">Mini-demo didáctica — no es un motor físico completo.</p>
+        <div class="wiki-demo-stage" id="demo-stage"></div>
+      </section>
+        <nav class="wiki-pager" aria-label="Neighbors">
+          <a class="pager-prev" href="III-sin-tiempo.html"><span>Anterior</span><strong>Axioma III · Sin tiempo dimensional</strong></a>
+<a class="pager-next" href="V-velocidad-c.html"><span>Siguiente</span><strong>Axioma V · Origen de c</strong></a>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <div class="wiki-backdrop" data-wiki-backdrop hidden></div>
+
+  <div class="fig-modal" id="fig-modal" hidden>
+    <div class="fig-modal__backdrop" data-fig-close tabindex="-1"></div>
+    <div class="fig-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="fig-modal-title">
+      <button type="button" class="fig-modal__close" data-fig-close aria-label="Close"><span aria-hidden="true">×</span></button>
+      <h2 id="fig-modal-title" class="fig-modal__title"></h2>
+      <img class="fig-modal__img" alt="" />
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../js/wiki.js?v=c4f7b887ea"></script>
+  <script defer src="../js/demos/present.js"></script>
+</body>
+</html>

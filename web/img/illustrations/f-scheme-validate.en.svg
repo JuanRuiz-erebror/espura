@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-hidden="true">
+  <title>F1–F6 contrast scheme</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
+  <text x="180" y="22" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600">F1–F6 contrast scheme</text>
+  <text x="180" y="48" text-anchor="middle" fill="#8aa0b4" font-size="11" font-family="system-ui,sans-serif">effect → observable → bound → TUEP prediction</text>
+  <rect x="20" y="70" width="70" height="50" rx="6" fill="rgba(212,163,90,0.12)" stroke="#d4a35a"/>
+  <text x="55" y="100" text-anchor="middle" fill="#d4a35a" font-size="11" font-family="system-ui,sans-serif">effect</text>
+  <path d="M95 95 L115 95" stroke="#8aa0b4" stroke-width="1.5"/>
+  <rect x="120" y="70" width="70" height="50" rx="6" fill="rgba(126,182,201,0.12)" stroke="#7eb6c9"/>
+  <text x="155" y="100" text-anchor="middle" fill="#7eb6c9" font-size="11" font-family="system-ui,sans-serif">data</text>
+  <path d="M195 95 L215 95" stroke="#8aa0b4" stroke-width="1.5"/>
+  <rect x="220" y="70" width="55" height="50" rx="6" fill="rgba(232,90,154,0.1)" stroke="#e85a9a"/>
+  <text x="247" y="100" text-anchor="middle" fill="#e85a9a" font-size="11" font-family="system-ui,sans-serif">bound</text>
+  <path d="M280 95 L300 95" stroke="#8aa0b4" stroke-width="1.5"/>
+  <rect x="300" y="70" width="40" height="50" rx="6" fill="rgba(184,212,168,0.12)" stroke="#b8d4a8"/>
+  <text x="320" y="100" text-anchor="middle" fill="#b8d4a8" font-size="10" font-family="system-ui,sans-serif">pred</text>
+  <text x="180" y="150" text-anchor="middle" fill="#b8d4a8" font-size="11" font-family="system-ui,sans-serif">pred ≤ bound → not excluded yet</text>
+  <text x="180" y="170" text-anchor="middle" fill="#8ec4d6" font-size="11" font-family="system-ui,sans-serif">no pred → cannot test yet</text>
+  <text x="180" y="190" text-anchor="middle" fill="#ffb0c8" font-size="11" font-family="system-ui,sans-serif">pred &gt; bound → tension / fail</text>
+</svg>

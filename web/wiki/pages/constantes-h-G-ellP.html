@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Constantes h, G, ℓ_P en TUEP — Wiki Espura</title>
+  <meta name="description" content="Wiki Espura / TUEP: Constantes h, G, ℓ_P en TUEP. Hipótesis formalizada; no validación empírica." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../site-header.css" />
+  <link rel="stylesheet" href="../css/wiki.css?v=9e802ef16a" />
+  
+</head>
+<body class="wiki-page" data-demo="" data-lang="es">
+  <div id="site-header" data-base="../../" data-active="wiki" data-menu="1" data-menu-label="Abrir índice" data-lang="es" data-lang-es="#" data-lang-en="../en/pages/constantes-h-G-ellP.html" data-pdf="../pdf/constantes-h-G-ellP.pdf" data-pdf-label="PDF"></div>
+  <script type="module" src="../../site-header.js"></script>
+  <div class="wiki-app">
+    <aside class="wiki-side" aria-label="Wiki index">
+      <div class="wiki-side-scroll">
+        <nav class="wiki-toc">
+<p class="wiki-toc-group">Empieza aquí</p>
+<ul>
+<li><a href="00-indice.html">Empieza aquí · el camino</a></li>
+<li><a href="glosario.html">Glosario TUEP</a> <span class="stub-tag">stub</span></li>
+</ul>
+<p class="wiki-toc-group">1 · Axiomas (la base)</p>
+<ul>
+<li><a href="I-sustancialidad.html">Axioma I · Sustancialidad única</a></li>
+<li><a href="II-disfenoides.html">Axioma II · Disfenoides rígidos</a></li>
+<li><a href="III-sin-tiempo.html">Axioma III · Sin tiempo dimensional</a></li>
+<li><a href="IV-ciclos.html">Axioma IV · Ciclos discretos</a></li>
+<li><a href="V-velocidad-c.html">Axioma V · Origen de c</a></li>
+<li><a href="VI-tensor-sigma.html">Axioma VI · Tensor σᵢⱼ</a></li>
+</ul>
+<p class="wiki-toc-group">2 · Apartados (el desarrollo)</p>
+<ul>
+<li><a href="01-geometria-disfenoides.html">01 · Geometría del disfenoides</a></li>
+<li><a href="02-cuantizacion-area-volumen.html">02 · Cuantización de área y volumen</a></li>
+<li><a href="03-dinamica-tension.html">03 · Dinámica de tensión / distensión</a></li>
+<li><a href="04-ondas-hertzianas.html">04 · Ondas hertzianas</a></li>
+<li><a href="05-materia-atomos-espin.html">05 · Materia, átomos y espín ½</a></li>
+<li><a href="06-ecuacion-maestra.html">06 · Ecuación maestra E = 𝒯 · c²</a></li>
+<li><a href="07-unificacion-fuerzas.html">07 · Unificación de fuerzas</a></li>
+<li><a href="08-gravedad-subpresion.html">08 · Gravedad por subpresión</a></li>
+<li><a href="09-dilatacion-mecanica.html">09 · Dilatación mecánica</a></li>
+<li><a href="10-correlaciones-cuanticas.html">10 · Correlaciones cuánticas</a></li>
+<li><a href="11-falsabilidad-F1-F6.html">11 · Falsabilidad F1–F6</a></li>
+<li><a href="12-limitaciones-contraste.html">12 · Limitaciones y contraste</a></li>
+</ul>
+<p class="wiki-toc-group">3 · Modelo Estándar (consenso)</p>
+<ul>
+<li><a href="modelo-estandar-hoy.html">Modelo Estándar · qué dice hoy</a></li>
+<li><a href="particulas-y-fuerzas.html">Modelo Estándar · partículas y fuerzas</a></li>
+<li><a href="limites-abiertos-del-me.html">Modelo Estándar · lo que no cubre</a></li>
+</ul>
+<p class="wiki-toc-group">4 · Física de contraste</p>
+<ul>
+<li><a href="eter-michelson-morley.html">Éter clásico y Michelson–Morley</a></li>
+<li><a href="velocidad-luz-relatividad.html">c y relatividad (lo medido vs TUEP)</a></li>
+<li><a href="masa-energia.html">E = mc² y la ecuación maestra</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Comparación Espura ↔ Modelo Estándar</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Correlación Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li class="is-active"><a href="constantes-h-G-ellP.html">Constantes h, G, ℓ_P en TUEP</a></li>
+<li><a href="modelo-estandar-gravedad.html">Modelo Estándar + gravedad (problema abierto)</a></li>
+<li><a href="bell-correlaciones.html">Bell y correlaciones</a></li>
+<li><a href="ligo-ondas-gravitatorias.html">LIGO y ondas gravitatorias</a></li>
+<li><a href="optica-dispersion.html">Óptica continua vs red discreta</a></li>
+</ul>
+<p class="wiki-toc-group">5 · Filosofía / ontología</p>
+<ul>
+<li><a href="sustancia-unica.html">Filosofía · Sustancia única</a></li>
+<li><a href="presente-global.html">Filosofía · Presente global</a></li>
+<li><a href="determinismo-y-azar.html">Filosofía · Determinismo y azar</a></li>
+<li><a href="bell-y-localidad.html">Filosofía · Bell y localidad</a></li>
+<li><a href="eter-vs-sustancia.html">Filosofía · Éter vs sustancia</a></li>
+<li><a href="estatus-hipotetico.html">Filosofía · Estatus hipotético</a></li>
+</ul>
+<p class="wiki-toc-group">Fuentes citadas</p>
+<ul>
+<li><a href="ontologia-espacio-sustancia.html">Fuente · Ontología del Espacio-sustancia</a></li>
+<li><a href="sistema-hexa-numerico.html">Fuente · Sistema hexa-numérico</a></li>
+<li><a href="herencia-y-diferencias.html">Fuente · Qué se formaliza en TUEP</a></li>
+<li><a href="limites-afiliacion.html">Fuente · Límites de afiliación</a></li>
+</ul>
+</nav>
+      </div>
+      <p class="wiki-side-foot">Hipótesis formalizada · sin validación empírica</p>
+    </aside>
+
+    <main class="wiki-main">
+      <article class="wiki-article">
+        <header class="wiki-article-head">
+          <p class="wiki-kicker">4 · Física de contraste</p>
+          <h1>Constantes h, G, ℓ_P en TUEP</h1>
+          <p class="wiki-report">Informe canónico: §2, §9, §11</p>
+        </header>
+        <div class="wiki-body">
+          <blockquote class="status-banner">Estatus: hipótesis formalizada (Espura / TUEP). <strong>No</strong> explica hoy el valor numérico de $h$ ni de $G$. No constituye validación empírica.</blockquote>
+<h2 id="la-idea-simple">La idea simple</h2>
+<p>En física aceptada, $h$ (o $\hbar$) fija el tamaño de los cuantos de acción y $G$ la intensidad de la gravedad; juntas con $c$ definen la longitud de Planck $\ell_P=\sqrt{\hbar G/c^{3}}$. TUEP <strong>usa</strong> esas constantes: $\ell_P$ es el tamaño de celda, $c\equiv\ell_P/\Delta\tau$, $E=h\nu$ se relee como tensión viajera, y $G$ aparece en la forma newtoniana de la subpresión. Lo que <strong>no</strong> hace todavía es <strong>calcular</strong> por qué $h$ y $G$ valen lo que valen a partir solo de la red de disfenoides.</p>
+<h2 id="en-una-mirada">En una mirada</h2>
+<ul>
+<li>- <strong>$\ell_P$:</strong> adoptada como ladrillo; fórmula del consenso, no medida directa ni derivada TUEP.</li>
+<li>- <strong>$h/\hbar$:</strong> usada en $E=h\nu$, espectro de área (inspiración LQG) y acoples tipo Schrödinger–Newton; <strong>no</strong> derivada.</li>
+<li>- <strong>$G$:</strong> entra en $F_G=G\,\mathcal{T}_1\mathcal{T}_2/r^{2}$ por <strong>empalme dimensional</strong> con $m_P^{2}=\hbar c/G$ (apartado 08); <strong>no</strong> predice el valor.</li>
+<li>- <strong>Meta abierta:</strong> $\sigma_{ij},\,P_0 \to G_{\mathrm{eff}} \to \hbar_{\mathrm{eff}} \to \ell_P$ sin meter $G$ ni $h$ a mano.</li>
+<li>- <strong>Criterio de éxito:</strong> un número comparable a la medida, sin ajustar a $G$ o $h$ de entrada, y compatible con F1–F6.</li>
+</ul>
+<h2 id="dónde-encaja">Dónde encaja</h2>
+<p>Tras <a href="masa-energia.md">masa–energía</a>, <a href="../apartados/08-gravedad-subpresion.md">gravedad por subpresión</a> y junto a <a href="../apartados/11-falsabilidad-F1-F6.md">F1–F6</a>. Complementa <a href="correlacion-newton-planck-maxwell-einstein.md">Newton · Planck · Maxwell · Einstein</a>. Consola: <a href="../../web/simulations/index.html#falsify">Simulación → F1–F6 · constantes</a>.</p>
+<h2 id="desarrollo">Desarrollo</h2>
+<h3 id="1-tabla-de-estatus-honesta">1. Tabla de estatus (honesta)</h3>
+<p><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-constants-status.svg" alt="h · G · ℓ_P · estatus en TUEP" loading="lazy" /></figure></p>
+<div class="table-wrap"><table>
+<tr><th>Constante</th><th>En consenso</th><th>En TUEP hoy</th><th>Etiqueta</th></tr>
+<tr><td>$\ell_P$</td><td>$\sqrt{\hbar G/c^{3}}\simeq 1{,}616\times10^{-35}\,\mathrm{m}$</td><td>Tamaño de celda; input de la red</td><td><strong>Adoptada</strong></td></tr>
+<tr><td>$c$</td><td>$299\,792\,458\,\mathrm{m/s}$ (definición SI)</td><td>$c\equiv\ell_P/\Delta\tau$; $\Delta\tau$ se <strong>obtiene</strong> si se fijan $\ell_P$ y $c$</td><td>Definición de red + dato</td></tr>
+<tr><td>$h$ / $\hbar$</td><td>Cuanto de acción; $E=h\nu$</td><td>Identificación $E=h\nu=\mathcal{T}_\gamma c^{2}$; aparece en fórmulas de contraste</td><td><strong>Usada / empalme</strong></td></tr>
+<tr><td>$G$</td><td>$6{,}674\times10^{-11}\,\mathrm{m}^{3}\mathrm{kg}^{-1}\mathrm{s}^{-2}$</td><td>Forma newtoniana vía $P_{\mathrm{esp}}$; Eq. 15 cuadra al poner $m_P^{2}=\hbar c/G$</td><td><strong>Empalme</strong></td></tr>
+<tr><td>$\gamma$ (área)</td><td>Parámetro tipo Barbero–Immirzi en LQG</td><td>Libre a fijar empíricamente en TUEP</td><td><strong>Libre</strong></td></tr>
+<tr><td>$\kappa$, $\tau_{\mathrm{nudo}}$</td><td>—</td><td>Normalización de la ecuación maestra; sin valor propio</td><td><strong>Pendiente</strong></td></tr>
+</table></div>
+<h3 id="2-fórmulas-de-contraste-no-son-derivaciones">2. Fórmulas de contraste (no son derivaciones)</h3>
+<p>Longitud de Planck (consenso, adoptada):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\ell_P=\sqrt{\frac{\hbar G}{c^{3}}}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-planck-length.svg" alt="Longitud de Planck ℓ_P" loading="lazy" /></figure><p class="formula-viz__cap">Dato de contraste · no validación TUEP.</p></div></div>
+<p>Ecuación maestra y cuanto de luz (lectura TUEP):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+E=\mathcal{T}\,c^{2},\qquad E=h\nu=\mathcal{T}_\gamma\,c^{2}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-planck-quantum.svg" alt="Cuanto de Planck E = hν" loading="lazy" /></figure><p class="formula-viz__cap">h entra del consenso; TUEP aporta la lectura en $\mathcal{T}$.</p></div></div>
+<p>Gravedad newtoniana (empalme; apartado 08):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+F_G=G\frac{\mathcal{T}_1\mathcal{T}_2}{r^{2}},\qquad m_P=\sqrt{\frac{\hbar c}{G}}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-FG.svg" alt="1/r² force (datos)" loading="lazy" /></figure><p class="formula-viz__cap">Al sustituir $m_P^{2}=\hbar c/G$ la identidad es algebraica — no calcula $G$.</p></div></div>
+<h3 id="3-pipeline-hipotético-para-explicar-el-valor">3. Pipeline hipotético para <em>explicar</em> el valor</h3>
+<p><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-constants-pipeline.svg" alt="Pipeline hipotético para explicar valores" loading="lazy" /></figure></p>
+<p>Orden de trabajo propuesto (abierto):</p>
+<ol>
+<li>1. <strong>Dinámica cerrada</strong> de $\sigma_{ij}$ y presión basal $P_0$ en la malla 3D (sin meter $G$).</li>
+<li>2. Obtener un <strong>$G_{\mathrm{eff}}$</strong> como acoplo $\mathcal{T}\leftrightarrow\nabla P$ en el límite débil; comparar con $G$ medida.</li>
+<li>3. Ligar un <strong>cuanto de acción</strong> $\hbar_{\mathrm{eff}}$ a ciclo/red (acción por actualización, fase por $\Delta\tau$, o espectro de área <em>calculado</em>).</li>
+<li>4. Entonces $\ell_P=\sqrt{\hbar_{\mathrm{eff}} G_{\mathrm{eff}}/c^{3}}$ dejaría de ser input — <strong>si</strong> el círculo cierra sin ajuste fino prohibido por F1–F6.</li>
+</ol>
+<p>Hoy el círculo está <strong>abierto</strong>: se fijan $\ell_P$ y $c$ medido y se reexpresa el resto.</p>
+<h3 id="4-criterio-de-que-sí-se-explicó">4. Criterio de que «sí se explicó»</h3>
+<ul>
+<li>- Número <strong>sin</strong> poner $G$ o $h$ como dato de ajuste primario.</li>
+<li>- Comparación cuantitativa con el valor medido (al menos orden de magnitud controlado; idealmente % o mejor).</li>
+<li>- Dependencia explícita de parámetros geométricos de la red (aristas del disfenoide, $P_0$, …).</li>
+<li>- Región de parámetros <strong>excluida</strong> por F1–F6 publicada.</li>
+</ul>
+<h2 id="contraste-con-lo-aceptado">Contraste con lo aceptado</h2>
+<div class="table-wrap"><table>
+<tr><th>Línea</th><th>Relación honesta</th></tr>
+<tr><td>CODATA / SI</td><td>Fuente de los valores numéricos que TUEP adopta</td></tr>
+<tr><td>LQG ($\gamma$, espectro $A(j)$)</td><td>Inspiración de contraste; $\gamma$ no está fijada en TUEP</td></tr>
+<tr><td>RG + Newton</td><td>$G$ es input; TUEP recupera la <strong>forma</strong> $1/r^{2}$ en esquema, no el valor</td></tr>
+<tr><td>MQ / $E=h\nu$</td><td>Consenso; TUEP reinterpreta, no deriva $h$</td></tr>
+</table></div>
+<h2 id="falsabilidad-y-riesgos">Falsabilidad y riesgos</h2>
+<ul>
+<li>- Afirmar que TUEP «explica $G$» o «explica $h$» <strong>hoy</strong> sería incorrecto.</li>
+<li>- Riesgo de tautología: si $\mathcal{T}\equiv m$ y $G$ se inserta a mano, no hay predicción nueva.</li>
+<li>- Si el único modo de cuadrar $G_{\mathrm{eff}}$ exige anisotropía o LIV ya excluidas (F1/F2/F6), esa rama cae.</li>
+</ul>
+<h2 id="referencias">Referencias</h2>
+<ul>
+<li>- Informe v3 §§2, 9, 11; Apéndice sobre empalme $m_P$.</li>
+<li>- <a href="../apartados/02-cuantizacion-area-volumen.md">02 · Cuantización</a>, <a href="../apartados/06-ecuacion-maestra.md">06 · Ecuación maestra</a>, <a href="../apartados/08-gravedad-subpresion.md">08 · Gravedad</a>, <a href="../apartados/11-falsabilidad-F1-F6.md">11 · F1–F6</a>.</li>
+<li>- <a href="masa-energia.md">Masa–energía</a>, <a href="correlacion-newton-planck-maxwell-einstein.md">Newton · Planck · Maxwell · Einstein</a>.</li>
+<li>- Consola: <a href="../../web/simulations/index.html#falsify">F1–F6</a>.</li>
+</ul>
+        </div>
+        
+        <nav class="wiki-pager" aria-label="Neighbors">
+          <a class="pager-prev" href="correlacion-newton-planck-maxwell-einstein.html"><span>Anterior</span><strong>Correlación Espura ↔ Newton · Planck · Maxwell · Einstein</strong></a>
+<a class="pager-next" href="modelo-estandar-gravedad.html"><span>Siguiente</span><strong>Modelo Estándar + gravedad (problema abierto)</strong></a>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <div class="wiki-backdrop" data-wiki-backdrop hidden></div>
+
+  <div class="fig-modal" id="fig-modal" hidden>
+    <div class="fig-modal__backdrop" data-fig-close tabindex="-1"></div>
+    <div class="fig-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="fig-modal-title">
+      <button type="button" class="fig-modal__close" data-fig-close aria-label="Close"><span aria-hidden="true">×</span></button>
+      <h2 id="fig-modal-title" class="fig-modal__title"></h2>
+      <img class="fig-modal__img" alt="" />
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../js/wiki.js?v=c4f7b887ea"></script>
+  
+</body>
+</html>
