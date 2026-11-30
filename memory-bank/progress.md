@@ -56,6 +56,7 @@
 - [x] Puentes +4: inercia E=𝒯·c², Michelson–Morley, cascada escalas, h₊/hₓ+detector (F2)
 - [x] Puentes · Universo: contraste expansión a(τ) vs red fija indefinida (frente abierto, no predicción)
 - [x] Consola: chrome de escalas (pasos 1–5) + sidebar por bloques (Ahora/Acciones/Opciones/Leyenda/En vivo)
+- [x] Móvil web/consola: nav drawer sitio + layout apilado sims (≤720) + F1–F6 scrollable
 - [ ] Completar stub wiki del glosario
 
 ## Pendiente

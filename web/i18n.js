@@ -34,6 +34,7 @@
       "hero.cta.sims": "Simulaciones",
       "hero.cta.why": "Por qué importa",
       "hero.cta.report": "Informe v3.1",
+      "hero.cta.github": "Clonar en GitHub",
       "hero.disclaimer":
         "Hipótesis formalizada para análisis. No constituye teoría experimentalmente validada.",
       "path.title": "Empieza aquí",
@@ -368,6 +369,7 @@
         "Michelson–Morley, Bell, LIGO y el formalismo MQ aceptado como contraste",
       "footer":
         "Espura · investigación y divulgación · TUEP (Teoría Unificada del Espacio Puro)",
+      "footer.github": "Clonar el repositorio en GitHub",
     },
     en: {
       "meta.title": "Espura — A possible unification theory of physics",
@@ -403,6 +405,7 @@
       "hero.cta.sims": "Simulations",
       "hero.cta.why": "Why it matters",
       "hero.cta.report": "Report v3.1",
+      "hero.cta.github": "Clone on GitHub",
       "hero.disclaimer":
         "A formalized hypothesis for analysis. It does not constitute an experimentally validated theory.",
       "path.title": "Start here",
@@ -738,6 +741,7 @@
         "Michelson–Morley, Bell, LIGO, and accepted QM formalism as contrast",
       "footer":
         "Espura · research and outreach · TUEP (Unified Theory of Pure Space)",
+      "footer.github": "Clone the repository on GitHub",
     },
   };
 

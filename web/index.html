@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="site-header.css" />
+  <link rel="stylesheet" href="site-header.css?v=github1" />
   <link rel="stylesheet" href="styles.css" />
   <script type="importmap">
   {
@@ -50,6 +50,7 @@
             <a class="btn primary" href="#camino" data-i18n="hero.cta.start">Empieza aquí</a>
             <a class="btn ghost" href="wiki/" data-i18n="hero.cta.wiki">Wiki</a>
             <a class="btn ghost pdf-dl" href="public/informe-tuep-v3.1.pdf" download="informe-tuep-v3.1.pdf" data-i18n="hero.cta.report">Informe v3.1</a>
+            <a class="btn ghost" href="https://github.com/JuanRuiz-erebror/espura" target="_blank" rel="noopener noreferrer" data-i18n="hero.cta.github">Clonar en GitHub</a>
           </div>
           <p class="disclaimer" data-i18n="hero.disclaimer">Hipótesis formalizada para análisis. No constituye teoría experimentalmente validada.</p>
         </div>
@@ -967,8 +968,11 @@
   </main>
 
   <footer>
-    <div class="shell">
+    <div class="shell footer-inner">
       <p data-i18n="footer">Espura · investigación y divulgación · TUEP (Teoría Unificada del Espacio Puro)</p>
+      <p class="footer-code">
+        <a href="https://github.com/JuanRuiz-erebror/espura" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">Clonar el repositorio en GitHub</a>
+      </p>
     </div>
   </footer>
 
@@ -983,7 +987,7 @@
     </div>
   </div>
 
-  <script type="module" src="site-header.js"></script>
+  <script type="module" src="site-header.js?v=github1"></script>
   <script src="motion.js" defer></script>
   <script src="i18n.js" defer></script>
   <script src="contact.js" defer></script>

@@ -94,8 +94,13 @@ function makeLabelSprite(text, color = "#e8f0f8", size = "md") {
     md: [2.35, 0.58],
     lg: [3.1, 0.76],
   };
+  const narrow =
+    typeof window !== "undefined" &&
+    window.matchMedia &&
+    window.matchMedia("(max-width: 720px)").matches;
+  const shrink = narrow ? 0.78 : 1;
   const [sx, sy] = scales[size] || scales.md;
-  spr.scale.set(sx, sy, 1);
+  spr.scale.set(sx * shrink, sy * shrink, 1);
 
   const fontPx = size === "lg" ? 72 : size === "sm" ? 52 : 64;
 

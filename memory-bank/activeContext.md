@@ -16,6 +16,8 @@ Informe v3.1 revisado (marca Espura, SpaXium=fuente, §1.5 candidatura); PDF reg
 - FieldMode.WAVE_SERPENTINE=8; ATOM con uM + heatmap densidad; colorMode
 
 ## Reciente
+- Enlace público GitHub (`JuanRuiz-erebror/espura`) para clonar el repo: hero, footer e icono en header
+- Móvil: header con menú hamburguesa (≤860px); consola en columna (canvas arriba / sidebar abajo); scroll de página; chips/leyenda/F1–F6 y tipografía reajustados
 - Átomo: leyenda/HUD/eq en vivo alineados a SpaXium (núcleo=ondas enrolladas; e⁻=trenes abiertos; carga=tensión del Espacio)
 - Puentes · Universo: espacio cuantizado inmóvil; z por recesión en la red; contraste consenso opcional
 - Fix labels 3D (escala mundo; ya no tapan el canvas)

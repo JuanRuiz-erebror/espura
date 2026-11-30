@@ -56,6 +56,7 @@ export function mountSiteHeader(el, opts = {}) {
   const enHref = opts.langEn || "#";
   const esActive = lang === "es" ? " is-active" : "";
   const enActive = lang === "en" ? " is-active" : "";
+  const navToggleLabel = lang === "en" ? "Open menu" : "Abrir menú";
 
   const langSwitch = useLangLinks
     ? `<div class="lang-switch" role="group" aria-label="Language">
@@ -72,6 +73,13 @@ export function mountSiteHeader(el, opts = {}) {
       ? `<a class="header-pdf" href="${escapeAttr(opts.pdf)}" download="${escapeAttr(filenameFrom(opts.pdf))}" rel="noopener">${escapeHtml(opts.pdfLabel || "PDF")}</a>`
       : "";
 
+  const githubLabel = lang === "en" ? "Clone repository on GitHub" : "Clonar repositorio en GitHub";
+  const github = `<a class="header-github" href="https://github.com/JuanRuiz-erebror/espura" target="_blank" rel="noopener noreferrer" aria-label="${escapeAttr(githubLabel)}" title="${escapeAttr(githubLabel)}">
+        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+          <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+        </svg>
+      </a>`;
+
   el.innerHTML = `
 <header class="top">
   <div class="top-shell">
@@ -87,7 +95,7 @@ export function mountSiteHeader(el, opts = {}) {
         <span class="brand-name">Espura</span>
       </a>
     </div>
-    <nav class="top-nav" aria-label="Espura">
+    <nav class="top-nav" id="site-top-nav" aria-label="Espura">
       <a href="${link("", "camino")}" data-i18n="nav.start">${labels.start}</a>
       <a href="${link("", "idea")}" data-i18n="nav.foundations">${labels.idea}</a>
       <a href="${link("", "emerge")}" data-i18n="nav.physics">${labels.physics}</a>
@@ -100,9 +108,65 @@ export function mountSiteHeader(el, opts = {}) {
     <div class="top-tools">
       ${langSwitch}
       ${pdf}
+      ${github}
+      <button type="button" class="site-nav-btn" data-site-nav aria-controls="site-top-nav" aria-expanded="false" aria-label="${escapeAttr(navToggleLabel)}">
+        <span class="site-nav-btn__bars" aria-hidden="true"></span>
+      </button>
     </div>
   </div>
 </header>`.trim();
+
+  wireSiteNav(el.querySelector(".top"));
+}
+
+function wireSiteNav(top) {
+  if (!top || top.dataset.navWired === "1") return;
+  top.dataset.navWired = "1";
+  const btn = top.querySelector("[data-site-nav]");
+  const nav = top.querySelector(".top-nav");
+  if (!btn || !nav) return;
+
+  const setOpen = (open) => {
+    top.classList.toggle("is-nav-open", open);
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    const lang = document.documentElement.lang || "es";
+    btn.setAttribute(
+      "aria-label",
+      open
+        ? lang === "en"
+          ? "Close menu"
+          : "Cerrar menú"
+        : lang === "en"
+          ? "Open menu"
+          : "Abrir menú"
+    );
+  };
+
+  btn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    setOpen(!top.classList.contains("is-nav-open"));
+  });
+
+  nav.addEventListener("click", (e) => {
+    if (e.target.closest("a")) setOpen(false);
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") setOpen(false);
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!top.classList.contains("is-nav-open")) return;
+    if (e.target.closest(".top")) return;
+    setOpen(false);
+  });
+
+  const mq = window.matchMedia("(min-width: 861px)");
+  const onBp = () => {
+    if (mq.matches) setOpen(false);
+  };
+  if (typeof mq.addEventListener === "function") mq.addEventListener("change", onBp);
+  else if (typeof mq.addListener === "function") mq.addListener(onBp);
 }
 
 function normalizeBase(base) {
