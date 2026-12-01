@@ -1,7 +1,7 @@
 # Active Context — Espura
 
 ## Foco actual
-Informe v3.1 revisado (marca Espura, SpaXium=fuente, §1.5 candidatura); PDF regenerado → `web/public/informe-tuep-v3.1.pdf`.
+Paquete árbitro F1–F6 con predicciones P1–P6c en PDF. F6 ya tiene contrato experimental (emergencia aún hipotética, no teorema).
 
 ## Decisiones activas
 - Carpeta en disco: `/home/erebror/Projects/Espura`
@@ -16,6 +16,10 @@ Informe v3.1 revisado (marca Espura, SpaXium=fuente, §1.5 candidatura); PDF reg
 - FieldMode.WAVE_SERPENTINE=8; ATOM con uM + heatmap densidad; colorMode
 
 ## Reciente
+- Fix idioma navbar: `i18n.js` no cargaba (coma faltante en `src.1.d` ES) + delegación de clicks ES/EN
+- **F6 P6–P6c:** Lorentz efectivo, SME/dirección, χ=0 Kuhn (`F6_Lorentz_quiralidad_v1` + PDF)
+- **F3/F5** P4–P5b; dispersión 3D; P1–P3; informe breve — `web/public/reports/` (6+ PDFs)
+- Consola/wiki §11 y landing §informe al día
 - Enlace público GitHub (`JuanRuiz-erebror/espura`) para clonar el repo: hero, footer e icono en header
 - Móvil: header con menú hamburguesa (≤860px); consola en columna (canvas arriba / sidebar abajo); scroll de página; chips/leyenda/F1–F6 y tipografía reajustados
 - Átomo: leyenda/HUD/eq en vivo alineados a SpaXium (núcleo=ondas enrolladas; e⁻=trenes abiertos; carga=tensión del Espacio)
@@ -26,6 +30,6 @@ Informe v3.1 revisado (marca Espura, SpaXium=fuente, §1.5 candidatura); PDF reg
 
 ## Siguiente
 1. Completar glosario wiki (sigue stub; incluir términos de filosofía)
-2. Cotas diferenciales propias F1–F6 donde falten
-3. Commit cuando el usuario lo pida
-4. Pulir demos Puentes (malla Planck real en σᵢⱼ si se pide)
+2. Trabajo fino F6: demostrar/refutar χ=0 estable; calcular A_L; diccionario SME
+3. Simulación numérica Prop. 2 (reloj en malla) opcional
+4. Commit cuando el usuario lo pida

@@ -85,6 +85,116 @@ export const F_STATUS = {
   F6: "threat",
 };
 
+/**
+ * Predicciones diferenciales v1 (reports/scientific/Predicciones_diferenciales_TUEP_v1.md).
+ * Hipótesis formalizada — no validación.
+ */
+export const DIFFERENTIAL_PREDICTIONS = {
+  P1: {
+    id: "P1",
+    test: "F2",
+    formula: "Δt ≈ D/(2c)·(E/E_P)²",
+    /** Referencia: 31 GeV, 1 Gpc */
+    refE_GeV: 31,
+    refD_m: GPC,
+    get refDelaySec() {
+      return delayQuadraticSec(this.refE_GeV, this.refD_m);
+    },
+    get refLinearSec() {
+      return delayLinearSec(this.refE_GeV, this.refD_m);
+    },
+  },
+  P2: {
+    id: "P2",
+    test: "F4",
+    formula: "|v_GW−c|/c ≈ (k ℓ_P)²/8",
+    f_Hz: 100,
+    get absDvOverC() {
+      const k = (2 * Math.PI * this.f_Hz) / C;
+      const kl = k * L_P;
+      return (kl * kl) / 8;
+    },
+    scalarLO: 0,
+    scalarBoundSoft: F4_SCALAR_BOUND,
+  },
+  P3: {
+    id: "P3",
+    test: "F1",
+    formula: "|Δc/c| ≤ A_* (ℓ_P/λ)²",
+    rawGeometric: (Math.SQRT2 - 1) / (Math.SQRT2 + 1),
+    opticalLambda_m: 1e-6,
+    get opticalEmergent() {
+      const r = L_P / this.opticalLambda_m;
+      return r * r; // A_*=1
+    },
+    labBound: F1_BOUND_DC_OVER_C,
+  },
+};
+
+/** |v−c|/c para modo con frecuencia f (Hz), misma forma que Eq. 7. */
+export function gwDispersionDvOverC(f_Hz = 100) {
+  const k = (2 * Math.PI * f_Hz) / C;
+  const kl = k * L_P;
+  return (kl * kl) / 8;
+}
+
+/**
+ * Resultado v1 de dispersión 3D (reports/scientific/Dispersion_3D_red_disfenoides_v1.md).
+ * Acoplos centrosimétricos ⇒ solo potencias pares ⇒ sin LIV lineal.
+ */
+export const DISPERSION_3D = {
+  version: "v1",
+  centrosymmetric: true,
+  linearLIV: false,
+  class: "quadratic",
+  note:
+    "Bajo W(d)=W(−d) en la red de disfenoides, ω(k)=ω(−k); P1 (cuadrático) se refuerza. Rama quiral = hueco controlado.",
+};
+
+/** F3 — P4 nula posicional; P4b cota S_L ≲ ℓ_P⁴/(c L) */
+export function tensionLengthNoiseASD(L_m = 40) {
+  const SL = (L_P ** 4) / (C * L_m);
+  return Math.sqrt(SL);
+}
+
+export const F3_PREDICTIONS = {
+  P4_positional: 0,
+  P4b_formula: "S_L ≲ ℓ_P⁴/(c L)",
+  holometerASD_m_per_sqrtHz: tensionLengthNoiseASD(40),
+};
+
+/** F5 — fase BMV newtoniana φ = G m1 m2 τ /(ħ d) */
+export const G_NEWTON = 6.6743e-11;
+
+export function bmvEntanglingPhase(m1, m2, d, tau) {
+  return (G_NEWTON * m1 * m2 * tau) / (HBAR * d);
+}
+
+export const F5_PREDICTIONS = {
+  P5_formula: "φ = G m1 m2 τ /(ħ d)",
+  P5b_order: "(ℓ_P/d)²",
+  examplePhase: bmvEntanglingPhase(1e-14, 1e-14, 1e-4, 1),
+};
+
+/** F6 — Lorentz efectivo / quiralidad (reports/.../F6_Lorentz_quiralidad_v1.md) */
+export const F6_PREDICTIONS = {
+  P6_formula: "ε_L ≲ A_L (ℓ_P/λ)²",
+  P6b: "SME / direction coeffs ~ (ℓ_P/λ_exp)²; fail if ≳ lab bounds",
+  P6c_chi: 0,
+  opticalEpsilon: (() => {
+    const lam = 1e-6;
+    const r = L_P / lam;
+    return r * r;
+  })(),
+  note:
+    "Marco ontológico sí; cinemática efectiva SR a λ≫ℓ_P. Falsación vía F1/SME/χ, no vía c de ida sola.",
+};
+
+// Semáforo actualizado
+F_STATUS.F3 = "weak";
+F_STATUS.F5 = "pending";
+F_STATUS.F6 = "threat"; // sigue amenaza, pero ya con umbrales P6–P6c
+
 export function sampleDispersionCurve(n = 80, Emax_GeV = 1e12) {
   const pts = [];
   const logMin = Math.log10(1e-3);

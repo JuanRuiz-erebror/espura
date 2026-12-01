@@ -26,10 +26,10 @@ const COPY = {
     howTitle: "Cómo leer esto (importante)",
     how: [
       { cls: "ok", label: "Aún no excluido", text: "La lectura actual queda bajo la cota experimental. No significa «demostrado»: solo que los datos aún no lo matan." },
-      { cls: "gap", label: "Aún no se puede probar", text: "Falta una predicción numérica de TUEP. Sin número propio no hay test real." },
+      { cls: "gap", label: "Aún no se puede probar", text: "Falta predicción propia (p. ej. F3, F5). Sin número no hay test real." },
       { cls: "fail", label: "Tensión / podría fallar", text: "Si la predicción supera la cota, o el punto es una amenaza abierta, esa rama queda en peligro." },
     ],
-    never: "Ninguna pantalla de esta consola demuestra que TUEP sea verdad.",
+    never: "Ninguna pantalla de esta consola demuestra que TUEP sea verdad. P1–P3 están en reports/scientific/.",
     tabs: {
       F1: "F1 · Isotropía",
       F2: "F2 · Dispersión",
@@ -53,10 +53,10 @@ const COPY = {
     howTitle: "How to read this (important)",
     how: [
       { cls: "ok", label: "Not excluded yet", text: "The current reading sits under the experimental bound. That does not mean “proven” — only that data have not killed it yet." },
-      { cls: "gap", label: "Cannot test yet", text: "TUEP still lacks a numerical prediction. Without its own number there is no real test." },
+      { cls: "gap", label: "Cannot test yet", text: "Still missing a prediction (e.g. F3, F5). Without a number there is no real test." },
       { cls: "fail", label: "Tension / could fail", text: "If the prediction exceeds the bound, or the point is an open threat, that branch is in danger." },
     ],
-    never: "Nothing on this console proves that TUEP is true.",
+    never: "Nothing on this console proves that TUEP is true. P1–P3 live in reports/scientific/.",
     tabs: {
       F1: "F1 · Isotropy",
       F2: "F2 · Dispersion",
@@ -519,6 +519,11 @@ export function createFalsifyPanel(root) {
               : "<strong>Cota Fermi</strong> = límite de Fermi-LAT a cuánto retraso se permite entre fotones blandos y duros de un estallido de rayos gamma lejano. Es un techo a la dispersión — no un voto a favor de TUEP."
           }</p>
           ${fichaHtml("F2", en ? "en" : "es")}
+          <p class="falsify-gap">${
+            en
+              ? "Differential prediction <strong>P1</strong>: Δt ≈ D/(2c)·(E/E_P)² — ref. ~3×10⁻¹⁹ s at 31 GeV · 1 Gpc. <strong>3D note v1:</strong> centrosymmetric couplings ⇒ no linear LIV; P1 reinforced."
+              : "Predicción diferencial <strong>P1</strong>: Δt ≈ D/(2c)·(E/E_P)² — ref. ~3×10⁻¹⁹ s a 31 GeV · 1 Gpc. <strong>Nota 3D v1:</strong> acoplos centrosimétricos ⇒ sin LIV lineal; P1 reforzada."
+          }</p>
           <div class="falsify-slider">
             <div class="falsify-slider__row">
               <span>${en ? "Photon energy" : "Energía del fotón"}</span>
@@ -556,13 +561,18 @@ export function createFalsifyPanel(root) {
           <h3>${en ? "F3 · Extra interferometer noise from a “pixelated” space?" : "F3 · ¿Ruido extra en interferómetros por un espacio «pixelado»?"}</h3>
           <p>${
             en
-              ? "The Holometer ruled out simple pixelation noise. TUEP keeps vertices fixed (ẋ_v=0), so it does not even claim that kind of jitter — and it has not said what noise (if any) tension would make."
-              : "El Holometer descartó ruido simple de pixelación. TUEP deja los vértices fijos (ẋ_v=0), así que ni siquiera afirma ese jitter — y aún no dice qué ruido (si alguno) haría la tensión."
+              ? "The Holometer ruled out simple pixelation noise. TUEP keeps vertices fixed (ẋ_v=0), so it predicts <strong>no</strong> holographic position jitter (P4). Tension noise, if any, is bounded by P4b far below shot noise."
+              : "El Holometer descartó ruido simple de pixelación. TUEP deja los vértices fijos (ẋ_v=0): predice <strong>nulo</strong> jitter posicional holográfico (P4). El ruido de tensión, si lo hay, queda acotado por P4b muy bajo el disparo."
           }</p>
           ${fichaHtml("F3", en ? "en" : "es")}
-          ${verdictCard("gap", v.gap, en
-            ? "Without a TUEP spectrum S(f) there is nothing to compare with the Holometer. Status: cannot test yet."
-            : "Sin un espectro S(f) de TUEP no hay nada que comparar con el Holometer. Estado: aún no se puede probar.")}
+          <p class="falsify-gap">${
+            en
+              ? "<strong>P4</strong>: S_x=0. <strong>P4b</strong>: S_L ≲ ℓ_P⁴/(c L) → ASD ∼ 2×10⁻⁷⁵ m/√Hz at L=40 m."
+              : "<strong>P4</strong>: S_x=0. <strong>P4b</strong>: S_L ≲ ℓ_P⁴/(c L) → ASD ∼ 2×10⁻⁷⁵ m/√Hz a L=40 m."
+          }</p>
+          ${verdictCard("weak", v.weak, en
+            ? "Compatible with Holometer (did not claim what it excluded). Tension channel: not detectable today — F3 barely discriminates."
+            : "Compatible con Holometer (no afirmaba lo excluido). Canal de tensión: indetectable hoy — F3 casi no discrimina.")}
         </div>
         <div class="falsify-viz">
           ${animSvg("F3", en ? "en" : "es")}
@@ -581,6 +591,11 @@ export function createFalsifyPanel(root) {
               : "LIGO/Virgo favorecen modos tensoriales (h₊, hₓ). TUEP los mete en σ_ij, pero la presión P podría añadir un modo escalar de «respiración». Mantén baja la fracción escalar para seguir compatible."
           }</p>
           ${fichaHtml("F4", en ? "en" : "es")}
+          <p class="falsify-gap">${
+            en
+              ? "<strong>P2</strong>: |v_GW−c|/c ∼ 10⁻⁸² at 100 Hz (same lattice dispersion). <strong>P2b</strong>: f_scalar ≈ 0 at leading order."
+              : "<strong>P2</strong>: |v_GW−c|/c ∼ 10⁻⁸² a 100 Hz (misma dispersión de red). <strong>P2b</strong>: f_scalar ≈ 0 a orden líder."
+          }</p>
           <div class="falsify-slider">
             <div class="falsify-slider__row">
               <span>${en ? "Scalar fraction" : "Fracción escalar"}</span>
@@ -609,13 +624,18 @@ export function createFalsifyPanel(root) {
           <h3>${en ? "F5 · Can gravity alone entangle two masses?" : "F5 · ¿Puede la gravedad sola entrelazar dos masas?"}</h3>
           <p>${
             en
-              ? "BMV-type experiments are still being built. TUEP has not published a number for entanglement via under-pressure P_esp."
-              : "Los experimentos tipo BMV aún se están construyendo. TUEP no ha publicado un número de entrelazamiento vía subpresión P_esp."
+              ? "BMV-type experiments are still being built. TUEP (σ-quantum branch) now predicts the same leading entangling phase as Newtonian quantum gravity."
+              : "Los experimentos tipo BMV aún se construyen. TUEP (rama σ-cuántica) predice ya la misma fase entrelazante líder que la gravedad cuántica newtoniana."
           }</p>
           ${fichaHtml("F5", en ? "en" : "es")}
-          ${verdictCard("gap", v.gap, en
-            ? "No prediction → no pass/fail. First need a number different from classical gravity and standard quantum-gravity proposals."
-            : "Sin predicción → no hay aprobado/suspenso. Primero hace falta un número distinto de gravedad clásica y de las propuestas cuánticas estándar.")}
+          <p class="falsify-gap">${
+            en
+              ? "<strong>P5</strong>: φ = G m₁ m₂ τ /(ħ d). <strong>P5b</strong>: δφ/φ ∼ (ℓ_P/d)². A positive witness does not uniquely validate TUEP; a null with sensitivity presses the σ-quantum branch."
+              : "<strong>P5</strong>: φ = G m₁ m₂ τ /(ħ d). <strong>P5b</strong>: δφ/φ ∼ (ℓ_P/d)². Un testigo positivo no valida TUEP en exclusiva; un nulo con sensibilidad aprieta la rama σ-cuántica."
+          }</p>
+          ${verdictCard("weak", v.weak, en
+            ? "Prediction published; experiment pending. At LO same as linearized QG — F5 waits for data."
+            : "Predicción publicada; experimento pendiente. A LO igual que QG linealizada — F5 espera datos.")}
         </div>
         <div class="falsify-viz">
           ${animSvg("F5", en ? "en" : "es")}
@@ -635,9 +655,14 @@ export function createFalsifyPanel(root) {
               : "Una malla rígida sugiere un marco «en reposo» del Espacio. La relatividad observada prohíbe un movimiento absoluto detectable. Es la tensión más dura — filosófica y empírica — para TUEP."
           }</p>
           ${fichaHtml("F6", en ? "en" : "es")}
+          <p class="falsify-gap">${
+            en
+              ? "<strong>P6</strong>: ε_L ≲ A_L (ℓ_P/λ)². <strong>P6b</strong>: no lab absolute axis (SME/F1). <strong>P6c</strong>: χ=0 in balanced Kuhn vacuum. Fail via direction signatures — not one-way c alone."
+              : "<strong>P6</strong>: ε_L ≲ A_L (ℓ_P/λ)². <strong>P6b</strong>: sin eje absoluto de lab (SME/F1). <strong>P6c</strong>: χ=0 en vacío Kuhn equilibrado. Fallo por firmas de dirección — no por c de ida sola."
+          }</p>
           ${verdictCard("fail", v.fail, en
-            ? "Open threat: if Lorentz symmetry does not emerge from the lattice, the model falls. A direct one-way-c test is subtle (clock sync); real pressure comes from F1/F2 deviations."
-            : "Amenaza abierta: si la simetría de Lorentz no emerge de la red, el modelo cae. Un test directo de c de ida es sutil (sincronizar relojes); la presión real viene de desviaciones F1/F2.")}
+            ? "Still the hardest point: ontology asserts a frame; P6–P6c are the experimental contract. Emergence is hypothesized, not a finished theorem."
+            : "Sigue siendo el punto más duro: la ontología afirma el marco; P6–P6c son el contrato experimental. La emergencia es hipótesis, no teorema cerrado.")}
         </div>
         <div class="falsify-viz">
           ${animSvg("F6", en ? "en" : "es")}

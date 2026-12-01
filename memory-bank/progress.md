@@ -57,12 +57,17 @@
 - [x] Puentes · Universo: contraste expansión a(τ) vs red fija indefinida (frente abierto, no predicción)
 - [x] Consola: chrome de escalas (pasos 1–5) + sidebar por bloques (Ahora/Acciones/Opciones/Leyenda/En vivo)
 - [x] Móvil web/consola: nav drawer sitio + layout apilado sims (≤720) + F1–F6 scrollable
+- [x] Predicciones diferenciales P1–P3 + informe breve para árbitro v1 (`reports/scientific/` + `web/public/reports/`)
+- [x] PDF tipográfico paquete árbitro (`reports/scientific/build_referee_pdfs.py`)
+- [x] Nota dispersión 3D v1: sin LIV lineal bajo centrosimetría (P1 reforzada)
+- [x] F3 P4/P4b (S_x=0 + cota S_L) y F5 P5/P5b (fase BMV newtoniana)
+- [x] F6 P6–P6c (Lorentz efectivo / χ Kuhn / umbrales SME) — contrato experimental; emergencia aún no teorema
 - [ ] Completar stub wiki del glosario
 
 ## Pendiente
 - [ ] Deploy web
 - [ ] Ampliar informe (BN, materia oscura) si se pide
-- [ ] Cotas numéricas diferenciales F1–F6 (propias TUEP; la consola ya muestra contrastes de orden de magnitud)
+- [ ] Demostración fina χ=0 / A_L / diccionario SME (trabajo post-P6)
 - [ ] Commit (esperar petición del usuario)
 
 ## Issues conocidos

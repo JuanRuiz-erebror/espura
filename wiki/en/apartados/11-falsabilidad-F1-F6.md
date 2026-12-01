@@ -23,7 +23,10 @@ An idea deserves to be called scientific only if it can be wrong in a testable w
 - **Each test is read in three columns:** what TUEP requires, what the current experimental status is, and what the consequence of failure would be.
 - **Honest balance today:** none of the six tests **confirms** TUEP. F1–F3 and F6 are, at best, constraints the model must evade; F4 is compatible by design; F5 awaits experiment.
 - **Priorities:** F1 and F6 (lattice frame / isotropy) are the most dangerous; F2 and F3 depend on lattice scattering calculations that have not yet been done.
-- **Critical pending item:** publish TUEP-specific **differential numerical bounds** for each test before asking for any endorsement (also recorded in the project's memory bank).
+- **Differential predictions v1 (2026-12-01):** P1 (F2, quadratic Δt), P2 (F4, $|v_{\mathrm{GW}}-c|/c$ + $f_{\mathrm{scalar}}\approx 0$), P3 (F1, raw branch excluded / emergent $(\ell_P/\lambda)^2$). Referee brief + PDFs in `reports/scientific/` and `web/public/reports/`.
+- **3D dispersion v1:** centrosymmetric couplings ⇒ $\omega(\mathbf{k})=\omega(-\mathbf{k})$ ⇒ **no linear LIV**; P1 reinforced (`Dispersion_3D_red_disfenoides_v1`). Chiral branch = controlled gap.
+- **F3 / F5 v1:** P4–P4b (noise) and P5–P5b (BMV); PDFs under `web/public/reports/`.
+- **F6 v1:** P6–P6c (effective Lorentz, SME/direction, Kuhn $\chi=0$); emergence is **hypothetical**, not a theorem; `F6_Lorentz_quiralidad_v1`.
 - **Console:** [F1–F6](../../../web/simulations/index.html#falsify) tab with interactive models + contrast bounds + declared gaps; card [constants $h$, $G$, $\ell_P$](../contraste/constantes-h-G-ellP.md) (adopted / matching / pending).
 
 ## Where it sits on the path
@@ -52,7 +55,7 @@ If space were a fixed lattice, light could travel at a different speed depending
 
 **F2 — GRB dispersion.**
 If the lattice had granularity, photons of different energy from the same explosion would arrive with different delays. Fermi-LAT (e.g. GRB 090510) has set very demanding bounds: for linear effects in $E/E_P$ the bounds are of the order of the Planck energy or above.
-*For TUEP:* the dispersion relation of the report (Eq. 7) is $\omega(k)=\tfrac{2c}{l_P}|\sin(kl_P/2)|$, so the group velocity is $v_g=c\cos(kl_P/2)\approx c\,[1-(kl_P)^2/8]$. The correction is **quadratic** in $E/E_P$, not linear, and for GeV photons ($E/E_P\sim10^{-19}$) it is undetectable ($\sim10^{-37}$). That is: under Eq. 7 TUEP **trivially passes** F2 at the observed energies, and for the same reason F2 hardly discriminates. The report's alternative ("delay $\propto E/E_P$") would only be predicted if the real 3D lattice introduced a linear term; this must be **computed**, not assumed.
+*For TUEP:* the dispersion relation of the report (Eq. 7) is $\omega(k)=\tfrac{2c}{l_P}|\sin(kl_P/2)|$, so the group velocity is $v_g=c\cos(kl_P/2)\approx c\,[1-(kl_P)^2/8]$. The correction is **quadratic** in $E/E_P$, not linear. Differential prediction **P1:** $\Delta t\approx D(E/E_P)^{2}/(2c)$ ⇒ $\sim 3\times 10^{-19}\,\mathrm{s}$ at $31\,\mathrm{GeV}$ and $1\,\mathrm{Gpc}$ (vs $\sim 0.26\,\mathrm{s}$ if the effect were linear). Under Eq. 7 TUEP **trivially passes** F2 at the observed energies, and for the same reason F2 hardly discriminates. A linear term would appear only if the real 3D lattice introduces it; this must be **computed**, not assumed.
 *Failure:* linear dispersion detected and not predicted, or absence of the dispersion predicted by the full 3D model.
 
 **F3 — Holometer / holographic noise.**
@@ -273,9 +276,9 @@ Each card fixes: **effect sought · observable · bound · TUEP prediction · fa
 | Effect | Absolute lattice frame (discrete ether) |
 | Observable | **Not** bare one-way \(c\) (sync); **direction-tied** physical effects |
 | Bound | Observed SR + SME / F1–F2 bounds; frame undetected |
-| TUEP prediction | Open threat: Lorentz must **emerge** or the model falls |
-| Failure | Real frame effect, or cannot hide it without exact SR+GR |
-| How | Direction signatures (F1/F2/SME); do not trust a lone one-way test |
+| TUEP prediction | **P6–P6c:** effective Lorentz $\varepsilon_L\lesssim A_L(\ell_P/\lambda)^2$; no lab axis; $\chi=0$ in Kuhn vacuum |
+| Failure | SME/$\Delta c/c$ ≳ bound, $\chi\neq 0$ with odd signature, or emergence impossible |
+| How | F1+SME+birefringence; note `F6_Lorentz_quiralidad_v1` (not one-way $c$ alone) |
 
 **How F6 could be “shown” in practice:** (1) \(\Delta c/c\) or clock anisotropy with a cosmic axis; (2) SME direction coefficients ≠ 0 predicted by TUEP; (3) anisotropic 3D-lattice dispersion/birefringence; (4) non-kinematic frame effects that cannot be hidden in a rescaling to SR. A naive one-way-\(c\) test **is not enough**.
 

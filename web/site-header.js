@@ -117,6 +117,13 @@ export function mountSiteHeader(el, opts = {}) {
 </header>`.trim();
 
   wireSiteNav(el.querySelector(".top"));
+
+  // Si i18n ya corrió (o el idioma guardado ≠ el del mount), sincronizar textos del header.
+  const applyLang = typeof window.applyEspuraLang === "function" ? window.applyEspuraLang : null;
+  if (applyLang) {
+    const current = document.documentElement.lang || lang;
+    applyLang(current);
+  }
 }
 
 function wireSiteNav(top) {

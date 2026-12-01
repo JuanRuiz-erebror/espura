@@ -106,7 +106,10 @@
 <li>- <strong>Cada prueba se lee en tres columnas:</strong> qué exige TUEP, cuál es el estado experimental actual y qué consecuencia tendría el fallo.</li>
 <li>- <strong>Balance honesto hoy:</strong> ninguna de las seis pruebas <strong>confirma</strong> TUEP. F1–F3 y F6 son, en el mejor caso, restricciones que el modelo debe esquivar; F4 es compatible por diseño; F5 está pendiente de experimento.</li>
 <li>- <strong>Prioridades:</strong> F1 y F6 (marco de la red / isotropía) son las más peligrosas; F2 y F3 dependen de cálculos de dispersión de red todavía sin hacer.</li>
-<li>- <strong>Pendiente crítico:</strong> publicar <strong>cotas numéricas diferenciales</strong> específicas de TUEP para cada prueba antes de pedir ningún aval (también registrado en el memory bank del proyecto).</li>
+<li>- <strong>Predicciones diferenciales v1 (2026-12-01):</strong> P1 (F2, $\Delta t$ cuadrático), P2 (F4, $|v_{\mathrm{GW}}-c|/c$ + $f_{\mathrm{scalar}}\approx 0$), P3 (F1, rama cruda excluida / emergencia $(\ell_P/\lambda)^2$). Informe árbitro + PDFs en <code>reports/scientific/</code> y <code>web/public/reports/</code>.</li>
+<li>- <strong>Dispersión 3D v1:</strong> con acoplos centrosimétricos, $\omega(\mathbf{k})=\omega(-\mathbf{k})$ ⇒ <strong>sin LIV lineal</strong>; P1 reforzada (<code>Dispersion_3D_red_disfenoides_v1</code>). Rama quiral = hueco controlado.</li>
+<li>- <strong>F3 / F5 v1:</strong> P4–P4b (ruido) y P5–P5b (BMV); PDFs en <code>web/public/reports/</code>.</li>
+<li>- <strong>F6 v1:</strong> P6–P6c (Lorentz efectivo, SME/dirección, $\chi=0$ Kuhn); emergencia <strong>hipotética</strong>, no teorema; <code>F6_Lorentz_quiralidad_v1</code>.</li>
 <li>- <strong>Consola:</strong> pestaña <a href="../../web/simulations/index.html#falsify">F1–F6</a> con modelos interactivos + cotas de contraste + huecos declarados; ficha <a href="../contraste/constantes-h-G-ellP.md">constantes $h$, $G$, $\ell_P$</a> (adoptadas / empalme / pendientes).</li>
 </ul>
 <h2 id="dónde-encaja-en-el-camino">Dónde encaja en el camino</h2>
@@ -129,7 +132,7 @@
 <p><em>Fallo:</em> anisotropía ≠ 0 predicha por TUEP por encima de la cota experimental ⇒ modelo falsado.</p>
 <p><strong>F2 — Dispersión de GRB.</strong></p>
 <p>si la red tuviera granularidad, fotones de distinta energía de una misma explosión llegarían con retrasos diferentes. Fermi-LAT (p. ej. GRB 090510) ha puesto cotas muy exigentes: para efectos lineales en $E/E_P$ las cotas son del orden de la energía de Planck o superiores.</p>
-<p><em>Para TUEP:</em> la relación de dispersión del informe (Eq. 7) es $\omega(k)=\tfrac{2c}{l_P}|\sin(kl_P/2)|$, de modo que la velocidad de grupo es $v_g=c\cos(kl_P/2)\approx c\,[1-(kl_P)^2/8]$. La corrección es <strong>cuadrática</strong> en $E/E_P$, no lineal, y para fotones de GeV ($E/E_P\sim10^{-19}$) es indetectable ($\sim10^{-37}$). Es decir: bajo Eq. 7 TUEP <strong>pasa trivialmente</strong> F2 a las energías observadas, y por lo mismo F2 apenas discrimina. La alternativa del informe («retraso $\propto E/E_P$») solo sería predicha si la red 3D real introdujera un término lineal; hay que <strong>calcularlo</strong>, no suponerlo.</p>
+<p><em>Para TUEP:</em> la relación de dispersión del informe (Eq. 7) es $\omega(k)=\tfrac{2c}{l_P}|\sin(kl_P/2)|$, de modo que la velocidad de grupo es $v_g=c\cos(kl_P/2)\approx c\,[1-(kl_P)^2/8]$. La corrección es <strong>cuadrática</strong> en $E/E_P$, no lineal. Predicción diferencial <strong>P1:</strong> $\Delta t\approx D(E/E_P)^{2}/(2c)$ ⇒ $\sim 3\times 10^{-19}\,\mathrm{s}$ a $31\,\mathrm{GeV}$ y $1\,\mathrm{Gpc}$ (frente a $\sim 0{,}26\,\mathrm{s}$ si el efecto fuera lineal). Bajo Eq. 7 TUEP <strong>pasa trivialmente</strong> F2 a las energías observadas, y por lo mismo F2 apenas discrimina. Un término lineal solo aparecería si la red 3D lo introduce; hay que <strong>calcularlo</strong>, no suponerlo.</p>
 <p><em>Fallo:</em> dispersión lineal detectada y no predicha, o ausencia de la predicha por el modelo 3D completo.</p>
 <p><strong>F3 — Holometer / ruido holográfico.</strong></p>
 <p>algunos modelos de espacio «pixelado» predicen ruido espacial extra en interferómetros muy sensibles. El Holometer (Fermilab) ha excluido modelos simples de ese tipo.</p>
@@ -164,7 +167,7 @@
 <tr><td>F3</td><td>Modelos simples excluidos</td><td>Sin predicción TUEP de señal</td></tr>
 <tr><td>F4</td><td>Compatible por diseño</td><td>Revisar modo escalar</td></tr>
 <tr><td>F5</td><td>Experimento pendiente</td><td>Falta predicción TUEP</td></tr>
-<tr><td>F6</td><td>No detectado; riesgo de no falsabilidad estricta</td><td>Núcleo del muro de Lorentz</td></tr>
+<tr><td>F6</td><td>P6–P6c publicadas; amenaza sigue</td><td>Contrato vía F1/SME/χ; $c$ de ida no basta</td></tr>
 </table></div>
 <h2 id="fórmulas">Fórmulas</h2>
 <p><strong>Velocidad límite de red y ecuación maestra:</strong></p>
@@ -196,12 +199,12 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 <p>Para <strong>comprobar lo comprobable</strong> sin fingir validación, la consola de simulaciones incluye una pestaña <strong>Contraste empírico · F1–F6</strong> (<code>web/simulations/#falsify</code>) con:</p>
 <div class="table-wrap"><table>
 <tr><th>Prueba</th><th>Modelo interactivo</th><th>Capa de contraste</th><th>Hueco explícito</th></tr>
-<tr><td><strong>F1</strong></td><td>Residual esquemático \(\Delta c/c \propto (E/E_P)^2\)</td><td>Cota ~\(10^{-17}\) (resonadores; orden de magnitud)</td><td>\(\Delta c/c\) desde malla 3D real de disfenoides</td></tr>
-<tr><td><strong>F2</strong></td><td>Eq. 7: \(v_g/c=\cos(k\ell_P/2)\); \(\Delta t\) cuadrático vs lineal</td><td>Escala Fermi-LAT / GRB (qué es la «cota Fermi»: límite superior a retrasos, no un voto a favor)</td><td>Dispersión 3D (¿término lineal?)</td></tr>
-<tr><td><strong>F3</strong></td><td>—</td><td>Holometer excluyó pixelación simple</td><td>Espectro \(S(f)\) de ruido de tensión</td></tr>
+<tr><td><strong>F1</strong></td><td>P3: rama cruda $\sim 0{,}17$ (excluida); emergencia $A_*(\ell_P/\lambda)^2$</td><td>Cota ~\(10^{-17}\) (resonadores; orden de magnitud)</td><td>Cálculo 3D de $A_*$ desde disfenoides</td></tr>
+<tr><td><strong>F2</strong></td><td>P1 / Eq. 7: \(\Delta t=D(E/E_P)^2/(2c)\) vs lineal</td><td>Escala Fermi-LAT / GRB (techo a lineal, no voto a favor)</td><td>Dispersión 3D (¿término lineal?)</td></tr>
+<tr><td><strong>F3</strong></td><td>P4 $S_x=0$; P4b $S_L\lesssim\ell_P^4/(c L)$</td><td>Holometer excluyó pixelación simple</td><td>Prefactor geométrico exacto</td></tr>
 <tr><td><strong>F4</strong></td><td>Fracción escalar vs tensorial en \(\sigma_{ij}\)</td><td>Preferencia multidetector por espín 2 (cota blanda didáctica)</td><td>Acoplo cuantitativo de \(P_{\mathrm{esp}}\)</td></tr>
-<tr><td><strong>F5</strong></td><td>—</td><td>Experimento BMV en construcción</td><td>\(S_{\mathrm{ent}}[P_{\mathrm{esp}}]\) numérica</td></tr>
-<tr><td><strong>F6</strong></td><td>Esquema de marco de red</td><td>Cotas de ida-vuelta (F1)</td><td>Emergencia Lorentz / umbral operativo</td></tr>
+<tr><td><strong>F5</strong></td><td>P5 $\phi=Gm_1m_2\tau/(\hbar d)$; P5b $(\ell_P/d)^2$</td><td>Experimento BMV en construcción</td><td>Discriminar vs otras QG a LO</td></tr>
+<tr><td><strong>F6</strong></td><td>P6 $\varepsilon_L$; P6b SME; P6c $\chi=0$</td><td>Cotas F1 / SME</td><td>Demostración fina de emergencia / $A_L$</td></tr>
 </table></div>
 <p><strong>Lectura correcta:</strong> las curvas TUEP son <strong>hipótesis formales</strong>; las cotas son <strong>datos de consenso</strong> usados como muro. Si la predicción propia supera la cota → la rama queda falsada. Si no hay predicción → el hueco se declara, no se maquilla.</p>
 <p>Abrir: <a href="../../web/simulations/index.html#falsify">Simulación → F1–F6</a>.</p>
@@ -224,8 +227,8 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 <tr><td>Efecto</td><td>\(\Delta c/c\) según dirección respecto a la red</td></tr>
 <tr><td>Observable</td><td>Diferencia entre ejes (resonadores ópticos / MM moderno)</td></tr>
 <tr><td>Cota</td><td>\(\sim 10^{-17}\) (orden de magnitud; citar refs exactas ante comité)</td></tr>
-<tr><td>Predicción TUEP</td><td>Debe emerger \(\Delta c/c\approx 0\) a \(\lambda\gg\ell_P\); <strong>falta cálculo 3D</strong></td></tr>
-<tr><td>Fallo</td><td>Predicción por encima de la cota → rama falsada</td></tr>
+<tr><td>Predicción TUEP</td><td><strong>P3:</strong> rama cruda $\sim 0{,}17$ excluida; emergencia $</td><td>\Delta c/c</td><td>\le A_<em>(\ell_P/\lambda)^2$ (óptico $\ll 10^{-17}$); falta $A_</em>$ 3D</td></tr>
+<tr><td>Fallo</td><td>Anisotropía de lab $\gtrsim 10^{-17}$ con eje absoluto, o imposibilidad de emergencia</td></tr>
 <tr><td>Cómo</td><td>Girar aparatos; buscar dipolo/cuadrupolo ligado a un eje absoluto</td></tr>
 </table></div>
 <h3 id="f2-dispersión-grb-cota-fermi">F2 — Dispersión GRB (cota Fermi)</h3>
@@ -235,8 +238,8 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 <tr><td>Efecto</td><td>Retraso de fotones duros vs blandos en GRB lejanos</td></tr>
 <tr><td>Observable</td><td>\(\Delta t(E)\) (Fermi-LAT / futuros telescopios \(\gamma\))</td></tr>
 <tr><td>Cota</td><td>Techo a LIV lineal \(\sim E_P\) o superior — <strong>techo, no voto a favor</strong></td></tr>
-<tr><td>Predicción TUEP</td><td>Eq. 7 → corrección <strong>cuadrática</strong> casi indetectable a GeV; falta dispersión 3D</td></tr>
-<tr><td>Fallo</td><td>Retraso lineal visto y no predicho, o ausencia del predicho 3D</td></tr>
+<tr><td>Predicción TUEP</td><td><strong>P1:</strong> $\Delta t\approx D(E/E_P)^{2}/(2c)$ → $\sim 3\times 10^{-19}\,\mathrm{s}$ @ 31 GeV·1 Gpc; no predice lineal</td></tr>
+<tr><td>Fallo</td><td>Retraso lineal de propagación confirmado, o cuadrático con otro coeficiente</td></tr>
 <tr><td>Cómo</td><td>Comparar llegadas vs energía y distancia</td></tr>
 </table></div>
 <h3 id="f3-holometer-ruido-de-red">F3 — Holometer / ruido de red</h3>
@@ -246,9 +249,9 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 <tr><td>Efecto</td><td>Ruido extra por «pixelación» del espacio</td></tr>
 <tr><td>Observable</td><td>Espectro \(S(f)\) correlacionado entre brazos</td></tr>
 <tr><td>Cota</td><td>Modelos simples de ruido holográfico excluidos</td></tr>
-<tr><td>Predicción TUEP</td><td><strong>Ninguna</strong> (\(\dot x_v=0\)); falta formular ruido de tensión si lo hubiera</td></tr>
-<tr><td>Fallo</td><td>Señal compatible con un \(S(f)\) que TUEP implique y no maneje bien</td></tr>
-<tr><td>Cómo</td><td>Medir correlación de ruido; contrastar con \(S(f)\) teórico</td></tr>
+<tr><td>Predicción TUEP</td><td><strong>P4:</strong> $S_x=0$; <strong>P4b:</strong> $S_L\lesssim\ell_P^{4}/(c L)$ (ASD $\sim 10^{-75}\,\mathrm{m/\sqrt{Hz}}$ @ 40 m)</td></tr>
+<tr><td>Fallo</td><td>Jitter posicional holográfico, o $S_L$ de tensión por encima de P4b</td></tr>
+<tr><td>Cómo</td><td>Correlación de ruido entre brazos; ver nota <code>F3_ruido_tension_S_f_v1</code></td></tr>
 </table></div>
 <h3 id="f4-polarizaciones-ligo-virgo">F4 — Polarizaciones LIGO/Virgo</h3>
 <p><figure class="wiki-fig"><img class="fig-zoom" src="../img/f-f4-ligo.svg" alt="F4 · h₊/hₓ vs respiración escalar" loading="lazy" /></figure></p>
@@ -257,9 +260,9 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 <tr><td>Efecto</td><td>Modos no tensoriales (escalar/vector) en GW</td></tr>
 <tr><td>Observable</td><td>Fracción de potencia fuera de \(h_+\), \(h_\times\)</td></tr>
 <tr><td>Cota</td><td>Preferencia fuerte por espín 2; cota blanda didáctica \(f_{\mathrm{escalar}}\lesssim 0{,}15\)</td></tr>
-<tr><td>Predicción TUEP</td><td>\(h_+\), \(h_\times\) por diseño en \(\sigma\); acoplo de \(P\) reprimido (<strong>número pendiente</strong>)</td></tr>
-<tr><td>Fallo</td><td>Modos escalares/vectoriales significativos no suprimibles</td></tr>
-<tr><td>Cómo</td><td>Análisis multidetector (≥3); comparar formas de onda</td></tr>
+<tr><td>Predicción TUEP</td><td><strong>P2:</strong> $</td><td>v_{\mathrm{GW}}-c</td><td>/c\sim 10^{-82}$ @ 100 Hz; <strong>P2b:</strong> $f_{\mathrm{scalar}}\approx 0$ a LO</td></tr>
+<tr><td>Fallo</td><td>$</td><td>\Delta v/c</td><td>$ por encima de P2 atribuible a red, o modo escalar robusto no suprimible</td></tr>
+<tr><td>Cómo</td><td>Multimessenger $v_{\mathrm{GW}}$; análisis multidetector (≥3)</td></tr>
 </table></div>
 <h3 id="f5-entrelazamiento-gravitatorio-bmv">F5 — Entrelazamiento gravitatorio (BMV)</h3>
 <p><figure class="wiki-fig"><img class="fig-zoom" src="../img/f-f5-bmv.svg" alt="F5 · dos masas · ¿entrelazamiento?" loading="lazy" /></figure></p>
@@ -268,9 +271,9 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 <tr><td>Efecto</td><td>Entrelazamiento mediado solo por gravedad / \(P_{\mathrm{esp}}\)</td></tr>
 <tr><td>Observable</td><td>Testigo de entrelazamiento entre dos masas (BMV)</td></tr>
 <tr><td>Cota</td><td>Experimento en construcción — sin cota operativa hoy</td></tr>
-<tr><td>Predicción TUEP</td><td><strong>No publicada</strong>; hace falta \(S_{\mathrm{ent}}[P_{\mathrm{esp}}]\) distinguible</td></tr>
-<tr><td>Fallo</td><td>Resultado que contradiga la predicción, una vez fijada</td></tr>
-<tr><td>Cómo</td><td>Masas en superposición; correlaciones no clásicas</td></tr>
+<tr><td>Predicción TUEP</td><td><strong>P5:</strong> $\phi=G m_1 m_2\tau/(\hbar d)$; <strong>P5b:</strong> $\delta\phi/\phi\sim(\ell_P/d)^{2}$</td></tr>
+<tr><td>Fallo</td><td>Nulo con sensibilidad a $\phi$, o escala distinta de P5</td></tr>
+<tr><td>Cómo</td><td>BMV; nota <code>F5_BMV_Pent_v1</code></td></tr>
 </table></div>
 <h3 id="f6-marco-de-reposo-de-la-red">F6 — Marco de reposo de la red</h3>
 <p><figure class="wiki-fig"><img class="fig-zoom" src="../img/f-f6-frame.svg" alt="F6 · marco preferente de la red" loading="lazy" /></figure></p>
@@ -279,9 +282,9 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 <tr><td>Efecto</td><td>Marco absoluto de la red (éter discreto)</td></tr>
 <tr><td>Observable</td><td><strong>No</strong> la \(c\) de ida aislada (sincronización); sí efectos físicos de <strong>dirección</strong></td></tr>
 <tr><td>Cota</td><td>SR observada + cotas SME / F1–F2; marco no detectado</td></tr>
-<tr><td>Predicción TUEP</td><td>Amenaza abierta: Lorentz debe <strong>emerger</strong> o el modelo cae</td></tr>
-<tr><td>Fallo</td><td>Efecto de marco real, o imposibilidad de ocultarlo sin = SR+RG exactos</td></tr>
-<tr><td>Cómo</td><td>Firmas de dirección (F1/F2/SME); no confiar en un solo test de ida</td></tr>
+<tr><td>Predicción TUEP</td><td><strong>P6–P6c:</strong> Lorentz efectivo $\varepsilon_L\lesssim A_L(\ell_P/\lambda)^2$; sin eje lab; $\chi=0$ en vacío Kuhn</td></tr>
+<tr><td>Fallo</td><td>SME/$\Delta c/c$ ≳ cota, $\chi\neq 0$ con firma impar, o imposibilidad de emergencia</td></tr>
+<tr><td>Cómo</td><td>F1+SME+birrefringencia; nota <code>F6_Lorentz_quiralidad_v1</code> (no solo $c$ de ida)</td></tr>
 </table></div>
 <p><strong>Cómo se podría «demostrar» F6 en la práctica:</strong> (1) anisotropía \(\Delta c/c\) o de relojes con eje cósmico; (2) coeficientes SME de dirección ≠ 0 predichos por TUEP; (3) dispersión/birrefringencia anisótropa de la red 3D; (4) efectos no cinemáticos del marco que no se escondan en un reescalado a SR. Un test ingenuo de \(c\) solo de ida <strong>no basta</strong>.</p>
 <h2 id="contraste-con-lo-aceptado">Contraste con lo aceptado</h2>

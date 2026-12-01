@@ -245,6 +245,12 @@
       "rep.lede":
         "Memoria técnica para comité: axiomas, geometría del disfenoides, ondas hertzianas, unificación y correspondencia con la mecánica cuántica aceptada, más falsabilidad F1–F6.",
       "rep.cta": "Descargar PDF v3.1",
+      "rep.brief": "Informe breve (árbitro)",
+      "rep.pred": "Predicciones P1–P3",
+      "rep.disp3d": "Dispersión 3D",
+      "rep.f3": "F3 · S(f)",
+      "rep.f5": "F5 · BMV",
+      "rep.f6": "F6 · Lorentz",
       "rep.wiki": "Abrir wiki",
       "rep.panel.aria": "Contenido del informe",
       "rep.panel.title": "Qué contiene",
@@ -360,7 +366,7 @@
       "src.lede":
         "TUEP se construye en Espura; SpaXium y otras líneas se citan como inspiración o herramientas, no como aval institucional ni como marca del proyecto.",
       "src.1.d":
-        "Ontología del espacio como sustancia — inspiración conceptual, no afiliación"
+        "Ontología del espacio como sustancia — inspiración conceptual, no afiliación",
       "src.2.title": "LQG, Shape Dynamics, gravedad análoga",
       "src.2.d":
         "Herramientas matemáticas y analogías operativas citadas en el informe",
@@ -617,6 +623,12 @@
       "rep.lede":
         "Technical brief for a committee: axioms, disphenoid geometry, Hertzian waves, unification and correspondence with accepted quantum mechanics, plus falsifiability F1–F6.",
       "rep.cta": "Download PDF v3.1",
+      "rep.brief": "Referee brief",
+      "rep.pred": "Predictions P1–P3",
+      "rep.disp3d": "3D dispersion",
+      "rep.f3": "F3 · S(f)",
+      "rep.f5": "F5 · BMV",
+      "rep.f6": "F6 · Lorentz",
       "rep.wiki": "Open wiki",
       "rep.panel.aria": "Report contents",
       "rep.panel.title": "What’s inside",
@@ -809,18 +821,19 @@
   }
 
   function init() {
-    const lang = detectLang();
-    apply(lang);
-
-    document.querySelectorAll("[data-lang]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const next = btn.getAttribute("data-lang");
-        if (supported.includes(next)) apply(next);
-      });
-    });
+    apply(detectLang());
   }
 
+  // Delegación: el header se monta en un módulo y puede llegar después de init().
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest?.("button[data-lang], [data-lang].lang-btn");
+    if (!btn || btn.tagName === "A") return;
+    const next = btn.getAttribute("data-lang");
+    if (supported.includes(next)) apply(next);
+  });
+
   window.ESPURA_I18N = STRINGS;
+  window.applyEspuraLang = apply;
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);
