@@ -59,7 +59,7 @@ An $N$-particle state is a function on a configuration space of $3N$ dimensions.
 The report acknowledges it: the three readings of §13 (single wave, superdeterminism, simultaneous present) **do not resolve Bell on their own**. An explicit model with CHSH statistics, the Born rule and the measurement problem are missing. Without these, the local deterministic lattice is incompatible with the experiments.
 
 **3.3 Effective Lorentz invariance (F1, F2, F6).**
-The lattice of tetragonal disphenoids is neither isotropic nor Lorentz-invariant by itself. It is necessary that the **invariance emerge** (the continuum limit of Eq. 6 is sine-Gordon, which is indeed covariant, but that is only the 1D chain) and that the $O((kl_P)^2)$ corrections stay under current bounds. In addition, the dilation of [entry 09](09-dilatacion-mecanica.html) is a sketch with a postulated quadrature; length contraction, simultaneity, field transformation and velocity composition are missing. The one-way speed of light is not measurable independently of a synchronization convention, which makes F6 a delicate test (possible strict non-falsifiability).
+The lattice of tetragonal disphenoids is neither isotropic nor Lorentz-invariant by itself. Honeycomb homogeneity ≠ continuous isotropy: “up/down” tetrahedra do not cancel crystal axes. Invariance must **emerge**. Partial justifications already formalized: (i) parity lemma under centrosymmetry → no linear LIV; (ii) 1D Eq. 6 → covariant sine-Gordon; (iii) P6/P6b/P6c contract ($\varepsilon_L\lesssim A_L(\ell_P/\lambda)^{2}$, SME, $\chi=0$). Missing: geometric $A_L$ from the 3D disphenoid; length contraction; field transformation; velocity composition. One-way $c$ is not enough as a test (synchronization). Unified program with $\sigma$-unification: [effective Lorentz + $\sigma$](lorentz-efectivo-sigma.html).
 
 **3.4 Amplitudes and renormalization.**
 There is no calculation of cross sections, of the electron $g-2$, of anomalies or of the running of constants with energy. The Standard Model predicts with precision of parts per billion for some observables (the electron magnetic moment); TUEP cannot today compare even a single observable of that kind.
@@ -91,7 +91,7 @@ The project's simulations (atom, waves, gravity, etc.) are **didactic**: they vi
 |-------|-------------------------|--------|
 | Multiparticle QM | **Critical** | No solution |
 | Bell / measurement / Born | **Critical** | Speculative readings |
-| Effective Lorentz invariance (F1, F6) | **Critical** | Sketch; emergence to be demonstrated |
+| Effective Lorentz invariance (F1, F6) | **Critical** | Partial lemmas + P6; 3D emergence to be demonstrated |
 | Amplitudes / renormalization | High | No calculation |
 | Spectrum and internal symmetries | High | No derivation |
 | Nonlinear gravity / PPN | High | Schematic weak field |

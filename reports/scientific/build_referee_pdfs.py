@@ -44,6 +44,8 @@ DOCS = [
     "F3_ruido_tension_S_f_v1.md",
     "F5_BMV_Pent_v1.md",
     "F6_Lorentz_quiralidad_v1.md",
+    "Ruta_Lorentz_efectivo_sigma_v1.md",
+    "Mecanica_red_disfenoides_v1.md",
 ]
 
 _GLYPH_FIX = str.maketrans(

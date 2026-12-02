@@ -43,6 +43,8 @@ Einstein nos habituó a que la simultaneidad depende del observador. TUEP debe m
 
 Hablar de un ahora compartido invita a imaginar conexiones mágicas entre lugares lejanos. Correlación no es teléfono. Ver [Bell y localidad](bell-y-localidad.md).
 
+Tampoco hay un «quien» externo que active un disfenoides. En cada latido, **todas** las celdas se actualizan a la vez; cada una solo depende de sus vecinos en el Presente anterior (relevo local bajo actualización global). La primera desviación $\psi\neq0$ respecto al vacío $P_0$ sigue siendo un **hueco ontológico** declarado: la simulación mecánica la inyecta como condición inicial, no como cosmogénesis ([03 · Dinámica](../apartados/03-dinamica-tension.md)).
+
 ## Contraste (en palabras)
 
 | Pregunta | Física aceptada | Lectura TUEP (hipótesis) |

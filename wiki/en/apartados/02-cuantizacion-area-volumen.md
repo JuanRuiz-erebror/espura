@@ -16,7 +16,7 @@ demo: null
 
 In the previous section we have the brick and the mesh: a shape. Now we ask about **size**. Can a face of a cell have any area at all, or only certain allowed values? The proposal is that only certain values are allowed, like a staircase: you can stand on step 1, 2 or 3, but not on step 2.37. Each face has a "step" (a number $j$), and each step corresponds to a concrete area, always a multiple of a tiny minimum size, of the order of the Planck length squared.
 
-Espura does not invent this staircase: it **borrows** it from loop quantum gravity, which obtains a formula of the same form. Here it is used as a **working analogy**, not as an identity: we do not say that Espura's lattice *is* a spin network or that it inherits the results of that theory. We only make use of its language to talk about "excitation levels" per face.
+Espura does not invent this staircase: it **borrows** it from loop quantum gravity, which obtains a formula of the same form. Here it is used as a **working analogy**, not as an identity: we do not say that Espura's lattice *is* a spin network or that it inherits the results of that theory. We only make use of its language to talk about "excitation levels" per face. The verified contrast with LQG, Regge/CDT and the rigid-lattice risk is in [Tetrahedra in quantum gravity](tetraedros-gravedad-cuantica.html).
 
 And one image for the inside of the cell: it is not an empty box filled with nothing, it is **Space itself with more or less tension**. If all faces sit on step zero, the cell is "at rest": there is no excited extension. The numbers in this section set the scale; they are not yet a measurement or a tested prediction.
 

@@ -43,6 +43,8 @@ Einstein taught us that simultaneity depends on the observer. TUEP must show —
 
 Talking about a shared now invites fantasies of magical links between distant places. Correlation is not a telephone. See [Bell and locality](bell-y-localidad.md).
 
+There is also no external “who” that activates a disphenoid. At each beat, **all** cells update at once; each depends only on its neighbours in the previous Present (local relay under global update). The first deviation $\psi\neq0$ from the $P_0$ vacuum remains a declared **ontological gap**: lattice mechanics injects it as an initial condition, not as cosmogenesis ([03 · Dynamics](../apartados/03-dinamica-tension.md)).
+
 ## Contrast (in words)
 
 | Question | Accepted physics | TUEP reading (hypothesis) |

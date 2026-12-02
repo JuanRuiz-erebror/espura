@@ -47,6 +47,27 @@ export {
   tensionRMS,
 } from "./disphenoid.js";
 export {
+  elasticParams,
+  couplingFromMeanDegree,
+  meanDegree,
+  markBoundaryCells,
+  createElasticDisphenoidField,
+  injectGaussian,
+  injectUnderpressure,
+  injectWaveTrain,
+  injectTensionCluster,
+  planeWaveGraphLambda,
+  omegaLeapfrog,
+  stepElasticDisphenoid,
+  stepElasticDisphenoidN,
+  elasticEnergy,
+  pressureStats,
+  pressureRadius,
+  supportRadius,
+  measureFrontSpeed,
+  faceTensionFromCell,
+} from "./elasticMesh.js";
+export {
   radialHydrogen,
   realSpherical,
   hydrogenAmplitude,

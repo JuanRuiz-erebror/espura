@@ -63,7 +63,7 @@ Antes de contrastar Espura, lee qué dice **hoy** la física aceptada:
 
 ### Paso 6 — Contraste con Espura / experimentos
 
-Luego **Física de contraste**. Empieza por la [comparación Espura ↔ Modelo Estándar](comparacion-espura-modelo-estandar.html) y la [correlación con Newton · Planck · Maxwell · Einstein](correlacion-newton-planck-maxwell-einstein.html); después [constantes $h$, $G$, $\ell_P$](constantes-h-G-ellP.html) (adoptadas / empalme / pendientes), Michelson–Morley, \(c\), \(E=mc^2\), ME+gravedad, Bell, LIGO…. Sirven para no confundir **hipótesis Espura** con **hecho experimental**.
+Luego **Física de contraste**. Empieza por la [comparación Espura ↔ Modelo Estándar](comparacion-espura-modelo-estandar.html) y la [correlación con Newton · Planck · Maxwell · Einstein](correlacion-newton-planck-maxwell-einstein.html); después [constantes $h$, $G$, $\ell_P$](constantes-h-G-ellP.html) (adoptadas / empalme / pendientes), Michelson–Morley, \(c\), \(E=mc^2\), ME+gravedad, Bell, LIGO…; la ficha verificada [tetraedros en gravedad cuántica (LQG, Regge/CDT)](tetraedros-gravedad-cuantica.html); y la [ruta Lorentz efectivo + $\sigma$](lorentz-efectivo-sigma.html) (isotropía emergente y unificación por tensión). Sirven para no confundir **hipótesis Espura** con **hecho experimental**.
 
 ### Paso 7 — Filosofía / ontología (capa aparte)
 

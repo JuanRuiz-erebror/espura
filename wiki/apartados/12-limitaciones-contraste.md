@@ -59,7 +59,7 @@ Un estado de $N$ partículas es una función en un espacio de configuración de 
 El informe lo reconoce: las tres lecturas del §13 (onda única, superdeterminismo, presente simultáneo) **no resuelven Bell por sí solas**. Faltan un modelo explícito con estadística CHSH, la regla de Born y el problema de la medida. Sin esto, la red local y determinista es incompatible con los experimentos.
 
 **3.3 Lorentz efectivo (F1, F2, F6).**
-La red de disfenoides tetragonales no es isótropa por sí misma, ni invariante de Lorentz. Se necesita que la **invariancia emerja** (el límite continuo de la Eq. 6 es sine-Gordon, que sí es covariante, pero eso es solo la cadena 1D) y que las correcciones $O((kl_P)^2)$ queden bajo las cotas actuales. Además, la dilatación del [apartado 09](09-dilatacion-mecanica.html) es un esquema con cuadratura postulada; faltan contracción de longitudes, simultaneidad, transformación de campos y composición de velocidades. La velocidad de ida de la luz no es medible independientemente de una convención de sincronización, lo que hace de F6 una prueba delicada (posible no falsabilidad estricta).
+La red de disfenoides tetragonales no es isótropa por sí misma, ni invariante de Lorentz. Homogeneidad del panal ≠ isotropía continua: los tetraedros «arriba/abajo» no cancelan los ejes del cristal. Se necesita que la **invariancia emerja**. Justificaciones parciales ya formalizadas: (i) lema de paridad bajo centrosimetría → sin LIV lineal; (ii) límite 1D Eq. 6 → sine-Gordon covariante; (iii) contrato P6/P6b/P6c ($\varepsilon_L\lesssim A_L(\ell_P/\lambda)^{2}$, SME, $\chi=0$). Faltan: $A_L$ desde geometría 3D del disfenoides; contracción de longitudes; transformación de campos; composición de velocidades. La $c$ de ida no basta como test (sincronización). Programa unificado con la unificación por $\sigma$: [Lorentz efectivo + $\sigma$](lorentz-efectivo-sigma.html).
 
 **3.4 Amplitudes y renormalización.**
 No hay cálculo de secciones eficaces, de $g-2$ del electrón, de anomalías ni de corrimiento de constantes con la energía. El Modelo Estándar predice con precisión de partes por mil millones en algunos observables (momento magnético del electrón); TUEP no puede hoy comparar ni un solo observable de ese tipo.
@@ -91,7 +91,7 @@ Las simulaciones del proyecto (átomo, ondas, gravedad, etc.) son **didácticas*
 |--------|----------------------|--------|
 | MQ multipartícula | **Crítica** | Sin solución |
 | Bell / medida / Born | **Crítica** | Lecturas especulativas |
-| Lorentz efectivo (F1, F6) | **Crítica** | Esquema; emergencia por demostrar |
+| Lorentz efectivo (F1, F6) | **Crítica** | Lemas parciales + P6; emergencia 3D por demostrar |
 | Amplitudes / renormalización | Alta | Sin cálculo |
 | Espectro y simetrías internas | Alta | Sin derivación |
 | Gravedad no lineal / PPN | Alta | Campo débil esquemático |

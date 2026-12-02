@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../site-header.css?v=github1" />
-  <link rel="stylesheet" href="panel.css?v=cascade-embed2" />
+  <link rel="stylesheet" href="panel.css?v=elastic-guide2" />
   <script>
     /* Modo embeber en la web pública (iframe): chrome mínimo + Visión Global */
     (function () {
@@ -81,8 +81,8 @@
         </span>
         <span class="scale-copy">
           <span class="scale-kicker" data-i18n="sims.scale.min.kicker">Escala de Planck</span>
-          <strong data-i18n="sims.scale.min.title">Tren de ondas</strong>
-          <span class="scale-hint" data-i18n="sims.scale.min.hint">muelle helicoidal · c = ℓ_P/Δτ</span>
+          <strong data-i18n="sims.scale.min.title">Tensión</strong>
+          <span class="scale-hint" data-i18n="sims.scale.min.hint">ondas en la red fija</span>
         </span>
       </button>
       <button type="button" class="scale-btn" data-scale="atom" id="btn-atom">
@@ -160,7 +160,7 @@
     <div class="scale-meta">
       <span class="badge" data-i18n="sims.badge">hipotético · didáctico</span>
       <span class="badge tau" id="tau-badge">τ = 0</span>
-      <a class="badge" id="kernel-badge" href="/kernel/viz/" title="Núcleo numérico auditable (mismos tests npm)" data-i18n-title="sims.kernel.title">kernel viz</a>
+      <a class="badge" id="kernel-badge" href="/kernel/viz/" title="Núcleo numérico auditable (mismos tests npm)" data-i18n-title="sims.kernel.title" hidden>kernel viz</a>
     </div>
   </div>
 
@@ -169,8 +169,13 @@
       <header class="side-head hud" aria-live="polite">
         <p class="side-label" data-i18n="sims.side.now">Ahora</p>
         <h1 id="hud-title">Escala de Planck</h1>
-        <p id="hud-line" class="hud-line">Tren de onda · malla fija</p>
+        <p id="hud-line" class="hud-line">Ondas de tensión · red fija</p>
       </header>
+
+      <section class="side-section side-section--doing" id="sec-doing">
+        <h2 class="side-label" data-i18n="sims.side.doing">En pantalla</h2>
+        <p class="sim-doing" id="sim-doing" aria-live="polite">—</p>
+      </section>
 
       <section class="side-section" id="sec-tools" hidden>
         <h2 class="side-label" data-i18n="sims.side.actions">Acciones</h2>
@@ -209,8 +214,8 @@
 
       <section class="side-section side-section--live" id="sec-live" hidden>
         <aside class="sim-live-eq" id="sim-live-eq" aria-label="Ecuaciones en vivo" data-i18n-aria="sims.live.aria">
-          <p class="sim-live-eq__kicker" data-i18n="sims.live.kicker">En vivo · hipotético</p>
-          <p class="sim-live-eq__hint" data-i18n="sims.live.hint">EXACTO = la vista sigue la fórmula citada. PARCIAL / METÁFORA: hay parte ilustrativa a propósito.</p>
+          <p class="sim-live-eq__kicker" data-i18n="sims.live.kicker">Números en vivo</p>
+          <p class="sim-live-eq__hint" data-i18n="sims.live.hint">EXACTO = se calcula lo que ves. PARCIAL / METÁFORA = hay dibujo a propósito.</p>
           <div class="fidelity-seal" id="fidelity-seal" data-level="exact">
             <span class="fidelity-seal__level" id="fidelity-level">EXACTO</span>
             <span class="fidelity-seal__title" id="fidelity-title">—</span>
@@ -242,7 +247,7 @@
   </main>
 
   <script type="module" src="../site-header.js?v=lang3"></script>
-  <script src="../i18n.js?v=lang3" defer></script>
-  <script type="module" src="js/main.js?v=cascade-embed2"></script>
+  <script src="../i18n.js?v=panel-plain1" defer></script>
+  <script type="module" src="js/main.js?v=panel-plain1"></script>
 </body>
 </html>

@@ -103,4 +103,4 @@ $$
 
 ## Referencias
 
-- Informe v3 §6.4, §7, §14; [03 · Dinámica](../apartados/03-dinamica-tension.md); [04 · Ondas](../apartados/04-ondas-hertzianas.md); [11 · F1–F6](../apartados/11-falsabilidad-F1-F6.md).
+- Informe v3 §6.4, §7, §14; [03 · Dinámica](../apartados/03-dinamica-tension.md); [04 · Ondas](../apartados/04-ondas-hertzianas.md); [11 · F1–F6](../apartados/11-falsabilidad-F1-F6.md); [Lorentz efectivo + $\sigma$](lorentz-efectivo-sigma.html) (lema de paridad / P6).

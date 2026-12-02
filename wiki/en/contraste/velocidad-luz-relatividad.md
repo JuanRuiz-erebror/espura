@@ -44,7 +44,9 @@ The gap would be: “a fixed lattice breaks Lorentz”. Espura answers in two la
 1. **Effective kinematics:** at $\lambda\gg\ell_P$, the network must look isotropic with a unique $c$ (F1); dilation is read as stress dynamics (section 09), not as a fundamental “proper time”.
 2. **No signalling:** Axiom V forbids hops >1 cell/cycle ⇒ hard bound $c$ for $\sigma_{ij}$ perturbations.
 
-Still open: a full derivation of the Lorentz group from the network; F6 (one-way speed / preferred frame) is the critical threat.
+**Partial justifications (2026-12):** parity lemma under centrosymmetry (no linear LIV); P6 contract $\varepsilon_L\lesssim A_L(\ell_P/\lambda)^{2}$; Prop. 2 as a symptom of a sine-Gordon-like continuum. Honeycomb homogeneity does **not** imply continuous isotropy. Full program: [effective Lorentz + $\sigma$](lorentz-efectivo-sigma.html).
+
+Still open: full derivation of the Lorentz group from the **3D** network; geometric $A_L$; operational F6 via F1+SME (not a naive one-way $c$).
 
 ## Formulas
 

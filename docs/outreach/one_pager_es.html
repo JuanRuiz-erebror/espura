@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Espura / TUEP — One-pager (ES)</title>
+  <style>
+    :root {
+      --ink: #1a2430;
+      --muted: #5a6b7a;
+      --line: #c5d4de;
+      --band: #eef4f8;
+      --accent: #2a6f8f;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      color: var(--ink);
+      font: 10.2pt/1.35 "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    }
+    @page { size: A4; margin: 12mm 14mm; }
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      padding: 12mm 14mm;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+    }
+    .brand {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 16pt;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+    }
+    .meta {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 8.5pt;
+    }
+    .banner {
+      background: var(--band);
+      border: 1px solid var(--line);
+      padding: 5px 8px;
+      margin: 8px 0 10px;
+      font-size: 8.8pt;
+      font-weight: 600;
+    }
+    h2 {
+      margin: 9px 0 4px;
+      font-size: 10.5pt;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    ol.thesis {
+      margin: 0;
+      padding-left: 1.15rem;
+    }
+    ol.thesis li { margin: 1.5px 0; }
+    .scheme {
+      margin: 6px 0 2px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      overflow: hidden;
+      background: #f4f8fb;
+    }
+    .scheme img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .scheme-cap {
+      margin: 2px 0 0;
+      font-size: 8pt;
+      color: var(--muted);
+      text-align: center;
+    }
+    .note {
+      margin: 4px 0 0;
+      font-size: 8.6pt;
+      color: var(--muted);
+    }
+    ol.verdicts {
+      margin: 0;
+      padding-left: 1.15rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 8.6pt;
+      margin-top: 3px;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 3px 5px;
+      vertical-align: top;
+      text-align: left;
+    }
+    th { background: var(--band); font-weight: 650; }
+    .links {
+      margin: 0;
+      padding-left: 1.1rem;
+      font-size: 8.8pt;
+    }
+    .links a { color: var(--accent); text-decoration: none; }
+    footer {
+      margin-top: 8px;
+      padding-top: 6px;
+      border-top: 1px solid var(--line);
+      font-size: 8pt;
+      color: var(--muted);
+    }
+    @media print {
+      .page { width: auto; min-height: auto; padding: 0; margin: 0; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <div class="brand">
+        <h1>Espura / TUEP</h1>
+        <span class="meta">Investigación independiente · one-pager</span>
+      </div>
+      <p class="meta">
+        Teoría Unificada del Espacio Puro · Contacto
+        <a href="mailto:espura.tuep@gmail.com">espura.tuep@gmail.com</a>
+        · <a href="https://espura.vercel.app/">espura.vercel.app</a>
+        · <a href="https://github.com/JuanRuiz-erebror/espura">GitHub</a>
+      </p>
+    </header>
+
+    <p class="banner">Estatus: hipótesis formalizada — no teoría empíricamente validada. Pedido: revisión de coherencia / falsabilidad, no aval.</p>
+
+    <h2>Tesis</h2>
+    <ol class="thesis">
+      <li>El Espacio físico es <strong>una sola sustancia</strong> (sin vacío absoluto como entidad aparte).</li>
+      <li>A escala de Planck se particiona en <strong>disfenoides tetragonales</strong> (teselación cerrada cara–cara / arista–arista).</li>
+      <li>La malla es <strong>geométricamente rígida</strong> (ẋ<sub>v</sub> = 0); dinámica = solo tensión (+) / distensión (−).</li>
+      <li>El tiempo no es dimensión física; existe un <strong>Presente Global</strong> indexado por τ ∈ ℕ.</li>
+      <li>Cota de la luz: <strong>c ≡ ℓ<sub>P</sub> / Δτ</strong>; relación maestra <strong>E = 𝒯 · c²</strong>.</li>
+      <li>Las cuatro interacciones son <strong>regímenes</strong> de un mismo campo σ<sub>ij</sub> (presión, cizalladura h₊/hₓ, dipolos).</li>
+    </ol>
+    <p class="note">SpaXium / Mágnum Astron se citan como inspiración, no como marca ni aval.</p>
+
+    <figure class="scheme">
+      <img src="disphenoid_scheme.es.svg" alt="Esquema del disfenoides tetragonal: celda, acoplamiento cara–cara y dinámica σ ±" width="520" height="168" />
+    </figure>
+    <p class="scheme-cap">Figura · Ladrillo TUEP: disfenoides tetragonal · malla rígida · solo tensión/distensión (hipotético)</p>
+
+    <h2>Qué pedimos al revisor</h2>
+    <ol class="verdicts">
+      <li><strong>Procedente para seguimiento</strong> — formalismo auditable + predicciones mínimas; exigir el siguiente entregable.</li>
+      <li><strong>Insuficiente</strong> — falta derivación o las predicciones no discriminan.</li>
+      <li><strong>Excluible ya</strong> — contradicción interna o con datos bajo las reglas de P1–P3.</li>
+    </ol>
+
+    <h2>Instantánea de falsabilidad</h2>
+    <table>
+      <thead>
+        <tr><th>Id</th><th>Pregunta</th><th>Paquete v1</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>F1</td><td>¿c es isótropa en la red?</td><td>P3: rama cruda vs emergencia (ℓ<sub>P</sub>/λ)²</td></tr>
+        <tr><td>F2</td><td>¿Retrasan los fotones duros?</td><td><strong>P1</strong> Δt cuadrático (Eq. 7)</td></tr>
+        <tr><td>F3</td><td>¿Ruido extra en interferómetros?</td><td>Hueco: falta S(f) (notas P4)</td></tr>
+        <tr><td>F4</td><td>¿Las GW se ven como espín 2?</td><td><strong>P2</strong> |v<sub>GW</sub>−c|/c + escalar ≈ 0</td></tr>
+        <tr><td>F5</td><td>¿La gravedad sola entrelaza?</td><td>Hueco: número BMV pendiente (P5)</td></tr>
+        <tr><td>F6</td><td>¿Hay marco preferente oculto?</td><td>P6–P6c notas Lorentz / quiralidad</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Consola didáctica (no evidencia): https://espura.vercel.app/simulations/#falsify</p>
+
+    <h2>Enlaces</h2>
+    <ul class="links">
+      <li>Web — <a href="https://espura.vercel.app/">https://espura.vercel.app/</a></li>
+      <li>Informe breve árbitro — <a href="https://espura.vercel.app/public/reports/Informe_arbitro_TUEP_breve_v1.pdf">Informe_arbitro_TUEP_breve_v1.pdf</a></li>
+      <li>Predicciones P1–P3 — <a href="https://espura.vercel.app/public/reports/Predicciones_diferenciales_TUEP_v1.pdf">Predicciones_diferenciales_TUEP_v1.pdf</a></li>
+      <li>Código — <a href="https://github.com/JuanRuiz-erebror/espura">github.com/JuanRuiz-erebror/espura</a></li>
+      <li>Contacto — <a href="mailto:espura.tuep@gmail.com">espura.tuep@gmail.com</a></li>
+    </ul>
+
+    <footer>
+      Las simulaciones del sitio son visualizaciones didácticas de una malla rígida — no un motor continuum completo ni apoyo empírico.
+      TUEP sigue siendo una hipótesis formalizada abierta a crítica. Espura / TUEP · 2026-12-02.
+    </footer>
+  </article>
+</body>
+</html>

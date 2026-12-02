@@ -99,4 +99,4 @@ $$
 
 ## References
 
-- Report v3 §6.4, §7, §14; [03 · Dynamics](../apartados/03-dinamica-tension.md); [04 · Waves](../apartados/04-ondas-hertzianas.md); [11 · F1–F6](../apartados/11-falsabilidad-F1-F6.md).
+- Report v3 §6.4, §7, §14; [03 · Dynamics](../apartados/03-dinamica-tension.md); [04 · Waves](../apartados/04-ondas-hertzianas.md); [11 · F1–F6](../apartados/11-falsabilidad-F1-F6.md); [effective Lorentz + $\sigma$](lorentz-efectivo-sigma.html) (parity lemma / P6).

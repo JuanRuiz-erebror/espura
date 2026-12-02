@@ -1,14 +1,14 @@
 # Active Context — Espura
 
 ## Foco actual
-Aclarar fidelidad: trenes/átomo **no** son aún cascada σ cara–cara; el diagrama de esfuerzos → 4 fuerzas vive en **Puentes · 4 fuerzas** (disfenoides + Eq.12 + §10.2).
+UX consola: botón Planck = «Tensión / ondas en la red fija»; panel izquierdo en lenguaje claro («En pantalla» + números en vivo); badge kernel oculto. Fidelidad: trenes/átomo **no** son aún cascada σ cara–cara.
 
 ## Decisiones activas
 - Carpeta en disco: `/home/erebror/Projects/Espura`
 - Marca / proyecto: **Espura**
 - Formalismo: **TUEP** (Teoría Unificada del Espacio Puro); ladrillo = disfenoides tetragonal
 - SpaXium / Mágnum Astron = fuentes citadas, no marca
-- Informe canónico: v3.1 en `reports/scientific/`
+- Informe canónico: v3.1 en `reports/scientific/` (incluye §6.5 mecánica de red, rev. 03/12/2026)
 - **Dos capas de sim:** (1) `web/simulations/` + Three.js / `fieldMesh.js` = didáctica; (2) `simulations/tuep-kernel/` = fórmulas + tests Node (no validación empírica)
 - **Una sola malla** en consola (`worldMesh.js` + `lattice.js`): InstancedMesh BCC esférico; ẋ_v=0
 - Campo = uniforms/shader (`FieldMode`); dinamicas solo tensión/distensión
@@ -18,33 +18,15 @@ Aclarar fidelidad: trenes/átomo **no** son aún cascada σ cara–cara; el diag
 - **Honestidad ondas:** PARCIAL = Eq.7 exacta en params; dibujo = campo continuo, no σ por cara
 
 ## Reciente
-- **Visión Global en landing** (`#vision`): iframe embed `simulations/?embed=1#global` tras Empieza aquí; lazy-load; chrome mínimo.
-- **Planck lento + bosque directo + tipografía** (`cascade-pace-forest1`): frena cerca de ℓ_P; Tierra→bosque→árbol→hoja monótono (mismo azimut); fuentes HUD más grandes.
-- **HUD escala + átomo→Planck rápido** (`cascade-hud-fast1`): línea fija de escala (nombre + L_view); barra progreso rediseñada.
-- **Planck visible + Cascada lenta** (`cascade-planck-slow1`): fix `engine.world.visible` tras Cascada (sim tren de ondas); malla crece desde ~1e-24 m.
-- **Cascada polish4**: sin haz brillante en web cósmica (quitar densificación pared héroe / solape filamento en mapa universo); pared héroe = mismo look Voronoi.
-- **Cascada polish2**: universo lento→filamento; solar Sol+órbitas sin halo; bosque=verde Amazonia; puente árbol→hoja; átomo→Planck más rápido con malla mote→encuadre.
-- **Cámara Cascada continua** (`cascade-cam-smooth1`): slerp anclas + filtro temporal + buceo log₁₀ lineal (sin plateaus).
-- **Fix Planck/átomo Cascada** (`cascade-planck-fix1`): smoothstep invertido hacía el tren Planck permanente y ocultaba el átomo; malla solo cerca ℓ_P; átomo Cascada visible otra vez.
-- **Planck crece + Amazonia verde** (`cascade-planck-grow1`): malla mote→pantalla; fondo bosque verde Amazonia.
-- **Amazonia + átomo + Planck** (`cascade-amazon-planck1`): sin disco selva; átomo más pequeño/fade-in; malla disfenoides + WAVE_SERPENTINE.
-- **Átomo Cascada = sim átomo** (`cascade-atomfield1`): embed `atomField` en LOD átomo; núcleo = ondas enrolladas (sin quarks RGB).
-- **Filamento, no bola** (`cascade-filament3`): universo→filamento→zoom con galaxias-nudo→galaxia; LOD «cluster» = detalle del filamento (sin NFW esférico).
-- **Export Blender Visión Global** (`cascade-blender1`): chip Export → JSON+GLB; `setup_vision_global_short.py` monta stages+visibilidad+render Short.
-- **Tierra–Luna más ágil** (`cascade-em-pace2`): menos dwell en `diveSpeedAt` + peso EM ~1.45 (antes 3.8 / 0.12×).
-- **Tierra→bosque** (`cascade-amazon1`): globo orientado a Manaus (UV Three.js); sin disco verde orbital; bosque 3D solo bajo ~400 m.
-- **Ritmo Cascada** (`cascade-pace1`): Space=play/pausa; cúmulo con menos galaxias-nube; encuadre EM lateral.
-- **Cosmic web v2** (`cascade-web2`): filamento héroe = pared Voronoi existente; cúmulo solo partículas NFW; puente estelar galaxia→Sol (anclas stellar_arm/near).
-- **Tensión solo Tierra–Luna** (`cascade-tension-em1`): sin halo azul filamento universo→cúmulo; campo P/P_esp estilo Macro·2 cuerpos únicamente en escala Tierra–Luna.
-- **Suelo bosque Amazonia** (`cascade-floor1`): textura hojarasca/musgo bajo árboles; shader polar fuerza selva en buceo y quita haze azul; globo se funde al acercar.
-- **Zoom solar** (`cascade-solar4`): anclas `solar_in` → `solar` → `earthbound` → `moonbound` → planeta; LOD con corredor Sol→Tierra, Tierra–Luna proxy, polvo zodiacal. Hipotético/comprimido.
-- **Visión Global = escala #1** (`#global`): universo (Voronoi) → **filamento héroe** (tubo far→home) → cúmulo elongado → galaxia → solar → Tierra → … → Planck. Tensión Eq.13–14. Play/Pausa. Hipotético.
-- Planck: malla disfenoides `WAVE_SERPENTINE` solo cuando celda ≥ ~0.22 u; se puede atravesar.
-- UI sin jerga de implementación; 2 cuerpos ~2.4 s
-- **σ layout ①|②:** disfenoides | efecto en la red
-- Sello fidelidad: trenes/átomo/gwaves → PARCIAL; cascada → PARCIAL (procedural, no calibrada)
-- **Kernel 0.5.0 / FIDELITY:** `omegaSim` → shaders; tuepBacking; HUD/strains/Bell/MO
-- Consola bilingüe; F1–F6; wiki/landing; móvil
+- **Consola panel-plain1:** título Planck «Tensión»; copy sidebar no experto; kernel badge hidden.
+- **Docs sync 03/12/2026:** nota `Mecanica_red_disfenoides_v1` → **v1.1** (reposo $P_0$, cúmulo→tren, ω leapfrog, vistas ①②③ / ~3025 celdas cristal, hueco primera semilla); wiki 03 ES/EN §7bis; Lorentz refs; filosofía Presente global; informe §6.5 MD/HTML/PDF; rebuild wiki HTML+PDF árbitro.
+- **Elastic amplia densa:** layers=16 (~3025 celdas), render 1-mesh + vertex colors; ~6 ciclos en el cúmulo; cap honeycomb 18; CI Eq.6 exacta.
+- **Mecánica de red disfenoides:** kernel `elasticMesh` (ψ=P−P₀, K_eff=2P₀, Dirichlet, leapfrog Eq.6); consola Planck·Red elástica + Puentes·Mecánica; viz kernel; sello EXACTO para ψ/módulo; caras = lectura.
+- **Ruta Lorentz efectivo + σ** (2026-12-02): nota `Ruta_Lorentz_efectivo_sigma_v1` + wiki `lorentz-efectivo-sigma` ES/EN; §12.1 en informe v3.1; Lemas: paridad/centrosimetría, P6; emergencia 3D sigue abierta.
+- **Wiki · tetraedros GQ** (`ct-tetra`): ficha verificada LQG / Regge / CDT / Irwin vs disfenoides rígido; ES+EN.
+- **Outreach científico:** `docs/outreach/` + automatización dry-run; one-pagers PDF; contacto `espura.tuep@gmail.com`; web `https://espura.vercel.app/` — **no enviar hasta revisión humana**
+- **Visión Global en landing** (`#vision`): iframe embed `simulations/?embed=1#global`.
+- Cascada / Planck / Amazonia / filamento / export Blender: ver historial en progress.
 
 ## Siguiente
 1. Legibilidad malla Planck en el buceo final

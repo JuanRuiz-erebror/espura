@@ -31,7 +31,7 @@ Lo más importante para el resto del camino: esa malla es **rígida**. Los vért
 
 ## Dónde encaja en el camino
 
-Es el **primer escalón** tras los axiomas. Los Axiomas [I](../axiomas/I-sustancialidad.md) y [II](../axiomas/II-disfenoides.md) dicen *qué* hay (una sola sustancia, el Espacio, partida en celdas idénticas); este apartado responde *cómo puede ser esa celda* de forma consistente. Todavía no hay fuerzas, partículas ni luz: solo el tablero.
+Es el **primer escalón** tras los axiomas. Los Axiomas [I](../axiomas/I-sustancialidad.md) y [II](../axiomas/II-disfenoides.md) dicen *qué* hay (una sola sustancia, el Espacio, partida en celdas idénticas); este apartado responde *cómo puede ser esa celda* de forma consistente. Todavía no hay fuerzas, partículas ni luz: solo el tablero. Sobre tetraedros en LQG/Regge/CDT frente al disfenoides rígido de TUEP: [Tetraedros en gravedad cuántica](tetraedros-gravedad-cuantica.html).
 
 Lo que prepara: el **02** pondrá números discretos al tamaño de las caras y de las celdas, y el **03** hará «jugar» a esas celdas con reglas de tensión. Sin esta geometría, los apartados siguientes no tendrían dónde ocurrir.
 

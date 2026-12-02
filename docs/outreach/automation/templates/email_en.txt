@@ -1,0 +1,25 @@
+SUBJECT: Request for critical review: lattice-space hypothesis (TUEP) — falsifiability pack
+
+Dear {NAME},
+
+{HOOK}
+
+I am an independent researcher developing Espura / TUEP: a formalized hypothesis that physical space is a rigid lattice of tetragonal disphenoids whose only dynamics is tension / distension (vertices fixed). Status: hypothesis — not an empirically validated theory. SpaXium is cited as inspiration, not affiliation.
+
+I am not asking for endorsement. I am asking whether the formalism is internally coherent and whether the F1–F6 / P1–P3 pack is a fair minimal route to reject or continue the idea.
+
+One-pager (1 page):
+{ONE_PAGER_URL}
+
+Site (report + didactic console):
+{WEB}
+
+Code:
+{GITHUB}
+
+If useful, I can send next the short referee brief and the differential-predictions note. A one-line verdict—“worth follow-up / insufficient / already excludable”—would already help.
+
+Thank you for your time.
+
+Best regards,
+{SIGNATURE}

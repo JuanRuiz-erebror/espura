@@ -23,6 +23,7 @@ Picture one stretched sheet carrying four kinds of wrinkles: some long and soft,
 - **Geometric mechanism:** the mesh is **rigid** ($\dot{x}_v=0$); everything happens as tension (+) and distension (−) distributed over shared faces and edges.
 - **Key clarification:** "shear" = **tension anisotropy** on a fixed geometry, not displacing vertices.
 - **Honest status:** this is Proposition 1 of the report, a coherent *conceptual reorganization* consistent with Axioms I–VI. It does **not** yet reproduce coupling constants, gauge symmetries or Standard Model amplitudes.
+- **Coherence with Lorentz:** the four regimes are **local** (defects / waves); the homogeneous **vacuum** must stay isotropic at $\lambda\gg\ell_P$ ([effective Lorentz + $\sigma$ route](lorentz-efectivo-sigma.html)).
 - **Associated demo:** `tension` (didactic visualization of tension/distension on the mesh; not a complete physics engine).
 
 ## Where it sits on the path
@@ -69,7 +70,20 @@ The report (§10.1, Eq. 12) writes, for a fixed propagation direction:
 
 Methodological remark: "spectral sector" is here an organizing language. The proposition is **consistent with the axioms by construction**; whether it describes nature depends on calculations that have not yet been done (see below).
 
-### 5. Why mesh rigidity matters here
+### 5. Isotropic vacuum versus local regimes (congruence with Lorentz)
+
+Unification by $\sigma_{ij}$ does **not** require an anisotropic vacuum. The right split is:
+
+| Sector | What it is | Relation to isotropy |
+|--------|------------|----------------------|
+| Vacuum / $P_0$ | Balanced network, $\chi=0$, no mean dipole | Must be isotropic at low energy (F1/P6) |
+| Strong / weak | Knots and reconfigurations | **Local** defects |
+| EM | Dipolar trains | Propagating excitations |
+| Gravity | $\nabla P$ + $h_{+}/h_{\times}$ | Perturbations; not a property of basal vacuum |
+
+Minimal justification: a symmetric tensor on a centrosymmetric network admits trace ($P$), shear ($h_{+},h_{\times}$) and, with face flux, a vector sector — a representation split, not yet the SM gauge group. Program detail: [effective Lorentz + $\sigma$](lorentz-efectivo-sigma.html).
+
+### 6. Why mesh rigidity matters here
 
 The four mode types are distinguished **without moving a single vertex**:
 

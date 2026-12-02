@@ -23,75 +23,141 @@ function K(color, es, en) {
 /* Escala de Planck                                                    */
 /* ------------------------------------------------------------------ */
 
-/** Lista de trenes de onda (Planck). Se evalúa al llamar → siempre en el idioma actual. */
+/** Lista de modos Planck. Se evalúa al llamar → siempre en el idioma actual. */
 export function minWaves() {
   return [
     {
       id: "travel",
-      label: S("Viajero · luz", "Travelling · light"),
-      hint: S("cos(kx−ωτ) · ω=ck · Eq. 8 (Ax. V–VI)", "cos(kx−ωτ) · ω=ck · Eq. 8 (Ax. V–VI)"),
+      label: S("Viajero", "Travelling"),
+      hint: S("Una onda recta avanza a la velocidad de la luz", "A straight wave advances at light speed"),
       what: S(
-        "Tren de onda plano que avanza a c ≡ ℓ_P/Δτ sobre la malla rígida de disfenoides (sin mover vértices).",
-        "Plane wave train advancing at c ≡ ℓ_P/Δτ over the rigid disphenoid mesh (vertices never move)."
+        "Onda plana sobre la red fija: las piezas no se mueven; solo cambia la tensión.",
+        "Plane wave on a fixed lattice: pieces stay put; only tension changes."
       ),
       keys: [
-        K("#9ad7ff", "Cresta = tensión (+) en caras/aristas", "Crest = tension (+) on faces/edges"),
-        K("#e85a9a", "Valle = distensión (−)", "Trough = distension (−)"),
-        K("#7a90a0", "Malla fija · ẋᵥ = 0", "Fixed mesh · ẋᵥ = 0"),
+        K("#9ad7ff", "Cresta = más tensión (+)", "Crest = more tension (+)"),
+        K("#e85a9a", "Valle = menos tensión (−)", "Trough = less tension (−)"),
+        K("#7a90a0", "Red fija (no se deforma)", "Fixed lattice (no deformation)"),
       ],
     },
     {
       id: "radial",
       label: S("Radial", "Radial"),
-      hint: S(
-        "(1/r) sin(kr−ωτ) · frente esférico viajero · ω=ck",
-        "(1/r) sin(kr−ωτ) · travelling spherical front · ω=ck"
-      ),
+      hint: S("Una onda sale del centro en todas direcciones", "A wave spreads from the centre in all directions"),
       what: S(
-        "Frente esférico que se propaga desde un centro: misma c, amplitud ~1/r en la red fija.",
-        "Spherical front spreading from a centre: same c, amplitude ~1/r on the fixed lattice."
+        "Frente esférico: se aleja del centro y se debilita al crecer.",
+        "Spherical front: leaves the centre and weakens as it grows."
       ),
       keys: [
-        K("#9ad7ff", "Frente saliente (tensión)", "Outgoing front (tension)"),
-        K("#e85a9a", "Distensión tras el frente", "Distension behind the front"),
-        K("#7a90a0", "Envolvente 1/r · ω = c k", "1/r envelope · ω = c k"),
+        K("#9ad7ff", "Frente que sale", "Outgoing front"),
+        K("#e85a9a", "Zona ya pasada", "Region already passed"),
+        K("#7a90a0", "Más lejos → más débil", "Farther → weaker"),
       ],
     },
     {
       id: "coil",
       label: S("Enrollado", "Coiled"),
-      hint: S(
-        "Tren que se enrolla · camino a figura/nudo (Ax. I, ap. 05)",
-        "Coiling train · path to figure/knot (Ax. I, §05)"
-      ),
+      hint: S("La onda se enrolla (idea de masa)", "The wave coils up (idea of mass)"),
       what: S(
-        "Tren de onda que se enrolla en la malla: camino didáctico hacia figura/nudo (masa) a escala atómica.",
-        "Wave train coiling in the mesh: a didactic path toward a figure/knot (mass) at atomic scale."
+        "Metáfora: la onda se concentra como hacia un nudo (camino a la materia).",
+        "Metaphor: the wave concentrates toward a knot (path to matter)."
       ),
       keys: [
-        K("#c4a0ff", "Espiral / enrollado del tren", "Spiral / coiling of the train"),
-        K("#e8a45a", "Concentración → idea de nudo", "Concentration → idea of a knot"),
-        K("#7a90a0", "Misma red · solo cambia el régimen σᵢⱼ", "Same lattice · only the σᵢⱼ regime changes"),
+        K("#c4a0ff", "Espiral de la onda", "Wave spiral"),
+        K("#e8a45a", "Concentración (nudo)", "Concentration (knot)"),
+        K("#7a90a0", "Misma red fija", "Same fixed lattice"),
       ],
     },
     {
       id: "stand",
       label: S("Estacionaria", "Standing"),
-      hint: S(
-        "j₀(kr)cos(ωτ) · nodos = cáscaras · puente a orbitales",
-        "j₀(kr)cos(ωτ) · nodes = shells · bridge to orbitals"
-      ),
+      hint: S("La onda late en sitio (puente a orbitales)", "The wave pulses in place (bridge to orbitals)"),
       what: S(
-        "Onda estacionaria con nodos en cáscaras: puente visual hacia orbitales nℓ en la escala atómica.",
-        "Standing wave with nodes on shells: a visual bridge toward nℓ orbitals at atomic scale."
+        "Onda quieta: unos anillos se agitan y otros quedan quietos.",
+        "Standing wave: some rings pulse and others stay still."
       ),
       keys: [
-        K("#8ec4d6", "Vientres = oscilación de tensión", "Antinodes = tension oscillation"),
-        K("#2a3a48", "Nodos = cáscaras quietas", "Nodes = still shells"),
-        K("#e8a45a", "Puente a orbitales atómicos", "Bridge to atomic orbitals"),
+        K("#8ec4d6", "Anillos que latean", "Rings that pulse"),
+        K("#2a3a48", "Anillos quietos", "Still rings"),
+        K("#e8a45a", "Parecido a un orbital", "Looks like an orbital"),
+      ],
+    },
+    {
+      id: "elastic",
+      label: S("Red elástica", "Elastic lattice"),
+      hint: S("Cada celda empuja a sus vecinas → se forma una onda", "Each cell pushes its neighbours → a wave forms"),
+      what: S(
+        "Celdas con presión alta (ámbar) y baja (cian). Al ampliar, ves un tramo de onda avanzar.",
+        "Cells at high (amber) and low (cyan) pressure. Zoom out to see a wave stretch advance."
+      ),
+      keys: [
+        K("#e8a45a", "Ámbar = presión alta", "Amber = high pressure"),
+        K("#5ec4e0", "Cian = presión baja", "Cyan = low pressure"),
+        K("#7a90a0", "Borde fijo · piezas inmóviles", "Fixed edge · immobile pieces"),
       ],
     },
   ];
+}
+
+/** Texto «en pantalla» para Planck (corto, se actualiza en vivo). */
+export function minDoing(id, extra = {}) {
+  if (id === "elastic") {
+    const scale = extra.scale ?? 4;
+    const drive = extra.drive ?? "train";
+    const n = extra.n;
+    const flips = extra.nCrestFlips;
+    if (drive === "local") {
+      if (scale <= 2)
+        return S(
+          `Cerca: un empujón de presión en pocas celdas (${n ?? "—"}). Cada una empuja a sus vecinas.`,
+          `Close: a pressure shove on few cells (${n ?? "—"}). Each pushes its neighbours.`
+        );
+      if (scale <= 4)
+        return S(
+          `Media: el empujón se reparte a más celdas (${n ?? "—"}).`,
+          `Mid: the shove spreads to more cells (${n ?? "—"}).`
+        );
+      return S(
+        `Amplia: la presión se diluye en muchas celdas (${n ?? "—"}). Aún no hay tren de crestas.`,
+        `Wide: pressure thins across many cells (${n ?? "—"}). Not a crest train yet.`
+      );
+    }
+    if (scale <= 2)
+      return S(
+        `Cerca: zoom a unas pocas celdas ámbar/cian (${n ?? "—"}). Es el ladrillo de la onda.`,
+        `Close: zoom on a few amber/cyan cells (${n ?? "—"}). The brick of the wave.`
+      );
+    if (scale <= 4)
+      return S(
+        `Media: ya se ven crestas +/− dentro del cúmulo (${n ?? "—"} celdas).`,
+        `Mid: +/− crests appear inside the cluster (${n ?? "—"} cells).`
+      );
+    return S(
+      `Amplia: tramo de onda con varias crestas avanzando (${n ?? "—"} celdas · ${flips ?? "—"} cambios +/−).`,
+      `Wide: wave stretch with several crests advancing (${n ?? "—"} cells · ${flips ?? "—"} +/− flips).`
+    );
+  }
+  if (id === "travel")
+    return S(
+      "Onda recta viajando a la velocidad de la luz. Azul = más tensión; rosa = menos.",
+      "Straight wave travelling at light speed. Blue = more tension; pink = less."
+    );
+  if (id === "radial")
+    return S(
+      "Onda esférica saliendo del centro; se debilita al alejarse.",
+      "Spherical wave leaving the centre; it weakens with distance."
+    );
+  if (id === "stand")
+    return S(
+      "Onda que late en sitio: anillos vivos y anillos quietos.",
+      "Wave pulsing in place: live rings and still rings."
+    );
+  if (id === "coil")
+    return S(
+      "Metáfora: la onda se enrolla hacia la idea de masa.",
+      "Metaphor: the wave coils toward the idea of mass."
+    );
+  return S("Onda de tensión en la red de Planck.", "Tension wave on the Planck lattice.");
 }
 
 /** @param {string | { id: string }} wave */
@@ -99,7 +165,7 @@ export function minScene(wave) {
   const id = typeof wave === "string" ? wave : wave?.id;
   const w = minWaves().find((x) => x.id === id) || minWaves()[2];
   return {
-    hudTitle: S("Escala de Planck · ", "Planck scale · ") + w.label,
+    hudTitle: S("Planck · ", "Planck · ") + w.label,
     hudLine: w.hint,
     legend: { what: w.what, keys: w.keys },
   };
@@ -114,6 +180,11 @@ export function bridgeModesCopy() {
     { id: "ccap", title: S("Tope c", "c cap"), sub: S("Nada más rápido que la luz", "Nothing faster than light") },
     { id: "dilation", title: S("Dilatación τ", "τ dilation"), sub: S("Relojes que no van igual", "Clocks that disagree") },
     { id: "sigma", title: S("4 fuerzas", "4 forces"), sub: S("Una red, cuatro caras", "One lattice, four faces") },
+    {
+      id: "elastic",
+      title: S("Mecánica de red", "Lattice mechanics"),
+      sub: S("Presión · K_eff · ondas", "Pressure · K_eff · waves"),
+    },
     { id: "entangle", title: S("Entrelazo τ", "τ entanglement"), sub: S("Dos sitios, un mismo latido", "Two sites, one heartbeat") },
     { id: "dark", title: S("Materia oscura", "Dark matter"), sub: S("Empuja sin brillar", "Pushes without shining") },
     { id: "inertia", title: S("Inercia", "Inertia"), sub: S("Cuesta más mover lo «pesado»", "The «heavy» is harder to move") },
@@ -130,12 +201,12 @@ export function sigmaRegimes() {
       title: S("Gravedad", "Gravity"),
       sub: S("El espacio empuja", "Space pushes"),
       idea: S(
-        "Izquierda: las 4 caras del disfenoides con la misma tensión (presión isótropa). Derecha: esa tensión abre un valle y el espacio empuja hacia él.",
-        "Left: the 4 disphenoid faces share the same tension (isotropic pressure). Right: that tension opens a valley and space pushes into it."
+        "Izquierda: las 4 caras igual de tensas. Derecha: eso abre un valle y el espacio empuja hacia él.",
+        "Left: all 4 faces equally tense. Right: that opens a valley and space pushes into it."
       ),
       what: S(
-        "No es un «tirón» a distancia: es ∇P en la red. Hipotético.",
-        "Not a distant «pull»: it is ∇P on the lattice. Hypothetical."
+        "No es un tirón a distancia: el entorno empuja.",
+        "Not a pull at a distance: the surroundings push."
       ),
       keys: [
         K("#e8a45a", "① Celda: caras + (ámbar)", "① Cell: faces + (amber)"),
@@ -149,12 +220,12 @@ export function sigmaRegimes() {
       title: S("Ondas G", "G-waves"),
       sub: S("Estirón cruzado", "Crossed stretch"),
       idea: S(
-        "Izquierda: caras +/− alternas (cuadrupolo). Derecha: la red late estirando un eje y comprimiendo el otro — sin mover vértices.",
-        "Left: alternating +/− faces (quadrupole). Right: the lattice pulses stretching one axis and compressing the other — vertices fixed."
+        "Izquierda: caras +/− alternas. Derecha: la red estira un eje y comprime el otro.",
+        "Left: alternating +/− faces. Right: the lattice stretches one axis and compresses the other."
       ),
       what: S(
-        "Misma idea que un detector tipo LIGO, dibujada en la malla. Hipotético.",
-        "Same idea a LIGO-type detector would look for, drawn on the mesh. Hypothetical."
+        "Estirón cruzado como el que buscaría un detector LIGO (dibujo).",
+        "Crossed stretch like what a LIGO detector would look for (drawing)."
       ),
       keys: [
         K("#e8a45a", "① Cara estirada (+)", "① Stretched face (+)"),
@@ -168,12 +239,12 @@ export function sigmaRegimes() {
       title: S("Electromagnetismo", "Electromagnetism"),
       sub: S("Dos polos que se llaman", "Two poles calling each other"),
       idea: S(
-        "Izquierda: dos caras + y dos − (dipolo). Derecha: ese patrón aparece como dos polos en la red que oscilan juntos.",
-        "Left: two faces + and two − (dipole). Right: that pattern shows up as two poles on the lattice oscillating together."
+        "Izquierda: dos caras + y dos −. Derecha: dos polos que oscilan juntos.",
+        "Left: two faces + and two −. Right: two poles oscillating together."
       ),
       what: S(
-        "No sustituye Maxwell; es el régimen dipolar de σ (§10.2). Hipotético.",
-        "It does not replace Maxwell; it is the dipolar σ regime (§10.2). Hypothetical."
+        "Lectura dipolar de la tensión (no sustituye Maxwell).",
+        "Dipolar reading of tension (does not replace Maxwell)."
       ),
       keys: [
         K("#e8a45a", "① Caras + del dipolo", "① Dipole + faces"),
@@ -187,12 +258,12 @@ export function sigmaRegimes() {
       title: S("Fuerte", "Strong"),
       sub: S("Solo actúa muy cerca", "Acts only very close"),
       idea: S(
-        "Izquierda: caras casi todas saturadas (+). Derecha: la tensión solo existe dentro de un anillo corto; fuera, la red casi no se entera.",
-        "Left: faces almost all saturated (+). Right: tension only inside a short ring; outside, the lattice barely notices."
+        "Izquierda: caras muy tensas. Derecha: solo actúa en un anillo corto.",
+        "Left: very tense faces. Right: only acts inside a short ring."
       ),
       what: S(
-        "Lectura didáctica del «pegamento» nuclear (§10.2). Hipotético.",
-        "Didactic reading of the nuclear «glue» (§10.2). Hypothetical."
+        "Corto alcance: idea del «pegamento» nuclear.",
+        "Short range: idea of the nuclear «glue»."
       ),
       keys: [
         K("#e8a45a", "① Caras enclavas (+)", "① Locked faces (+)"),
@@ -206,12 +277,12 @@ export function sigmaRegimes() {
       title: S("Débil", "Weak"),
       sub: S("Cambia la clase del nudo", "Changes the knot class"),
       idea: S(
-        "Izquierda: patrón asimétrico e inestable en las caras. Derecha: esa reconfiguración «emite» un paquete en la red (análogo W/Z).",
-        "Left: asymmetric unstable face pattern. Right: that reconfiguration «emits» a packet on the lattice (W/Z analogue)."
+        "Izquierda: caras inestables. Derecha: se emite un paquete en la red.",
+        "Left: unstable faces. Right: a packet is emitted on the lattice."
       ),
       what: S(
-        "No es el lagrangiano electrodébil; es el régimen de σ del informe §10.2. Hipotético.",
-        "Not the electroweak Lagrangian; it is the σ regime of report §10.2. Hypothetical."
+        "Cambio de «clase» del nudo (lectura débil, didáctica).",
+        "Change of knot «class» (weak reading, didactic)."
       ),
       keys: [
         K("#b8d4a8", "① Caras asimétricas", "① Asymmetric faces"),
@@ -238,11 +309,21 @@ export function macroModesCopy() {
 export function ui() {
   return {
     optsDefault: S("Elegir modo", "Choose mode"),
-    optsMin: S("Tipo de tren", "Train type"),
+    optsMin: S("Qué quieres ver", "What to show"),
+    optsMinTrains: S("Ondas", "Waves"),
+    optsMinTrainsHint: S(
+      "Patrones de tensión dibujados sobre la red.",
+      "Tension patterns drawn on the lattice."
+    ),
+    optsMinElastic: S("Red elástica", "Elastic lattice"),
+    optsMinElasticHint: S(
+      "Celdas reales con presión. Amplía la vista para ver la onda.",
+      "Real cells with pressure. Zoom out to see the wave."
+    ),
     optsAtom: S("Orbital", "Orbital"),
-    optsMacro: S("Modo macro", "Macro mode"),
+    optsMacro: S("Qué gravedad", "Which gravity"),
     optsGlobal: S("Visión global", "Global view"),
-    optsBridges: S("Demo TUEP", "TUEP demo"),
+    optsBridges: S("Idea a mostrar", "Idea to show"),
     reset: S("Reiniciar", "Reset"),
     play: S("Play", "Play"),
     pause: S("Pausa", "Pause"),
@@ -322,73 +403,46 @@ export function atomScene({ view, spectro, type }) {
   if (view === "collide") {
     return {
       hudTitle: S(`Átomo · colisión · ${spectro}`, `Atom · collision · ${spectro}`),
-      hudLine: S(
-        "El impacto desarma las figuras de ondas · salen armónicos · pausa cuando quieras",
-        "The impact unravels the wave figures · harmonics come out · pause whenever you like"
+      hudLine: S("El impacto desarma las ondas y suelta armónicos", "Impact unravels the waves and releases harmonics"),
+      doing: S(
+        "Colisión didáctica: no son bolitas; se desarman figuras de onda.",
+        "Didactic collision: not little balls; wave figures come apart."
       ),
       legend: {
-        idea: S(
-          "No choca una bolita con otra: se desarman figuras de ondas (SpaXium) y se liberan trenes de tensión.",
-          "It is not one little ball hitting another: wave figures (SpaXium) come apart and tension trains are released."
-        ),
         what: S(
-          "Didáctico · no es un LHC. El «núcleo» enrollado y los e⁻ abiertos se dispersan en armónicos de campo.",
-          "Didactic · not an LHC. The coiled «nucleus» and the open e⁻ scatter into field harmonics."
+          "Al chocar, el núcleo enrollado y los electrones se dispersan en armónicos de campo.",
+          "On impact, the coiled nucleus and electrons scatter into field harmonics."
         ),
         keys: [
-          K("#e8a45a", "Proyectil / impacto", "Projectile / impact"),
+          K("#e8a45a", "Impacto", "Impact"),
           K("#c46ad0", "Armónicos liberados", "Released harmonics"),
-          K("#8ec4d6", "Restos de la nube (e⁻ abiertos)", "Remnants of the cloud (open e⁻)"),
+          K("#8ec4d6", "Restos de la nube", "Cloud remnants"),
         ],
-        note: S(
-          "Didáctico · SpaXium→TUEP · armónicos ≠ catálogo PDG · no validado",
-          "Didactic · SpaXium→TUEP · harmonics ≠ PDG catalogue · not validated"
-        ),
+        note: S("Didáctico · no es un LHC", "Didactic · not an LHC"),
       },
     };
   }
   return {
     hudTitle: S(`Átomo · ${type}`, `Atom · ${type}`),
     hudLine: S(
-      "Núcleo = ondas enrolladas · e⁻ = trenes abiertos en la cáscara (SpaXium)",
-      "Nucleus = coiled waves · e⁻ = open trains on the shell (SpaXium)"
+      `Orbital ${spectro}: núcleo enrollado · electrones en la cáscara`,
+      `Orbital ${spectro}: coiled nucleus · electrons on the shell`
+    ),
+    doing: S(
+      "No hay bolitas: el núcleo y el electrón son ondas de tensión en la red.",
+      "No little balls: nucleus and electron are tension waves on the lattice."
     ),
     legend: {
-      idea: S(
-        "Según SpaXium (fuente de intuición; formalismo TUEP): no hay partículas-bolita. Protón/núcleo y electrón son figuras de ondas en el Espacio inmóvil.",
-        "According to SpaXium (a source of intuition; TUEP formalism): there are no little-ball particles. Proton/nucleus and electron are wave figures in motionless Space."
-      ),
       what: S(
-        `Orbital ${spectro}. ` +
-          "El núcleo concentra tensión en el centro (figura enrollada) y sostiene la esfera del átomo y los niveles. " +
-          "El electrón es un tren abierto que expulsa presión: por eso es ligero; el halo de más tensión a su alrededor es lo que llamamos (−). " +
-          "La «carga» no está en la figura: es el estado de tensión del Espacio que la rodea. Hipotético.",
-        `Orbital ${spectro}. ` +
-          "The nucleus concentrates tension at the centre (coiled figure) and holds up the atom's sphere and levels. " +
-          "The electron is an open train that expels pressure: that is why it is light; the higher-tension halo around it is what we call (−). " +
-          "The «charge» is not in the figure: it is the tension state of the Space surrounding it. Hypothetical."
+        "Núcleo = onda enrollada (más masa). Electrón = onda abierta en la cáscara. La «carga» es la tensión del entorno.",
+        "Nucleus = coiled wave (more mass). Electron = open wave on the shell. «Charge» is the surrounding tension."
       ),
       keys: [
-        K(
-          "#e8a45a",
-          "Núcleo / protón · ondas enrolladas (concentran 𝒯 en el centro)",
-          "Nucleus / proton · coiled waves (concentrate 𝒯 at the centre)"
-        ),
-        K(
-          "#6ec0e8",
-          "Nivel nℓ · cáscara donde puede «hacerse presente» el e⁻",
-          "nℓ level · shell where the e⁻ can «become present»"
-        ),
-        K(
-          "#a8d8f0",
-          "Electrón · tren abierto (expulsa presión → halo −)",
-          "Electron · open train (expels pressure → halo −)"
-        ),
+        K("#e8a45a", "Núcleo (onda enrollada)", "Nucleus (coiled wave)"),
+        K("#6ec0e8", "Cáscara / nivel", "Shell / level"),
+        K("#a8d8f0", "Electrón (onda abierta)", "Electron (open wave)"),
       ],
-      note: S(
-        "Intuición SpaXium · formalismo TUEP · ẋᵥ=0 · no validado",
-        "SpaXium intuition · TUEP formalism · ẋᵥ=0 · not validated"
-      ),
+      note: S("Hipótesis · didáctico", "Hypothesis · didactic"),
     },
   };
 }
@@ -413,67 +467,64 @@ export function macroScene({ mode, polName = "h₊" }) {
   const pol = polName === "mixto" ? S("mixto", "mixed") : polName;
   if (mode === "well") {
     return {
-      hudTitle: S("Agujero negro · Planck + macro", "Black hole · Planck + macro"),
-      hudLine: S(
-        "Izq: zoom 2D · Der: órbita/zoom 3D · α→0 en horizonte · lente RT didáctica",
-        "Left: 2D zoom · Right: 3D orbit/zoom · α→0 at the horizon · didactic RT lens"
+      hudTitle: S("Agujero negro", "Black hole"),
+      hudLine: S("Izquierda 2D · derecha 3D · la luz se frena en el horizonte", "Left 2D · right 3D · light slows at the horizon"),
+      doing: S(
+        "Valle extremo de presión: cerca del centro la luz casi no avanza.",
+        "Extreme pressure valley: near the centre light barely advances."
       ),
       legend: {
         what: S(
-          "2D: α=1−Rₛ/r congela trenes en el horizonte (tensión/−∇P). 3D: geodésicas nulas esquemáticas → lente. Hipotético / didáctico — no RG de producción.",
-          "2D: α=1−Rₛ/r freezes trains at the horizon (tension/−∇P). 3D: schematic null geodesics → lens. Hypothetical / didactic — not production GR."
+          "2D: las ondas se congelan en la barra (horizonte). 3D: la luz se curva alrededor.",
+          "2D: waves freeze at the bar (horizon). 3D: light bends around."
         ),
         keys: [
-          K("#e8b86a", "Barra = horizonte (α→0)", "Bar = horizon (α→0)"),
-          K("#ffd090", "Disco RT / presión", "RT disc / pressure"),
-          K("#4ec4e8", "Subpresión (−∇P)", "Under-pressure (−∇P)"),
-          K("#f07830", "Arco = 2º corte del rayo", "Arc = 2nd ray crossing"),
+          K("#e8b86a", "Horizonte", "Horizon"),
+          K("#ffd090", "Disco / presión", "Disc / pressure"),
+          K("#4ec4e8", "Empuje hacia el valle", "Push into the valley"),
+          K("#f07830", "Rayo curvado", "Bent ray"),
         ],
       },
     };
   }
   if (mode === "gwaves") {
     return {
-      hudTitle: S(
-        `Macroescala · ondas gravitatorias · ${pol}`,
-        `Macro scale · gravitational waves · ${pol}`
-      ),
-      hudLine: S(
-        "Misma base presión/subpresión · par fuente + frentes cuadrupolares · Reiniciar cicla h₊ / hₓ / mixto",
-        "Same pressure/under-pressure base · source pair + quadrupole fronts · Reset cycles h₊ / hₓ / mixed"
+      hudTitle: S(`Ondas gravitatorias · ${pol}`, `Gravitational waves · ${pol}`),
+      hudLine: S("El espacio late: estira un eje y comprime el otro", "Space pulses: stretches one axis and compresses the other"),
+      doing: S(
+        `Onda de gravedad (${pol}) saliendo de un par de masas.`,
+        `Gravity wave (${pol}) leaving a mass pair.`
       ),
       legend: {
         what: S(
-          `Ondas gravitatorias didácticas (${pol}): perturbaciones cuadrupolares del mismo campo de presión/subpresión entre un par fuente.`,
-          `Didactic gravitational waves (${pol}): quadrupole perturbations of the same pressure/under-pressure field around a source pair.`
+          "Misma idea de presión/subpresión, ahora en forma de onda que viaja. Reiniciar cambia la forma.",
+          "Same pressure/under-pressure idea, now as a travelling wave. Reset changes the shape."
         ),
         keys: [
-          K("#e8a45a", "h₊ · estiramiento cruzado", "h₊ · crossed stretch"),
-          K("#c46ad0", "hₓ · modo cruzado", "hₓ · cross mode"),
-          K("#8ec4d6", "Frentes que salen del par", "Fronts leaving the pair"),
+          K("#e8a45a", "Plus · estira en cruz", "Plus · crossed stretch"),
+          K("#c46ad0", "Cruz · girado 45°", "Cross · rotated 45°"),
+          K("#8ec4d6", "Frentes que salen", "Outgoing fronts"),
         ],
-        note: S(
-          "Hipotético · Reiniciar cicla polarización · no validado",
-          "Hypothetical · Reset cycles polarisation · not validated"
-        ),
+        note: S("Didáctico · no es LIGO", "Didactic · not LIGO"),
       },
     };
   }
   return {
-    hudTitle: S("Macroescala · 2 cuerpos", "Macro scale · 2 bodies"),
-    hudLine: S(
-      "Ámbar = presión · cian = subpresión · flechas = empuje (−∇P) · se juntan solos",
-      "Amber = pressure · cyan = under-pressure · arrows = push (−∇P) · they come together on their own"
+    hudTitle: S("2 cuerpos", "2 bodies"),
+    hudLine: S("Se juntan solos: el espacio empuja hacia la zona más «floja»", "They meet on their own: space pushes toward the softer zone"),
+    doing: S(
+      "Gravedad como empuje: ámbar = presión alta, cian = baja. Las flechas muestran el empujón.",
+      "Gravity as a push: amber = high pressure, cyan = low. Arrows show the shove."
     ),
     legend: {
       what: S(
-        "Gravedad como empuje por gradiente de presión en el espacio: dos cuerpos se acercan solos por (−∇P), sin fuerza a distancia.",
-        "Gravity as a push from a pressure gradient in space: two bodies approach each other by (−∇P), with no force at a distance."
+        "No hay tirón mágico a distancia: el entorno empuja a los cuerpos hacia la subpresión.",
+        "No magical pull at a distance: the surroundings push the bodies into the under-pressure."
       ),
       keys: [
-        K("#e8a45a", "Ámbar = presión", "Amber = pressure"),
-        K("#5ec4e0", "Cian = subpresión", "Cyan = under-pressure"),
-        K("#c9b08a", "Flechas = empuje (−∇P)", "Arrows = push (−∇P)"),
+        K("#e8a45a", "Ámbar = más presión", "Amber = more pressure"),
+        K("#5ec4e0", "Cian = menos presión", "Cyan = less pressure"),
+        K("#c9b08a", "Flechas = empujón", "Arrows = shove"),
       ],
     },
   };
@@ -492,47 +543,40 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
     case "ccap":
       return {
         hudTitle: S("Tope de la luz", "The light cap"),
-        hudLine: S(
-          "El destello ámbar avanza al máximo permitido · el rosa intenta ir más rápido y se corta",
-          "The amber flash advances at the maximum allowed · the pink one tries to go faster and gets cut"
+        hudLine: S("Ámbar = máximo legal · rosa = intento más rápido (se corta)", "Amber = legal max · pink = faster attempt (clipped)"),
+        doing: S(
+          "Nada supera la luz: como máximo una casilla por latido de la red.",
+          "Nothing outruns light: at most one cell per lattice beat."
         ),
         legend: {
-          idea: S(
-            "Nada puede ir más rápido que la luz: en esta idea, la luz es un «tren» que como mucho salta una casilla por tick del reloj del universo.",
-            "Nothing can go faster than light: in this idea, light is a «train» that at most jumps one cell per tick of the universe's clock."
-          ),
           what: S(
-            "Si alguien intenta ir al doble de velocidad (rosa), la red lo recorta al frente legal (ámbar). Hipotético · didáctico.",
-            "If something tries to go at double speed (pink), the lattice clips it to the legal front (amber). Hypothetical · didactic."
+            "El frente ámbar va a c. El rosa quiere ir al doble y la red lo frena.",
+            "The amber front goes at c. Pink wants double speed and the lattice stops it."
           ),
           keys: [
-            K("#ffe0a0", "Tren a velocidad de la luz (c)", "Train at the speed of light (c)"),
-            K("#e85a9a", "Intento más rápido (se corta)", "Faster attempt (gets clipped)"),
-            K("#e8a45a", "Casilla que está «vibrando» ahora", "Cell that is «vibrating» now"),
-            K("#3a6a80", "Casillas ya recorridas", "Cells already traversed"),
+            K("#ffe0a0", "Velocidad de la luz", "Speed of light"),
+            K("#e85a9a", "Intento demasiado rápido", "Too-fast attempt"),
+            K("#e8a45a", "Casilla activa ahora", "Cell active now"),
           ],
         },
       };
     case "dilation":
       return {
         hudTitle: S("Relojes que no van igual", "Clocks that disagree"),
-        hudLine: S(
-          "Mismo «ahora» para los dos · el del valle completa menos vueltas",
-          "Same «now» for both · the one in the valley completes fewer turns"
+        hudLine: S("Mismo «ahora» · el del valle da menos vueltas", "Same «now» · the valley one ticks less"),
+        doing: S(
+          "Cerca de mucha masa el ritmo local va más despacio; el «ahora» es el mismo.",
+          "Near lots of mass the local rhythm runs slower; the «now» is the same."
         ),
         legend: {
-          idea: S(
-            "No se estira el tiempo como un chicle: el universo comparte el mismo «ahora», pero cerca de mucha masa el ritmo local va más despacio.",
-            "Time does not stretch like gum: the universe shares the same «now», but near a lot of mass the local rhythm runs slower."
-          ),
           what: S(
-            "Cuenta los ciclos: el reloj del valle (cian) late menos veces que el de la llanura (ámbar). Hipotético.",
-            "Count the cycles: the valley clock (cyan) ticks fewer times than the plain clock (amber). Hypothetical."
+            "Cuenta ciclos: ámbar (llanura) late más que cian (valle).",
+            "Count cycles: amber (plain) ticks more than cyan (valley)."
           ),
           keys: [
-            K("#ffe8b0", "Mismo «ahora» global para ambos", "Same global «now» for both"),
-            K("#e8a45a", "Reloj en zona normal (más vueltas)", "Clock in normal zone (more turns)"),
-            K("#5ec4e0", "Reloj en el valle (menos vueltas)", "Clock in the valley (fewer turns)"),
+            K("#e8a45a", "Reloj en zona normal", "Clock in normal zone"),
+            K("#5ec4e0", "Reloj en el valle", "Clock in the valley"),
+            K("#ffe8b0", "Mismo «ahora» global", "Same global «now»"),
           ],
         },
       };
@@ -541,137 +585,134 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
       return {
         hudTitle: S(`Cuatro fuerzas · ${reg.title}`, `Four forces · ${reg.title}`),
         hudLine: reg.hud,
+        doing: S(
+          `${reg.title}: izquierda = una celda; derecha = efecto en la red.`,
+          `${reg.title}: left = one cell; right = effect on the lattice.`
+        ),
         legend: {
-          idea: reg.idea,
           what: reg.what,
           keys: reg.keys,
           note: ui().sigmaNote,
         },
       };
     }
+    case "elastic":
+      return {
+        hudTitle: S("Mecánica de red", "Lattice mechanics"),
+        hudLine: S("Cerca = pocas celdas · amplia = tramo de onda", "Close = few cells · wide = wave stretch"),
+        doing: S(
+          "Cada celda tiene presión. Al ampliar ves cómo se forma una onda ámbar/cian.",
+          "Each cell has pressure. Zoom out to see an amber/cyan wave form."
+        ),
+        legend: {
+          what: S(
+            "Se calcula la presión celda a celda. Las piezas no se mueven.",
+            "Pressure is computed cell by cell. Pieces do not move."
+          ),
+          keys: [
+            K("#e8a45a", "Ámbar = presión alta", "Amber = high pressure"),
+            K("#5ec4e0", "Cian = presión baja", "Cyan = low pressure"),
+            K("#7a90a0", "Borde fijo", "Fixed edge"),
+          ],
+        },
+      };
     case "entangle":
       return {
         hudTitle: S("Entrelazamiento sin cable", "Entanglement without a wire"),
-        hudLine: S(
-          "Los dos nudos giran a la vez · el flash es un latido compartido, no un mensaje",
-          "Both knots spin at once · the flash is a shared heartbeat, not a message"
+        hudLine: S("Los dos nudos giran a la vez · el flash no es un mensaje", "Both knots spin together · the flash is not a message"),
+        doing: S(
+          "Dos sitios lejanos cambian juntos sin enviarse una señal.",
+          "Two distant sites change together without sending a signal."
         ),
         legend: {
-          idea: S(
-            "Dos sitios lejanos pueden compartir un mismo «modo» del universo: cambian juntos sin mandarse una señal por el espacio.",
-            "Two distant sites can share the same «mode» of the universe: they change together without sending a signal through space."
-          ),
           what: S(
-            "El tubo dorado no es un cable: es esa sincronía. No hay mensaje más rápido que la luz. Hipotético (tema del criterio F6).",
-            "The golden tube is not a wire: it is that synchrony. There is no message faster than light. Hypothetical (topic of criterion F6)."
+            "El tubo dorado es sincronía compartida, no un cable ni un mensaje FTL.",
+            "The golden tube is shared synchrony, not a wire or an FTL message."
           ),
           keys: [
-            K("#ffe8b0", "Latido compartido (flash)", "Shared heartbeat (flash)"),
+            K("#ffe8b0", "Latido compartido", "Shared heartbeat"),
             K("#e8a45a", "Nudo A", "Knot A"),
             K("#5ec4e0", "Nudo B", "Knot B"),
           ],
-          note: S(
-            "Didáctico · no es un experimento Bell de laboratorio",
-            "Didactic · not a laboratory Bell experiment"
-          ),
         },
       };
     case "dark":
       return {
-        hudTitle: S("Materia que empuja sin brillar", "Matter that pushes without shining"),
-        hudLine: S(
-          "El centro emite luz · el halo solo curva el espacio, sin fotones",
-          "The centre emits light · the halo only curves space, with no photons"
+        hudTitle: S("Materia oscura", "Dark matter"),
+        hudLine: S("El centro brilla · el halo empuja sin luz", "Centre shines · halo pushes without light"),
+        doing: S(
+          "Masa que curva el espacio sin emitir fotones.",
+          "Mass that bends space without emitting photons."
         ),
         legend: {
-          idea: S(
-            "Puede haber «masa» que dobla el espacio (y mueve las estrellas) sin emitir luz: por eso la llamamos oscura.",
-            "There can be «mass» that bends space (and moves stars) without emitting light: that is why we call it dark."
-          ),
           what: S(
-            "Aquí el centro ámbar brilla; el anillo exterior empuja por presión pero no lanza destellos. Lectura hipotética de la materia oscura.",
-            "Here the amber centre shines; the outer ring pushes through pressure but emits no flashes. A hypothetical reading of dark matter."
+            "Centro ámbar = materia luminosa. Anillo exterior = empuje sin destellos.",
+            "Amber centre = luminous matter. Outer ring = push with no flashes."
           ),
           keys: [
-            K("#e8a45a", "Centro que sí emite luz", "Centre that does emit light"),
-            K("#ffe8b0", "Destellos / fotones", "Flashes / photons"),
-            K("#3a6a80", "Halo oscuro (sin luz)", "Dark halo (no light)"),
+            K("#e8a45a", "Centro que brilla", "Shining centre"),
+            K("#3a6a80", "Halo oscuro", "Dark halo"),
             K("#7ec8e0", "Empuje del espacio", "Push from space"),
-            K("#f0f6ff", "Trazadores en órbita", "Tracers in orbit"),
           ],
         },
       };
     case "inertia":
       return {
         hudTitle: S("Por qué cuesta acelerar", "Why acceleration is hard"),
-        hudLine: S(
-          "Cuanta más tensión acumula el tren, más le cuesta ganar velocidad · al frenar se derrama a los vecinos",
-          "The more tension the train accumulates, the harder it is to speed up · when braking it spills to the neighbours"
+        hudLine: S("Más tensión acumulada → más cuesta ganar velocidad", "More stored tension → harder to speed up"),
+        doing: S(
+          "La «masa» aquí es tensión acumulada: cuesta más acelerarla.",
+          "«Mass» here is stored tension: it is harder to accelerate."
         ),
         legend: {
-          idea: S(
-            "La «masa» no es una bolita mágica: es tensión acumulada. Cuanta más lleva el tren, más le cuesta acelerar — y su energía es esa tensión por c².",
-            "«Mass» is not a magic little ball: it is accumulated tension. The more the train carries, the harder it is to accelerate — and its energy is that tension times c²."
-          ),
           what: S(
-            "Al frenar, la tensión no desaparece: se reparte por las casillas de al lado (violeta). Puente masa–energía sin partículas puntuales. Hipotético.",
-            "When braking, the tension does not vanish: it spreads to the neighbouring cells (violet). Mass–energy bridge without point particles. Hypothetical."
+            "Al frenar, la tensión no desaparece: se reparte a las casillas vecinas.",
+            "When braking, tension does not vanish: it spreads to neighbouring cells."
           ),
           keys: [
-            K("#e8a45a", "Tren / nudo (tensión concentrada)", "Train / knot (concentrated tension)"),
-            K("#7ec8e0", "Empujón para acelerar", "Push to accelerate"),
-            K("#e85a9a", "Freno", "Brake"),
-            K("#c46ad0", "Tensión que se reparte al frenar", "Tension spreading when braking"),
+            K("#e8a45a", "Tren / nudo", "Train / knot"),
+            K("#7ec8e0", "Acelerar", "Accelerate"),
+            K("#e85a9a", "Frenar", "Brake"),
+            K("#c46ad0", "Tensión que se reparte", "Spreading tension"),
           ],
         },
       };
     case "michelson":
       return {
         hudTitle: S("Dos caminos, mismo tiempo", "Two paths, same time"),
-        hudLine: S(
-          "Brazo horizontal y vertical · en esta red tardan lo mismo en ir y volver",
-          "Horizontal and vertical arm · in this lattice they take the same time to go and return"
+        hudLine: S("Horizontal y vertical tardan lo mismo en ir y volver", "Horizontal and vertical take the same round-trip time"),
+        doing: S(
+          "Si ambos brazos vuelven a la vez, no hay «viento de éter».",
+          "If both arms return together, there is no «ether wind»."
         ),
         legend: {
-          idea: S(
-            "Si mandas luz por dos caminos en cruz y vuelven a la vez, la red no se comporta como el viejo «éter» que arrastraba el viento.",
-            "If you send light along two crossed paths and it returns at the same time, the lattice does not behave like the old «ether» dragged by the wind."
-          ),
           what: S(
-            "Ámbar y cian hacen el mismo viaje de ida y vuelta. El fantasma rosa es lo que predeciría un éter clásico (tiempos distintos). TUEP no es ese éter. Hipotético.",
-            "Amber and cyan make the same round trip. The pink ghost is what a classical ether would predict (different times). TUEP is not that ether. Hypothetical."
+            "Ámbar y cian: misma duración. Rosa: lo que predeciría el éter antiguo (≠).",
+            "Amber and cyan: same duration. Pink: what the old ether would predict (≠)."
           ),
           keys: [
             K("#e8a45a", "Camino horizontal", "Horizontal path"),
             K("#5ec4e0", "Camino vertical", "Vertical path"),
-            K("#e85a9a", "Predicción del éter antiguo (≠)", "Old-ether prediction (≠)"),
-            K("#b8d4a8", "Misma duración → franja estable", "Same duration → stable fringe"),
+            K("#e85a9a", "Predicción éter antiguo", "Old-ether prediction"),
           ],
-          note: S(
-            "Didáctico · no es el experimento histórico recalculado al milímetro",
-            "Didactic · not the historical experiment recomputed to the millimetre"
-          ),
         },
       };
     case "cascade":
       return {
-        hudTitle: S("Powers of Ten · zoom continuo", "Powers of Ten · continuous zoom"),
-        hudLine: S(
-          "Universo → filamento → galaxia → … → átomo (misma sim) → Planck",
-          "Universe → filament → galaxy → … → atom (same sim) → Planck"
+        hudTitle: S("Visión global", "Global view"),
+        hudLine: S("Universo → … → átomo → Planck (un solo zoom)", "Universe → … → atom → Planck (one zoom)"),
+        doing: S(
+          "Un viaje continuo de escala: del cosmos a la red mínima.",
+          "One continuous scale trip: from the cosmos to the minimal lattice."
         ),
         legend: {
-          idea: S(
-            "Un solo modelo 3D continuo (origen flotante): del universo observable hasta la red Planck. En Tierra–Luna, el mapa cian/ámbar es el mismo espacio tensionado que en Macro · 2 cuerpos (Eq. 13–14). Hipotético.",
-            "One continuous 3D model (floating origin): from the observable universe down to the Planck lattice. At Earth–Moon, the cyan/amber map is the same tensioned space as Macro · 2 bodies (Eq. 13–14). Hypothetical."
-          ),
           what: S(
-            "Barra o arrastre = zoom · Play/Pausa · espacio tensionado solo en Tierra–Luna (como la sim de gravedad de 2 cuerpos). Cosmo comprimido en el dibujo. No calibrado satelitalmente.",
-            "Bar or drag = zoom · Play/Pause · tensioned space only at Earth–Moon (same as the 2-body gravity sim). Cosmo compressed in the drawing. Not satellite-calibrated."
+            "Play/barra = zoom. En Tierra–Luna ves el mismo empuje de presión que en Macro · 2 cuerpos.",
+            "Play/bar = zoom. At Earth–Moon you see the same pressure push as Macro · 2 bodies."
           ),
           keys: [
-            K("#d8dde6", "Universo / filamento / galaxia", "Universe / filament / galaxy"),
-            K("#5ec4e0", "Tierra–Luna · P/P_esp (2 cuerpos)", "Earth–Moon · P/P_esp (2 bodies)"),
+            K("#d8dde6", "Cosmos / galaxia", "Cosmos / galaxy"),
+            K("#5ec4e0", "Tierra–Luna (empuje)", "Earth–Moon (push)"),
             K("#3d8b5f", "Bosque / hoja", "Forest / leaf"),
             K("#9ad7ff", "Átomo → Planck", "Atom → Planck"),
           ],
@@ -679,74 +720,61 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
       };
     case "poldet":
       return {
-        hudTitle: S("Onda de gravedad + detector", "Gravity wave + detector"),
-        hudLine: S(
-          "La L estira y comprime · abajo comparas el residuo con una cota (idea tipo F2)",
-          "The L stretches and compresses · below you compare the residual with a bound (F2-style idea)"
+        hudTitle: S("Onda G + detector", "G-wave + detector"),
+        hudLine: S("La L estira y comprime · abajo se compara con una cota", "The L stretches and compresses · below it is compared to a bound"),
+        doing: S(
+          "Una onda de gravedad estira un brazo y acorta el otro.",
+          "A gravity wave lengthens one arm and shortens the other."
         ),
         legend: {
-          idea: S(
-            "Una onda de gravedad estira el espacio; un detector en forma de L nota que un brazo se alarga y el otro se acorta.",
-            "A gravity wave stretches space; an L-shaped detector notices that one arm lengthens and the other shortens."
-          ),
           what: S(
-            "El número |ΔL/L| es ese estirón. El «residuo» es lo que queda tras restar la forma esperada; si cabe en la cota, la demo lo marca en verde. Puente visual a contrastes tipo F2 — no es LIGO. Hipotético.",
-            "The number |ΔL/L| is that stretch. The «residual» is what remains after subtracting the expected shape; if it fits within the bound, the demo marks it green. A visual bridge to F2-type contrasts — not LIGO. Hypothetical."
+            "|ΔL/L| = el estirón. Verde = el residuo cabe en la cota (demo, no LIGO).",
+            "|ΔL/L| = the stretch. Green = residual fits the bound (demo, not LIGO)."
           ),
           keys: [
-            K("#e8a45a", "Modo plus · estira en cruz", "Plus mode · crossed stretch"),
-            K("#c46ad0", "Modo cruz · girado 45°", "Cross mode · rotated 45°"),
-            K("#c9b08a", "Detector en L", "L-shaped detector"),
-            K("#b8d4a8", "Dentro de la cota", "Within the bound"),
+            K("#e8a45a", "Modo plus", "Plus mode"),
+            K("#c46ad0", "Modo cruz", "Cross mode"),
+            K("#c9b08a", "Detector en L", "L detector"),
+            K("#b8d4a8", "Dentro de cota", "Within bound"),
           ],
-          note: S(
-            "Didáctico · la cota es ficticia · hipotético",
-            "Didactic · the bound is fictitious · hypothetical"
-          ),
         },
       };
     case "cosmos":
     default:
       return {
-        hudTitle: S("Universo · espacio estacionario", "Universe · stationary space"),
+        hudTitle: S("Universo", "Universe"),
         hudLine: contrast
+          ? S("Red fija · rosa = «espacio que crece» del consenso (≠ TUEP)", "Fixed lattice · pink = consensus «growing space» (≠ TUEP)")
+          : S("La red no se estira · las galaxias se alejan por ella", "The lattice does not stretch · galaxies recede through it"),
+        doing: contrast
           ? S(
-              "Malla real fija · el fantasma rosa es el «espacio que crece» del consenso (≠ TUEP)",
-              "Real mesh fixed · the pink ghost is the consensus «growing space» (≠ TUEP)"
+              "Contraste: tablero gris fijo vs fantasma rosa (expansión consenso).",
+              "Contrast: fixed grey board vs pink ghost (consensus expansion)."
             )
           : S(
-              "La red no se mueve · las galaxias se alejan por ella · por eso la luz llega más roja",
-              "The lattice does not move · galaxies recede through it · that is why the light arrives redder"
+              "Espacio quieto; las galaxias se alejan; la luz llega más roja.",
+              "Still space; galaxies recede; light arrives redder."
             ),
         legend: {
-          idea: S(
-            "En TUEP el espacio está cuantizado y es inmóvil. El corrimiento al rojo no viene de estirar el espacio, sino de que las galaxias se alejan unas de otras dentro de esa red.",
-            "In TUEP space is quantized and motionless. The redshift does not come from stretching space, but from galaxies receding from one another inside that lattice."
-          ),
           what: contrast
             ? S(
-                "El tablero gris sigue fijo; el fantasma rosa imita la expansión del consenso para contrastar. Hipotético · cosmología aún abierta en el informe.",
-                "The grey board stays fixed; the pink ghost imitates the consensus expansion for contrast. Hypothetical · cosmology still open in the report."
+                "Gris = lectura TUEP. Rosa = dibujo del consenso para comparar.",
+                "Grey = TUEP reading. Pink = consensus drawing for comparison."
               )
             : S(
-                "Las flechas cian son velocidad de alejamiento (v∝d). El destello se enrojece al venir de una fuente que se aleja. a≡1 · ẋᵥ=0. Hipotético.",
-                "The cyan arrows are recession velocity (v∝d). The flash reddens as it comes from a receding source. a≡1 · ẋᵥ=0. Hypothetical."
+                "Flechas = alejamiento. Destello enrojecido = fuente que se aleja.",
+                "Arrows = recession. Reddened flash = receding source."
               ),
           keys: [
-            K("#7ec8e0", "Tú (observador)", "You (observer)"),
-            K("#2a4050", "Red cuantizada fija (no se estira)", "Fixed quantized lattice (does not stretch)"),
-            K("#e8a45a", "Galaxia que se aleja en la red", "Galaxy receding in the lattice"),
-            K("#9ad7ff", "Flecha = dirección del alejamiento", "Arrow = direction of recession"),
+            K("#7ec8e0", "Observador", "Observer"),
+            K("#2a4050", "Red fija", "Fixed lattice"),
+            K("#e8a45a", "Galaxia que se aleja", "Receding galaxy"),
             K(
               "#e85a9a",
-              contrast ? "Fantasma consenso (≠ TUEP)" : "Luz enrojecida por recesión",
-              contrast ? "Consensus ghost (≠ TUEP)" : "Light reddened by recession"
+              contrast ? "Fantasma consenso" : "Luz enrojecida",
+              contrast ? "Consensus ghost" : "Reddened light"
             ),
           ],
-          note: S(
-            "Didáctico · hipotético · no es cosmología cerrada del informe",
-            "Didactic · hypothetical · not closed cosmology of the report"
-          ),
         },
       };
   }

@@ -108,13 +108,13 @@ window.MathJax = {
   </div>
   <div class="meta">
     <table>
-      <tr><td>Documento</td><td>Informe Científico Completo — Versión 3.1 (revisión 30/11/2026: marca Espura + argumento de candidatura)</td></tr>
+      <tr><td>Documento</td><td>Informe Científico Completo — Versión 3.1 (rev. 30/11/2026 marca Espura + candidatura; rev. 02/12/2026 ruta Lorentz efectivo + $\sigma$)</td></tr>
       <tr><td>Proyecto / formalismo</td><td><strong>Espura</strong> (marca pública) · <strong>TUEP</strong> (Teoría Unificada del Espacio Puro)</td></tr>
       <tr><td>Clasificación</td><td>Propuesta teórica hipotética para análisis y falsabilidad experimental</td></tr>
       <tr><td>Inspiración citada</td><td>SpaXium / Mágnum Astron — ontología del Espacio-sustancia; <em>no</em> afiliación ni marca del proyecto</td></tr>
       <tr><td>Unidad primordial</td><td>Disfenoides tetragonal (tetragonal disphenoid)</td></tr>
       <tr><td>Ecuación maestra</td><td>$E=\mathcal{T}\,(l_P/\Delta\tau)^2 \equiv \mathcal{T}\,c^2$</td></tr>
-      <tr><td>Fecha</td><td>30 de noviembre de 2026</td></tr>
+      <tr><td>Fecha</td><td>30 de noviembre de 2026 · revisión 2 de diciembre de 2026</td></tr>
       <tr><td>Estado</td><td>Memoria formal para revisión; <em>no</em> constituye resultado experimental validado</td></tr>
     </table>
   </div>
@@ -157,7 +157,7 @@ window.MathJax = {
     <li><a href="#s9">Ecuación maestra y equivalencia masa–tensión–energía</a></li>
     <li><a href="#s10">Tensor $\sigma_{ij}$ y unificación de las cuatro fuerzas</a></li>
     <li><a href="#s11">Gravedad cuántica y relativista por subpresión espacial</a></li>
-    <li><a href="#s12">Dilatación mecánica sin dimensión temporal</a></li>
+    <li><a href="#s12">Dilatación mecánica sin dimensión temporal</a> · <a href="#s12-1">§12.1 Lorentz efectivo + $\sigma$</a></li>
     <li><a href="#s13">Correlaciones cuánticas como sistema cerrado de ondas</a></li>
     <li><a href="#s14">Correspondencia con la mecánica cuántica aceptada (mapa postulado ↔ TUEP)</a></li>
     <li><a href="#s15">Falsabilidad experimental y predicciones</a></li>
@@ -466,6 +466,11 @@ Existen panales euclidianos formados exclusivamente por tetraedros congruentes (
 <p class="cap">Figura 2. Representación de un tren de onda hertziano como activación secuencial de caras (sin deformación geométrica de la malla).</p>
 </div>
 
+<h3>6.5 Demostración numérica: mecánica de red (rev. 03/12/2026)</h3>
+<p>
+  Material auxiliar <strong>auditable</strong> (no prueba empírica): en el kernel <code>elasticMesh</code> se integra la Eq.&nbsp;6 linealizada ($\omega_0\to0$) por leapfrog sobre el grafo de adyacencia cara–cara de un panal BCC acotado, con $\kappa=0{,}2\,c^{2}$, Dirichlet en el borde y $K_{\mathrm{eff}}\equiv 2P_0$ (Apéndice C.1). El vacío basal es $\psi\equiv0$ ($P=P_0$ uniforme). Una condición inicial «cúmulo → tren» fija $\omega=2\arcsin(\sqrt{\kappa\bar\lambda}/2)$ exacta respecto al esquema y se contempla en la consola (vistas ①②③, hasta $\sim 3\cdot 10^{3}$ celdas). Límites: no Young continuum, no $\sigma_{ij}$ completo, no Lorentz 3D; la semilla $\psi\neq0$ es inyectada (cosmogénesis abierta). Nota: <code>Mecanica_red_disfenoides_v1</code>.
+</p>
+
 <!-- ===================== §7 ===================== -->
 <h2 id="s7">7. Ondas hertzianas a partir de presión–subpresión</h2>
 
@@ -699,6 +704,23 @@ El tiempo no se dilata: el oscilador completa menos ciclos internos por pulso gl
   Análogamente, bajo subpresión gravitatoria la rigidez efectiva cae y $\nu$ disminuye según Eq.&nbsp;16. Se recuperan las fórmulas numéricas relativistas como efectos mecánicos sobre relojes reales, no como geometría del tiempo.
 </p>
 
+<h3 id="s12-1">12.1 Ruta de Lorentz efectivo y coherencia con $\sigma_{ij}$ (rev. 02/12/2026)</h3>
+<p>
+  TUEP <strong>no</strong> postula el grupo de Lorentz como simetría fundamental de la red. Postula una red rígida y exige Lorentz <strong>efectivo</strong> a $\lambda\gg l_P$. Homogeneidad del panal de disfenoides ≠ isotropía continua: orientaciones «arriba/abajo» no cancelan los ejes del cristal BCC/Kuhn.
+</p>
+<p><strong>Lemas y contratos parciales</strong> (hipótesis formalizada, no teorema global):</p>
+<ol>
+  <li><strong>Centrosimetría / paridad.</strong> Con acoplos $W(\mathbf{d})=W(-\mathbf{d})$ se tiene $\omega(\mathbf{k})=\omega(-\mathbf{k})$: sin LIV lineal; solo correcciones pares $O((kl_P)^2)$ y anisotropía cuártica (nota dispersión 3D; P1/P3).</li>
+  <li><strong>Quiralidad de vacío.</strong> Panal equilibrado $\chi=0$ (P6c) ⇒ sin LIV impar / birrefringencia circular de red a leading order.</li>
+  <li><strong>Contrato P6.</strong> Residuo Lorentz $\varepsilon_L\lesssim A_L(l_P/\lambda)^2$ con $A_L=\mathcal{O}(1)$; F6 operativo vía F1 + cotas SME (no un test ingenuo de $c$ de ida).</li>
+  <li><strong>Puente Prop. 2 ↔ continuo.</strong> El límite 1D de la Eq.&nbsp;6 es sine-Gordon covariante; los solitones exhiben el factor $\sqrt{1-v^2/c^2}$. Prop.&nbsp;2 se lee como <em>síntoma</em> esperado de ese continuo. Pendiente: microderivación en red <strong>3D</strong>.</li>
+  <li><strong>Unificación sin romper el vacío.</strong> Prop.&nbsp;1 (§10): las cuatro fuerzas = regímenes <strong>locales</strong> de $\sigma_{ij}$. El vacío basal $P_0$ debe permanecer isótropo; defectos/ondas rompen isotropía solo localmente.</li>
+</ol>
+<p>
+  <strong>Criterio anti–ajuste fino.</strong> Los residuales deben escalar por expansión de red, no por un parámetro distinto por cada cota experimental.
+  <strong>Abierto:</strong> $A_L$ geométrico; diccionario TUEP↔SME; contracción de longitudes y campos; Maxwell de red. Nota: <code>Ruta_Lorentz_efectivo_sigma_v1</code>.
+</p>
+
 <!-- ===================== §13 ===================== -->
 <h2 id="s13">13. Correlaciones cuánticas como sistema cerrado de ondas</h2>
 
@@ -836,12 +858,12 @@ En el régimen $\lambda\gg l_P$, campo débil y número moderado de excitaciones
     <tr><td>F3</td><td>Holometer / ruido holográfico</td><td>Sin pixelación 2D/3D simple detectable</td><td>Modelos simples excluidos</td></tr>
     <tr><td>F4</td><td>LIGO/Virgo polarizaciones</td><td>Dominancia $h_{+},h_{\times}$ (espín 2)</td><td>Compatible si $\sigma_{ij}$ incluye cizalladura</td></tr>
     <tr><td>F5</td><td>BMV / entrelazamiento gravitatorio</td><td>Predicción sobre entropía de entrelazamiento mediada por $P_{\mathrm{esp}}$</td><td>En construcción experimental</td></tr>
-    <tr><td>F6</td><td>Unidireccionalidad de $c$</td><td>Posible marco de reposo de la red</td><td>No detectado; amenaza crítica al modelo</td></tr>
+    <tr><td>F6</td><td>Unidireccionalidad de $c$ / marco de red</td><td>P6–P6c: Lorentz efectivo $\varepsilon_L\lesssim A_L(l_P/\lambda)^2$; $\chi=0$; cotas SME</td><td>Amenaza crítica; contrato vía F1+SME (rev. 02/12/2026)</td></tr>
   </tbody>
 </table>
 
 <div class="disclaimer">
-  <strong>Criterio de rechazo.</strong> Si se demuestra de forma inequívoca que no existe ningún marco de reposo de red compatible con la relatividad observada <em>y</em> que ninguna dinámica de disfenoides puede ocultarlo sin reproducir exactamente RG+QFT, entonces TUEP queda reducido a analogía pedagógica sin valor ontológico. El comité debería exigir predicciones numéricas diferenciales antes de cualquier aval.
+  <strong>Criterio de rechazo.</strong> Si se demuestra de forma inequívoca que no existe ningún marco de reposo de red compatible con la relatividad observada <em>y</em> que ninguna dinámica de disfenoides puede ocultarlo sin reproducir exactamente RG+QFT, entonces TUEP queda reducido a analogía pedagógica sin valor ontológico. El comité debería exigir predicciones numéricas diferenciales antes de cualquier aval. Umbrales operativos F6: §12.1 y notas <code>F6_Lorentz_quiralidad_v1</code> / <code>Ruta_Lorentz_efectivo_sigma_v1</code>.
 </div>
 
 <!-- ===================== §16 ===================== -->
@@ -860,10 +882,11 @@ En el régimen $\lambda\gg l_P$, campo débil y número moderado de excitaciones
 
 <p><strong>Riesgos internos del formalismo:</strong></p>
 <ol>
-  <li>Preservar Lorentz efectivo sin ajuste fino.</li>
+  <li>Preservar Lorentz efectivo sin ajuste fino (§12.1: lemas parciales + P6; emergencia 3D y $A_L$ geométrico pendientes).</li>
   <li>Reproducir no localidad / contextualidad cuántica en $\mathbb{R}^3$.</li>
   <li>Calcular amplitudes de dispersión con precisión comparable al Modelo Estándar.</li>
   <li>Derivar el espectro exacto de partículas (masas, mezclas CKM/PMNS) desde $\beta,\alpha,l_P$.</li>
+  <li>Cerrar el sector vectorial (Maxwell de red) para que la unificación por $\sigma_{ij}$ no quede solo organizacional.</li>
 </ol>
 
 <!-- ===================== §17 ===================== -->
@@ -871,7 +894,7 @@ En el régimen $\lambda\gg l_P$, campo débil y número moderado de excitaciones
 
 <ol>
   <li><strong>Marca y fuente:</strong> El proyecto es <strong>Espura</strong>; el formalismo es <strong>TUEP</strong>; SpaXium es inspiración citada, no aval ni nombre propio del modelo (§1.2).</li>
-  <li><strong>Coherencia interna:</strong> Bajo los Axiomas I–VI, el disfenoides tetragonal, la dinámica de tensión/distensión, las ondas hertzianas, la materia solitónica y la unificación por $\sigma_{ij}$ forman un sistema matemático cerrado.</li>
+  <li><strong>Coherencia interna:</strong> Bajo los Axiomas I–VI, el disfenoides tetragonal, la dinámica de tensión/distensión, las ondas hertzianas, la materia solitónica y la unificación por $\sigma_{ij}$ forman un sistema matemático cerrado. La ruta Lorentz efectivo (§12.1) fija lemas parciales (paridad, P6) sin cerrar aún la emergencia 3D.</li>
   <li><strong>Geometría:</strong> Queda demostrado que el tetraedro regular no puede ser el ladrillo único; el disfenoides tetragonal sí puede.</li>
   <li><strong>Unificación:</strong> Las cuatro fuerzas se representan como sectores del mismo campo de presión espacial; la ecuación $E=\mathcal{T}c^2$ condensa masa, radiación y escala de red.</li>
   <li><strong>Candidatura (§1.5):</strong> El argumento de fundamento (economía, continuidad con lo medido, F1–F6, gravedad en la misma red) justifica examinar TUEP como candidata seria a la unificación; <strong>no</strong> sustituye el contraste experimental.</li>

@@ -50,6 +50,10 @@
 - [x] F1–F6 fichas de validación + ilustraciones animadas (sims + wiki) + esquema de contraste
 - [x] Ficha constantes h, G, ℓ_P (estatus + pipeline hipotético) wiki ES/EN + consola
 - [x] Wiki grupo **Filosofía / ontología** (6 fichas ES+EN + `ph-layers`; paso 7 del índice)
+- [x] Wiki contraste **Tetraedros en GQ** (LQG / Regge / CDT / Irwin vs disfenoides rígido; ES+EN + landing `#fuentes`)
+- [x] Ruta **Lorentz efectivo + σ** (nota + wiki + §12.1 informe v3.1 + PDF; unificación local vs vacío isótropo)
+- [x] Sim **mecánica de red** (elasticMesh + consola multiacceso + nota PDF)
+- [x] Mecánica v1.1 documentada: nota + wiki 03/Lorentz/Presente + informe §6.5 + PDFs (03/12/2026)
 - [x] Contacto landing → SQLite (`data/contact.db`) + `serve.py` / `scripts/list_contacts.py`
 - [x] Sim AH: zooms 2D/3D independientes; lapso α en horizonte 2D; RT lente 3D esquemático (`horizonWell.js`)
 - [x] Escala Puentes TUEP: tope c, dilatación τ, σᵢⱼ, entrelazo, materia oscura (`tuepBridges.js`)
@@ -59,6 +63,8 @@
 - [x] Móvil web/consola: nav drawer sitio + layout apilado sims (≤720) + F1–F6 scrollable
 - [x] Predicciones diferenciales P1–P3 + informe breve para árbitro v1 (`reports/scientific/` + `web/public/reports/`)
 - [x] PDF tipográfico paquete árbitro (`reports/scientific/build_referee_pdfs.py`)
+- [x] Pack outreach comité (`docs/outreach/` + one-pagers ES/EN PDF + enlaces landing)
+- [x] Automatización outreach dry-run (`docs/outreach/automation/`: contacts + prepare/send; sin envío hasta confirmación)
 - [x] Nota dispersión 3D v1: sin LIV lineal bajo centrosimetría (P1 reforzada)
 - [x] F3 P4/P4b (S_x=0 + cota S_L) y F5 P5/P5b (fase BMV newtoniana)
 - [x] F6 P6–P6c (Lorentz efectivo / χ Kuhn / umbrales SME) — contrato experimental; emergencia aún no teorema
@@ -88,10 +94,10 @@
 - [ ] Pulir suelo bosque / contraste malla Planck en Cascada
 
 ## Pendiente
-- [ ] Deploy web
+- [ ] Push + redeploy Vercel para publicar one-pagers en espura.vercel.app
+- [ ] Envío manual del pack outreach (gmail; no automatizar spam)
 - [ ] Ampliar informe (BN, materia oscura) si se pide
 - [ ] Demostración fina χ=0 / A_L / diccionario SME (trabajo post-P6)
-- [ ] Cablear kernel ↔ consola (opcional)
 - [ ] Commit (esperar petición del usuario)
 
 ## Issues conocidos

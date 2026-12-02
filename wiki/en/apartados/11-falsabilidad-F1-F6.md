@@ -23,6 +23,7 @@ An idea deserves to be called scientific only if it can be wrong in a testable w
 - **Each test is read in three columns:** what TUEP requires, what the current experimental status is, and what the consequence of failure would be.
 - **Honest balance today:** none of the six tests **confirms** TUEP. F1–F3 and F6 are, at best, constraints the model must evade; F4 is compatible by design; F5 awaits experiment.
 - **Priorities:** F1 and F6 (lattice frame / isotropy) are the most dangerous; F2 and F3 depend on lattice scattering calculations that have not yet been done.
+- **Coherence program:** [effective Lorentz + $\sigma$](lorentz-efectivo-sigma.html) — parity lemma, P6–P6c, isotropic vacuum vs local unification regimes.
 - **Differential predictions v1 (2026-12-01):** P1 (F2, quadratic Δt), P2 (F4, $|v_{\mathrm{GW}}-c|/c$ + $f_{\mathrm{scalar}}\approx 0$), P3 (F1, raw branch excluded / emergent $(\ell_P/\lambda)^2$). Referee brief + PDFs in `reports/scientific/` and `web/public/reports/`.
 - **3D dispersion v1:** centrosymmetric couplings ⇒ $\omega(\mathbf{k})=\omega(-\mathbf{k})$ ⇒ **no linear LIV**; P1 reinforced (`Dispersion_3D_red_disfenoides_v1`). Chiral branch = controlled gap.
 - **F3 / F5 v1:** P4–P4b (noise) and P5–P5b (BMV); PDFs under `web/public/reports/`.

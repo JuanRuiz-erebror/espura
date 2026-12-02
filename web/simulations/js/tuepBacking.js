@@ -41,9 +41,23 @@ export const MIN_WAVE_K = {
 };
 
 export function backingMinWave(id) {
+  if (id === "elastic") {
+    return {
+      id,
+      status: "exact-elastic",
+      formula: "Eq.6 · ω=2asin(√(κλ)/2) · K_eff=2P₀ · κ=0.2 c²",
+      k: null,
+      omega: null,
+      vg: null,
+      cDef: 1,
+      cellsPerCycle: maxCellsPerCycle(),
+      Keff: 1,
+      P0: 0.5,
+    };
+  }
   const k = MIN_WAVE_K[id] ?? MIN_WAVE_K.travel;
-  const exact = id !== "serpentine";
-  const omega = exact ? omegaSim(k) : 3.4; // serpentina: ritmo visual (declarado no-Eq.7)
+  const exact = id !== "serpentine" && id !== "coil";
+  const omega = exact ? omegaSim(k) : 3.4; // serpentina/coil: ritmo visual
   const vg = exact ? groupVelocitySim(k) : null;
   return {
     id,

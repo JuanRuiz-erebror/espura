@@ -63,7 +63,7 @@ Before contrasting Espura, read what **accepted** physics says today:
 
 ### Step 6 — Contrast with Espura / experiments
 
-Then **Physics contrast**. Start with the [Espura ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html) and the [correlation with Newton · Planck · Maxwell · Einstein](correlacion-newton-planck-maxwell-einstein.html); then [constants $h$, $G$, $\ell_P$](constantes-h-G-ellP.html) (adopted / matching / pending), Michelson–Morley, $c$, $E=mc^2$, SM+gravity, Bell, LIGO…. So you never confuse **Espura hypothesis** with **experimental fact**.
+Then **Physics contrast**. Start with the [Espura ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html) and the [correlation with Newton · Planck · Maxwell · Einstein](correlacion-newton-planck-maxwell-einstein.html); then [constants $h$, $G$, $\ell_P$](constantes-h-G-ellP.html) (adopted / matching / pending), Michelson–Morley, $c$, $E=mc^2$, SM+gravity, Bell, LIGO…; the verified note [tetrahedra in quantum gravity (LQG, Regge/CDT)](tetraedros-gravedad-cuantica.html); and the [effective Lorentz + $\sigma$ route](lorentz-efectivo-sigma.html) (emergent isotropy and unification by tension). So you never confuse **Espura hypothesis** with **experimental fact**.
 
 ### Step 7 — Philosophy / ontology (separate layer)
 

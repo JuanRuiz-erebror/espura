@@ -70,6 +70,8 @@ $$
 
 que es **covariante bajo transformaciones de Lorentz con velocidad límite $c$**. Es conocido que los solitones de esa ecuación (kinks, *breathers*) se contraen y sus oscilaciones internas se ralentizan exactamente con el factor $\sqrt{1-v^2/c^2}$. Si el modelo de red se acerca a esa ecuación en el régimen $\lambda\gg l_P$, la dilatación sería una **consecuencia** de la simetría emergente del continuo, no un postulado aparte. Esto convierte el problema en otro: demostrar que dicha simetría emerge **sin ajuste fino** para toda la dinámica relevante (no solo la cadena 1D) y con las correcciones a escala de red dentro de los límites experimentales (ver F2).
 
+**Congruencia con el programa Lorentz + $\sigma$.** Prop. 2 se lee entonces como *síntoma* esperado de un continuo covariante, no como magia pitagórica aislada. Encaja con el lema de paridad (sin LIV lineal bajo centrosimetría) y con el contrato P6: residuales $\lesssim A_L(\ell_P/\lambda)^{2}$. La cadena completa —geometría → dispersión 3D → continuo → relojes → F1/SME— está en [Lorentz efectivo + $\sigma$](lorentz-efectivo-sigma.html). Pendiente explícito: microderivación en la red **3D** de disfenoides (no solo 1D) más contracción de longitudes y transformación de campos.
+
 ### 4. Gravitatorio: menor presión ⇒ menor frecuencia
 
 Bajo subpresión gravitatoria (Eq. 13) la rigidez efectiva cae y $\nu_{\mathrm{local}}=\nu_0\sqrt{P_{\mathrm{esp}}/P_0}$ (índice de la Eq. 16, [apartado 08](08-gravedad-subpresion.md)). En primer orden $\nu_{\mathrm{local}}\approx\nu_0(1+\Phi/c^2)$, el corrimiento gravitatorio usual. Con ambos efectos, el desfase neto de un reloj orbital combina el término gravitatorio (reloj más rápido arriba) y el cinemático (más lento al moverse).

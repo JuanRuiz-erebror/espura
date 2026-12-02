@@ -1,0 +1,129 @@
+---
+id: ct-lorentz-sigma
+title: "Effective Lorentz + σ · coherence route"
+status: complete
+group: contraste
+report: "§10, §12, §15–16"
+demo: tension
+---
+
+# Effective Lorentz + σ · coherence route
+
+> Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation. This page states the **program** linking the disphenoid network, effective isotropy and unification by tension; it does not claim that Lorentz or the Standard Model are derived from TUEP.
+
+## The simple idea
+
+Espura’s fixed network **picks** a frame. Observed relativity requires that frame to stay invisible. The coherent way out is not to pretend the honeycomb is isotropic “because tetrahedra point every which way” (false: it is a crystal), but to show that at lengths much larger than the cell, tension dynamics behave as an effective medium with a single $c$ and no detectable lab axis — while the four forces are **local patterns** of the same tension, not four different vacua.
+
+## At a glance
+
+- **Homogeneity ≠ isotropy:** the BCC/Kuhn mesh is homogeneous; at scale $\ell_P$ it still has preferred axes.
+- **Lemma (centrosymmetry):** with $W(\mathbf{d})=W(-\mathbf{d})$ there is no **linear** LIV; only even corrections $\sim(k\ell_P)^{2}$ and quartic anisotropy.
+- **P6:** Lorentz residual $\varepsilon_L\lesssim A_L(\ell_P/\lambda)^{2}$; contract via F1 + SME (not a naive one-way $c$).
+- **Unification:** four regimes of $\sigma_{ij}$ on a vacuum that must stay isotropic; defects/waves break isotropy only locally.
+- **Status:** partial lemmas + program; full 3D emergence and quantitative SM **open**.
+
+## Where it fits on the path
+
+After [07 · Unification](07-unificacion-fuerzas.html), [09 · Dilation](09-dilatacion-mecanica.html), [c and relativity](velocidad-luz-relatividad.html) and [11 · F1–F6](11-falsabilidad-F1-F6.html). Complements [tetrahedra in QG](tetraedros-gravedad-cuantica.html) and [12 · Limitations](12-limitaciones-contraste.html). Canonical note: `reports/scientific/Ruta_Lorentz_efectivo_sigma_v1.md`.
+
+## Development
+
+### 1. Two questions, one network
+
+| Question | TUEP answer (hypothesis) |
+|----------|--------------------------|
+| How does a fixed network not break Lorentz? | **Effective** Lorentz at $\lambda\gg\ell_P$; ontological frame hidden under bounds |
+| How do the forces unify? | Same disphenoids; different **regimes** of $\sigma_{ij}$ |
+
+Coherence requires (1) homogeneous vacuum chooses no lab axis, and (2) forces are excitations/defects on that vacuum — not anisotropic properties of the vacuum itself.
+
+### 2. Layers
+
+| Layer | Lorentz / isotropy | $\sigma$ / forces |
+|-------|--------------------|-------------------|
+| Ontology | Network frame affirmed | One substance |
+| Geometry | Discrete cubic symmetry; $\chi=0$ | Shared faces |
+| Dynamical vacuum | $\omega(\mathbf{k})=\omega(-\mathbf{k})$ | Balanced $P_0$ |
+| Long-wavelength limit | P6 / Prop. 2 | Isotropic effective medium |
+| Local | Directional perturbations OK | Knot, dipole, $\nabla P$, $h_{+}/h_{\times}$ |
+
+### 3. Critical points with theoretical justification
+
+**3.1 “Up/down” packing.**  
+Not enough for continuous isotropy. Justification: crystal point group ≠ $SO(3)$. See [01 · Geometry](01-geometria-disfenoides.html).
+
+**3.2 Parity lemma (no linear LIV).**  
+If the link set is stable under $\mathbf{d}\to-\mathbf{d}$ with equal weights, $\Lambda(\mathbf{k})=\Lambda(-\mathbf{k})$ and only even powers of $k$ enter. Justification: Fourier algebra on a centred graph (3D dispersion note). Ties F2 (quadratic P1) to honeycomb geometry.
+
+**3.3 Prop. 2 and sine-Gordon.**  
+Cycle-budget quadrature reproduces $\sqrt{1-v^{2}/c^{2}}$; the cleaner bridge is the covariant continuum limit (Eq. 6 → sine-Gordon). Justification: solitons of that equation **do** dilate/contract with the Lorentz factor. Pending: prove it from the **3D** network.
+
+**3.4 Isotropic vacuum vs force regimes.**  
+A symmetric $\sigma_{ij}$ splits into trace ($P$), shear ($h_{+},h_{\times}$) and, with face flux, a vector sector. Minimal justification: representation split under the point group + isotropic limit. Does not derive the SM gauge group.
+
+**3.5 Anti–fine-tuning criterion.**  
+Residuals $\propto(\ell_P/\lambda)^{2}$ with geometry-fixed $A_L=\mathcal{O}(1)$; not one knob per SME bound.
+
+### 4. Demonstrative chain
+
+1. Kuhn/BCC + $\chi=0$  
+2. $W(\mathbf{d})=W(-\mathbf{d})$ → parity lemma  
+3. 3D dispersion → $c$ + $O((k\ell_P)^{2})$ + quartics  
+4. Covariant continuum → Prop. 2 as symptom  
+5. P6 / P6b / F1  
+6. Prop. 1: four local regimes on isotropic vacuum  
+7. Operational falsification: F1 + F2 + SME + $\chi$
+
+## Formulas
+
+**Effective dispersion (schema):**
+
+$$
+\omega(\mathbf{k})=c|\mathbf{k}|\left(
+1-\frac{\alpha}{2}(\ell_P k)^{2}
++\beta\,\ell_P^{2}\frac{k_x^{4}+k_y^{4}+k_z^{4}}{k^{2}}+\cdots
+\right)
+$$
+
+![Group velocity (data)](../../web/img/illustrations/eq-vg.svg)
+
+*The $k^{2}$ term is isotropic; anisotropy enters at higher order.*
+
+**P6 contract:**
+
+$$
+\varepsilon_{\mathrm{L}}\;\lesssim\;A_L\left(\frac{\ell_P}{\lambda}\right)^{2},\qquad A_L=\mathcal{O}(1)
+$$
+
+**Prop. 2 (clocks):**
+
+$$
+\nu(v)=\nu_0\sqrt{1-\frac{v^{2}}{c^{2}}}
+$$
+
+![Cycle budget (data)](../../web/img/illustrations/eq-nu-v.svg)
+
+## Contrast with what is accepted
+
+| Line | Honest relation |
+|------|-----------------|
+| SR / Lorentz | Kinematic consensus; TUEP **recovers** it as a limit (open in 3D) |
+| SME / LIV | Bound language for F1/F6; P6b |
+| LQG / CDT | Avoid a rigid crystal; TUEP owns the risk and requires emergence |
+| SM gauge | TUEP unification = organisation by $\sigma$; **not** a derived SM |
+
+## Falsifiability and risks
+
+- Fail if $\Delta c/c$ or directional SME exceed bounds (F1/P6b).  
+- Fail if linear LIV (breaks lemma / centrosymmetry).  
+- Fail if $\chi\neq 0$ yields incompatible birefringence (P6c).  
+- If only exact SR forever, F6 stops discriminating; weight falls on F1–F5 and internal coherence.  
+- Unification without amplitudes/constants remains organisational ([12](12-limitaciones-contraste.html)).
+
+## References
+
+- Notes `Ruta_Lorentz_efectivo_sigma_v1` · `F6_Lorentz_quiralidad_v1` · `Dispersion_3D_red_disfenoides_v1` · `Mecanica_red_disfenoides_v1` (v1.1: cluster→train, leapfrog $\omega$).
+- Report v3.1 §6.5, §10, §12, §15–16.
+- Simulation: console Planck · Elastic lattice / Bridges · Mechanics (`elasticMesh`; views ①②③, Eq. 6–exact IC). Shows $\psi$ propagation on a rigid lattice; it does **not** close 3D Lorentz or $A_L$.
+- Wiki: [03](03-dinamica-tension.html) · [07](07-unificacion-fuerzas.html) · [09](09-dilatacion-mecanica.html) · [11](11-falsabilidad-F1-F6.html) · [c](velocidad-luz-relatividad.html) · [optics/dispersion](optica-dispersion.html).

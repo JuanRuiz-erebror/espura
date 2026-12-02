@@ -41,6 +41,11 @@ import {
   freezeVertices,
   assertRigidDisphenoid,
   tensionRMS,
+  createElasticDisphenoidField,
+  injectGaussian,
+  stepElasticDisphenoid,
+  pressureStats,
+  elasticEnergy,
   createAtomField,
   stepAtom,
   atomDensity,
@@ -605,8 +610,8 @@ const dReset = document.getElementById("disphe-reset");
 const dState = { field: null, frozen: null, running: true };
 
 function resetDisphe() {
-  dState.field = createDisphenoidField(2);
-  setCellGaussian(dState.field, { width: 2.5, amp: 1 });
+  dState.field = createElasticDisphenoidField({ layers: 3, P0: 0.5, c: 1 });
+  injectGaussian(dState.field, { width: 2.2, amp: 1 });
   dState.frozen = freezeVertices(dState.field);
 }
 
@@ -640,18 +645,22 @@ function drawDisphe() {
   } catch {
     rigid = false;
   }
+  const st = pressureStats(f);
   dCtx.fillStyle = "rgba(8,14,20,0.82)";
-  dCtx.fillRect(8, 8, 360, 52);
+  dCtx.fillRect(8, 8, 420, 70);
   dCtx.fillStyle = "#9ad7ff";
   dCtx.font = "12px IBM Plex Sans, sans-serif";
-  dCtx.fillText("Cada punto = centroide de un disfenoide (proyección XY)", 16, 28);
+  dCtx.fillText("ElasticMesh · centroides XY · K_eff=2P₀ · Eq.6", 16, 28);
   dCtx.fillStyle = "#e8a45a";
-  dCtx.fillText("Malla 3D didáctica → /simulations/ (escala Planck)", 16, 48);
+  dCtx.fillText("3D → /simulations/#min (Red elástica) · Puentes · Mecánica de red", 16, 48);
+  dCtx.fillStyle = "#c5d6e4";
+  dCtx.fillText(`κ=${fmt(st.kappa, 2)} · E≈${fmt(elasticEnergy(f), 3)}`, 16, 66);
   dHud.innerHTML = `
     <span><b>celdas</b>${f.n}</span>
     <span><b>τ</b>${f.tau}</span>
-    <span><b>RMS</b>${fmt(tensionRMS(f), 4)}</span>
-    <span><b>caras∩</b>${f.stats.sharedFaces}</span>
+    <span><b>K<sub>eff</sub></b>${fmt(st.Keff, 2)}</span>
+    <span><b>RMS</b>${fmt(st.rms, 4)}</span>
+    <span><b>borde</b>${f.nBoundary}</span>
     <span><b>ẋ<sub>v</sub></b>${rigid ? "0 (ok)" : "¡movió!"}</span>
   `;
 }
@@ -804,7 +813,7 @@ function frame() {
   if (panels.clock.classList.contains("is-active")) drawClock();
 
   if (panels.disphenoid.classList.contains("is-active") && dState.running) {
-    stepDisphenoid(dState.field);
+    stepElasticDisphenoid(dState.field);
     if (dState.field.tau > 90) resetDisphe();
   }
   if (panels.disphenoid.classList.contains("is-active")) drawDisphe();

@@ -22,6 +22,11 @@ venv/
 # Local secrets
 .env
 .env.*
+!docs/outreach/automation/.env.example
+
+# Outreach send state
+docs/outreach/automation/outbox/sent/
+docs/outreach/automation/state.json
 
 # Contact form SQLite (keep data/ folder; ignore DB contents)
 data/*.db

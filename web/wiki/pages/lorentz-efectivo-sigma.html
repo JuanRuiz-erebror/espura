@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lorentz efectivo + σ · ruta de coherencia — Wiki Espura</title>
+  <meta name="description" content="Wiki Espura / TUEP: Lorentz efectivo + σ · ruta de coherencia. Hipótesis formalizada; no validación empírica." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../site-header.css" />
+  <link rel="stylesheet" href="../css/wiki.css?v=9e802ef16a" />
+  
+</head>
+<body class="wiki-page" data-demo="tension" data-lang="es">
+  <div id="site-header" data-base="../../" data-active="wiki" data-menu="1" data-menu-label="Abrir índice" data-lang="es" data-lang-es="#" data-lang-en="../en/pages/lorentz-efectivo-sigma.html" data-pdf="../pdf/lorentz-efectivo-sigma.pdf" data-pdf-label="PDF"></div>
+  <script type="module" src="../../site-header.js"></script>
+  <div class="wiki-app">
+    <aside class="wiki-side" aria-label="Wiki index">
+      <div class="wiki-side-scroll">
+        <nav class="wiki-toc">
+<p class="wiki-toc-group">Empieza aquí</p>
+<ul>
+<li><a href="00-indice.html">Empieza aquí · el camino</a></li>
+<li><a href="glosario.html">Glosario TUEP</a> <span class="stub-tag">stub</span></li>
+</ul>
+<p class="wiki-toc-group">1 · Axiomas (la base)</p>
+<ul>
+<li><a href="I-sustancialidad.html">Axioma I · Sustancialidad única</a></li>
+<li><a href="II-disfenoides.html">Axioma II · Disfenoides rígidos</a></li>
+<li><a href="III-sin-tiempo.html">Axioma III · Sin tiempo dimensional</a></li>
+<li><a href="IV-ciclos.html">Axioma IV · Ciclos discretos</a></li>
+<li><a href="V-velocidad-c.html">Axioma V · Origen de c</a></li>
+<li><a href="VI-tensor-sigma.html">Axioma VI · Tensor σᵢⱼ</a></li>
+</ul>
+<p class="wiki-toc-group">2 · Apartados (el desarrollo)</p>
+<ul>
+<li><a href="01-geometria-disfenoides.html">01 · Geometría del disfenoides</a></li>
+<li><a href="02-cuantizacion-area-volumen.html">02 · Cuantización de área y volumen</a></li>
+<li><a href="03-dinamica-tension.html">03 · Dinámica de tensión / distensión</a></li>
+<li><a href="04-ondas-hertzianas.html">04 · Ondas hertzianas</a></li>
+<li><a href="05-materia-atomos-espin.html">05 · Materia, átomos y espín ½</a></li>
+<li><a href="06-ecuacion-maestra.html">06 · Ecuación maestra E = 𝒯 · c²</a></li>
+<li><a href="07-unificacion-fuerzas.html">07 · Unificación de fuerzas</a></li>
+<li><a href="08-gravedad-subpresion.html">08 · Gravedad por subpresión</a></li>
+<li><a href="09-dilatacion-mecanica.html">09 · Dilatación mecánica</a></li>
+<li><a href="10-correlaciones-cuanticas.html">10 · Correlaciones cuánticas</a></li>
+<li><a href="11-falsabilidad-F1-F6.html">11 · Falsabilidad F1–F6</a></li>
+<li><a href="12-limitaciones-contraste.html">12 · Limitaciones y contraste</a></li>
+</ul>
+<p class="wiki-toc-group">3 · Modelo Estándar (consenso)</p>
+<ul>
+<li><a href="modelo-estandar-hoy.html">Modelo Estándar · qué dice hoy</a></li>
+<li><a href="particulas-y-fuerzas.html">Modelo Estándar · partículas y fuerzas</a></li>
+<li><a href="limites-abiertos-del-me.html">Modelo Estándar · lo que no cubre</a></li>
+</ul>
+<p class="wiki-toc-group">4 · Física de contraste</p>
+<ul>
+<li><a href="eter-michelson-morley.html">Éter clásico y Michelson–Morley</a></li>
+<li><a href="velocidad-luz-relatividad.html">c y relatividad (lo medido vs TUEP)</a></li>
+<li><a href="masa-energia.html">E = mc² y la ecuación maestra</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Comparación Espura ↔ Modelo Estándar</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Correlación Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="constantes-h-G-ellP.html">Constantes h, G, ℓ_P en TUEP</a></li>
+<li><a href="modelo-estandar-gravedad.html">Modelo Estándar + gravedad (problema abierto)</a></li>
+<li><a href="bell-correlaciones.html">Bell y correlaciones</a></li>
+<li><a href="ligo-ondas-gravitatorias.html">LIGO y ondas gravitatorias</a></li>
+<li><a href="optica-dispersion.html">Óptica continua vs red discreta</a></li>
+<li><a href="tetraedros-gravedad-cuantica.html">Tetraedros en gravedad cuántica · LQG, Regge/CDT y TUEP</a></li>
+<li class="is-active"><a href="lorentz-efectivo-sigma.html">Lorentz efectivo + σ · ruta de coherencia</a></li>
+</ul>
+<p class="wiki-toc-group">5 · Filosofía / ontología</p>
+<ul>
+<li><a href="sustancia-unica.html">Filosofía · Sustancia única</a></li>
+<li><a href="presente-global.html">Filosofía · Presente global</a></li>
+<li><a href="determinismo-y-azar.html">Filosofía · Determinismo y azar</a></li>
+<li><a href="bell-y-localidad.html">Filosofía · Bell y localidad</a></li>
+<li><a href="eter-vs-sustancia.html">Filosofía · Éter vs sustancia</a></li>
+<li><a href="estatus-hipotetico.html">Filosofía · Estatus hipotético</a></li>
+</ul>
+<p class="wiki-toc-group">Fuentes citadas</p>
+<ul>
+<li><a href="ontologia-espacio-sustancia.html">Fuente · Ontología del Espacio-sustancia</a></li>
+<li><a href="sistema-hexa-numerico.html">Fuente · Sistema hexa-numérico</a></li>
+<li><a href="herencia-y-diferencias.html">Fuente · Qué se formaliza en TUEP</a></li>
+<li><a href="limites-afiliacion.html">Fuente · Límites de afiliación</a></li>
+</ul>
+</nav>
+      </div>
+      <p class="wiki-side-foot">Hipótesis formalizada · sin validación empírica</p>
+    </aside>
+
+    <main class="wiki-main">
+      <article class="wiki-article">
+        <header class="wiki-article-head">
+          <p class="wiki-kicker">4 · Física de contraste</p>
+          <h1>Lorentz efectivo + σ · ruta de coherencia</h1>
+          <p class="wiki-report">Informe canónico: §10, §12, §15–16</p>
+        </header>
+        <div class="wiki-body">
+          <blockquote class="status-banner">Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica. Esta ficha fija el <strong>programa</strong> que conecta red de disfenoides, isotropía efectiva y unificación por tensión; no afirma que Lorentz ni el Modelo Estándar estén demostrados desde TUEP.</blockquote>
+<h2 id="la-idea-simple">La idea simple</h2>
+<p>La red fija de Espura <strong>elige</strong> un marco. La relatividad observada exige que ese marco no se note. La salida coherente no es fingir que el panal es isótropo «porque hay tetraedros en todas direcciones» (eso es falso: es un cristal), sino mostrar que, a longitudes mucho mayores que la celda, la dinámica de tensión se comporta como un medio efectivo con una sola $c$ y sin eje de laboratorio detectable — mientras las cuatro fuerzas son <strong>patrones locales</strong> de la misma tensión, no cuatro vacíos distintos.</p>
+<h2 id="en-una-mirada">En una mirada</h2>
+<ul>
+<li>- <strong>Homogeneidad ≠ isotropía:</strong> la malla BCC/Kuhn es homogénea; a escala $\ell_P$ sigue teniendo ejes preferentes.</li>
+<li>- <strong>Lema (centrosimetría):</strong> con $W(\mathbf{d})=W(-\mathbf{d})$ no hay LIV <strong>lineal</strong>; solo correcciones pares $\sim(k\ell_P)^{2}$ y anisotropía cuártica.</li>
+<li>- <strong>P6:</strong> residual Lorentz $\varepsilon_L\lesssim A_L(\ell_P/\lambda)^{2}$; contrato vía F1 + SME (no «$c$ de ida» ingenua).</li>
+<li>- <strong>Unificación:</strong> cuatro regímenes de $\sigma_{ij}$ sobre un <strong>vacío</strong> que debe permanecer isótropo; los defectos/ondas rompen isotropía solo localmente.</li>
+<li>- <strong>Estatus:</strong> lemas parciales + programa; emergencia 3D completa y ME cuantitativo <strong>abiertos</strong>.</li>
+</ul>
+<h2 id="dónde-encaja-en-el-camino">Dónde encaja en el camino</h2>
+<p>Tras <a href="07-unificacion-fuerzas.html">07 · Unificación</a>, <a href="09-dilatacion-mecanica.html">09 · Dilatación</a>, <a href="velocidad-luz-relatividad.html">c y relatividad</a> y <a href="11-falsabilidad-F1-F6.html">11 · F1–F6</a>. Complementa <a href="tetraedros-gravedad-cuantica.html">tetraedros en GQ</a> y <a href="12-limitaciones-contraste.html">12 · Limitaciones</a>. Nota canónica: <code>reports/scientific/Ruta_Lorentz_efectivo_sigma_v1.md</code>.</p>
+<h2 id="desarrollo">Desarrollo</h2>
+<h3 id="1-dos-preguntas-una-red">1. Dos preguntas, una red</h3>
+<div class="table-wrap"><table>
+<tr><th>Pregunta</th><th>Respuesta TUEP (hipótesis)</th></tr>
+<tr><td>¿Cómo no rompe Lorentz una red fija?</td><td>Lorentz <strong>efectivo</strong> a $\lambda\gg\ell_P$; marco ontológico oculto bajo cotas</td></tr>
+<tr><td>¿Cómo unifican las fuerzas?</td><td>Mismos disfenoides; distintos <strong>regímenes</strong> de $\sigma_{ij}$</td></tr>
+</table></div>
+<p>La coherencia exige que (1) el vacío homogéneo no elija eje de lab, y (2) las fuerzas sean excitaciones/defectos sobre ese vacío — no propiedades anisótropas del vacío mismo.</p>
+<h3 id="2-capas">2. Capas</h3>
+<div class="table-wrap"><table>
+<tr><th>Capa</th><th>Lorentz / isotropía</th><th>$\sigma$ / fuerzas</th></tr>
+<tr><td>Ontología</td><td>Marco de red afirmado</td><td>Una sustancia</td></tr>
+<tr><td>Geometría</td><td>Simetría cúbica discreta; $\chi=0$</td><td>Caras compartidas</td></tr>
+<tr><td>Vacío dinámico</td><td>$\omega(\mathbf{k})=\omega(-\mathbf{k})$</td><td>$P_0$ equilibrado</td></tr>
+<tr><td>Límite largo</td><td>P6 / Prop. 2</td><td>Medio efectivo isótropo</td></tr>
+<tr><td>Local</td><td>Perturbaciones direccionales OK</td><td>Nudo, dipolo, $\nabla P$, $h_{+}/h_{\times}$</td></tr>
+</table></div>
+<h3 id="3-puntos-críticos-con-justificación-teórica">3. Puntos críticos con justificación teórica</h3>
+<p><strong>3.1 Empaquetado «arriba/abajo».</strong>  </p>
+<p>No basta para isotropía continua. Justificación: grupo puntual del cristal ≠ $SO(3)$. Ver <a href="01-geometria-disfenoides.html">01 · Geometría</a>.</p>
+<p><strong>3.2 Lema de paridad (sin LIV lineal).</strong>  </p>
+<p>Si el conjunto de enlaces es estable bajo $\mathbf{d}\to-\mathbf{d}$ con los mismos pesos, $\Lambda(\mathbf{k})=\Lambda(-\mathbf{k})$ y solo entran potencias pares de $k$. Justificación: álgebra de Fourier en grafo centrado (nota dispersión 3D). Eso conecta F2 (P1 cuadrática) con la geometría del panal.</p>
+<p><strong>3.3 Prop. 2 y sine-Gordon.</strong>  </p>
+<p>La cuadratura del presupuesto de ciclo reproduce $\sqrt{1-v^{2}/c^{2}}$; el puente más limpio es el límite continuo covariante (Eq. 6 → sine-Gordon). Justificación: solitones de esa ecuación <strong>sí</strong> dilatan/contraten con el factor Lorentz. Pendiente: demostrarlo desde la red <strong>3D</strong>.</p>
+<p><strong>3.4 Vacío isótropo vs regímenes de fuerza.</strong>  </p>
+<p>Un tensor $\sigma_{ij}$ simétrico se descompone en traza ($P$), cizalladura ($h_{+},h_{\times}$) y, con flujo de caras, sector vectorial. Justificación mínima: descomposición de representaciones bajo el grupo puntual + límite isótropo. No deriva el grupo gauge del ME.</p>
+<p><strong>3.5 Criterio anti–ajuste fino.</strong>  </p>
+<p>Residuales $\propto(\ell_P/\lambda)^{2}$ con $A_L=\mathcal{O}(1)$ fijado por geometría; no un knob por cada cota SME.</p>
+<h3 id="4-cadena-demostrativa">4. Cadena demostrativa</h3>
+<ol>
+<li>1. Kuhn/BCC + $\chi=0$  </li>
+<li>2. $W(\mathbf{d})=W(-\mathbf{d})$ → lema de paridad  </li>
+<li>3. Dispersión 3D → $c$ + $O((k\ell_P)^{2})$ + cuárticos  </li>
+<li>4. Continuo covariante → Prop. 2 como síntoma  </li>
+<li>5. P6 / P6b / F1  </li>
+<li>6. Prop. 1: cuatro regímenes locales sobre vacío isótropo  </li>
+<li>7. Falsación operativa: F1 + F2 + SME + $\chi$</li>
+</ol>
+<h2 id="fórmulas">Fórmulas</h2>
+<p><strong>Dispersión efectiva (esquema):</strong></p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\omega(\mathbf{k})=c|\mathbf{k}|\left(
+1-\frac{\alpha}{2}(\ell_P k)^{2}
++\beta\,\ell_P^{2}\frac{k_x^{4}+k_y^{4}+k_z^{4}}{k^{2}}+\cdots
+\right)
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-vg.svg" alt="Velocidad de grupo (datos)" loading="lazy" /></figure><p class="formula-viz__cap">El término $k^{2}$ es isótropo; la anisotropía entra en órdenes superiores.</p></div></div>
+<p><strong>Contrato P6:</strong></p>
+<div class="math-block">$$
+\varepsilon_{\mathrm{L}}\;\lesssim\;A_L\left(\frac{\ell_P}{\lambda}\right)^{2},\qquad A_L=\mathcal{O}(1)
+$$</div>
+<p><strong>Prop. 2 (relojes):</strong></p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\nu(v)=\nu_0\sqrt{1-\frac{v^{2}}{c^{2}}}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-nu-v.svg" alt="Presupuesto de ciclo (datos)" loading="lazy" /></figure></div></div>
+<h2 id="contraste-con-lo-aceptado">Contraste con lo aceptado</h2>
+<div class="table-wrap"><table>
+<tr><th>Línea</th><th>Relación honesta</th></tr>
+<tr><td>SR / Lorentz</td><td>Consenso cinemático; TUEP lo <strong>recupera</strong> como límite (abierto en 3D)</td></tr>
+<tr><td>SME / LIV</td><td>Lenguaje de cotas para F1/F6; P6b</td></tr>
+<tr><td>LQG / CDT</td><td>Evitan cristal rígido; TUEP asume el riesgo y exige emergencia</td></tr>
+<tr><td>ME gauge</td><td>Unificación TUEP = organización por $\sigma$; <strong>no</strong> ME derivado</td></tr>
+</table></div>
+<h2 id="falsabilidad-y-riesgos">Falsabilidad y riesgos</h2>
+<ul>
+<li>- Fallo si $\Delta c/c$ o SME direccional superan cota (F1/P6b).  </li>
+<li>- Fallo si LIV lineal (rompe lema / centrosimetría).  </li>
+<li>- Fallo si $\chi\neq 0$ produce birrefringencia incompatible (P6c).  </li>
+<li>- Si solo se reproduce SR exacta para siempre, F6 deja de discriminar; el peso cae en F1–F5 y en coherencia interna.  </li>
+<li>- Unificación sin amplitudes/constantes sigue siendo hipótesis organizacional (<a href="12-limitaciones-contraste.html">12</a>).</li>
+</ul>
+<h2 id="referencias">Referencias</h2>
+<ul>
+<li>- Nota <code>Ruta_Lorentz_efectivo_sigma_v1</code> · <code>F6_Lorentz_quiralidad_v1</code> · <code>Dispersion_3D_red_disfenoides_v1</code> · <code>Mecanica_red_disfenoides_v1</code> (v1.1: cúmulo→tren, $\omega$ leapfrog).  </li>
+<li>- Informe v3.1 §6.5, §10, §12, §15–16.  </li>
+<li>- Simulación: consola Planck · Red elástica / Puentes · Mecánica (<code>elasticMesh</code>; vistas ①②③, CI exacta Eq. 6). Demuestra propagación $\psi$ en red rígida; <strong>no</strong> cierra Lorentz 3D ni $A_L$.  </li>
+<li>- Wiki: <a href="03-dinamica-tension.html">03</a> · <a href="07-unificacion-fuerzas.html">07</a> · <a href="09-dilatacion-mecanica.html">09</a> · <a href="11-falsabilidad-F1-F6.html">11</a> · <a href="velocidad-luz-relatividad.html">c</a> · <a href="optica-dispersion.html">óptica/dispersión</a>.</li>
+</ul>
+        </div>
+        
+      <section class="wiki-demo" data-demo-root="tension" aria-label="Demostración gráfica">
+        <h2>Demostración gráfica</h2>
+        <p class="wiki-demo-note">Mini-demo didáctica — no es un motor físico completo.</p>
+        <div class="wiki-demo-stage" id="demo-stage"></div>
+      </section>
+        <nav class="wiki-pager" aria-label="Neighbors">
+          <a class="pager-prev" href="tetraedros-gravedad-cuantica.html"><span>Anterior</span><strong>Tetraedros en gravedad cuántica · LQG, Regge/CDT y TUEP</strong></a>
+<a class="pager-next" href="ontologia-espacio-sustancia.html"><span>Siguiente</span><strong>Fuente · Ontología del Espacio-sustancia</strong></a>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <div class="wiki-backdrop" data-wiki-backdrop hidden></div>
+
+  <div class="fig-modal" id="fig-modal" hidden>
+    <div class="fig-modal__backdrop" data-fig-close tabindex="-1"></div>
+    <div class="fig-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="fig-modal-title">
+      <button type="button" class="fig-modal__close" data-fig-close aria-label="Close"><span aria-hidden="true">×</span></button>
+      <h2 id="fig-modal-title" class="fig-modal__title"></h2>
+      <img class="fig-modal__img" alt="" />
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../js/wiki.js?v=c4f7b887ea"></script>
+  <script defer src="../js/demos/tension.js"></script>
+</body>
+</html>

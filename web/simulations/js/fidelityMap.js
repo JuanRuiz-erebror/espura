@@ -44,6 +44,20 @@ export const FIDELITY = {
     formula: "—",
     limit: "Metáfora didáctica; no tomes el ritmo como predicción.",
   },
+  "min:elastic": {
+    level: "exact",
+    title: "Red elástica",
+    drives3d: "ψ leapfrog · tren ω(κ,λ)",
+    formula: "Eq.6 · ω=2asin(√(κλ)/2) · K_eff=2P₀",
+    limit: "ψ/ω/K_eff desde el kernel (demo numérica). Caras = lectura isótropa; no laboratorio.",
+  },
+  "min:coil": {
+    level: "metaphor",
+    title: "Enrollado",
+    drives3d: "ritmo visual",
+    formula: "—",
+    limit: "Metáfora hacia nudo/masa; no es el solver elástico.",
+  },
   "atom:default": {
     level: "partial",
     title: "Átomo",
@@ -96,6 +110,13 @@ export const FIDELITY = {
     drives3d: "Eq. 12 + faceStress",
     formula: "σᵢⱼ = Pδᵢⱼ + h₊ + hₓ + dip + … · §10.2",
     limit: "Diagrama de esfuerzos del informe: regímenes → fuerzas. No sustituye Maxwell ni QCD.",
+  },
+  "bridges:elastic": {
+    level: "exact",
+    title: "Mecánica de red",
+    drives3d: "ψ leapfrog · tren ω(κ,λ)",
+    formula: "Eq.6 · ω=2asin(√(κλ)/2) · K_eff=2P₀",
+    limit: "Misma sim que Planck·Red elástica. Escala cerca→amplia: tensiones→tren; no laboratorio.",
   },
   "bridges:entangle": {
     level: "partial",

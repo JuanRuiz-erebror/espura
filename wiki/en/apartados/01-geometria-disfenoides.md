@@ -31,7 +31,7 @@ The most important thing for the rest of the path: that mesh is **rigid**. The v
 
 ## Where it sits on the path
 
-This is the **first step** after the axioms. Axioms [I](../axiomas/I-sustancialidad.md) and [II](../axiomas/II-disfenoides.md) say *what* there is (a single substance, Space, divided into identical cells); this section answers *how that cell can be* in a consistent way. There are no forces, particles or light yet: only the board.
+This is the **first step** after the axioms. Axioms [I](../axiomas/I-sustancialidad.md) and [II](../axiomas/II-disfenoides.md) say *what* there is (a single substance, Space, divided into identical cells); this section answers *how that cell can be* in a consistent way. There are no forces, particles or light yet: only the board. On tetrahedra in LQG/Regge/CDT versus TUEP’s rigid disphenoid: [Tetrahedra in quantum gravity](tetraedros-gravedad-cuantica.html).
 
 What it prepares: **02** will attach discrete numbers to the size of faces and cells, and **03** will make those cells "play" by tension rules. Without this geometry, the following sections would have nowhere to happen.
 

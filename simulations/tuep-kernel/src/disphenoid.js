@@ -116,7 +116,8 @@ export function auditCoupling(cells) {
  * @param {number} layers 1…12 (kernel: acotado para tests)
  */
 export function buildDisphenoidHoneycomb(layers = 2) {
-  const L = Math.max(1, Math.min(12, layers | 0));
+  // Capas altas = más celdas para leer trenes de onda (vista amplia consola).
+  const L = Math.max(1, Math.min(18, layers | 0));
   const seedVerts = [
     { x: 0, y: 0, z: 0 },
     { x: 2, y: 0, z: 0 },

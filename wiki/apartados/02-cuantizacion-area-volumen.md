@@ -16,7 +16,7 @@ demo: null
 
 En el apartado anterior tenemos el ladrillo y la malla: una forma. Ahora preguntamos por el **tamaño**. ¿Puede una cara de una celda tener cualquier área, o solo ciertos valores permitidos? La propuesta es que solo ciertos valores, como una escalera: puedes estar en el peldaño 1, el 2 o el 3, pero no en el 2,37. Cada cara tiene un «peldaño» (un número $j$), y a cada peldaño le corresponde un área concreta, siempre múltiplo de un tamaño mínimo diminuto, del orden de la longitud de Planck al cuadrado.
 
-Esta escalera no la inventa Espura: la **toma prestada** de la gravedad cuántica de lazos, que obtiene una fórmula de la misma forma. Aquí se usa como **analogía de trabajo**, no como identidad: no decimos que la red de Espura *sea* una red de espín ni que herede los resultados de esa teoría. Solo aprovechamos su lenguaje para hablar de «niveles de excitación» por cara.
+Esta escalera no la inventa Espura: la **toma prestada** de la gravedad cuántica de lazos, que obtiene una fórmula de la misma forma. Aquí se usa como **analogía de trabajo**, no como identidad: no decimos que la red de Espura *sea* una red de espín ni que herede los resultados de esa teoría. Solo aprovechamos su lenguaje para hablar de «niveles de excitación» por cara. El contraste verificado con LQG, Regge/CDT y el riesgo de red rígida está en [Tetraedros en gravedad cuántica](tetraedros-gravedad-cuantica.html).
 
 Y una imagen para el interior de la celda: no es una caja vacía llena de nada, es **Espacio mismo con más o menos tensión**. Si todas las caras están en el peldaño cero, la celda está «en reposo»: no hay extensión excitada. Los números de este apartado dan la escala; no son todavía una medición ni una predicción contrastada.
 

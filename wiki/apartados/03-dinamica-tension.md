@@ -28,10 +28,11 @@ Dos cosas salen de esta regla. Primero, un **límite de velocidad natural**: com
 - **Acoplo:** cada celda con sus 4 vecinas por cara (apartado 01); el potencial periódico $\beta\sin\Theta_i$ admite **solitones** (base del 05).
 - **Velocidad:** linealizando aparece una ecuación de onda discreta con máximo $c=\ell_P/\Delta\tau$ (Axioma V); para $\lambda\gg\ell_P$, $\omega\approx ck$.
 - **Estatus:** modelo propuesto; $\alpha,\beta,\omega_0$ sin calibrar y derivación de Eq. 6 desde Eq. 5 incompleta.
+- **Simulación mecánica (v1.1):** panal acotado con $\psi=P-P_0$, $K_{\mathrm{eff}}=2P_0$ y leapfrog Eq. 6 (`elasticMesh`); CI «cúmulo → tren» con $\omega$ exacta del esquema; vistas ①②③ (hasta ~$3\cdot10^3$ celdas, render cristal); reposo = $P_0$ uniforme. Nota: `Mecanica_red_disfenoides_v1`.
 
 ## Dónde encaja en el camino
 
-Aquí termina el «tablero» y empieza el «juego». El **01** dio la red rígida y el **02** su escala discreta; este apartado añade la **regla de evolución**, apoyándose en los Axiomas [IV](../axiomas/IV-ciclos.md) (ciclos discretos), [V](../axiomas/V-velocidad-c.md) (salto máximo, $c$) y [VI](../axiomas/VI-tensor-sigma.md) (un solo campo de esfuerzos).
+Aquí termina el «tablero» y empieza el «juego». El **01** dio la red rígida y el **02** su escala discreta; este apartado añade la **regla de evolución**, apoyándose en los Axiomas [IV](../axiomas/IV-ciclos.md) (ciclos discretos), [V](../axiomas/V-velocidad-c.md) (salto máximo, $c$) y [VI](../axiomas/VI-tensor-sigma.md) (un solo campo de esfuerzos). La demo numérica de presión/ondas está enlazada desde [Lorentz efectivo + $\sigma$](lorentz-efectivo-sigma.html).
 
 Lo que prepara, justo lo que sigue: el **04** estudia las ondas de tipo transversal (la luz) como un modo de esta dinámica, y el **05** los nudos estables como materia. Ambos son casos de la misma regla.
 
@@ -124,10 +125,31 @@ La velocidad de fase para $\lambda\gg\ell_P$ es $c$; la **velocidad máxima de p
 
 La demo `tension` del sitio (basada en `web/simulations/js/fieldMesh.js`) visualiza este régimen: caras y aristas se activan y relajan, con la geometría de la red inmutable.
 
+### 7bis. Mecánica de red (v1.1) — cúmulo → tren
+
+Además de la demo didáctica de caras, el kernel implementa Eq. 6 en el **grafo de celdas** (adyacencia cara–cara) con leapfrog y $\kappa=0{,}2\,c^{2}$ (CFL-estable en el panal BCC acotado):
+
+$$
+\psi_i^{\tau+1}=2\psi_i^{\tau}-\psi_i^{\tau-1}
++\kappa\sum_{j\sim i}(\psi_j^{\tau}-\psi_i^{\tau}).
+$$
+
+| Idea | Lectura |
+|------|---------|
+| Reposo | $\psi\equiv0$ $\Leftrightarrow$ $P=P_0$ uniforme; no es «presión cero» ni vacío absoluto |
+| $K_{\mathrm{eff}}\equiv 2P_0$ | Módulo de volumen análogo; $2P_0/\rho_0=c^{2}$ (Apéndice C.1) |
+| CI «cúmulo → tren» | Envolvente espacial × $\cos(kx-\omega\tau)$ con $\omega=2\arcsin(\sqrt{\kappa\bar\lambda}/2)$ exacta del leapfrog |
+| Consola | Planck · Red elástica / Puentes · Mecánica: vistas ①②③ (2 / 6 / 16 capas); vista amplia ~3025 celdas, caras cristalinas |
+| Primera semilla | Inyectada como CI didáctica; el formalismo **no** deriva aún cosmogénesis desde $\psi\equiv0$ |
+| Quién activa | No hay agente externo: el Presente Global actualiza **todas** las celdas a la vez; cada celda solo «ve» vecinos |
+
+Sello de fidelidad: **EXACTO** para $\psi$, $K_{\mathrm{eff}}$ y $\omega$ del esquema; caras = lectura isótropa de $\psi$ (no Maxwell dinámico). Nota: `Mecanica_red_disfenoides_v1`.
+
 ### 8. Lugar en el sistema
 
 - Es la **dinámica de fondo** para la luz (apartado 04), la materia (05), la unificación de fuerzas (07) y la gravedad por subpresión (08).
 - Es el lugar donde se **calibrarían** $\alpha$, $\beta$, $\omega_0$ con simulaciones a escala intermedia; hoy no lo están.
+- La simulación mecánica v1.1 demuestra **numéricamente** la cascada $\psi$ en red rígida; no cierra aún el sector tensorial ni Lorentz 3D.
 
 ## Fórmulas
 
@@ -196,6 +218,8 @@ $$
 ## Referencias
 
 - Informe científico v3, §6 (Eq. 5–7, §6.1–6.4, Figura 2): `reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md`.
+- Nota `Mecanica_red_disfenoides_v1` (v1.1) · kernel `elasticMesh.js` · consola `/simulations/#min` (Red elástica) y `/simulations/#bridges` · viz `/kernel/viz/` (pestaña elastic).
+- Informe §6.5 · Apéndice C.1 · [Lorentz efectivo + σ](../contraste/lorentz-efectivo-sigma.md) · [Presente global](../filosofia/presente-global.md).
 - Memoria de defensa: [`studies/defense/apartados/03-dinamica-tension/memoria.md`](../../studies/defense/apartados/03-dinamica-tension/memoria.md).
 - Entradas relacionadas: [01 · Geometría](01-geometria-disfenoides.md); [04 · Ondas hertzianas](04-ondas-hertzianas.md); [05 · Materia, átomos y espín ½](05-materia-atomos-espin.md); [Axiomas IV–V](../axiomas/IV-ciclos.md), [V](../axiomas/V-velocidad-c.md).
 - Contexto (contraste, no fuente de TUEP): modelo sine-Gordon y solitones; T. H. R. Skyrme (1961); teorías de campos en retículo (K. Wilson, 1974).

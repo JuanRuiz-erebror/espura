@@ -28,6 +28,7 @@ Two things come out of this rule. First, a **natural speed limit**: since a dist
 - **Coupling:** each cell with its 4 face neighbors (section 01); the periodic potential $\beta\sin\Theta_i$ admits **solitons** (the basis of 05).
 - **Speed:** linearizing gives a discrete wave equation with maximum $c=\ell_P/\Delta\tau$ (Axiom V); for $\lambda\gg\ell_P$, $\omega\approx ck$.
 - **Status:** proposed model; $\alpha,\beta,\omega_0$ uncalibrated and the derivation of Eq. 6 from Eq. 5 incomplete.
+- **Mechanical simulation (v1.1):** bounded honeycomb with $\psi=P-P_0$, $K_{\mathrm{eff}}=2P_0$ and Eq. 6 leapfrog (`elasticMesh`); “cluster → train” IC with scheme-exact $\omega$; views ①②③ (up to ~$3\cdot10^3$ cells, glass render); rest = uniform $P_0$. Note: `Mecanica_red_disfenoides_v1`.
 
 ## Where it sits on the path
 
@@ -124,10 +125,31 @@ The phase velocity for $\lambda\gg\ell_P$ is $c$; the **maximum propagation spee
 
 The site's `tension` demo (based on `web/simulations/js/fieldMesh.js`) visualizes this regime: faces and edges activate and relax, with the lattice geometry unchanged.
 
+### 7bis. Lattice mechanics (v1.1) — cluster → train
+
+Beyond the face-colour didactic demo, the kernel implements Eq. 6 on the **cell graph** (face–face adjacency) with leapfrog and $\kappa=0.2\,c^{2}$ (CFL-stable on the bounded BCC honeycomb):
+
+$$
+\psi_i^{\tau+1}=2\psi_i^{\tau}-\psi_i^{\tau-1}
++\kappa\sum_{j\sim i}(\psi_j^{\tau}-\psi_i^{\tau}).
+$$
+
+| Idea | Reading |
+|------|---------|
+| Rest | $\psi\equiv0$ $\Leftrightarrow$ uniform $P=P_0$; not “zero pressure” nor absolute void |
+| $K_{\mathrm{eff}}\equiv 2P_0$ | Analog bulk modulus; $2P_0/\rho_0=c^{2}$ (Appendix C.1) |
+| “Cluster → train” IC | Spatial envelope × $\cos(kx-\omega\tau)$ with leapfrog-exact $\omega=2\arcsin(\sqrt{\kappa\bar\lambda}/2)$ |
+| Console | Planck · Elastic lattice / Bridges · Mechanics: views ①②③ (2 / 6 / 16 layers); wide view ~3025 cells, glass faces |
+| First seed | Injected as a didactic IC; the formalism does **not** yet derive cosmogenesis from $\psi\equiv0$ |
+| Who activates | No external agent: the Global Present updates **all** cells at once; each cell only “sees” neighbours |
+
+Fidelity seal: **EXACT** for $\psi$, $K_{\mathrm{eff}}$ and scheme $\omega$; faces = isotropic $\psi$ readout (not dynamical Maxwell). Note: `Mecanica_red_disfenoides_v1`.
+
 ### 8. Place in the system
 
 - It is the **background dynamics** for light (section 04), matter (05), the unification of forces (07) and gravity by underpressure (08).
 - It is where $\alpha$, $\beta$, $\omega_0$ would be **calibrated** with intermediate-scale simulations; today they are not.
+- Lattice mechanics v1.1 shows the $\psi$ cascade on a rigid mesh **numerically**; it does not yet close the tensor sector or 3D Lorentz.
 
 ## Formulas
 
@@ -196,6 +218,8 @@ $$
 ## References
 
 - Scientific report v3, §6 (Eq. 5–7, §6.1–6.4, Figure 2): `reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md`.
+- Note `Mecanica_red_disfenoides_v1` (v1.1) · kernel `elasticMesh.js` · console `/simulations/#min` (Elastic lattice) and `/simulations/#bridges` · viz `/kernel/viz/` (elastic tab).
+- Report §6.5 · Appendix C.1 · [Effective Lorentz + σ](../contraste/lorentz-efectivo-sigma.md) · [Global Present](../filosofia/presente-global.md).
 - Defense memo: [`studies/defense/apartados/03-dinamica-tension/memoria.md`](../../../studies/defense/apartados/03-dinamica-tension/memoria.md).
 - Related entries: [01 · Geometry](01-geometria-disfenoides.md); [04 · Hertzian waves](04-ondas-hertzianas.md); [05 · Matter, atoms and spin ½](05-materia-atomos-espin.md); [Axioms IV–V](../axiomas/IV-ciclos.md), [V](../axiomas/V-velocidad-c.md).
 - Context (contrast, not a TUEP source): sine-Gordon model and solitons; T. H. R. Skyrme (1961); lattice field theories (K. Wilson, 1974).

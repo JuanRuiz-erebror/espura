@@ -18,10 +18,10 @@ import {
   createPolDetectField,
   createCosmosField,
 } from "./tuepBridges.js";
+import { createElasticDisphenoidSim } from "./elasticDisphenoidSim.js";
 import { createCascadeScaleHud } from "./cascadeScaleHud.js";
 import { preloadCascadeTextures } from "./cascadeAssets.js";
 preloadCascadeTextures();
-import { META } from "./kernelBridge.js";
 import {
   backingMinWave,
   backingAtom,
@@ -35,6 +35,7 @@ import {
   S,
   ui,
   minWaves,
+  minDoing,
   minScene,
   atomScene,
   macroScene,
@@ -82,6 +83,8 @@ const secBridgeSub = document.getElementById("sec-bridge-sub");
 const secCollide = document.getElementById("sec-collide");
 const secLive = document.getElementById("sec-live");
 const secLegend = document.getElementById("sec-legend");
+const secDoing = document.getElementById("sec-doing");
+const simDoing = document.getElementById("sim-doing");
 const scaleBtns = [...document.querySelectorAll(".scale-btn")];
 
 const engine = createEngine(viewport);
@@ -109,6 +112,7 @@ const collide = createCollideField(engine);
 const cCap = createCCapField(engine);
 const dilation = createDilationField(engine);
 const sigmaField = createSigmaField(engine);
+const elasticMesh = createElasticDisphenoidSim(engine);
 const entangle = createEntangleField(engine);
 const darkMatter = createDarkMatterField(engine);
 const inertia = createInertiaField(engine);
@@ -150,8 +154,14 @@ const state = {
   atomView: "atom",
   /** Congela átomo y colisión */
   paused: false,
-  /** @type {"ccap" | "dilation" | "sigma" | "entangle" | "dark"} */
+  /** @type {"ccap" | "dilation" | "sigma" | "elastic" | "entangle" | "dark" | "inertia" | "michelson" | "poldet" | "cosmos"} */
   bridgeMode: "ccap",
+  /** @type {"over" | "under"} */
+  elasticPulse: "over",
+  /** @type {"local" | "train"} */
+  elasticDrive: "train",
+  /** @type {2 | 4 | 6} */
+  elasticScale: 4,
   /** @type {"P" | "h" | "dip" | "strong"} */
   sigmaRegime: "P",
   /** @type {null | "h+" | "hx"} */
@@ -175,6 +185,11 @@ const BRIDGE_MODES = [
     id: "sigma",
     thumb: () =>
       `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><circle cx="18" cy="14" r="4" fill="#e8a45a"/><ellipse cx="18" cy="14" rx="10" ry="5" fill="none" stroke="#c46ad0" stroke-width="1.4"/><ellipse cx="18" cy="14" rx="5" ry="10" fill="none" stroke="#8ec4d6" stroke-width="1.3"/></svg>`,
+  },
+  {
+    id: "elastic",
+    thumb: () =>
+      `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><path d="M8 20 L18 6 L28 20 Z" fill="none" stroke="#e8a45a" stroke-width="1.4"/><path d="M12 18 L18 10 L24 18 Z" fill="#5ec4e0" opacity="0.55"/><circle cx="18" cy="14" r="2" fill="#ffe8b0"/></svg>`,
   },
   {
     id: "entangle",
@@ -326,6 +341,57 @@ function setHud(title, line) {
   hudLine.textContent = line;
 }
 
+/** Explicación en lenguaje claro de lo que hace la sim ahora. */
+/** Aplica título, subtítulo, «en pantalla» y leyenda de una escena. */
+function applySceneCopy(scene) {
+  if (!scene) return;
+  setHud(scene.hudTitle, scene.hudLine);
+  if (scene.doing) setDoing(scene.doing);
+  setSimLegend(scene.legend);
+}
+
+function setDoing(text) {
+  if (simDoing) simDoing.textContent = text || "—";
+  if (secDoing) secDoing.hidden = !text;
+}
+
+/**
+ * Grupo de chips en el panel de opciones (Planck).
+ * @param {string} title
+ * @param {string} [hint]
+ * @returns {HTMLElement} contenedor de chips
+ */
+function addOptGroup(title, hint = "") {
+  const group = document.createElement("div");
+  group.className = "dock-opt-group";
+  const lab = document.createElement("p");
+  lab.className = "dock-opt-group__label";
+  lab.textContent = title;
+  group.append(lab);
+  if (hint) {
+    const h = document.createElement("p");
+    h.className = "dock-opt-group__hint";
+    h.textContent = hint;
+    group.append(h);
+  }
+  const chips = document.createElement("div");
+  chips.className = "dock-opt-group__chips";
+  group.append(chips);
+  dockOpts.append(group);
+  return chips;
+}
+
+/** Chip dentro de un grupo (o en dockOpts si parent omitido). */
+function addChipTo(parent, label, active, onClick) {
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "chip" + (active ? " active" : "");
+  btn.textContent = label;
+  btn.addEventListener("click", onClick);
+  (parent || dockOpts).append(btn);
+  return btn;
+}
+
 /**
  * Leyenda fija por sim: idea en lenguaje claro + detalle + claves de color.
  * @param {{ idea?: string, what: string, keys?: { color: string, label: string }[], note?: string } | null} cfg
@@ -434,15 +500,47 @@ function paintLiveEq(tau) {
   const T = liveEqLabels();
   if (state.scale === "min") {
     const wave = minWaves().find((w) => w.id === state.minWave) || minWaves()[0];
+    if (wave.id === "elastic") {
+      const m = elasticMesh.getLive?.();
+      if (!m) {
+        setLiveEq(null);
+        return;
+      }
+      const doing = minDoing("elastic", {
+        scale: m.scaleKey,
+        drive: m.drive,
+        n: m.n,
+        nCrestFlips: m.nCrestFlips,
+      });
+      setDoing(doing);
+      const train =
+        m.drive === "train" && m.omega != null
+          ? `<div class="eq-line"><code>ω</code>=${fmt(m.omega, 3)} · k=${fmt(m.k, 2)} · +/−=${m.nCrestFlips ?? 0}</div>`
+          : `<div class="eq-line">${S("impulso local (sin crestas)", "local pulse (no crests)")}</div>`;
+      setLiveEq(
+        `<div class="eq-doing">${doing}</div>` +
+          `<div class="eq-line">${S("Calculado ahora", "Computed now")}: <code>ψ</code> ${fmt(m.min, 2)}…${fmt(m.max, 2)} · ${m.n} ${S("celdas", "cells")}</div>` +
+          `<div class="eq-line">${S("rigidez", "stiffness")} K=${fmt(m.Keff, 2)} · κ=${fmt(m.kappa, 2)}</div>` +
+          train +
+          `<div class="eq-line muted">τ=${m.tau} · ${S("piezas fijas", "fixed pieces")}</div>`,
+        m.drive === "train"
+          ? `+/−=${m.nCrestFlips ?? 0} · n=${m.n}`
+          : `n=${m.n}`
+      );
+      return;
+    }
     const b = backingMinWave(wave.id);
+    const doing = minDoing(wave.id);
+    setDoing(doing);
     setLiveEq(
-      `<div class="eq-line"><code>c ≡ ℓ_P/Δτ</code> = ${fmt(b.cDef, 0)} · ${T.mode} · ${wave.label}</div>` +
-        `<div class="eq-line"><code>ω(k)=2|sin(k/2)|</code> · k=${fmt(b.k, 2)} · ω=${fmt(b.omega, 4)}</div>` +
+      `<div class="eq-doing">${doing}</div>` +
+        `<div class="eq-line">${S("Modo", "Mode")}: ${wave.label} · ${S("tope", "cap")} c=${fmt(b.cDef, 0)}</div>` +
+        `<div class="eq-line">${S("frecuencia", "frequency")} ω=${fmt(b.omega, 3)} · k=${fmt(b.k, 2)}</div>` +
         (b.vg != null
-          ? `<div class="eq-line"><code>v_g=cos(k/2)</code> = ${fmt(b.vg, 4)} · Eq.7</div>`
+          ? `<div class="eq-line">${S("velocidad de grupo", "group speed")} v_g=${fmt(b.vg, 3)}</div>`
           : `<div class="eq-line muted">${b.formula}</div>`) +
         `<div class="eq-line muted">τ=${tau}</div>`,
-      `Eq.7 · k=${fmt(b.k, 2)} · ω=${fmt(b.omega, 4)}${b.vg != null ? ` · v_g=${fmt(b.vg, 3)}` : ""}`
+      `ω=${fmt(b.omega, 3)} · k=${fmt(b.k, 2)}`
     );
     return;
   }
@@ -455,20 +553,19 @@ function paintLiveEq(tau) {
     const densZ = b.densZ ?? (b.psiZ != null ? b.psiZ * b.psiZ : null);
     const densX = b.densX ?? null;
     setLiveEq(
-      `<div class="eq-line"><code>nℓ → ${orbitalSpectro(orb.n, orb.l)}</code> · m=${orb.m}</div>` +
-        `<div class="eq-line"><strong>${T.nucleus}</strong> ≈${protons} · ${T.nucleusNote}</div>` +
-        `<div class="eq-line"><strong>${T.electron}</strong> ≈${electrons} · ${T.electronNote}</div>` +
+      `<div class="eq-doing">${S(
+        "Se calcula la forma del orbital y la densidad |ψ|² en vivo.",
+        "Orbital shape and |ψ|² density are computed live."
+      )}</div>` +
+        `<div class="eq-line">${S("Orbital", "Orbital")} ${orbitalSpectro(orb.n, orb.l)} · m=${orb.m}</div>` +
+        `<div class="eq-line">${T.nucleus} ≈${protons} · ${T.electron} ≈${electrons}</div>` +
         (b.rMp != null
-          ? `<div class="eq-line"><code>r<sub>mp</sub></code>=${fmt(b.rMp, 3)} a₀ · R=${fmt(b.Rshell, 3)}</div>`
-          : "") +
-        (R != null
-          ? `<div class="eq-line"><code>R<sub>nℓ</sub>(r<sub>mp</sub>)</code>≈${fmt(R, 4)}</div>`
+          ? `<div class="eq-line">${S("radio más probable", "most probable radius")} ≈${fmt(b.rMp, 2)} a₀</div>`
           : "") +
         (densZ != null
-          ? `<div class="eq-line"><code>|ψ|²</code> z→${fmt(densZ, 5)}${densX != null ? ` · x→${fmt(densX, 5)}` : ""}</div>`
+          ? `<div class="eq-line">|ψ|² ${S("eje z", "z-axis")}≈${fmt(densZ, 4)}${densX != null ? ` · x≈${fmt(densX, 4)}` : ""}</div>`
           : "") +
-        `<div class="eq-line muted">${T.chargeNote}</div>` +
-        `<div class="eq-line muted">τ=${tau}${state.paused ? " · " + T.pause : ""}</div>`,
+        `<div class="eq-line muted">${T.chargeNote}${state.paused ? " · " + T.pause : ""}</div>`,
       `${orbitalSpectro(orb.n, orb.l)}`
     );
     return;
@@ -571,11 +668,13 @@ function paintBridgeLiveEq(tau) {
       return;
     }
     setLiveEq(
-      `<div class="eq-line"><code>c ≡ ℓ_P / Δτ</code> = ${fmt(m.c, 3)}</div>` +
-        `<div class="eq-line"><code>E = 𝒯 · c²</code> ≈ ${fmt(m.E, 3)}</div>` +
-        `<div class="eq-line">${T.front} · ${T.cell} <code>n</code>=${m.nCell} · x=${fmt(m.xLegal, 2)} ℓ_P</div>` +
+      `<div class="eq-doing">${S(
+        "Se mide el frente legal frente al intento demasiado rápido.",
+        "Legal front measured against the too-fast attempt."
+      )}</div>` +
+        `<div class="eq-line">${S("tope c", "cap c")} = ${fmt(m.c, 3)} · ${T.cell} ${m.nCell}</div>` +
         `<div class="eq-line">${T.vLegal}=c · ${T.attempt}=${fmt(m.vGhostWant, 1)}c ${m.clipped ? `<em>${T.clipped}</em>` : ""}</div>` +
-        `<div class="eq-line muted">𝒯_${S("cresta", "crest")}=${fmt(m.Tcrest, 2)} · τ=${tau}</div>`
+        `<div class="eq-line muted">E≈${fmt(m.E, 2)} · τ=${tau}</div>`
     );
     return;
   }
@@ -586,12 +685,42 @@ function paintBridgeLiveEq(tau) {
       return;
     }
     setLiveEq(
-      `<div class="eq-line"><code>P_esp = P₀(1 − 2G𝒯/(r c²))</code> · Eq.13</div>` +
-        `<div class="eq-line"><code>ν_loc = ν₀ √(P_esp/P₀)</code> · Eq.16</div>` +
-        `<div class="eq-line">${T.pFlat}=${fmt(m.Pflat, 3)} · ${T.pWell}=${fmt(m.Pwell, 3)}</div>` +
+      `<div class="eq-doing">${S(
+        "Se cuentan los latidos: valle vs llanura.",
+        "Ticks are counted: valley vs plain."
+      )}</div>` +
+        `<div class="eq-line">${T.cycles}: ${m.cyclesFlat} ${S("vs", "vs")} ${m.cyclesWell} · ${S("ratio", "ratio")}=${fmt(m.ratio, 3)}</div>` +
         `<div class="eq-line">${T.nuFlat}=${fmt(m.nuFlat, 3)} · ${T.nuWell}=${fmt(m.nuWell, 3)}</div>` +
-        `<div class="eq-line">${T.cycles} ${m.cyclesFlat} vs ${m.cyclesWell} · ratio=${fmt(m.ratio, 3)}</div>` +
-        `<div class="eq-line muted">𝒯=${fmt(m.T, 2)} · τ_G=${fmt(m.tauG, 1)} · τ=${tau}</div>`
+        `<div class="eq-line muted">${T.pFlat}=${fmt(m.Pflat, 2)} · ${T.pWell}=${fmt(m.Pwell, 2)} · τ=${tau}</div>`
+    );
+    return;
+  }
+  if (state.bridgeMode === "elastic") {
+    const m = elasticMesh.getLive?.();
+    if (!m) {
+      setLiveEq(null);
+      return;
+    }
+    const doing = minDoing("elastic", {
+      scale: m.scaleKey,
+      drive: m.drive,
+      n: m.n,
+      nCrestFlips: m.nCrestFlips,
+    });
+    setDoing(doing);
+    const train =
+      m.drive === "train" && m.omega != null
+        ? `<div class="eq-line"><code>ω</code>=${fmt(m.omega, 3)} · k=${fmt(m.k, 2)} · +/−=${m.nCrestFlips ?? 0}</div>`
+        : `<div class="eq-line">${S("impulso local (sin crestas)", "local pulse (no crests)")}</div>`;
+    setLiveEq(
+      `<div class="eq-doing">${doing}</div>` +
+        `<div class="eq-line">${S("Calculado ahora", "Computed now")}: ψ ${fmt(m.min, 2)}…${fmt(m.max, 2)} · ${m.n} ${S("celdas", "cells")}</div>` +
+        `<div class="eq-line">${S("rigidez", "stiffness")} K=${fmt(m.Keff, 2)} · κ=${fmt(m.kappa, 2)}</div>` +
+        train +
+        `<div class="eq-line muted">τ=${m.tau} · ${S("piezas fijas", "fixed pieces")}</div>`,
+      m.drive === "train"
+        ? `+/−=${m.nCrestFlips ?? 0} · n=${m.n}`
+        : `n=${m.n}`
     );
     return;
   }
@@ -735,7 +864,12 @@ function setOptsVisible(v, label) {
 function clearOpts() {
   dockOpts.innerHTML = "";
   setOptsVisible(false);
-  dockOpts.classList.remove("dock-opts--orbitals", "dock-opts--macro", "dock-opts--bridges");
+  dockOpts.classList.remove(
+    "dock-opts--orbitals",
+    "dock-opts--macro",
+    "dock-opts--bridges",
+    "dock-opts--min"
+  );
 }
 
 function setAtomToolsVisible(v) {
@@ -892,6 +1026,7 @@ function hideBridges() {
   cCap.hide();
   dilation.hide();
   sigmaField.hide();
+  elasticMesh.hide();
   entangle.hide();
   darkMatter.hide();
   inertia.hide();
@@ -899,6 +1034,108 @@ function hideBridges() {
   polDetect.hide();
   cosmos.hide();
   setBridgeSubVisible(false);
+}
+
+function paintElasticSubmenu() {
+  if (!bridgeSub || !bridgeSubOpts) return;
+  bridgeSubOpts.innerHTML = "";
+  if (bridgeSubKicker)
+    bridgeSubKicker.textContent = S("Red elástica — guía de botones", "Elastic lattice — button guide");
+  if (bridgeSubHint) {
+    bridgeSubHint.innerHTML = S(
+      `<strong>Vista</strong> = cuántos disfenoides ves (zoom).<br>` +
+        `① <em>Cerca</em>: zoom a pocas celdas — lees la tensión de cada cara.<br>` +
+        `② <em>Media</em>: más vecinos — el cúmulo ya parece una onda corta.<br>` +
+        `③ <em>Amplia</em>: tramo real de tren — varias crestas ámbar/cian avanzando.<br><br>` +
+        `<strong>Condición inicial</strong> (siempre Eq.6 exacta del kernel):<br>` +
+        `· <em>Cúmulo → tren</em>: tensiones ψ = A·env·cos(kx) con ω del leapfrog; el cúmulo <em>es</em> el tren.<br>` +
+        `· <em>Impulso</em>: un solo empujón de presión que se reparte (sin crestas previas).`,
+      `<strong>View</strong> = how many disphenoids you see (zoom).<br>` +
+        `① <em>Close</em>: zoom on few cells — read each face tension.<br>` +
+        `② <em>Mid</em>: more neighbours — the cluster already looks like a short wave.<br>` +
+        `③ <em>Wide</em>: real train stretch — several amber/cyan crests advancing.<br><br>` +
+        `<strong>Initial condition</strong> (always exact kernel Eq.6):<br>` +
+        `· <em>Cluster → train</em>: tensions ψ = A·env·cos(kx) with leapfrog ω; the cluster <em>is</em> the train.<br>` +
+        `· <em>Pulse</em>: one pressure shove that spreads (no prior crests).`
+    );
+  }
+
+  const mk = (active, title, sub, onClick) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "chip chip--sigma-regime" + (active ? " active" : "");
+    btn.innerHTML = `<span class="chip-copy"><span class="chip-type">${title}</span><span class="chip-shape">${sub}</span></span>`;
+    btn.addEventListener("click", onClick);
+    bridgeSubOpts.append(btn);
+  };
+
+  for (const s of /** @type {const} */ ([2, 4, 6])) {
+    const title =
+      s === 2
+        ? S("① Vista cerca", "① Close view")
+        : s === 4
+          ? S("② Vista media", "② Mid view")
+          : S("③ Vista amplia", "③ Wide view");
+    const sub =
+      s === 2
+        ? S("Zoom: pocas celdas · leer ψ cara a cara", "Zoom: few cells · read face ψ")
+        : s === 4
+          ? S("Más disfenoides · cúmulo corto", "More disphenoids · short cluster")
+          : S("~3000 disfenoides · tren largo +/−", "~3000 disphenoids · long +/− train");
+    mk(state.elasticScale === s, title, sub, () => {
+      state.elasticScale = s;
+      // En amplia, el modo útil por defecto es cúmulo→tren
+      if (s === 6) {
+        state.elasticDrive = "train";
+        elasticMesh.setDrive("train");
+      }
+      elasticMesh.setScale(s);
+      paintElasticSubmenu();
+      paintLiveEq(engine.tau ?? 0);
+      const scene = minScene("elastic");
+      applySceneCopy(scene);
+    });
+  }
+  mk(
+    state.elasticDrive === "train",
+    S("CI: cúmulo → tren", "IC: cluster → train"),
+    S("ψ=A env cos(kx−ωτ) · ω leapfrog exacta", "ψ=A env cos(kx−ωτ) · exact leapfrog ω"),
+    () => {
+      state.elasticDrive = "train";
+      elasticMesh.setDrive("train");
+      paintElasticSubmenu();
+      paintLiveEq(engine.tau ?? 0);
+    }
+  );
+  mk(
+    state.elasticDrive === "local",
+    S("CI: impulso solo", "IC: pulse only"),
+    S("Un empujón · se reparte sin crestas iniciales", "One shove · spreads with no initial crests"),
+    () => {
+      state.elasticDrive = "local";
+      elasticMesh.setDrive("local");
+      paintElasticSubmenu();
+      paintLiveEq(engine.tau ?? 0);
+    }
+  );
+  mk(
+    false,
+    state.elasticPulse === "under"
+      ? S("Invertir → empezar en sobrepresión", "Flip → start over-pressure")
+      : S("Invertir → empezar en subpresión", "Flip → start under-pressure"),
+    S("Cambia el signo de todo el cúmulo/impulso", "Flips the sign of the whole cluster/pulse"),
+    () => {
+      state.elasticPulse = state.elasticPulse === "under" ? "over" : "under";
+      elasticMesh.setPulse(state.elasticPulse);
+      paintElasticSubmenu();
+      paintLiveEq(engine.tau ?? 0);
+    }
+  );
+  mk(false, ui().reset, S("Repetir desde τ=0", "Replay from τ=0"), () => {
+    elasticMesh.reset();
+    paintLiveEq(engine.tau ?? 0);
+  });
+  setBridgeSubVisible(true);
 }
 
 function paintCosmosSubmenu() {
@@ -986,6 +1223,7 @@ function applyBridges() {
     if (state.bridgeMode === "ccap") cCap.reset(lastFrameT);
     else if (state.bridgeMode === "dilation") dilation.reset();
     else if (state.bridgeMode === "sigma") sigmaField.reset();
+    else if (state.bridgeMode === "elastic") elasticMesh.reset();
     else if (state.bridgeMode === "entangle") entangle.reset();
     else if (state.bridgeMode === "dark") darkMatter.reset();
     else if (state.bridgeMode === "inertia") inertia.reset(lastFrameT);
@@ -1005,6 +1243,14 @@ function applyBridges() {
     sigmaField.show({ regime: state.sigmaRegime });
     // Vista frontal amplia: ① disfenoides | ② efecto en la red
     engine.resetCamera([0, 3.6, 9.2], [0, 0.2, 0]);
+  } else if (state.bridgeMode === "elastic") {
+    paintElasticSubmenu();
+    elasticMesh.show({
+      scale: state.elasticScale,
+      pulse: state.elasticPulse,
+      drive: state.elasticDrive,
+      camera: true,
+    });
   } else if (state.bridgeMode === "entangle") {
     entangle.show();
     engine.resetCamera([0, 3.2, 8.8], [0, 0.3, 0]);
@@ -1035,8 +1281,7 @@ function applyBridges() {
     regime: state.sigmaRegime,
     contrast: state.cosmosMode === "contrast",
   });
-  setHud(scene.hudTitle, scene.hudLine);
-  setSimLegend(scene.legend);
+  applySceneCopy(scene);
   paintBridgeLiveEq(engine.tau ?? 0);
 }
 
@@ -1110,12 +1355,12 @@ function applyGlobal() {
     syncCascadePlayBtn();
   }
   const scene = bridgeScene({ mode: "cascade" });
-  setHud(scene.hudTitle, scene.hudLine);
   if (embed) {
+    setHud(scene.hudTitle, scene.hudLine);
     setSimLegend(null);
     setLiveEq(null);
   } else {
-    setSimLegend(scene.legend);
+    applySceneCopy(scene);
     paintGlobalLiveEq(engine.tau ?? 0);
   }
 }
@@ -1135,71 +1380,100 @@ function applyMin() {
     engine.world.position.set(0, 0, 0);
     engine.world.quaternion.identity();
   }
-  world.setVisible(true);
   setAtomToolsVisible(false);
   setCollideLegendVisible(false);
   clearOpts();
   setOptsVisible(true, ui().optsMin);
+  dockOpts.classList.add("dock-opts--min");
+
+  const U = ui();
   const waves = minWaves();
   const wave = waves.find((w) => w.id === state.minWave) || waves[2];
-  for (const w of waves) {
-    addChip(w.label, w.id === wave.id, () => {
+  const trainIds = ["travel", "radial", "coil", "stand"];
+  const trains = waves.filter((w) => trainIds.includes(w.id));
+  const elastic = waves.find((w) => w.id === "elastic");
+
+  const trainBox = addOptGroup(U.optsMinTrains, U.optsMinTrainsHint);
+  for (const w of trains) {
+    addChipTo(trainBox, w.label, w.id === wave.id, () => {
       state.minWave = w.id;
       applyMin();
     });
   }
-  engine.camera.fov = 60;
-  engine.camera.updateProjectionMatrix();
-  engine.controls.maxDistance = 120;
-  engine.controls.minDistance = 4.0;
-  engine.resetCamera([24.5, 14.2, 26.5], [0, 0, 0]);
-
-  // Misma malla rígida; ω desde Eq. 7 (omegaSim) salvo serpentina (= metáfora)
-  const bWave = backingMinWave(wave.id);
-  if (wave.id === "travel") {
-    world.setField({
-      mode: FieldMode.WAVE_PLANE,
-      amp: 1.4,
-      k: bWave.k,
-      omega: bWave.omega,
-      colorMode: 2,
-      opacity: 0.95,
-      nuclear: 0,
-    });
-  } else if (wave.id === "radial") {
-    world.setField({
-      mode: FieldMode.WAVE_RADIAL,
-      amp: 1.55,
-      k: bWave.k,
-      omega: bWave.omega,
-      colorMode: 2,
-      opacity: 0.95,
-      nuclear: 0,
-    });
-  } else if (wave.id === "stand") {
-    world.setField({
-      mode: FieldMode.WAVE_STANDING,
-      amp: 1.6,
-      k: bWave.k,
-      omega: bWave.omega,
-      colorMode: 2,
-      opacity: 0.95,
-      nuclear: 0,
-    });
-  } else {
-    world.setField({
-      mode: FieldMode.WAVE_SERPENTINE,
-      amp: 4.0,
-      k: bWave.k,
-      omega: bWave.omega,
-      colorMode: 2,
-      opacity: 1.0,
-      nuclear: 0,
+  if (elastic) {
+    const elBox = addOptGroup(U.optsMinElastic, U.optsMinElasticHint);
+    addChipTo(elBox, elastic.label, wave.id === "elastic", () => {
+      state.minWave = "elastic";
+      applyMin();
     });
   }
+
+  if (wave.id === "elastic") {
+    world.setVisible(false);
+    elasticMesh.show({
+      scale: state.elasticScale,
+      pulse: state.elasticPulse,
+      drive: state.elasticDrive,
+      camera: true,
+    });
+    paintElasticSubmenu();
+    paintLiveEq(engine.tau ?? 0);
+  } else {
+    setBridgeSubVisible(false);
+    world.setVisible(true);
+    engine.camera.fov = 60;
+    engine.camera.updateProjectionMatrix();
+    engine.controls.maxDistance = 120;
+    engine.controls.minDistance = 4.0;
+    engine.resetCamera([24.5, 14.2, 26.5], [0, 0, 0]);
+
+    // Misma malla rígida; ω desde Eq. 7 (omegaSim) salvo serpentina/coil (= metáfora)
+    const bWave = backingMinWave(wave.id);
+    if (wave.id === "travel") {
+      world.setField({
+        mode: FieldMode.WAVE_PLANE,
+        amp: 1.4,
+        k: bWave.k,
+        omega: bWave.omega,
+        colorMode: 2,
+        opacity: 0.95,
+        nuclear: 0,
+      });
+    } else if (wave.id === "radial") {
+      world.setField({
+        mode: FieldMode.WAVE_RADIAL,
+        amp: 1.55,
+        k: bWave.k,
+        omega: bWave.omega,
+        colorMode: 2,
+        opacity: 0.95,
+        nuclear: 0,
+      });
+    } else if (wave.id === "stand") {
+      world.setField({
+        mode: FieldMode.WAVE_STANDING,
+        amp: 1.6,
+        k: bWave.k,
+        omega: bWave.omega,
+        colorMode: 2,
+        opacity: 0.95,
+        nuclear: 0,
+      });
+    } else {
+      world.setField({
+        mode: FieldMode.WAVE_SERPENTINE,
+        amp: 4.0,
+        k: bWave.k ?? 1.25,
+        omega: bWave.omega ?? 3.4,
+        colorMode: 2,
+        opacity: 1.0,
+        nuclear: 0,
+      });
+    }
+    setDoing(minDoing(wave.id));
+  }
   const scene = minScene(wave);
-  setHud(scene.hudTitle, scene.hudLine);
-  setSimLegend(scene.legend);
+  applySceneCopy(scene);
 }
 
 /** Encaja el átomo en pantalla con margen (según radio de cáscara n,ℓ). */
@@ -1266,9 +1540,7 @@ function applyAtom() {
     collide.setPaused(state.paused);
     syncPauseBtn();
     paintCollideLegend();
-    const scene = atomScene({ view: "collide", spectro: orbitalSpectro(orb.n, orb.l) });
-    setHud(scene.hudTitle, scene.hudLine);
-    setSimLegend(scene.legend);
+    applySceneCopy(atomScene({ view: "collide", spectro: orbitalSpectro(orb.n, orb.l) }));
     return;
   }
 
@@ -1286,13 +1558,13 @@ function applyAtom() {
   }
   syncPauseBtn();
   const type = orbitalTypeName(orb.n, orb.l);
-  const scene = atomScene({
-    view: "atom",
-    spectro: orbitalSpectro(orb.n, orb.l),
-    type,
-  });
-  setHud(scene.hudTitle, scene.hudLine);
-  setSimLegend(scene.legend);
+  applySceneCopy(
+    atomScene({
+      view: "atom",
+      spectro: orbitalSpectro(orb.n, orb.l),
+      type,
+    })
+  );
 }
 
 function applyFalsify() {
@@ -1362,9 +1634,7 @@ function applyMacro() {
       engine.controls.enablePan = false;
     }
     well.framePlanck(engine.camera, 0.48, 0);
-    const scene = macroScene({ mode: "well" });
-    setHud(scene.hudTitle, scene.hudLine);
-    setSimLegend(scene.legend);
+    applySceneCopy(macroScene({ mode: "well" }));
   } else if (state.macroMode === "gwaves") {
     fog.hide();
     well.hide();
@@ -1382,9 +1652,7 @@ function applyMacro() {
     state.gwPol = gwaves.getPol();
     const polName = gwPolName(state.gwPol);
     engine.resetCamera([0.2, 7.8, 9.2], [0, 0, 0]);
-    const scene = macroScene({ mode: "gwaves", polName });
-    setHud(scene.hudTitle, scene.hudLine);
-    setSimLegend(scene.legend);
+    applySceneCopy(macroScene({ mode: "gwaves", polName }));
   } else {
     well.hide();
     gwaves.hide();
@@ -1397,9 +1665,7 @@ function applyMacro() {
     }
     fog.show({ mass: 1.35, push: 1.25, t0: lastFrameT });
     engine.resetCamera([0.2, 7.8, 9.2], [0, 0, 0]);
-    const scene = macroScene({ mode: "bodies" });
-    setHud(scene.hudTitle, scene.hudLine);
-    setSimLegend(scene.legend);
+    applySceneCopy(macroScene({ mode: "bodies" }));
   }
 }
 
@@ -1496,6 +1762,11 @@ engine.setFrame((t, tau, meta = {}) => {
   cCap.tick(t);
   dilation.tick(t);
   sigmaField.tick(t);
+  try {
+    elasticMesh.tick(t);
+  } catch (err) {
+    console.error("[elasticMesh.tick]", err);
+  }
   entangle.tick(t);
   darkMatter.tick(t);
   inertia.tick(t);
@@ -1534,8 +1805,8 @@ const initial = ["min", "atom", "macro", "global", "bridges", "falsify"].include
 activate(initial);
 
 const kernelBadge = document.getElementById("kernel-badge");
-if (kernelBadge && META?.kernel) {
-  kernelBadge.textContent = `kernel ${META.kernel}`;
+if (kernelBadge) {
+  kernelBadge.hidden = true;
 }
 
 // Cambio de idioma: re-pintar todo el copy dinámico (chips, HUD, leyenda, submenús).

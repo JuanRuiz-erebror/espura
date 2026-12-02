@@ -26,6 +26,7 @@ Mapa en código: `web/simulations/js/fidelityMap.js`.
 | Átomo | `Rₙℓ`, `Yℓₘ`, `r_mp` del kernel | Resolver σᵢⱼ en la red Planck; trenes = estilo SpaXium |
 | Ondas G macro | Eq. 7 + polarización h₊/hₓ | Tensor completo por arista en GPU |
 | **Puentes · 4 fuerzas (σ)** | Eq. 12 + `faceStressPattern` en un disfenoides + tabla §10.2 | Solver elástico / Maxwell completo |
+| **Mecánica de red (ψ)** | Eq. 6 leapfrog + $K_{\mathrm{eff}}=2P_0$, $2P_0/\rho_0=c^2$; Dirichlet; ẋ_v=0 | $h_+/h_\times$ y Maxwell dinámicos; Young continuum |
 
 Los trenes y el átomo **usan** la dispersión / orbitales del formalismo, pero el dibujo 3D es campo continuo (o estilo orbital) sobre malla rígida — **no** aún la dinámica de esfuerzos por cara que define ontológicamente las fuerzas.
 

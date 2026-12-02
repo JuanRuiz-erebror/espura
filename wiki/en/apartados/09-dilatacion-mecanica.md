@@ -70,6 +70,8 @@ $$
 
 which is **covariant under Lorentz transformations with limiting velocity $c$**. It is known that the solitons of this equation (kinks, *breathers*) contract and their internal oscillations slow down exactly by the factor $\sqrt{1-v^2/c^2}$. If the lattice model approaches that equation in the regime $\lambda\gg l_P$, dilation would be a **consequence** of the emergent symmetry of the continuum, not a separate postulate. This turns the problem into a different one: showing that this symmetry emerges **without fine-tuning** for all the relevant dynamics (not only the 1D chain) and with lattice-scale corrections within experimental bounds (see F2).
 
+**Congruence with the Lorentz + $\sigma$ program.** Prop. 2 is then read as an expected *symptom* of a covariant continuum, not as isolated Pythagorean magic. It fits the parity lemma (no linear LIV under centrosymmetry) and the P6 contract: residuals $\lesssim A_L(\ell_P/\lambda)^{2}$. The full chain — geometry → 3D dispersion → continuum → clocks → F1/SME — is in [effective Lorentz + $\sigma$](lorentz-efectivo-sigma.html). Explicit pending work: microderivation on the **3D** disphenoid network (not only 1D) plus length contraction and field transformation.
+
 ### 4. Gravitational: lower pressure ⇒ lower frequency
 
 Under gravitational underpressure (Eq. 13) the effective rigidity falls and $\nu_{\mathrm{local}}=\nu_0\sqrt{P_{\mathrm{esp}}/P_0}$ (index of Eq. 16, [entry 08](08-gravedad-subpresion.md)). To first order $\nu_{\mathrm{local}}\approx\nu_0(1+\Phi/c^2)$, the usual gravitational shift. With both effects, the net phase offset of an orbiting clock combines the gravitational term (clock faster higher up) and the kinematic one (slower when moving).

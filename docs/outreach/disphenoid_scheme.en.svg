@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 168" role="img" aria-label="Tetragonal disphenoid schematic">
+  <title>Tetragonal disphenoid — TUEP schematic</title>
+  <rect width="520" height="168" fill="#f4f8fb" rx="6"/>
+
+  <g transform="translate(8,8)">
+    <text x="118" y="14" text-anchor="middle" fill="#2a6f8f" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">1 cell · disphenoid</text>
+    <path d="M70 36 L150 52 L118 118 L40 95 Z" fill="#d4e8f0" stroke="#2a6f8f" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M70 36 L150 52 L118 18 Z" fill="#bcd9e6" stroke="#2a6f8f" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M150 52 L196 88 L118 118 Z" fill="#e8f1f6" stroke="#2a6f8f" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M70 36 L40 95 L118 118" fill="none" stroke="#2a6f8f" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <g fill="#b8862e">
+      <circle cx="70" cy="36" r="3.2"/>
+      <circle cx="150" cy="52" r="3.2"/>
+      <circle cx="40" cy="95" r="3.2"/>
+      <circle cx="118" cy="118" r="3.2"/>
+      <circle cx="196" cy="88" r="3.2"/>
+      <circle cx="118" cy="18" r="2.8"/>
+    </g>
+    <g stroke="#b8862e" stroke-width="1.1" fill="none" stroke-linecap="round">
+      <path d="M70 28 v-7 M65.5 24.5 h9"/>
+      <path d="M150 44 v-7 M145.5 40.5 h9"/>
+      <path d="M40 103 v7 M35.5 106.5 h9"/>
+    </g>
+    <text x="118" y="148" text-anchor="middle" fill="#5a6b7a" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5">4 faces · fixed vertices (ẋᵥ=0)</text>
+  </g>
+
+  <g transform="translate(230,8)">
+    <text x="130" y="14" text-anchor="middle" fill="#2a6f8f" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">Face–face coupling</text>
+    <path d="M40 70 L88 28 L140 48 L92 108 Z" fill="#dcecf3" stroke="#2a6f8f" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M88 28 L140 48 L120 12 Z" fill="#c5dde8" stroke="#2a6f8f" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M88 28 L140 48 L92 108 Z" fill="#f0d7a8" stroke="#b8862e" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M140 48 L198 30 L220 88 L92 108 Z" fill="#e8f1f6" stroke="#2a6f8f" stroke-width="1.3" stroke-linejoin="round" opacity="0.95"/>
+    <path d="M140 48 L198 30 L182 58 Z" fill="#d0e4ee" stroke="#2a6f8f" stroke-width="1.2" stroke-linejoin="round"/>
+    <g fill="#b8862e">
+      <circle cx="88" cy="28" r="3"/>
+      <circle cx="140" cy="48" r="3"/>
+      <circle cx="92" cy="108" r="3"/>
+      <circle cx="40" cy="70" r="2.6"/>
+      <circle cx="198" cy="30" r="2.6"/>
+      <circle cx="220" cy="88" r="2.6"/>
+    </g>
+    <text x="114" y="78" text-anchor="middle" fill="#8a5a12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9" font-weight="700">shared
+face</text>
+    <text x="130" y="148" text-anchor="middle" fill="#5a6b7a" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5">closed tiling · rigid mesh</text>
+  </g>
+
+  <g transform="translate(400,28)">
+    <rect x="0" y="0" width="108" height="110" rx="5" fill="#fff" stroke="#c5d4de"/>
+    <text x="54" y="18" text-anchor="middle" fill="#2a6f8f" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" font-weight="700">Dynamics</text>
+    <text x="54" y="40" text-anchor="middle" fill="#1a2430" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5">σ on faces only</text>
+    <text x="54" y="58" text-anchor="middle" fill="#2a8f5a" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">+</text>
+    <text x="54" y="72" text-anchor="middle" fill="#5a6b7a" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="8.5">tension</text>
+    <text x="54" y="90" text-anchor="middle" fill="#b84a6a" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">−</text>
+    <text x="54" y="104" text-anchor="middle" fill="#5a6b7a" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="8.5">distension</text>
+  </g>
+</svg>

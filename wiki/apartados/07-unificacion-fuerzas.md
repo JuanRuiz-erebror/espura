@@ -23,6 +23,7 @@ Imagina una misma sábana tensada de la que cuelgan cuatro tipos de arrugas: una
 - **Mecanismo geométrico:** la malla es **rígida** ($\dot{x}_v=0$); todo ocurre como tensión (+) y distensión (−) repartida en caras y aristas compartidas.
 - **Aclaración clave:** «cizalladura» = **anisotropía de tensión** en una geometría fija, no vértices que se desplazan.
 - **Estatus honesto:** es la Proposición 1 del informe, una *reorganización conceptual* coherente con los Axiomas I–VI. **No** reproduce todavía constantes de acoplo, simetrías gauge ni amplitudes del Modelo Estándar.
+- **Coherencia con Lorentz:** los cuatro regímenes son **locales** (defectos / ondas); el **vacío** homogéneo debe permanecer isótropo a $\lambda\gg\ell_P$ ([ruta Lorentz + $\sigma$](lorentz-efectivo-sigma.html)).
 - **Demo asociada:** `tension` (visualización didáctica de tensión/distensión sobre la malla; no es un motor físico completo).
 
 ## Dónde encaja en el camino
@@ -69,7 +70,20 @@ El informe (§10.1, Eq. 12) escribe, para una dirección de propagación fija:
 
 Observación metodológica: «sector espectral» aquí es un lenguaje de organización. La proposición es **consistente con los axiomas por construcción**; que describa la naturaleza depende de cálculos que todavía no están hechos (ver abajo).
 
-### 5. Por qué la rigidez de la malla importa en este apartado
+### 5. Vacío isótropo frente a regímenes locales (congruencia con Lorentz)
+
+Unificación por $\sigma_{ij}$ **no** exige un vacío anisótropo. La separación correcta es:
+
+| Sector | Qué es | Relación con isotropía |
+|--------|--------|------------------------|
+| Vacío / $P_0$ | Red equilibrada, $\chi=0$, sin dipolo medio | Debe ser isótropo a baja energía (F1/P6) |
+| Fuerte / débil | Nudos y reconfiguraciones | Defectos **locales** |
+| EM | Trenes dipolares | Excitaciones propagantes |
+| Gravedad | $\nabla P$ + $h_{+}/h_{\times}$ | Perturbaciones; no propiedad del vacío basal |
+
+Justificación mínima: un tensor simétrico sobre red centrosimétrica admite traza ($P$), cizalladura ($h_{+},h_{\times}$) y, con flujo de caras, sector vectorial — descomposición de representaciones, no todavía el grupo gauge del ME. Detalle del programa: [Lorentz efectivo + $\sigma$](lorentz-efectivo-sigma.html).
+
+### 6. Por qué la rigidez de la malla importa en este apartado
 
 Los cuatro tipos de modo se distinguen **sin mover un solo vértice**:
 

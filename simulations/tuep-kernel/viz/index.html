@@ -26,7 +26,7 @@
       <button type="button" class="tab" data-panel="clock" role="tab" aria-selected="false">Prop. 2</button>
       <button type="button" class="tab" data-panel="gravity" role="tab" aria-selected="false">Eq. 13–16</button>
       <button type="button" class="tab" data-panel="master" role="tab" aria-selected="false">E=𝒯c² · σ</button>
-      <button type="button" class="tab" data-panel="disphenoid" role="tab" aria-selected="false">Disfenoides</button>
+      <button type="button" class="tab" data-panel="disphenoid" role="tab" aria-selected="false">Mecánica red</button>
       <button type="button" class="tab" data-panel="atom" role="tab" aria-selected="false">Átomo</button>
       <button type="button" class="tab" data-panel="bell" role="tab" aria-selected="false">Bell</button>
       <button type="button" class="tab" data-panel="cosmos" role="tab" aria-selected="false">Universo</button>
@@ -158,11 +158,12 @@
 
     <section id="panel-disphenoid" class="panel" role="tabpanel" hidden>
       <div class="panel__head">
-        <h1>Auditoría — panal de disfenoides</h1>
+        <h1>Mecánica de red — ψ = P − P₀</h1>
         <p>
-          <strong>No es la consola 3D.</strong> Cada punto = <em>centroide de una celda</em> del panal
-          (proyección XY), coloreado por tensión ψ. Sirve para comprobar <code>ẋ<sub>v</sub>=0</code> y el acoplo cara–cara.
-          La malla bonita está en <a href="/simulations/">/simulations/</a>.
+          Solver <code>elasticMesh</code> (Eq.&nbsp;6 + <code>K<sub>eff</sub>=2P₀</code>). Cada punto = centroide de celda (XY).
+          Demo 3D: <a href="/simulations/#min">Planck · Red elástica</a> ·
+          <a href="/simulations/#bridges">Puentes · Mecánica de red</a>.
+          Nota: <code>Mecanica_red_disfenoides_v1</code>.
         </p>
       </div>
       <canvas id="disphe-canvas" width="560" height="560" aria-label="Panal tensión"></canvas>

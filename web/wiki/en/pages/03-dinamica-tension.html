@@ -67,6 +67,8 @@
 <li><a href="bell-correlaciones.html">Bell and correlations</a></li>
 <li><a href="ligo-ondas-gravitatorias.html">LIGO and gravitational waves</a></li>
 <li><a href="optica-dispersion.html">Continuous optics vs discrete network</a></li>
+<li><a href="tetraedros-gravedad-cuantica.html">Tetrahedra in quantum gravity · LQG, Regge/CDT and TUEP</a></li>
+<li><a href="lorentz-efectivo-sigma.html">Effective Lorentz + σ · coherence route</a></li>
 </ul>
 <p class="wiki-toc-group">5 · Philosophy / ontology</p>
 <ul>
@@ -110,6 +112,7 @@
 <li>- <strong>Coupling:</strong> each cell with its 4 face neighbors (section 01); the periodic potential $\beta\sin\Theta_i$ admits <strong>solitons</strong> (the basis of 05).</li>
 <li>- <strong>Speed:</strong> linearizing gives a discrete wave equation with maximum $c=\ell_P/\Delta\tau$ (Axiom V); for $\lambda\gg\ell_P$, $\omega\approx ck$.</li>
 <li>- <strong>Status:</strong> proposed model; $\alpha,\beta,\omega_0$ uncalibrated and the derivation of Eq. 6 from Eq. 5 incomplete.</li>
+<li>- <strong>Mechanical simulation (v1.1):</strong> bounded honeycomb with $\psi=P-P_0$, $K_{\mathrm{eff}}=2P_0$ and Eq. 6 leapfrog (<code>elasticMesh</code>); “cluster → train” IC with scheme-exact $\omega$; views ①②③ (up to ~$3\cdot10^3$ cells, glass render); rest = uniform $P_0$. Note: <code>Mecanica_red_disfenoides_v1</code>.</li>
 </ul>
 <h2 id="where-it-sits-on-the-path">Where it sits on the path</h2>
 <p>Here the "board" ends and the "game" begins. <strong>01</strong> gave the rigid lattice and <strong>02</strong> its discrete scale; this section adds the <strong>evolution rule</strong>, relying on Axioms <a href="../axiomas/IV-ciclos.md">IV</a> (discrete cycles), <a href="../axiomas/V-velocidad-c.md">V</a> (maximum jump, $c$) and <a href="../axiomas/VI-tensor-sigma.md">VI</a> (a single stress field).</p>
@@ -169,10 +172,27 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
           │ ▲ │───│ ▲ │───│ ▲ │───│ ▲ │     cells (disphenoids): fixed
           └───┘   └───┘   └───┘   └───┘     vertices; only (+)/(−) changes</code></pre>
 <p>The site's <code>tension</code> demo (based on <code>web/simulations/js/fieldMesh.js</code>) visualizes this regime: faces and edges activate and relax, with the lattice geometry unchanged.</p>
+<h3 id="7bis-lattice-mechanics-v1-1-cluster-train">7bis. Lattice mechanics (v1.1) — cluster → train</h3>
+<p>Beyond the face-colour didactic demo, the kernel implements Eq. 6 on the <strong>cell graph</strong> (face–face adjacency) with leapfrog and $\kappa=0.2\,c^{2}$ (CFL-stable on the bounded BCC honeycomb):</p>
+<div class="math-block">$$
+\psi_i^{\tau+1}=2\psi_i^{\tau}-\psi_i^{\tau-1}
++\kappa\sum_{j\sim i}(\psi_j^{\tau}-\psi_i^{\tau}).
+$$</div>
+<div class="table-wrap"><table>
+<tr><th>Idea</th><th>Reading</th></tr>
+<tr><td>Rest</td><td>$\psi\equiv0$ $\Leftrightarrow$ uniform $P=P_0$; not “zero pressure” nor absolute void</td></tr>
+<tr><td>$K_{\mathrm{eff}}\equiv 2P_0$</td><td>Analog bulk modulus; $2P_0/\rho_0=c^{2}$ (Appendix C.1)</td></tr>
+<tr><td>“Cluster → train” IC</td><td>Spatial envelope × $\cos(kx-\omega\tau)$ with leapfrog-exact $\omega=2\arcsin(\sqrt{\kappa\bar\lambda}/2)$</td></tr>
+<tr><td>Console</td><td>Planck · Elastic lattice / Bridges · Mechanics: views ①②③ (2 / 6 / 16 layers); wide view ~3025 cells, glass faces</td></tr>
+<tr><td>First seed</td><td>Injected as a didactic IC; the formalism does <strong>not</strong> yet derive cosmogenesis from $\psi\equiv0$</td></tr>
+<tr><td>Who activates</td><td>No external agent: the Global Present updates <strong>all</strong> cells at once; each cell only “sees” neighbours</td></tr>
+</table></div>
+<p>Fidelity seal: <strong>EXACT</strong> for $\psi$, $K_{\mathrm{eff}}$ and scheme $\omega$; faces = isotropic $\psi$ readout (not dynamical Maxwell). Note: <code>Mecanica_red_disfenoides_v1</code>.</p>
 <h3 id="8-place-in-the-system">8. Place in the system</h3>
 <ul>
 <li>- It is the <strong>background dynamics</strong> for light (section 04), matter (05), the unification of forces (07) and gravity by underpressure (08).</li>
 <li>- It is where $\alpha$, $\beta$, $\omega_0$ would be <strong>calibrated</strong> with intermediate-scale simulations; today they are not.</li>
+<li>- Lattice mechanics v1.1 shows the $\psi$ cascade on a rigid mesh <strong>numerically</strong>; it does not yet close the tensor sector or 3D Lorentz.</li>
 </ul>
 <h2 id="formulas">Formulas</h2>
 <p>Phase update (Eq. 5) — neighbour-face tension rotates the local state:</p>
@@ -214,6 +234,8 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 <h2 id="references">References</h2>
 <ul>
 <li>- Scientific report v3, §6 (Eq. 5–7, §6.1–6.4, Figure 2): <code>reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md</code>.</li>
+<li>- Note <code>Mecanica_red_disfenoides_v1</code> (v1.1) · kernel <code>elasticMesh.js</code> · console <code>/simulations/#min</code> (Elastic lattice) and <code>/simulations/#bridges</code> · viz <code>/kernel/viz/</code> (elastic tab).</li>
+<li>- Report §6.5 · Appendix C.1 · <a href="../contraste/lorentz-efectivo-sigma.md">Effective Lorentz + σ</a> · <a href="../filosofia/presente-global.md">Global Present</a>.</li>
 <li>- Defense memo: <a href="../../../studies/defense/apartados/03-dinamica-tension/memoria.md"><code>studies/defense/apartados/03-dinamica-tension/memoria.md</code></a>.</li>
 <li>- Related entries: <a href="01-geometria-disfenoides.md">01 · Geometry</a>; <a href="04-ondas-hertzianas.md">04 · Hertzian waves</a>; <a href="05-materia-atomos-espin.md">05 · Matter, atoms and spin ½</a>; <a href="../axiomas/IV-ciclos.md">Axioms IV–V</a>, <a href="../axiomas/V-velocidad-c.md">V</a>.</li>
 <li>- Context (contrast, not a TUEP source): sine-Gordon model and solitons; T. H. R. Skyrme (1961); lattice field theories (K. Wilson, 1974).</li>

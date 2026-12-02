@@ -23,6 +23,7 @@ Una idea solo merece llamarse científica si puede equivocarse de forma comproba
 - **Cada prueba se lee en tres columnas:** qué exige TUEP, cuál es el estado experimental actual y qué consecuencia tendría el fallo.
 - **Balance honesto hoy:** ninguna de las seis pruebas **confirma** TUEP. F1–F3 y F6 son, en el mejor caso, restricciones que el modelo debe esquivar; F4 es compatible por diseño; F5 está pendiente de experimento.
 - **Prioridades:** F1 y F6 (marco de la red / isotropía) son las más peligrosas; F2 y F3 dependen de cálculos de dispersión de red todavía sin hacer.
+- **Programa de coherencia:** [Lorentz efectivo + $\sigma$](lorentz-efectivo-sigma.html) — lema de paridad, P6–P6c, vacío isótropo vs regímenes locales de unificación.
 - **Predicciones diferenciales v1 (2026-12-01):** P1 (F2, $\Delta t$ cuadrático), P2 (F4, $|v_{\mathrm{GW}}-c|/c$ + $f_{\mathrm{scalar}}\approx 0$), P3 (F1, rama cruda excluida / emergencia $(\ell_P/\lambda)^2$). Informe árbitro + PDFs en `reports/scientific/` y `web/public/reports/`.
 - **Dispersión 3D v1:** con acoplos centrosimétricos, $\omega(\mathbf{k})=\omega(-\mathbf{k})$ ⇒ **sin LIV lineal**; P1 reforzada (`Dispersion_3D_red_disfenoides_v1`). Rama quiral = hueco controlado.
 - **F3 / F5 v1:** P4–P4b (ruido) y P5–P5b (BMV); PDFs en `web/public/reports/`.

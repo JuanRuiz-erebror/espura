@@ -44,7 +44,9 @@ El vacío sería: «una red fija rompe Lorentz». Espura responde en dos capas:
 1. **Cinemática efectiva:** a $\lambda\gg\ell_P$, la red debe parecer isótropa y con $c$ única (F1); la dilatación se lee como dinámica de tensión (apartado 09), no como «tiempo propio» fundamental.
 2. **No señalización:** Axioma V impide saltos >1 celda/ciclo ⇒ cota dura $c$ para perturbaciones de $\sigma_{ij}$.
 
-Lo que **aún no está cerrado**: una derivación completa del grupo de Lorentz desde la red; F6 (unidireccionalidad / marco privilegiado) es la amenaza crítica.
+**Justificaciones parciales (2026-12):** lema de paridad bajo centrosimetría (sin LIV lineal); contrato P6 $\varepsilon_L\lesssim A_L(\ell_P/\lambda)^{2}$; Prop. 2 como síntoma de continuo tipo sine-Gordon. Homogeneidad del panal **no** implica isotropía continua. Programa completo: [Lorentz efectivo + $\sigma$](lorentz-efectivo-sigma.html).
+
+Lo que **aún no está cerrado**: derivación completa del grupo de Lorentz desde la red **3D**; coeficiente $A_L$ geométrico; F6 operativo vía F1+SME (no «$c$ de ida» ingenua).
 
 ## Fórmulas
 

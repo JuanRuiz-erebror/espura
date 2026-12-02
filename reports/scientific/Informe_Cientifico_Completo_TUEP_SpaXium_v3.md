@@ -1,12 +1,12 @@
 # Teoría Unificada del Espacio Puro (TUEP) — proyecto Espura — Informe Científico Completo v3.1
 
-**Documento para comité científico** · 30 de noviembre de 2026  
+**Documento para comité científico** · 30 de noviembre de 2026 · **revisión 2 de diciembre de 2026** (ruta Lorentz efectivo + $\sigma$)  
 **Proyecto:** Espura · **Formalismo:** TUEP  
 **Inspiración citada:** SpaXium / Mágnum Astron (no marca del proyecto)  
 **Ecuación maestra:** $E=\mathcal{T}(l_P/\Delta\tau)^2 \equiv \mathcal{T} c^2$  
 **Ladrillo primordial:** disfenoides tetragonal
 
-> Nota: versión Markdown editable alineada con el HTML tipográfico (`…_v3.html`). El PDF canónico es `…_v3.1.pdf` (espejo en `web/public/informe-tuep-v3.1.pdf`).
+> Nota: versión Markdown editable alineada con el HTML tipográfico (`…_v3.html`). El PDF canónico es `…_v3.1.pdf` (espejo en `web/public/informe-tuep-v3.1.pdf`). Addendum operativo: `Ruta_Lorentz_efectivo_sigma_v1.md`.
 
 ---
 
@@ -14,7 +14,7 @@
 
 | Campo | Valor |
 |-------|--------|
-| Documento | Informe Científico Completo — Versión 3.1 (revisión 30/11/2026: marca Espura + argumento de candidatura) |
+| Documento | Informe Científico Completo — Versión 3.1 (rev. 30/11/2026 marca Espura + candidatura; rev. 02/12/2026 ruta Lorentz efectivo + $\sigma$) |
 | Proyecto / formalismo | **Espura** · **TUEP** |
 | Clasificación | Propuesta teórica hipotética para análisis y falsabilidad experimental |
 | Inspiración citada | SpaXium / Mágnum Astron — ontología del Espacio-sustancia; *no* afiliación ni marca |
@@ -261,6 +261,10 @@ $$\omega(k)=\frac{2c}{l_P}\left|\sin\!\left(\frac{kl_P}{2}\right)\right|$$
 [Figura esquemática]
 Figura 2. Representación de un tren de onda hertziano como activación secuencial de caras (sin deformación geométrica de la malla).
 
+### 6.5 Demostración numérica: mecánica de red (rev. 03/12/2026)
+
+  Material auxiliar **auditable** (no prueba empírica): en el kernel `elasticMesh` se integra la Eq. 6 linealizada ($\omega_0\to0$) por leapfrog sobre el grafo de adyacencia cara–cara de un panal BCC acotado, con $\kappa=0{,}2\,c^{2}$, Dirichlet en el borde y $K_{\mathrm{eff}}\equiv 2P_0$ (Apéndice C.1). El vacío basal es $\psi\equiv0$ ($P=P_0$ uniforme). Una condición inicial «cúmulo → tren» fija $\omega=2\arcsin(\sqrt{\kappa\bar\lambda}/2)$ exacta respecto al esquema y se contempla en la consola (vistas ①②③, hasta $\sim 3\cdot 10^{3}$ celdas). Límites: no Young continuum, no $\sigma_{ij}$ completo, no Lorentz 3D; la semilla $\psi\neq0$ es inyectada (cosmogénesis abierta). Nota: `Mecanica_red_disfenoides_v1`.
+
 ## 7. Ondas hertzianas a partir de presión–subpresión
 
 ### 7.1 Definición operativa
@@ -477,6 +481,22 @@ El tiempo no se dilata: el oscilador completa menos ciclos internos por pulso gl
 
   Análogamente, bajo subpresión gravitatoria la rigidez efectiva cae y $\nu$ disminuye según Eq. 16. Se recuperan las fórmulas numéricas relativistas como efectos mecánicos sobre relojes reales, no como geometría del tiempo.
 
+### 12.1 Ruta de Lorentz efectivo y coherencia con $\sigma_{ij}$ (rev. 02/12/2026)
+
+  TUEP **no** postula el grupo de Lorentz como simetría fundamental de la red. Postula una red rígida y exige Lorentz **efectivo** a $\lambda\gg l_P$. Homogeneidad del panal de disfenoides ≠ isotropía continua: orientaciones «arriba/abajo» no cancelan los ejes del cristal BCC/Kuhn.
+
+**Lemas y contratos parciales (hipótesis formalizada, no teorema global):**
+
+  1. **Centrosimetría / paridad.** Con acoplos $W(\mathbf{d})=W(-\mathbf{d})$ se tiene $\omega(\mathbf{k})=\omega(-\mathbf{k})$: sin LIV lineal; solo correcciones pares $O((kl_P)^2)$ y anisotropía cuártica (nota dispersión 3D; P1/P3).
+  2. **Quiralidad de vacío.** Panal equilibrado $\chi=0$ (P6c) ⇒ sin LIV impar / birrefringencia circular de red a leading order.
+  3. **Contrato P6.** Residuo Lorentz $\varepsilon_L\lesssim A_L(l_P/\lambda)^2$ con $A_L=\mathcal{O}(1)$; F6 operativo vía F1 + cotas SME (no un test ingenuo de $c$ de ida).
+  4. **Puente Prop. 2 ↔ continuo.** El límite 1D de la Eq. 6 es sine-Gordon covariante; los solitones exhiben el factor $\sqrt{1-v^2/c^2}$. Prop. 2 se lee como *síntoma* esperado de ese continuo, no como magia pitagórica aislada. Pendiente: microderivación en red **3D**.
+  5. **Unificación sin romper el vacío.** Prop. 1 (§10): las cuatro fuerzas = regímenes **locales** de $\sigma_{ij}$ (nudos, dipolos, $\nabla P$, $h_+/h_\times$). El vacío basal $P_0$ debe permanecer isótropo; defectos/ondas rompen isotropía solo localmente — como cualquier campo en SR.
+
+**Criterio anti–ajuste fino.** Los residuales deben escalar por expansión de red, no por un parámetro distinto por cada cota experimental. Si hace falta un knob por canal SME, el programa cae en el riesgo §16.
+
+**Abierto.** Cálculo de $A_L$ desde aristas $a{:}a{:}a\sqrt{2}$; diccionario TUEP↔SME; contracción de longitudes y transformación de campos; Maxwell de red (sector vectorial). Nota canónica: `Ruta_Lorentz_efectivo_sigma_v1`.
+
 ## 13. Correlaciones cuánticas como sistema cerrado de ondas
 
   Objeción clásica a redes locales: el teorema de Bell + experimentos (Nobel 2022) excluyen variables ocultas locales realistas. TUEP no pretende «violar Bell»; propone reinterpretar las premisas:
@@ -504,11 +524,11 @@ El tiempo no se dilata: el oscilador completa menos ciclos internos por pulso gl
 
     | F5 | BMV / entrelazamiento gravitatorio | Predicción sobre entropía de entrelazamiento mediada por $P_{\mathrm{esp}}$ | En construcción experimental 
 
-    | F6 | Unidireccionalidad de $c$ | Posible marco de reposo de la red | No detectado; amenaza crítica al modelo 
+    | F6 | Unidireccionalidad de $c$ / marco de red | P6–P6c: Lorentz efectivo $\varepsilon_L\lesssim A_L(l_P/\lambda)^2$; $\chi=0$; cotas SME | Amenaza crítica; contrato operativo vía F1+SME (rev. 02/12/2026) 
 
   
 
-  Criterio de rechazo. Si se demuestra de forma inequívoca que no existe ningún marco de reposo de red compatible con la relatividad observada y que ninguna dinámica de disfenoides puede ocultarlo sin reproducir exactamente RG+QFT, entonces TUEP queda reducido a analogía pedagógica sin valor ontológico. El comité debería exigir predicciones numéricas diferenciales antes de cualquier aval.
+  Criterio de rechazo. Si se demuestra de forma inequívoca que no existe ningún marco de reposo de red compatible con la relatividad observada y que ninguna dinámica de disfenoides puede ocultarlo sin reproducir exactamente RG+QFT, entonces TUEP queda reducido a analogía pedagógica sin valor ontológico. El comité debería exigir predicciones numéricas diferenciales antes de cualquier aval. Umbrales operativos F6: ver §12.1 y nota `F6_Lorentz_quiralidad_v1` / `Ruta_Lorentz_efectivo_sigma_v1`.
 
 ## 15. Limitaciones, riesgos teóricos y contraste con el consenso
 
@@ -529,7 +549,7 @@ El tiempo no se dilata: el oscilador completa menos ciclos internos por pulso gl
 
 Riesgos internos del formalismo:
 
-  - Preservar Lorentz efectivo sin ajuste fino.
+  - Preservar Lorentz efectivo sin ajuste fino (§12.1: lemas parciales + P6; emergencia 3D y $A_L$ geométrico pendientes).
 
   - Reproducir no localidad / contextualidad cuántica en $\mathbb{R}^3$.
 
@@ -537,11 +557,13 @@ Riesgos internos del formalismo:
 
   - Derivar el espectro exacto de partículas (masas, mezclas CKM/PMNS) desde $\beta,\alpha,l_P$.
 
+  - Cerrar el sector vectorial (Maxwell de red) para que la unificación por $\sigma_{ij}$ no quede solo organizacional.
+
 ## 17. Conclusiones y recomendaciones al comité
 
   - Marca y fuente: proyecto **Espura**; formalismo **TUEP**; SpaXium = inspiración citada (§1.2).
 
-  - Coherencia interna: Bajo los Axiomas I–VI, el disfenoides tetragonal, la dinámica de tensión/distensión, las ondas hertzianas, la materia solitónica y la unificación por $\sigma_{ij}$ forman un sistema matemático cerrado.
+  - Coherencia interna: Bajo los Axiomas I–VI, el disfenoides tetragonal, la dinámica de tensión/distensión, las ondas hertzianas, la materia solitónica y la unificación por $\sigma_{ij}$ forman un sistema matemático cerrado. La ruta Lorentz efectivo (§12.1) fija lemas parciales (paridad, P6) sin cerrar aún la emergencia 3D.
 
   - Geometría: Queda demostrado que el tetraedro regular no puede ser el ladrillo único; el disfenoides tetragonal sí puede.
 
