@@ -22,6 +22,7 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent
 WEB = ROOT / "web"
+KERNEL = ROOT / "simulations" / "tuep-kernel"
 DATA = ROOT / "data"
 DB_PATH = DATA / "contact.db"
 PORT = int(__import__("os").environ.get("PORT", "8765"))
@@ -90,9 +91,72 @@ class EspuraHandler(SimpleHTTPRequestHandler):
 
     def end_headers(self):
         # Evitar caché agresiva en desarrollo local
-        if self.path.startswith("/api/"):
+        if self.path.startswith("/api/") or self.path.startswith("/kernel"):
             self.send_header("Cache-Control", "no-store")
         super().end_headers()
+
+    def do_GET(self):
+        if self._serve_kernel():
+            return
+        return super().do_GET()
+
+    def do_HEAD(self):
+        if self._serve_kernel(head_only=True):
+            return
+        return super().do_HEAD()
+
+    def _serve_kernel(self, head_only: bool = False) -> bool:
+        parsed = urlparse(self.path)
+        path = parsed.path
+        if path == "/kernel" or path == "/kernel/":
+            self.send_response(302)
+            self.send_header("Location", "/kernel/viz/")
+            self.end_headers()
+            return True
+        if not path.startswith("/kernel/"):
+            return False
+        rel = path[len("/kernel/") :]
+        target = (KERNEL / rel).resolve()
+        try:
+            target.relative_to(KERNEL.resolve())
+        except ValueError:
+            self.send_error(403)
+            return True
+        if target.is_dir():
+            index = target / "index.html"
+            if index.is_file():
+                target = index
+            else:
+                self.send_error(404)
+                return True
+        if not target.is_file():
+            self.send_error(404)
+            return True
+        self._send_file(target, head_only=head_only)
+        return True
+
+    def _send_file(self, path: Path, head_only: bool = False) -> None:
+        suffix = path.suffix.lower()
+        ctype = {
+            ".html": "text/html; charset=utf-8",
+            ".js": "text/javascript; charset=utf-8",
+            ".mjs": "text/javascript; charset=utf-8",
+            ".css": "text/css; charset=utf-8",
+            ".md": "text/markdown; charset=utf-8",
+            ".json": "application/json; charset=utf-8",
+            ".svg": "image/svg+xml",
+        }.get(suffix) or (self.guess_type(str(path)) or "application/octet-stream")
+        try:
+            data = path.read_bytes()
+        except OSError:
+            self.send_error(404)
+            return
+        self.send_response(200)
+        self.send_header("Content-Type", ctype)
+        self.send_header("Content-Length", str(len(data)))
+        self.end_headers()
+        if not head_only:
+            self.wfile.write(data)
 
     def do_OPTIONS(self):
         if urlparse(self.path).path == "/api/contact":
@@ -175,6 +239,7 @@ def main() -> None:
     print(f"Espura → http://127.0.0.1:{PORT}/")
     print(f"  wiki  → http://127.0.0.1:{PORT}/wiki/")
     print(f"  sims  → http://127.0.0.1:{PORT}/simulations/")
+    print(f"  kernel→ http://127.0.0.1:{PORT}/kernel/viz/")
     print(f"  API   → POST http://127.0.0.1:{PORT}/api/contact")
     print(f"  SQLite→ {DB_PATH}")
     print("Ctrl+C para parar.")

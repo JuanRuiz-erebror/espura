@@ -62,16 +62,40 @@
 - [x] Nota dispersión 3D v1: sin LIV lineal bajo centrosimetría (P1 reforzada)
 - [x] F3 P4/P4b (S_x=0 + cota S_L) y F5 P5/P5b (fase BMV newtoniana)
 - [x] F6 P6–P6c (Lorentz efectivo / χ Kuhn / umbrales SME) — contrato experimental; emergencia aún no teorema
+- [x] Kernel numérico `simulations/tuep-kernel/` (Eq. 7, Prop. 2, onda 1D, `npm test` 14/14) — auditable; Three.js intacto
+- [x] Viz 2D del kernel (`/kernel/viz/`) + ROADMAP fidelidad sims Three.js
+- [x] Kernel 0.2.0: falsify←kernel, Eq.13–16, E=𝒯c², σ, malla 2D
+- [x] Kernel 0.3.0: disfenoides (=honeycomb), átomo RₙℓYℓₘ, Bell/CHSH
+- [x] Kernel 0.4.0: cosmos + collide; cableado seguro consola↔kernel (números)
+- [x] Kernel 0.5.0: FIDELITY — Eq.7→shaders; tuepBacking; HUD/strains/Bell/MO
+- [x] Átomo cáscara/ángulos + AH α desde kernel; sello EXACTO/PARCIAL/METÁFORA en UI
+- [x] σ · 4 fuerzas: Eq.12 + faceStressPattern + disfenoides en Puentes; trenes/átomo sellados PARCIAL (no cascada cara–cara)
+- [x] Cascada narrativa Powers of Ten (planeta…Planck) + HUD Canvas; 58 tests
+- [x] Cascada **origen flotante** continuo (un modelo anidado; `cascadeWorld`/`Bio`/`Micro`/`Terrain`; sin placas)
+- [x] Cascada como escala #1 **Visión Global** (`#global`)
+- [x] Cosmo didáctico: filamentos universo → cúmulo → galaxia espiral (barra/polvo/HII) → solar (`cascadeCosmos.js`)
+- [x] Zoom galaxia→Sol→Tierra–Luna: `solarDivePath` + LOD solar (corredor, órbitas, Luna) + anclas `solar_in`/`earthbound`/`moonbound`
+- [x] Tierra opaca Blue Marble (globo + clipmap polar cerca); Planck serpiente solo cerca de ℓ_P
+- [x] Cascada: tensión Eq.13–14 solo Tierra–Luna, look Macro·2 cuerpos (`cascadeTension.js`) + HUD P_esp/|g|
+- [x] Filamento universo→galaxia = pared Voronoi; LOD detalle = nudos en el filamento (no bola NFW)
+- [x] Puente galaxia→Sol: LOD campo estelar + anclas stellar_arm / stellar_near
+- [x] Ritmo Tierra–Luna Cascada: dwell reducido (`cascade-em-pace2`)
+- [x] Cascada LOD átomo = `atomField` (misma sim); núcleo sin bolitas RGB
+- [x] Amazonia sin disco; átomo más pequeño; Planck malla crece + tren ondas (`cascade-amazon-planck1`)
+- [x] Export Cascada → Blender (JSON/GLB + `setup_vision_global_short.py` stages/visibilidad/Short)
 - [ ] Completar stub wiki del glosario
+- [ ] Cascada cara–cara de tensión (trenes → EXACTO); muestreo ψ átomo en más puntos
+- [ ] Pulir suelo bosque / contraste malla Planck en Cascada
 
 ## Pendiente
 - [ ] Deploy web
 - [ ] Ampliar informe (BN, materia oscura) si se pide
 - [ ] Demostración fina χ=0 / A_L / diccionario SME (trabajo post-P6)
+- [ ] Cablear kernel ↔ consola (opcional)
 - [ ] Commit (esperar petición del usuario)
 
 ## Issues conocidos
-- Sims del panel son didácticas (no motor físico completo)
+- Sims del panel son didácticas (no motor físico completo); el kernel aporta reproducibilidad de fórmulas, no validación empírica
 - Muro teórico MQ multipartícula / Lorentz (F6)
 - PDFs wiki: algunos glifos matemáticos (ℓ, 𝒯) faltan en DejaVu → revisar sanitización
 - Apartados 07–12 incluyen lecturas críticas propias del agente; contrastar con informe v3 antes de comité

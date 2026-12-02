@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Espura — TUEP kernel (viz)</title>
+  <meta name="description" content="Visualización del núcleo numérico TUEP. Hipótesis formalizada — no validación empírica." />
+  <meta name="theme-color" content="#0b1218" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="brand__name">Espura</span>
+      <span class="brand__sep">·</span>
+      <span class="brand__sub">TUEP kernel</span>
+    </div>
+    <p class="status">hipótesis formalizada — no validación empírica</p>
+    <nav class="tabs" role="tablist" aria-label="Módulo">
+      <button type="button" class="tab is-active" data-panel="wave" role="tab" aria-selected="true">Onda 1D</button>
+      <button type="button" class="tab" data-panel="wave2d" role="tab" aria-selected="false">Malla 2D</button>
+      <button type="button" class="tab" data-panel="dispersion" role="tab" aria-selected="false">Eq. 7 · P1</button>
+      <button type="button" class="tab" data-panel="clock" role="tab" aria-selected="false">Prop. 2</button>
+      <button type="button" class="tab" data-panel="gravity" role="tab" aria-selected="false">Eq. 13–16</button>
+      <button type="button" class="tab" data-panel="master" role="tab" aria-selected="false">E=𝒯c² · σ</button>
+      <button type="button" class="tab" data-panel="disphenoid" role="tab" aria-selected="false">Disfenoides</button>
+      <button type="button" class="tab" data-panel="atom" role="tab" aria-selected="false">Átomo</button>
+      <button type="button" class="tab" data-panel="bell" role="tab" aria-selected="false">Bell</button>
+      <button type="button" class="tab" data-panel="cosmos" role="tab" aria-selected="false">Universo</button>
+      <button type="button" class="tab" data-panel="collide" role="tab" aria-selected="false">Colisión</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="panel-wave" class="panel is-active" role="tabpanel">
+      <div class="panel__head">
+        <h1>Cadena 1D — tensión sobre nodos fijos</h1>
+        <p>Mismo motor que <code>npm test</code>: <code>ẋ<sub>v</sub>=0</code>; solo viaja ψ. Unidades internas ℓ<sub>P</sub>=Δτ=c=1.</p>
+      </div>
+      <canvas id="wave-canvas" width="960" height="360" aria-label="Perfil de tensión ψ"></canvas>
+      <div class="hud" id="wave-hud"></div>
+      <div class="controls">
+        <button type="button" id="wave-play" class="btn">Pausa</button>
+        <button type="button" id="wave-reset" class="btn btn--ghost">Reiniciar</button>
+        <label class="slider">
+          <span>pasos / frame</span>
+          <input type="range" id="wave-speed" min="1" max="8" value="2" />
+          <output id="wave-speed-out">2</output>
+        </label>
+        <label class="slider">
+          <span>anchura</span>
+          <input type="range" id="wave-width" min="1.2" max="6" step="0.1" value="2.5" />
+          <output id="wave-width-out">2.5</output>
+        </label>
+        <label class="check">
+          <input type="checkbox" id="wave-nodes" checked />
+          marcar nodos fijos
+        </label>
+      </div>
+    </section>
+
+    <section id="panel-wave2d" class="panel" role="tabpanel" hidden>
+      <div class="panel__head">
+        <h1>Malla 2D — tensión, nodos fijos</h1>
+        <p>Puente hacia honeycomb/BCC de la consola. Aún no disfenoides; misma regla <code>ẋ<sub>v</sub>=0</code>.</p>
+      </div>
+      <canvas id="wave2d-canvas" width="480" height="480" aria-label="Campo ψ 2D"></canvas>
+      <div class="hud" id="wave2d-hud"></div>
+      <div class="controls">
+        <button type="button" id="wave2d-play" class="btn">Pausa</button>
+        <button type="button" id="wave2d-reset" class="btn btn--ghost">Reiniciar</button>
+      </div>
+    </section>
+
+    <section id="panel-dispersion" class="panel" role="tabpanel" hidden>
+      <div class="panel__head">
+        <h1>Dispersión Eq. 7 · predicción P1</h1>
+        <p>ω(k)=(2c/ℓ<sub>P</sub>)|sin(kℓ<sub>P</sub>/2)| · Δt<sub>quad</sub>≈D/(2c)(E/E<sub>P</sub>)²</p>
+      </div>
+      <canvas id="disp-canvas" width="960" height="320" aria-label="Curvas ω y v_g"></canvas>
+      <div class="hud" id="disp-hud"></div>
+      <div class="controls">
+        <label class="slider">
+          <span>E (GeV)</span>
+          <input type="range" id="disp-E" min="1" max="1000" value="31" />
+          <output id="disp-E-out">31</output>
+        </label>
+        <label class="slider">
+          <span>D (Gpc)</span>
+          <input type="range" id="disp-D" min="0.1" max="10" step="0.1" value="1" />
+          <output id="disp-D-out">1.0</output>
+        </label>
+      </div>
+    </section>
+
+    <section id="panel-clock" class="panel" role="tabpanel" hidden>
+      <div class="panel__head">
+        <h1>Prop. 2 — reloj mecánico</h1>
+        <p>ν(v)=ν₀√(1−v²/c²). El Presente Global τ es común; el móvil completa menos ciclos.</p>
+      </div>
+      <canvas id="clock-canvas" width="960" height="320" aria-label="Dos relojes"></canvas>
+      <div class="hud" id="clock-hud"></div>
+      <div class="controls">
+        <button type="button" id="clock-play" class="btn">Pausa</button>
+        <button type="button" id="clock-reset" class="btn btn--ghost">Reiniciar</button>
+        <label class="slider">
+          <span>β = v/c</span>
+          <input type="range" id="clock-beta" min="0" max="0.95" step="0.01" value="0.6" />
+          <output id="clock-beta-out">0.60</output>
+        </label>
+      </div>
+    </section>
+
+    <section id="panel-gravity" class="panel" role="tabpanel" hidden>
+      <div class="panel__head">
+        <h1>Gravedad análoga — Eq. 13–16</h1>
+        <p>P<sub>esp</sub>, |g|=G𝒯/r², horizonte r<sub>h</sub>=2G𝒯/c², lapso α. Consola: niebla / AH / dilatación.</p>
+      </div>
+      <canvas id="grav-canvas" width="960" height="340" aria-label="Perfil P_esp"></canvas>
+      <div class="hud" id="grav-hud"></div>
+      <div class="controls">
+        <label class="slider">
+          <span>𝒯 (×10³⁰ kg)</span>
+          <input type="range" id="grav-T" min="0.2" max="5" step="0.1" value="1" />
+          <output id="grav-T-out">1.0</output>
+        </label>
+      </div>
+    </section>
+
+    <section id="panel-master" class="panel" role="tabpanel" hidden>
+      <div class="panel__head">
+        <h1>E = 𝒯·c² · polarización σ</h1>
+        <p>Inercia (puentes) y modos h₊/hₓ (F4 / detector). Misma API que la consola debe contrastar.</p>
+      </div>
+      <canvas id="master-canvas" width="960" height="320" aria-label="E y strains"></canvas>
+      <div class="hud" id="master-hud"></div>
+      <div class="controls">
+        <label class="slider">
+          <span>𝒯</span>
+          <input type="range" id="master-T" min="0.1" max="5" step="0.1" value="1" />
+          <output id="master-T-out">1.0</output>
+        </label>
+        <label class="slider">
+          <span>h (strain)</span>
+          <input type="range" id="master-h" min="0" max="0.2" step="0.005" value="0.08" />
+          <output id="master-h-out">0.080</output>
+        </label>
+        <label class="slider">
+          <span>f_escalar</span>
+          <input type="range" id="master-s" min="0" max="0.4" step="0.01" value="0.05" />
+          <output id="master-s-out">0.05</output>
+        </label>
+      </div>
+    </section>
+
+    <section id="panel-disphenoid" class="panel" role="tabpanel" hidden>
+      <div class="panel__head">
+        <h1>Auditoría — panal de disfenoides</h1>
+        <p>
+          <strong>No es la consola 3D.</strong> Cada punto = <em>centroide de una celda</em> del panal
+          (proyección XY), coloreado por tensión ψ. Sirve para comprobar <code>ẋ<sub>v</sub>=0</code> y el acoplo cara–cara.
+          La malla bonita está en <a href="/simulations/">/simulations/</a>.
+        </p>
+      </div>
+      <canvas id="disphe-canvas" width="560" height="560" aria-label="Panal tensión"></canvas>
+      <div class="hud" id="disphe-hud"></div>
+      <div class="controls">
+        <button type="button" id="disphe-play" class="btn">Pausa</button>
+        <button type="button" id="disphe-reset" class="btn btn--ghost">Reiniciar</button>
+      </div>
+    </section>
+
+    <section id="panel-atom" class="panel" role="tabpanel" hidden>
+      <div class="panel__head">
+        <h1>Auditoría — muestras R<sub>nℓ</sub>Y<sub>ℓm</sub></h1>
+        <p>
+          <strong>No son «bolitas de átomo».</strong> Son centroides de celdas coloreados por |ψ|²
+          para auditar el kernel. La representación fiel (ondas enrolladas / trenes abiertos) está en la
+          <a href="/simulations/#atom">consola 3D · Átomo</a>, ahora con cáscara = r<sub>mp</sub> y e⁻ ~ |Y|².
+        </p>
+      </div>
+      <canvas id="atom-canvas" width="560" height="560" aria-label="Densidad orbital"></canvas>
+      <div class="hud" id="atom-hud"></div>
+      <div class="controls">
+        <button type="button" id="atom-play" class="btn">Pausa</button>
+        <label class="slider">
+          <span>orbital</span>
+          <select id="atom-orb">
+            <option value="1,0,0">1s</option>
+            <option value="2,0,0">2s</option>
+            <option value="2,1,0">2p<sub>z</sub></option>
+            <option value="2,1,1">2p<sub>x</sub></option>
+            <option value="3,2,0">3d<sub>z²</sub></option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section id="panel-bell" class="panel" role="tabpanel" hidden>
+      <div class="panel__head">
+        <h1>Entrelazo — Φ⁺ y CHSH</h1>
+        <p>Correlación E=cos(Δθ); S=2√2. Puente Bell de la consola (esquema).</p>
+      </div>
+      <canvas id="bell-canvas" width="960" height="320" aria-label="CHSH"></canvas>
+      <div class="hud" id="bell-hud"></div>
+    </section>
+
+    <section id="panel-cosmos" class="panel" role="tabpanel" hidden>
+      <div class="panel__head">
+        <h1>Universo — a<sub>red</sub>≡1 vs a<sub>FLRW</sub></h1>
+        <p>Frente abierto: contraste, no predicción. Consola · puente Universo.</p>
+      </div>
+      <canvas id="cosmos-canvas" width="960" height="300" aria-label="a(τ)"></canvas>
+      <div class="hud" id="cosmos-hud"></div>
+      <div class="controls">
+        <label class="slider">
+          <span>τ</span>
+          <input type="range" id="cosmos-tau" min="1" max="64" value="8" />
+          <output id="cosmos-tau-out">8</output>
+        </label>
+      </div>
+    </section>
+
+    <section id="panel-collide" class="panel" role="tabpanel" hidden>
+      <div class="panel__head">
+        <h1>Colisión 1D — dos paquetes</h1>
+        <p>Malla rígida; solo ψ. Análogo a la colisión de la escala átomo.</p>
+      </div>
+      <canvas id="collide-canvas" width="960" height="320" aria-label="Colisión"></canvas>
+      <div class="hud" id="collide-hud"></div>
+      <div class="controls">
+        <button type="button" id="collide-play" class="btn">Pausa</button>
+        <button type="button" id="collide-reset" class="btn btn--ghost">Reiniciar</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a href="/simulations/">← consola Three.js</a>
+    <span>fuente: <code>simulations/tuep-kernel/</code></span>
+    <a href="/kernel/ROADMAP.md">hoja de ruta fidelidad → Three.js</a>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

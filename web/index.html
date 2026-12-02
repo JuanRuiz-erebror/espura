@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="site-header.css?v=github1" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=who-layout2" />
   <script type="importmap">
   {
     "imports": {
@@ -89,21 +89,91 @@
       </div>
     </section>
 
-    <section id="quien" class="block who-section" data-reveal>
+    <section id="vision" class="block band vision-section" data-reveal>
       <div class="shell teach">
-        <h2 data-i18n="who.title">De SpaXium a Espura</h2>
-        <p class="section-lede" data-i18n="who.lede" data-i18n-html>
-          Espura se inspira en la obra de <strong>SpaXium</strong>: la intuición del Espacio
-          como sustancia única. No la copia como dogma. La <strong>actualiza</strong> y le da
-          forma en el formalismo <strong>TUEP</strong> —axiomas, red de disfenoides, ecuación
-          maestra, criterios F1–F6— para poder <em>estudiar su validez</em> frente a todo el
-          avance científico acumulado en física, cosmología y cosmogonía.
+        <h2 data-i18n="vision.title">Visión global</h2>
+        <div class="vision-copy">
+          <p class="section-lede" data-i18n="vision.lede" data-i18n-html>
+            Lo que llamamos vacío tal vez no esté vacío: quizá sea la sustancia misma.
+            Si el Espacio no es un escenario hueco donde «pasan» las cosas, sino el único
+            material del universo, entonces la luz, la materia y la gravedad no habitan
+            el vacío: son patrones de tensión en esa misma sustancia.
+          </p>
+          <p class="vision-reflect" data-i18n="vision.reflect" data-i18n-html>
+            Esta animación recorre ese hilo de un solo tirón: del horizonte cósmico —lo más
+            lejos que podemos imaginar— hasta la <strong>distancia de Planck</strong>, la
+            escala más pequeña con sentido físico conocido (~10<sup>−35</sup>&nbsp;m), donde
+            la idea de un continuo suave deja de bastar. No se trata de llenar el espacio
+            con objetos cada vez más diminutos. La pregunta de fondo es otra: ¿y si el
+            espacio fuera lo único que hay?
+          </p>
+        </div>
+        <div class="cascade-frame" data-cascade-embed>
+          <div class="cascade-frame__placeholder" data-cascade-ph aria-hidden="true">
+            <span data-i18n="vision.loading">Cargando Visión Global…</span>
+          </div>
+          <iframe
+            class="cascade-frame__iframe"
+            title="Visión Global Espura: universo → Planck"
+            data-i18n-aria="vision.iframe.aria"
+            aria-label="Animación Visión Global: del universo a la red Planck"
+            data-src="simulations/?embed=1#global"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+            allow="fullscreen"
+          ></iframe>
+        </div>
+        <p class="wave-caption" data-i18n="vision.caption">
+          Hipotético · el mismo espacio, a todas las escalas · abre a pantalla completa para explorar
         </p>
-        <ul class="status-row who-row">
-          <li><strong data-i18n="who.1.l">Inspiración</strong> <span data-i18n="who.1.v">SpaXium · fuente citada, no marca</span></li>
-          <li><strong data-i18n="who.2.l">Formalismo</strong> <span data-i18n="who.2.v">TUEP · hipótesis auditable</span></li>
-          <li><strong data-i18n="who.3.l">Método</strong> <span data-i18n="who.3.v">contrastar con el consenso · corregir a la vista</span></li>
-        </ul>
+        <div class="cta center-cta">
+          <a class="btn primary" href="simulations/#global" data-i18n="vision.cta">Abrir a pantalla completa</a>
+          <a class="btn ghost" href="#camino" data-i18n="vision.cta.back">Volver al camino</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="quien" class="block band who-section" data-reveal>
+      <div class="shell who-layout">
+        <div class="who-panel">
+          <header class="who-head">
+            <svg class="who-tet" viewBox="0 0 120 110" width="36" height="33" aria-hidden="true" focusable="false">
+              <path class="who-tet__face a" d="M60 8 L108 92 L12 92 Z" />
+              <path class="who-tet__face b" d="M60 8 L60 55 L12 92 Z" />
+              <path class="who-tet__face c" d="M60 8 L60 55 L108 92 Z" />
+              <path class="who-tet__edge" d="M60 8 L108 92 L12 92 Z M60 8 L60 55 M60 55 L12 92 M60 55 L108 92" />
+            </svg>
+            <p class="who-kicker" data-i18n="who.kicker">Formalismo TUEP</p>
+            <h2 class="who-title">
+              <span class="who-title__brand">Espura</span>
+              <span class="who-title__sub" data-i18n="who.title.sub">el proyecto</span>
+            </h2>
+          </header>
+
+          <div class="who-grid">
+            <div class="who-main">
+              <p class="who-lede" data-i18n="who.lede" data-i18n-html>
+                Cara pública de la <strong>Teoría Unificada del Espacio Puro</strong>:
+                axiomas, red de disfenoides, ecuación maestra y criterios F1–F6.
+                Un formalismo hipotético pensado para contrastarse con la física, la
+                cosmología y la cosmogonía ya acumuladas.
+              </p>
+              <p class="who-claim" data-i18n="who.claim">
+                No se presenta como teoría validada. Se presenta para poder examinarla.
+              </p>
+            </div>
+            <aside class="who-aside" aria-label="Procedencia">
+              <p class="who-aside__kicker" data-i18n="who.aside.kicker">Procedencia</p>
+              <p class="who-aside__body" data-i18n="who.note" data-i18n-html>
+                La intuición de partida —el Espacio como una sola sustancia— dialoga con
+                lecturas anteriores, en particular <strong>SpaXium</strong>
+                (inspiración citada, no marca). El trabajo propio está en formalizarla y
+                someterla a prueba.
+              </p>
+              <a class="who-aside__link" href="#fuentes" data-i18n="who.aside.link">Fuentes e inspiración</a>
+            </aside>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -995,11 +1065,12 @@
 
   <script type="module" src="site-header.js?v=lang2"></script>
   <script src="motion.js" defer></script>
-  <script src="i18n.js?v=lang2" defer></script>
+  <script src="i18n.js?v=who-layout2" defer></script>
   <script src="contact.js" defer></script>
   <script src="axioms.js" defer></script>
   <script src="lightbox.js" defer></script>
   <script src="mesh-bg.js" defer></script>
   <script type="module" src="wave-demo.js"></script>
+  <script type="module" src="cascade-embed.js?v=1"></script>
 </body>
 </html>

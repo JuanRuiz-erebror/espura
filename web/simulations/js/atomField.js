@@ -1,4 +1,12 @@
 import * as THREE from "three";
+import {
+  hydrogenAmplitude,
+  radialHydrogen,
+  mostProbableRadius,
+  sceneShellRadius,
+  angularDensity,
+  META,
+} from "./kernelBridge.js";
 
 /**
  * Escala atómica · intuición SpaXium formalizada en TUEP (hipotético):
@@ -14,6 +22,7 @@ import * as THREE from "three";
  *   no órbita de partícula puntual.
  *
  * Visual: nubes-esfera por nivel nℓ; e⁻ = olas en la cáscara; p = tren→nudo.
+ * Respaldo: getLive() muestra Rₙℓ/ψ del kernel (n≤3).
  */
 export function createAtomField(engine) {
   const root = new THREE.Group();
@@ -178,9 +187,41 @@ void main() {
     }
   }
 
+  /**
+   * Cáscara anclada al radio más probable r²R² del kernel (a₀→escena).
+   * n>3: escala suave desde n=3 (hidrogenoide kernel solo hasta 3).
+   */
   function shellRadius(n = state.n, l = state.l) {
-    // Cáscaras muy juntas: ΔR ≈ 0.12 por nivel
-    return 1.05 + 0.12 * (n - 1) + 0.03 * l;
+    const ell = Math.min(l, Math.max(0, n - 1));
+    if (n <= 3) return sceneShellRadius(n, ell, 1.05);
+    const r3 = sceneShellRadius(3, Math.min(ell, 2), 1.05);
+    return r3 + 0.14 * (n - 3) + 0.03 * ell;
+  }
+
+  /** Direcciones en la esfera ponderadas por |Yℓm|² (más densidad donde el orbital lo pide). */
+  function sampleAngularDirections(ell, m, count) {
+    const out = [];
+    const target = Math.max(1, count);
+    let guard = 0;
+    while (out.length < target && guard < target * 80) {
+      guard++;
+      const u = Math.random();
+      const v = Math.random();
+      const theta = Math.acos(2 * v - 1);
+      const phi = 2 * Math.PI * u;
+      const w = angularDensity(ell, m, theta, phi);
+      const wMax = ell === 0 ? 0.08 : 0.25;
+      if (Math.random() * wMax > w) continue;
+      out.push(
+        new THREE.Vector3(
+          Math.sin(theta) * Math.cos(phi),
+          Math.cos(theta),
+          Math.sin(theta) * Math.sin(phi)
+        )
+      );
+    }
+    while (out.length < target) out.push(randomUnit());
+    return out;
   }
 
   /**
@@ -536,10 +577,21 @@ void main() {
     clearAll();
     const Router = shellRadius();
     const Z = Math.max(1, Math.round(state.protons));
-    const baseOmega = state.omega / Math.max(1 + 0.18 * (state.n - 1), 1);
+    // Ritmo visual ∝ |Eₙ| ~ 1/n² (escala; no es espectro real)
+    const baseOmega = state.omega / Math.max(state.n * state.n, 1);
     const levels = buildLevels();
 
-    wellMat.uniforms.uGain.value = 0.4 + 0.08 * Math.min(Z, 4);
+    const rMp =
+      state.n <= 3
+        ? mostProbableRadius(state.n, Math.min(state.l, state.n - 1))
+        : state.n * state.n;
+    const Rpeak =
+      state.n <= 3
+        ? Math.abs(radialHydrogen(state.n, Math.min(state.l, state.n - 1), rMp))
+        : 0.2;
+    wellMat.uniforms.uGain.value =
+      (0.28 + 0.55 * Math.min(1, Rpeak / 0.75) + 0.06 * Math.min(Z, 4));
+    well.scale.setScalar(Math.max(0.85, Router * 0.92));
 
     // —— Protones: barrido lineal / precesión (no aleatorio) ——
     for (let i = 0; i < Z; i++) {
@@ -596,14 +648,14 @@ void main() {
         _baseGain: cloudMat.uniforms.uGain.value,
       });
 
-      // Cada e⁻ = olas que salen del centro hacia afuera
+      // e⁻ = trenes abiertos; polos ponderados por |Yℓm|² del kernel
       const drawN = Math.min(lv.electrons, 6);
+      const poles = sampleAngularDirections(lv.l, lv.m, drawN);
       for (let i = 0; i < drawN; i++) {
-        const pole = fibonacciDir(i, Math.max(drawN, 2));
         electronRipples.push(
           makePondRipple(
             R,
-            pole,
+            poles[i],
             5,
             i * Math.PI,
             baseOmega * (1.0 + i * 0.06),
@@ -657,8 +709,38 @@ void main() {
     well.visible = true;
   }
 
+  /** true si el visual está colgado de la Cascada (no de engine.root). */
+  let embedded = false;
+  /** Escala en consola átomo (encaje pantalla). Cascada pisa con scale propio. */
+  const SCALE_SIM = 1.32;
+
+  function applySimScale() {
+    root.scale.setScalar(SCALE_SIM);
+  }
+
   return {
     shellRadius,
+    getRoot: () => root,
+    isEmbedded: () => embedded,
+    /**
+     * Reparenta el visual (p. ej. marco átomo de Visión Global).
+     * @param {THREE.Object3D} parent
+     */
+    attachTo(parent) {
+      if (!parent) return;
+      if (root.parent) root.parent.remove(root);
+      parent.add(root);
+      embedded = parent !== engine.root;
+      root.visible = true;
+      // Cascada fija la escala en su update; aquí no forzar SIZE_SIM
+    },
+    /** Vuelve a colgarse de la escena de la consola. */
+    detachToEngine() {
+      if (root.parent) root.parent.remove(root);
+      engine.root.add(root);
+      embedded = false;
+      applySimScale();
+    },
     show(cfg = {}) {
       root.visible = true;
       state.n = cfg.n ?? 1;
@@ -670,10 +752,19 @@ void main() {
       disruption = 0;
       lastT = 0;
       rebuild();
+      // Solo encaje a pantalla si no estamos embebidos en Cascada
+      if (!embedded) applySimScale();
     },
     hide() {
       root.visible = false;
       disruption = 0;
+      if (embedded) {
+        // al ocultar desde Cascada, devolver al engine
+        if (root.parent) root.parent.remove(root);
+        engine.root.add(root);
+        embedded = false;
+      }
+      applySimScale();
     },
     /** Desintegración del átomo en colisión (0..1). */
     setDisruption(d) {
@@ -782,6 +873,45 @@ void main() {
       if (wellMat.uniforms.uGain) {
         wellMat.uniforms.uGain.value = (0.4 + 0.08 * Math.min(state.protons, 4)) * (1 - breakAmt);
       }
+    },
+    /**
+     * Criterio de fidelidad para el HUD: la cáscara 3D usa r_mp del kernel;
+     * los trenes e⁻ se colocan con peso |Yℓm|². La nube sigue siendo estilo SpaXium.
+     */
+    getLive() {
+      const { n, l, m, omega } = state;
+      const ell = Math.min(l, Math.max(0, n - 1));
+      const Rshell = shellRadius(n, l);
+      const ok = n <= 3 && ell < n && Math.abs(m) <= ell;
+      const rMp = ok ? mostProbableRadius(n, ell) : null;
+      const rSample = rMp ?? n * 1.2;
+      let R = null;
+      let psiZ = null;
+      let psiX = null;
+      if (ok) {
+        R = radialHydrogen(n, ell, rSample);
+        psiZ = hydrogenAmplitude(n, ell, m, 0, 0, rSample / 0.4, 0.4);
+        psiX = hydrogenAmplitude(n, ell, m, rSample / 0.4, 0, 0, 0.4);
+      }
+      return {
+        n,
+        l,
+        m,
+        omega,
+        Rshell,
+        rMp,
+        rSample,
+        R,
+        psiZ,
+        psiX,
+        densZ: psiZ != null ? psiZ * psiZ : null,
+        densX: psiX != null ? psiX * psiX : null,
+        kernel: META.kernel,
+        status: ok ? "shell+angles-from-kernel" : "visual-shell-scaled",
+        criterion: ok
+          ? "Cáscara = r más probable (r²R²). e⁻ en direcciones ~|Yℓm|². Estilo ondas = SpaXium."
+          : "n>3: radio extrapolado; kernel hidrogenoide solo hasta n=3.",
+      };
     },
     dispose() {
       engine.root.remove(root);

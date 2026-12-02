@@ -27,6 +27,7 @@ Espura/
 - **Unificación:** un tensor \(\sigma_{ij}\) (presión + \(h_+\), \(h_\times\) + modos dipolares).
 
 ## Patrones técnicos (web / sim)
+- **Dos capas:** consola Three.js (`web/simulations/`) = pedagogía; `simulations/tuep-kernel/` = números + tests + viz 2D (`/kernel/viz/`). Meta: cada sim Three.js con módulo fiel en el kernel (`ROADMAP.md`). No sustituir una por la otra.
 - Simulaciones interactivas: preferir canvas/WebGL embebible en `web/`.
 - Informes: fuente HTML/Markdown → PDF; conservar `.html` y `.md` editables junto al PDF.
 - No mezclar código de simulación dentro de `reports/`.

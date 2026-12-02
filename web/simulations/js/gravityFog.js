@@ -9,9 +9,9 @@ export function createGravityFog(engine) {
   group.visible = false;
   engine.root.add(group);
 
-  const SEP0 = 3.35;
+  const SEP0 = 3.0;
   const SEP_MIN = 1.05;
-  const APPROACH_DUR = 6.5; // más corto; el empuje arranca antes
+  const APPROACH_DUR = 2.4; // arranque inmediato y cruce rápido
 
   const state = {
     mass: 1.35,
@@ -240,8 +240,8 @@ void main() {
   function sepAt(elapsed) {
     if (!state.playing) elapsed = 0;
     const u = Math.min(1, Math.max(0, elapsed / APPROACH_DUR));
-    // ease-out: el empuje se nota desde el principio; frena al juntarse
-    const e = 1 - (1 - u) * (1 - u);
+    // Arranque con velocidad clara; frena al juntarse
+    const e = 1 - Math.pow(1 - u, 2.4);
     return SEP0 + (SEP_MIN - SEP0) * e;
   }
 
@@ -258,8 +258,9 @@ void main() {
     layoutArrows();
   }
 
-  function reset() {
-    state.t0 = uniforms.uTime.value;
+  /** @param {number} [tNow] */
+  function reset(tNow) {
+    state.t0 = tNow ?? uniforms.uTime.value;
     state.playing = true;
     sync(0);
   }
@@ -273,7 +274,7 @@ void main() {
       state.push = cfg.push ?? 1.2;
       uniforms.uMass.value = state.mass;
       uniforms.uPush.value = state.push;
-      reset();
+      reset(cfg.t0);
     },
     hide() {
       group.visible = false;
@@ -282,6 +283,8 @@ void main() {
     tick(t) {
       if (!group.visible) return;
       uniforms.uTime.value = t;
+      // Si show/reset llegó antes del primer frame útil, ancla t0 aquí
+      if (state.playing && state.t0 <= 0 && t > 0) state.t0 = t;
       const elapsed = state.playing ? Math.max(0, t - state.t0) : 0;
       sync(elapsed);
       if (elapsed >= APPROACH_DUR) state.playing = false;

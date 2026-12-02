@@ -1,5 +1,9 @@
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import {
+  spacePressure as tuepSpacePressure,
+  lapseFromPressure as tuepLapse,
+} from "./kernelBridge.js";
 
 /**
  * Agujero negro didáctico TUEP — vista partida (hipotético):
@@ -7,7 +11,7 @@ import { OrbitControls } from "three/addons/controls/OrbitControls.js";
  *   (ápice bajo la barra) + α frena el ascenso; zoom solo panel izq.
  * · Derecha / Macro (capa 1): RT Schwarzschild esquemático
  *   d²x/dλ²≈−(3/2)Rₛ x/r³ → r_ph=1.5 Rₛ; órbita/zoom solo panel der.
- * Didáctico — no es un integrador RG de producción. ẋ_v=0.
+ * Lapso α = √(P_esp/P₀) vía kernel (Eq. 13–16). Didáctico — no integrador RG. ẋ_v=0.
  */
 export function createHorizonWell(engine) {
   // ——— MACRO (capa 1, derecha) ———
@@ -483,10 +487,16 @@ void main() {
   /** Intensidad acumulada por triángulo (P>0 ámbar, P<0 cian) */
   const triPulse = new Float32Array(triCenters.length);
 
-  /** α(y) = 1 − Rₛ/r con r = Rₛ + (y_H − y); ≈1 lejos, →0 en la barra */
+  /**
+   * α(y) desde kernel: r = Rₛ + Δy, T = Rₛ/2 (G=c=1 ⇒ r_h=2T),
+   * P_esp = Eq.13, α = √(P/P₀). →0 en el horizonte, →1 lejos.
+   */
   function lapseAt(y) {
-    const delta = Math.max(0, HORIZON_Y - y);
-    return delta / (RS_2D + delta);
+    const delta = Math.max(1e-6, HORIZON_Y - y);
+    const T = RS_2D / 2;
+    const r = RS_2D + delta;
+    const P = tuepSpacePressure(T, r, { P0: 1, G: 1, c: 1 });
+    return tuepLapse(Math.max(0, P), 1);
   }
 
   function spawnSchTrain(i) {
@@ -564,11 +574,17 @@ void main() {
   let liveMass = 2.35;
   let liveRs = RS;
   let liveAlpha = 1;
+  let livePesp = 1;
 
   return {
     insetCamera: insetCam,
     /** Lectura didáctica en vivo para el panel de ecuaciones */
     getLiveMath() {
+      const T2 = RS_2D / 2;
+      const rProbe = RS_2D + Math.max(1e-6, HORIZON_Y - (trains[0]?.y ?? GRID_Y0));
+      const P = tuepSpacePressure(T2, rProbe, { P0: 1, G: 1, c: 1 });
+      const aK = tuepLapse(Math.max(0, P), 1);
+      livePesp = P;
       return {
         elev: liveElev,
         strength: liveStrength,
@@ -578,6 +594,8 @@ void main() {
         photonR: 1.5 * liveRs,
         diskAngle: diskRoot.rotation.y,
         alpha: liveAlpha,
+        alphaKernel: aK,
+        Pesp: livePesp,
         rs2d: RS_2D,
       };
     },

@@ -22,9 +22,34 @@
       "sims.scale.macro.kicker": "Macroescala",
       "sims.scale.macro.title": "Gravedad",
       "sims.scale.macro.hint": "empuje · agujero · ondas G",
+      "sims.scale.global.kicker": "Visión global",
+      "sims.scale.global.title": "Visión Global",
+      "sims.scale.global.hint": "universo → … → Planck",
       "sims.scale.falsify.kicker": "Contraste empírico",
       "sims.scale.falsify.title": "F1–F6",
       "sims.scale.falsify.hint": "modelos · cotas · huecos",
+      "sims.bar.eyebrow": "Consola TUEP",
+      "sims.bar.title": "Elige la escala",
+      "sims.nav.aria": "Escala de onda",
+      "sims.scale.bridges.kicker": "Puentes TUEP",
+      "sims.scale.bridges.title": "Fundamentos",
+      "sims.scale.bridges.hint": "c · τ · σ · Bell · MO",
+      "sims.kernel.title": "Núcleo numérico TUEP (visualización 2D)",
+      "sims.stage.aria": "Consola de simulaciones",
+      "sims.sidebar.aria": "Controles y leyendas",
+      "sims.side.now": "Ahora",
+      "sims.side.actions": "Acciones",
+      "sims.tools.collide": "Colisión",
+      "sims.tools.back": "Vista inicial",
+      "sims.collide.note": "Didáctico · no es un LHC real · armónicos ≠ catálogo PDG",
+      "sims.live.aria": "Ecuaciones en vivo",
+      "sims.live.kicker": "En vivo · hipotético",
+      "sims.live.hint": "EXACTO = la vista sigue la fórmula citada. PARCIAL / METÁFORA: hay parte ilustrativa a propósito.",
+      "sims.legend.aria": "Leyenda de la simulación",
+      "sims.legend.kicker": "En pocas palabras",
+      "sims.main.aria": "Vista de simulación",
+      "sims.split.macro": "Planck · red 2D / línea-horizonte",
+      "sims.split.inset": "Macro · disco espiral + vectores",
       "lang.label": "Idioma",
       "hero.formalismo": "TUEP — Teoría Unificada del Espacio Puro",
       "hero.lede":
@@ -46,15 +71,28 @@
       "path.2.body": "Malla rígida, tensión, orbitales y ondas. Didáctico, no un motor completo.",
       "path.3.title": "Informe v3.1",
       "path.3.body": "Formalismo, falsabilidad F1–F6 y contraste con la física aceptada.",
-      "who.title": "De SpaXium a Espura",
+      "vision.title": "Visión global",
+      "vision.lede":
+        "Lo que llamamos vacío tal vez no esté vacío: quizá sea la sustancia misma. Si el Espacio no es un escenario hueco donde «pasan» las cosas, sino el único material del universo, entonces la luz, la materia y la gravedad no habitan el vacío: son patrones de tensión en esa misma sustancia.",
+      "vision.reflect":
+        "Esta animación recorre ese hilo de un solo tirón: del horizonte cósmico —lo más lejos que podemos imaginar— hasta la <strong>distancia de Planck</strong>, la escala más pequeña con sentido físico conocido (~10<sup>−35</sup>&nbsp;m), donde la idea de un continuo suave deja de bastar. No se trata de llenar el espacio con objetos cada vez más diminutos. La pregunta de fondo es otra: ¿y si el espacio fuera lo único que hay?",
+      "vision.loading": "Cargando Visión Global…",
+      "vision.iframe.aria": "Animación Visión Global: del universo a la red Planck",
+      "vision.caption":
+        "Hipotético · el mismo espacio, a todas las escalas · abre a pantalla completa para explorar",
+      "vision.cta": "Abrir a pantalla completa",
+      "vision.cta.back": "Volver al camino",
+      "who.kicker": "Formalismo TUEP",
+      "who.title": "Espura · el proyecto",
+      "who.title.sub": "el proyecto",
       "who.lede":
-        "Espura se inspira en la obra de <strong>SpaXium</strong>: la intuición del Espacio como sustancia única. No la copia como dogma. La <strong>actualiza</strong> y le da forma en el formalismo <strong>TUEP</strong> —axiomas, red de disfenoides, ecuación maestra, criterios F1–F6— para poder <em>estudiar su validez</em> frente a todo el avance científico acumulado en física, cosmología y cosmogonía.",
-      "who.1.l": "Inspiración",
-      "who.1.v": "SpaXium · fuente citada, no marca",
-      "who.2.l": "Formalismo",
-      "who.2.v": "TUEP · hipótesis auditable",
-      "who.3.l": "Método",
-      "who.3.v": "contrastar con el consenso · corregir a la vista",
+        "Cara pública de la <strong>Teoría Unificada del Espacio Puro</strong>: axiomas, red de disfenoides, ecuación maestra y criterios F1–F6. Un formalismo hipotético pensado para contrastarse con la física, la cosmología y la cosmogonía ya acumuladas.",
+      "who.claim":
+        "No se presenta como teoría validada. Se presenta para poder examinarla.",
+      "who.aside.kicker": "Procedencia",
+      "who.note":
+        "La intuición de partida —el Espacio como una sola sustancia— dialoga con lecturas anteriores, en particular <strong>SpaXium</strong> (inspiración citada, no marca). El trabajo propio está en formalizarla y someterla a prueba.",
+      "who.aside.link": "Fuentes e inspiración",
       "sim.cta.back": "Volver al camino",
       "uni.title": "Una posible teoría de unificación",
       "uni.lede":
@@ -399,9 +437,34 @@
       "sims.scale.macro.kicker": "Macro scale",
       "sims.scale.macro.title": "Gravity",
       "sims.scale.macro.hint": "push · hole · G-waves",
+      "sims.scale.global.kicker": "Global view",
+      "sims.scale.global.title": "Global View",
+      "sims.scale.global.hint": "universe → … → Planck",
       "sims.scale.falsify.kicker": "Empirical contrast",
       "sims.scale.falsify.title": "F1–F6",
       "sims.scale.falsify.hint": "models · bounds · gaps",
+      "sims.bar.eyebrow": "TUEP console",
+      "sims.bar.title": "Choose the scale",
+      "sims.nav.aria": "Wave scale",
+      "sims.scale.bridges.kicker": "TUEP bridges",
+      "sims.scale.bridges.title": "Foundations",
+      "sims.scale.bridges.hint": "c · τ · σ · Bell · MO",
+      "sims.kernel.title": "TUEP numerical core (2D visualization)",
+      "sims.stage.aria": "Simulation console",
+      "sims.sidebar.aria": "Controls and legends",
+      "sims.side.now": "Now",
+      "sims.side.actions": "Actions",
+      "sims.tools.collide": "Collision",
+      "sims.tools.back": "Initial view",
+      "sims.collide.note": "Didactic · not a real LHC · harmonics ≠ PDG catalogue",
+      "sims.live.aria": "Live equations",
+      "sims.live.kicker": "Live · hypothetical",
+      "sims.live.hint": "EXACT = the view follows the cited formula. PARTIAL / METAPHOR: some illustration on purpose.",
+      "sims.legend.aria": "Simulation legend",
+      "sims.legend.kicker": "In a nutshell",
+      "sims.main.aria": "Simulation view",
+      "sims.split.macro": "Planck · 2D lattice / horizon line",
+      "sims.split.inset": "Macro · spiral disc + vectors",
       "lang.label": "Language",
       "hero.formalismo": "TUEP — Unified Theory of Pure Space",
       "hero.lede":
@@ -423,15 +486,28 @@
       "path.2.body": "Rigid mesh, tension, orbitals, and waves. Didactic, not a full engine.",
       "path.3.title": "Report v3.1",
       "path.3.body": "Formalism, falsifiability F1–F6, and contrast with accepted physics.",
-      "who.title": "From SpaXium to Espura",
+      "vision.title": "Global vision",
+      "vision.lede":
+        "What we call empty may not be empty: it may be the substance itself. If Space is not a hollow stage where things “happen,” but the only material of the universe, then light, matter, and gravity do not live in the void: they are tension patterns in that same substance.",
+      "vision.reflect":
+        "This animation follows that thread in one continuous dive: from the cosmic horizon —as far as we can imagine— down to the <strong>Planck length</strong>, the smallest scale with known physical meaning (~10<sup>−35</sup>&nbsp;m), where a smooth continuum stops being enough. It is not about packing space with ever-tinier objects. The deeper question is another: what if space is all there is?",
+      "vision.loading": "Loading Global Vision…",
+      "vision.iframe.aria": "Global Vision animation: from the universe to the Planck lattice",
+      "vision.caption":
+        "Hypothetical · the same space at every scale · open full screen to explore",
+      "vision.cta": "Open full screen",
+      "vision.cta.back": "Back to the path",
+      "who.kicker": "TUEP formalism",
+      "who.title": "Espura · the project",
+      "who.title.sub": "the project",
       "who.lede":
-        "Espura is inspired by the work of <strong>SpaXium</strong>: the intuition of Space as a single substance. It does not copy it as dogma. It <strong>updates</strong> that vision and gives it form in the <strong>TUEP</strong> formalism —axioms, disphenoid mesh, master equation, criteria F1–F6— so its validity can be <em>studied</em> against the full scientific advance accumulated in physics, cosmology, and cosmogony.",
-      "who.1.l": "Inspiration",
-      "who.1.v": "SpaXium · cited source, not the brand",
-      "who.2.l": "Formalism",
-      "who.2.v": "TUEP · auditable hypothesis",
-      "who.3.l": "Method",
-      "who.3.v": "contrast with consensus · correct in the open",
+        "Public face of the <strong>Unified Theory of Pure Space</strong>: axioms, disphenoid lattice, master equation, and criteria F1–F6. A hypothetical formalism meant to be tested against the physics, cosmology, and cosmogony already on the books.",
+      "who.claim":
+        "It is not presented as a validated theory. It is presented so it can be examined.",
+      "who.aside.kicker": "Provenance",
+      "who.note":
+        "The starting intuition —Space as a single substance— converses with earlier readings, especially <strong>SpaXium</strong> (cited inspiration, not the brand). The work itself is to formalize it and put it under scrutiny.",
+      "who.aside.link": "Sources & inspiration",
       "sim.cta.back": "Back to the path",
       "uni.title": "A possible unification theory",
       "uni.lede":
@@ -789,6 +865,12 @@
       const key = el.getAttribute("data-i18n-aria");
       const value = dict[key];
       if (value != null) el.setAttribute("aria-label", value);
+    });
+
+    document.querySelectorAll("[data-i18n-title]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-title");
+      const value = dict[key];
+      if (value != null) el.setAttribute("title", value);
     });
 
     document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {

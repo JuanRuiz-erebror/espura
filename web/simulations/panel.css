@@ -321,6 +321,108 @@ body {
   width: 100% !important;
   height: 100% !important;
 }
+.viewport-kernel {
+  position: absolute;
+  left: 0.75rem;
+  bottom: 0.7rem;
+  z-index: 3;
+  margin: 0;
+  max-width: min(42ch, calc(100% - 1.5rem));
+  padding: 0.35rem 0.55rem;
+  border: 1px solid rgba(94, 196, 224, 0.35);
+  background: rgba(8, 14, 20, 0.82);
+  color: #9ad7ff;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  pointer-events: none;
+}
+.viewport-kernel[hidden] { display: none; }
+
+/* Cascada · regla Powers of Ten + línea fija de escala */
+.cascade-scale-hud {
+  position: absolute;
+  left: 0.55rem;
+  right: 0.55rem;
+  bottom: 0.45rem;
+  z-index: 6;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.cascade-scale-hud[hidden] { display: none; }
+
+.cascade-scale-hud__scale-line {
+  --scale-accent: #5ec4e0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.65rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--scale-accent) 35%, transparent);
+  border-left: 3px solid var(--scale-accent);
+  background: rgba(5, 10, 16, 0.9);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(8px);
+  pointer-events: none;
+}
+.cascade-scale-hud__scale-kicker {
+  font-family: "Outfit", "Source Sans 3", system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(180, 200, 215, 0.78);
+}
+.cascade-scale-hud__scale-name {
+  font-family: "Outfit", "Source Sans 3", system-ui, sans-serif;
+  font-size: 1.28rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  color: var(--scale-accent);
+  text-shadow: 0 1px 10px color-mix(in srgb, var(--scale-accent) 35%, transparent);
+}
+.cascade-scale-hud__scale-sep {
+  width: 1px;
+  height: 1em;
+  align-self: center;
+  background: rgba(140, 170, 190, 0.35);
+}
+.cascade-scale-hud__scale-view {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 0.95rem;
+  color: #c8d8e6;
+  line-height: 1.35;
+}
+.cascade-scale-hud__scale-view strong {
+  color: #eef6fb;
+  font-weight: 600;
+}
+.cascade-scale-hud__scale-view sub {
+  font-size: 0.75em;
+}
+
+.cascade-scale-hud__canvas {
+  display: block;
+  width: 100%;
+  height: 118px;
+  pointer-events: auto;
+  cursor: ew-resize;
+  touch-action: none;
+  border-radius: 12px;
+}
+.cascade-scale-hud__caption {
+  margin: 0;
+  padding: 0 0.35rem;
+  color: rgba(170, 190, 205, 0.8);
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55);
+  pointer-events: none;
+}
 
 /* Vista partida (agujero negro): Planck | macro — solo dentro de sim-main */
 .split-labels {
@@ -496,6 +598,68 @@ body {
   text-transform: uppercase;
   color: rgba(170, 200, 220, 0.7);
 }
+.sim-live-eq__hint {
+  margin: 0 0 0.55rem;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: rgba(170, 195, 210, 0.78);
+}
+.fidelity-seal {
+  margin: 0 0 0.65rem;
+  padding: 0.55rem 0.65rem;
+  border-radius: 0.55rem;
+  border: 1px solid rgba(94, 196, 224, 0.4);
+  background: rgba(6, 16, 24, 0.9);
+}
+.fidelity-seal[data-level="exact"] {
+  border-color: rgba(122, 212, 168, 0.55);
+}
+.fidelity-seal[data-level="partial"] {
+  border-color: rgba(232, 164, 90, 0.55);
+}
+.fidelity-seal[data-level="metaphor"] {
+  border-color: rgba(232, 90, 154, 0.5);
+}
+.fidelity-seal__level {
+  display: inline-block;
+  margin-bottom: 0.25rem;
+  padding: 0.12rem 0.4rem;
+  border-radius: 2px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #061018;
+  background: #7ad4a8;
+}
+.fidelity-seal[data-level="partial"] .fidelity-seal__level {
+  background: #e8a45a;
+}
+.fidelity-seal[data-level="metaphor"] .fidelity-seal__level {
+  background: #e85a9a;
+  color: #fff;
+}
+.fidelity-seal__title {
+  margin-left: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 650;
+  color: #e8f0f6;
+}
+.fidelity-seal__drives,
+.fidelity-seal__formula,
+.fidelity-seal__limit {
+  margin: 0.28rem 0 0;
+  font-size: 0.7rem;
+  line-height: 1.35;
+  color: rgba(180, 205, 220, 0.88);
+}
+.fidelity-seal__formula {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  color: #e8c48a;
+}
+.fidelity-seal__limit {
+  color: rgba(232, 160, 120, 0.9);
+}
+.fidelity-seal__limit[hidden] { display: none; }
 .sim-live-eq__body {
   display: grid;
   gap: 0.28rem;
@@ -1815,4 +1979,44 @@ body {
   .falsify-tabs { gap: 0.3rem; }
   .falsify-tab { font-size: 0.74rem; padding: 0.34rem 0.55rem; }
   .falsify-stats { grid-template-columns: 1fr; }
+}
+
+/* —— Embeber Cascada en la landing (iframe ?embed=1#global) —— */
+html.cascade-embed,
+html.cascade-embed body {
+  height: 100%;
+  overflow: hidden;
+  background: #050a0e;
+}
+html.cascade-embed #site-header,
+html.cascade-embed .scale-bar,
+html.cascade-embed .sim-sidebar,
+html.cascade-embed .hud,
+html.cascade-embed .viewport-kernel {
+  display: none !important;
+}
+html.cascade-embed .stage {
+  display: block;
+  flex: 1 1 auto;
+  min-height: 0;
+  height: 100%;
+  grid-template-columns: none;
+}
+html.cascade-embed .sim-main {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+/* Landing embed: solo la escena — sin barra, chips ni HUD de escala. */
+html.cascade-embed .cascade-scale-hud,
+html.cascade-embed .dock-opts,
+html.cascade-embed .sim-legend,
+html.cascade-embed .sim-live-eq,
+html.cascade-embed .split-labels {
+  display: none !important;
+}
+html.cascade-embed .viewport {
+  pointer-events: none;
 }

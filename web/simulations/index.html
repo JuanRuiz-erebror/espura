@@ -12,7 +12,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../site-header.css?v=github1" />
-  <link rel="stylesheet" href="panel.css?v=mobile-deep3" />
+  <link rel="stylesheet" href="panel.css?v=cascade-embed2" />
+  <script>
+    /* Modo embeber en la web pública (iframe): chrome mínimo + Visión Global */
+    (function () {
+      const q = new URLSearchParams(location.search);
+      if (q.get("embed") === "1" || q.get("embed") === "global") {
+        document.documentElement.classList.add("cascade-embed");
+        if (!location.hash || location.hash === "#") location.hash = "global";
+      }
+    })();
+  </script>
   <script type="importmap">
   {
     "imports": {
@@ -27,12 +37,33 @@
 
   <div class="scale-bar">
     <div class="scale-bar__lead">
-      <span class="scale-bar__eyebrow">Consola TUEP</span>
-      <span class="scale-bar__title">Elige la escala</span>
+      <span class="scale-bar__eyebrow" data-i18n="sims.bar.eyebrow">Consola TUEP</span>
+      <span class="scale-bar__title" data-i18n="sims.bar.title">Elige la escala</span>
     </div>
-    <nav class="scale-nav" aria-label="Escala de onda">
-      <button type="button" class="scale-btn is-active" data-scale="min" id="btn-min">
+    <nav class="scale-nav" aria-label="Escala de onda" data-i18n-aria="sims.nav.aria">
+      <button type="button" class="scale-btn" data-scale="global" id="btn-global">
         <span class="scale-step" aria-hidden="true">1</span>
+        <span class="scale-thumb" aria-hidden="true">
+          <svg viewBox="0 0 72 44" width="72" height="44">
+            <rect width="72" height="44" rx="6" fill="#070c11"/>
+            <circle cx="22" cy="22" r="11" fill="none" stroke="#5ec4e0" stroke-width="1.6" opacity="0.85"/>
+            <circle cx="22" cy="22" r="4.2" fill="#2f6b45"/>
+            <ellipse cx="22" cy="22" rx="11" ry="4.5" fill="none" stroke="#3d8b5f" stroke-width="1.1" opacity="0.7"/>
+            <circle cx="52" cy="16" r="5.5" fill="#9a9aa0"/>
+            <path d="M34 28 C40 24, 46 22, 52 20" fill="none" stroke="#e8a45a" stroke-width="1.3" opacity="0.8"/>
+            <circle cx="40" cy="34" r="1.2" fill="#9ad7ff" opacity="0.9"/>
+            <circle cx="48" cy="32" r="0.9" fill="#c46ad0" opacity="0.85"/>
+            <circle cx="56" cy="30" r="0.75" fill="#e8a45a" opacity="0.8"/>
+          </svg>
+        </span>
+        <span class="scale-copy">
+          <span class="scale-kicker" data-i18n="sims.scale.global.kicker">Visión global</span>
+          <strong data-i18n="sims.scale.global.title">Visión Global</strong>
+          <span class="scale-hint" data-i18n="sims.scale.global.hint">universo → … → Planck</span>
+        </span>
+      </button>
+      <button type="button" class="scale-btn is-active" data-scale="min" id="btn-min">
+        <span class="scale-step" aria-hidden="true">2</span>
         <span class="scale-thumb" aria-hidden="true">
           <svg viewBox="0 0 72 44" width="72" height="44">
             <defs>
@@ -55,7 +86,7 @@
         </span>
       </button>
       <button type="button" class="scale-btn" data-scale="atom" id="btn-atom">
-        <span class="scale-step" aria-hidden="true">2</span>
+        <span class="scale-step" aria-hidden="true">3</span>
         <span class="scale-thumb" aria-hidden="true">
           <svg viewBox="0 0 72 44" width="72" height="44">
             <rect width="72" height="44" rx="6" fill="#070c11"/>
@@ -72,7 +103,7 @@
         </span>
       </button>
       <button type="button" class="scale-btn" data-scale="macro" id="btn-macro">
-        <span class="scale-step" aria-hidden="true">3</span>
+        <span class="scale-step" aria-hidden="true">4</span>
         <span class="scale-thumb" aria-hidden="true">
           <svg viewBox="0 0 72 44" width="72" height="44">
             <rect width="72" height="44" rx="6" fill="#070c11"/>
@@ -89,7 +120,7 @@
         </span>
       </button>
       <button type="button" class="scale-btn" data-scale="bridges" id="btn-bridges">
-        <span class="scale-step" aria-hidden="true">4</span>
+        <span class="scale-step" aria-hidden="true">5</span>
         <span class="scale-thumb" aria-hidden="true">
           <svg viewBox="0 0 72 44" width="72" height="44">
             <rect width="72" height="44" rx="6" fill="#070c11"/>
@@ -103,13 +134,13 @@
           </svg>
         </span>
         <span class="scale-copy">
-          <span class="scale-kicker">Puentes TUEP</span>
-          <strong>Fundamentos</strong>
-          <span class="scale-hint">c · τ · σ · Bell · MO</span>
+          <span class="scale-kicker" data-i18n="sims.scale.bridges.kicker">Puentes TUEP</span>
+          <strong data-i18n="sims.scale.bridges.title">Fundamentos</strong>
+          <span class="scale-hint" data-i18n="sims.scale.bridges.hint">c · τ · σ · Bell · MO</span>
         </span>
       </button>
       <button type="button" class="scale-btn" data-scale="falsify" id="btn-falsify">
-        <span class="scale-step" aria-hidden="true">5</span>
+        <span class="scale-step" aria-hidden="true">6</span>
         <span class="scale-thumb" aria-hidden="true">
           <svg viewBox="0 0 72 44" width="72" height="44">
             <rect width="72" height="44" rx="6" fill="#070c11"/>
@@ -129,21 +160,22 @@
     <div class="scale-meta">
       <span class="badge" data-i18n="sims.badge">hipotético · didáctico</span>
       <span class="badge tau" id="tau-badge">τ = 0</span>
+      <a class="badge" id="kernel-badge" href="/kernel/viz/" title="Núcleo numérico auditable (mismos tests npm)" data-i18n-title="sims.kernel.title">kernel viz</a>
     </div>
   </div>
 
-  <main class="stage" aria-label="Consola de simulaciones">
-    <aside class="sim-sidebar" id="sim-sidebar" aria-label="Controles y leyendas">
+  <main class="stage" aria-label="Consola de simulaciones" data-i18n-aria="sims.stage.aria">
+    <aside class="sim-sidebar" id="sim-sidebar" aria-label="Controles y leyendas" data-i18n-aria="sims.sidebar.aria">
       <header class="side-head hud" aria-live="polite">
-        <p class="side-label">Ahora</p>
+        <p class="side-label" data-i18n="sims.side.now">Ahora</p>
         <h1 id="hud-title">Escala de Planck</h1>
         <p id="hud-line" class="hud-line">Tren de onda · malla fija</p>
       </header>
 
       <section class="side-section" id="sec-tools" hidden>
-        <h2 class="side-label">Acciones</h2>
+        <h2 class="side-label" data-i18n="sims.side.actions">Acciones</h2>
         <div class="atom-tools" id="atom-tools">
-          <button type="button" class="chip chip--accent" data-atom-tool="collide">Colisión</button>
+          <button type="button" class="chip chip--accent" data-atom-tool="collide" data-i18n="sims.tools.collide">Colisión</button>
           <button type="button" class="chip chip--pause" id="atom-pause-btn" aria-pressed="false">Pausa</button>
         </div>
       </section>
@@ -163,28 +195,35 @@
 
       <section class="side-section" id="sec-collide" hidden>
         <div class="collide-side" id="collide-side">
-          <button type="button" class="chip chip--vista" data-atom-tool="atom" id="atom-tool-back">
+          <button type="button" class="chip chip--vista" data-atom-tool="atom" id="atom-tool-back" data-i18n="sims.tools.back">
             Vista inicial
           </button>
           <aside class="collide-legend" id="collide-legend" aria-live="polite">
             <p class="collide-legend__phase" id="collide-phase">—</p>
             <p class="collide-legend__detail" id="collide-detail"></p>
             <ul class="collide-legend__list" id="collide-products"></ul>
-            <p class="collide-legend__note">Didáctico · no es un LHC real · armónicos ≠ catálogo PDG</p>
+            <p class="collide-legend__note" data-i18n="sims.collide.note">Didáctico · no es un LHC real · armónicos ≠ catálogo PDG</p>
           </aside>
         </div>
       </section>
 
       <section class="side-section side-section--live" id="sec-live" hidden>
-        <aside class="sim-live-eq" id="sim-live-eq" aria-label="Ecuaciones en vivo">
-          <p class="sim-live-eq__kicker">En vivo · hipotético</p>
+        <aside class="sim-live-eq" id="sim-live-eq" aria-label="Ecuaciones en vivo" data-i18n-aria="sims.live.aria">
+          <p class="sim-live-eq__kicker" data-i18n="sims.live.kicker">En vivo · hipotético</p>
+          <p class="sim-live-eq__hint" data-i18n="sims.live.hint">EXACTO = la vista sigue la fórmula citada. PARCIAL / METÁFORA: hay parte ilustrativa a propósito.</p>
+          <div class="fidelity-seal" id="fidelity-seal" data-level="exact">
+            <span class="fidelity-seal__level" id="fidelity-level">EXACTO</span>
+            <span class="fidelity-seal__title" id="fidelity-title">—</span>
+            <p class="fidelity-seal__formula" id="fidelity-formula"></p>
+            <p class="fidelity-seal__limit" id="fidelity-limit" hidden></p>
+          </div>
           <div class="sim-live-eq__body" id="sim-live-eq-body"></div>
         </aside>
       </section>
 
       <section class="side-section side-section--legend" id="sec-legend">
-        <aside class="sim-legend" id="sim-legend" aria-label="Leyenda de la simulación">
-          <p class="sim-legend__kicker">En pocas palabras</p>
+        <aside class="sim-legend" id="sim-legend" aria-label="Leyenda de la simulación" data-i18n-aria="sims.legend.aria">
+          <p class="sim-legend__kicker" data-i18n="sims.legend.kicker">En pocas palabras</p>
           <p class="sim-legend__what" id="sim-legend-what"></p>
           <ul class="sim-legend__keys" id="sim-legend-keys"></ul>
           <p class="sim-legend__note" id="sim-legend-note">Hipótesis TUEP · didáctico · no validado</p>
@@ -192,17 +231,18 @@
       </section>
     </aside>
 
-    <section class="sim-main" id="sim-main" aria-label="Vista de simulación">
+    <section class="sim-main" id="sim-main" aria-label="Vista de simulación" data-i18n-aria="sims.main.aria">
       <div id="viewport" class="viewport"></div>
+      <p class="viewport-kernel" id="viewport-kernel" aria-live="polite" hidden></p>
       <div class="split-labels" id="split-labels" hidden aria-hidden="true">
-        <span class="split-label split-label--macro">Planck · red 2D / línea-horizonte</span>
-        <span class="split-label split-label--inset">Macro · disco espiral + vectores</span>
+        <span class="split-label split-label--macro" data-i18n="sims.split.macro">Planck · red 2D / línea-horizonte</span>
+        <span class="split-label split-label--inset" data-i18n="sims.split.inset">Macro · disco espiral + vectores</span>
       </div>
     </section>
   </main>
 
-  <script type="module" src="../site-header.js?v=lang2"></script>
-  <script src="../i18n.js?v=lang2" defer></script>
-  <script type="module" src="js/main.js"></script>
+  <script type="module" src="../site-header.js?v=lang3"></script>
+  <script src="../i18n.js?v=lang3" defer></script>
+  <script type="module" src="js/main.js?v=cascade-embed2"></script>
 </body>
 </html>

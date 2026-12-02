@@ -1,4 +1,5 @@
 import * as THREE from "three";
+import { S } from "./simsCopy.js";
 
 /**
  * Colisión / armónicos (didáctico · SpaXium → TUEP):
@@ -24,12 +25,19 @@ export function createCollideField(engine) {
   /** @type {(d: number) => void} */
   let onDisruption = () => {};
 
-  /** @type {{ id: string, title: string, detail: string, products: { harm: string, name: string, me: string, color: string, active: boolean }[] }} */
-  let status = {
+  /**
+   * Estado interno con textos como pares [es, en]; getStatus() los resuelve
+   * al idioma actual (así el cambio ES/EN se refleja aunque esté en pausa).
+   * @type {{ id: string, title: [string, string], detail: [string, string], active: boolean }}
+   */
+  let statusSpec = {
     id: "idle",
-    title: "Nudo estable",
-    detail: "Átomo = tramos enrollados · sin exceso de tensión",
-    products: [],
+    title: ["Nudo estable", "Stable knot"],
+    detail: [
+      "Átomo = tramos enrollados · sin exceso de tensión",
+      "Atom = coiled segments · no excess tension",
+    ],
+    active: false,
   };
 
   /** Parámetros aleatorios de la colisión actual */
@@ -206,32 +214,28 @@ void main() {
   group.add(beamRig);
 
   const HARMONICS = [
-    { k: 1.0, speed: 1.15, color: 0xffe0a0, amp: 0.11, phase: 0.0, harm: "f₁", name: "Armónico 1 · tren base", me: "lectura ME: γ (blando)" },
-    { k: 1.7, speed: 1.35, color: 0xc46ad0, amp: 0.09, phase: 0.8, harm: "f₂", name: "Armónico 2 · mesón ligero", me: "lectura ME: π± / π⁰" },
-    { k: 2.4, speed: 1.55, color: 0x7ec8e0, amp: 0.08, phase: 1.6, harm: "f₃", name: "Armónico 3 · leptón corto", me: "lectura ME: μ± / e±" },
-    { k: 3.2, speed: 1.75, color: 0xe85a9a, amp: 0.07, phase: 2.3, harm: "f₄", name: "Armónico 4 · kaón / extraño", me: "lectura ME: K± / K⁰" },
-    { k: 4.1, speed: 1.95, color: 0xa8f0c8, amp: 0.06, phase: 3.1, harm: "f₅", name: "Armónico 5 · barión ligero", me: "lectura ME: p / n / Δ" },
-    { k: 0.7, speed: 0.95, color: 0xffb060, amp: 0.1, phase: 4.0, harm: "f₀", name: "Armónico 0 · residuo térmico", me: "calor / radiación amortiguada" },
+    { k: 1.0, speed: 1.15, color: 0xffe0a0, amp: 0.11, phase: 0.0, harm: "f₁", name: ["Armónico 1 · tren base", "Harmonic 1 · base train"], me: ["lectura ME: γ (blando)", "SM reading: γ (soft)"] },
+    { k: 1.7, speed: 1.35, color: 0xc46ad0, amp: 0.09, phase: 0.8, harm: "f₂", name: ["Armónico 2 · mesón ligero", "Harmonic 2 · light meson"], me: ["lectura ME: π± / π⁰", "SM reading: π± / π⁰"] },
+    { k: 2.4, speed: 1.55, color: 0x7ec8e0, amp: 0.08, phase: 1.6, harm: "f₃", name: ["Armónico 3 · leptón corto", "Harmonic 3 · short lepton"], me: ["lectura ME: μ± / e±", "SM reading: μ± / e±"] },
+    { k: 3.2, speed: 1.75, color: 0xe85a9a, amp: 0.07, phase: 2.3, harm: "f₄", name: ["Armónico 4 · kaón / extraño", "Harmonic 4 · kaon / strange"], me: ["lectura ME: K± / K⁰", "SM reading: K± / K⁰"] },
+    { k: 4.1, speed: 1.95, color: 0xa8f0c8, amp: 0.06, phase: 3.1, harm: "f₅", name: ["Armónico 5 · barión ligero", "Harmonic 5 · light baryon"], me: ["lectura ME: p / n / Δ", "SM reading: p / n / Δ"] },
+    { k: 0.7, speed: 0.95, color: 0xffb060, amp: 0.1, phase: 4.0, harm: "f₀", name: ["Armónico 0 · residuo térmico", "Harmonic 0 · thermal residue"], me: ["calor / radiación amortiguada", "heat / damped radiation"] },
   ];
 
   function productRows(active) {
     const picked = new Set(ev.harmPick);
     return HARMONICS.map((h, i) => ({
       harm: h.harm,
-      name: h.name,
-      me: h.me,
+      name: S(h.name[0], h.name[1]),
+      me: S(h.me[0], h.me[1]),
       color: `#${h.color.toString(16).padStart(6, "0")}`,
       active: !!active && picked.has(i),
     }));
   }
 
+  /** title/detail: [es, en] */
   function setStatus(id, title, detail, productsActive) {
-    status = {
-      id,
-      title,
-      detail,
-      products: productRows(productsActive),
-    };
+    statusSpec = { id, title, detail, active: !!productsActive };
   }
 
   /** @type {{ mesh: THREE.Mesh, dir: THREE.Vector3, meta: typeof HARMONICS[0], speed: number, amp: number, phase: number }[]} */
@@ -345,10 +349,16 @@ void main() {
     spawned = false;
     setStatus(
       "idle",
-      "1 · Nudo estable",
+      ["1 · Nudo estable", "1 · Stable knot"],
       hostAtom
-        ? "El átomo de la vista recibe el impacto. Aún sin exceso de tensión."
-        : "Átomo = tramos enrollados. Aún no hay exceso de tensión.",
+        ? [
+            "El átomo de la vista recibe el impacto. Aún sin exceso de tensión.",
+            "The atom in view takes the impact. No excess tension yet.",
+          ]
+        : [
+            "Átomo = tramos enrollados. Aún no hay exceso de tensión.",
+            "Atom = coiled segments. No excess tension yet.",
+          ],
       false
     );
   }
@@ -356,7 +366,7 @@ void main() {
   function syncPauseBtn() {
     const btn = document.getElementById("atom-pause-btn");
     if (btn) {
-      btn.textContent = paused ? "Reanudar" : "Pausa";
+      btn.textContent = paused ? S("Reanudar", "Resume") : S("Pausa", "Pause");
       btn.classList.toggle("active", paused);
       btn.setAttribute("aria-pressed", paused ? "true" : "false");
     }
@@ -398,7 +408,12 @@ void main() {
       return paused;
     },
     getStatus() {
-      return status;
+      return {
+        id: statusSpec.id,
+        title: S(statusSpec.title[0], statusSpec.title[1]),
+        detail: S(statusSpec.detail[0], statusSpec.detail[1]),
+        products: productRows(statusSpec.active),
+      };
     },
     tick(t) {
       if (!group.visible) return;
@@ -425,10 +440,13 @@ void main() {
         if (knotMesh) knotMesh.rotation.y = simT * 0.2;
         setStatus(
           "idle",
-          "1 · Nudo estable",
+          ["1 · Nudo estable", "1 · Stable knot"],
           hostAtom
-            ? "Átomo en vista · listo para el choque."
-            : "Átomo = tramos enrollados. Aún no hay exceso de tensión.",
+            ? ["Átomo en vista · listo para el choque.", "Atom in view · ready for the collision."]
+            : [
+                "Átomo = tramos enrollados. Aún no hay exceso de tensión.",
+                "Atom = coiled segments. No excess tension yet.",
+              ],
           false
         );
       } else if (p < 0.32) {
@@ -447,10 +465,13 @@ void main() {
         }
         setStatus(
           "beams",
-          "2 · Haces entrantes",
+          ["2 · Haces entrantes", "2 · Incoming beams"],
           hostAtom
-            ? "Los haces se dirigen al átomo de la vista."
-            : "Dos trenes de tensión se acercan al nudo (ángulo y fuerza aleatorios).",
+            ? ["Los haces se dirigen al átomo de la vista.", "The beams head toward the atom in view."]
+            : [
+                "Dos trenes de tensión se acercan al nudo (ángulo y fuerza aleatorios).",
+                "Two tension trains approach the knot (random angle and strength).",
+              ],
           false
         );
       } else if (p < 0.42) {
@@ -470,10 +491,16 @@ void main() {
         }
         setStatus(
           "impact",
-          "3 · Impacto · desintegración",
+          ["3 · Impacto · desintegración", "3 · Impact · disintegration"],
           hostAtom
-            ? "El átomo se desintegra: el nudo se abre y libera armónicos."
-            : "Exceso de tensión: el enrollado se rompe y libera modos.",
+            ? [
+                "El átomo se desintegra: el nudo se abre y libera armónicos.",
+                "The atom disintegrates: the knot opens and releases harmonics.",
+              ]
+            : [
+                "Exceso de tensión: el enrollado se rompe y libera modos.",
+                "Excess tension: the coil breaks and releases modes.",
+              ],
           true
         );
       } else if (p < 0.86) {
@@ -490,8 +517,11 @@ void main() {
         updateTrains((p - 0.42) * cycleLen);
         setStatus(
           "harmonics",
-          "4 · Armónicos libres",
-          `Átomo desintegrado · ${ev.nTrains} trenes · ${ev.harmPick.length} frecuencias.`,
+          ["4 · Armónicos libres", "4 · Free harmonics"],
+          [
+            `Átomo desintegrado · ${ev.nTrains} trenes · ${ev.harmPick.length} frecuencias.`,
+            `Atom disintegrated · ${ev.nTrains} trains · ${ev.harmPick.length} frequencies.`,
+          ],
           true
         );
       } else {
@@ -506,8 +536,11 @@ void main() {
         }
         setStatus(
           "damp",
-          "5 · Amortiguación",
-          "Restos se amortiguan. Se forma de nuevo el átomo para el siguiente choque.",
+          ["5 · Amortiguación", "5 · Damping"],
+          [
+            "Restos se amortiguan. Se forma de nuevo el átomo para el siguiente choque.",
+            "Remnants damp out. The atom re-forms for the next collision.",
+          ],
           true
         );
         if (u > 0.92 && !paused) {

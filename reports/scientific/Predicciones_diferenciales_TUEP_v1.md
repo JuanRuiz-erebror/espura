@@ -189,7 +189,8 @@ $$
 
 ### Implementación reproducible
 
-Las mismas fórmulas están en `web/simulations/js/falsifyModels.js` (`delayQuadraticSec`, `groupVelocity`, `residualAnisotropy`, objeto `DIFFERENTIAL_PREDICTIONS`) y en la consola `#falsify`.
+- **Kernel auditable (recomendado):** `simulations/tuep-kernel/` — Node ESM + `npm test` (Eq. 7, Prop. 2, onda 1D con $\dot x_v=0$). Reproduce P1 @ 31 GeV·1 Gpc = $3.318\times10^{-19}$ s.
+- **Consola didáctica:** mismas fórmulas en `web/simulations/js/falsifyModels.js` y panel `#falsify` (Three.js = visualización; no sustituye al kernel).
 
 ---
 

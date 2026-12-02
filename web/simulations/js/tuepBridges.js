@@ -1,9 +1,42 @@
 import * as THREE from "three";
+import {
+  spacePressure as tuepSpacePressure,
+  localClockRate as tuepLocalClockRate,
+  energyFromTension as tuepEnergyFromTension,
+  cosmosContrast as tuepCosmosContrast,
+  newtonianGMagnitude as tuepNewtonG,
+  strainPlus as tuepStrainPlus,
+  strainCross as tuepStrainCross,
+  decomposeSigma as tuepDecomposeSigma,
+  sigmaMatrix as tuepSigmaMatrix,
+  faceStressPattern as tuepFaceStress,
+  FOUR_FORCES as tuepFourForces,
+  L_P as tuepLP,
+  A0 as tuepA0,
+  log10ViewAlongDive,
+  diveUFromLog10,
+  apparentScale,
+  formatMeters,
+  decadeLabel,
+  dominantLod,
+  SCALE_LODS,
+  LOG10_L_P,
+  LOG10_EARTH_MOON,
+  mostProbableRadius,
+  omegaSim,
+} from "./kernelBridge.js";
+import { backingEntangle } from "./tuepBacking.js";
+import { tensionColor } from "./engine.js";
+import { FieldMode } from "./worldMesh.js";
+import { createCascadeWorld, CAM_DIST, CAM_FOV } from "./cascadeWorld.js";
+import { preloadCascadeTextures } from "./cascadeAssets.js";
+import { exportCascadeForBlender } from "./cascadeBlenderExport.js";
 
 /**
  * Puentes TUEP — demos didácticas alineadas al informe (hipotético · no validado).
  *
  * Unidades internas: ℓ_P = 1, Δτ = 1 ⇒ c ≡ 1; G, 𝒯, P₀ en unidades de sim.
+ * Números canónicos: `kernelBridge` → tuep-kernel (sin cambiar la viz Three.js).
  *
  * Fórmulas canónicas usadas:
  *   c ≡ ℓ_P/Δτ
@@ -263,7 +296,7 @@ export function createCCapField(engine) {
     live.xGhost = xGhost;
     live.clipped = clipped;
     live.Tcrest = Tcrest;
-    live.E = Tcrest * C * C;
+    live.E = tuepEnergyFromTension(Tcrest, C);
 
     if (nCell >= N - 1 && frac > 0.92) t0 = t;
   }
@@ -309,13 +342,13 @@ export function createDilationField(engine) {
   const R_WELL = 1.7;
 
   function Pesp(r) {
-    // Eq. 13
-    return P0 * (1 - (2 * G * T_MASS) / (Math.max(r, 0.35) * C * C));
+    // Eq. 13 — kernel (unidades de sim c=G=1)
+    return tuepSpacePressure(T_MASS, Math.max(r, 0.35), { P0, G, c: C });
   }
   function nuRatio(r) {
-    // ν_loc / ν₀ = √(P_esp/P₀)
+    // ν_loc / ν₀ = √(P_esp/P₀) — kernel
     const p = Math.max(0.05, Pesp(r));
-    return Math.sqrt(p / P0);
+    return tuepLocalClockRate(p, 1, P0);
   }
 
   const planeMat = new THREE.ShaderMaterial({
@@ -506,78 +539,222 @@ void main() {
 }
 
 /** 3 · Cuatro fuerzas = regímenes de σᵢⱼ (malla rígida ẋᵥ=0) */
+/** Cuatro caras del disfenoides (vértices fijos) — diagrama de esfuerzos σ. */
+function makeDisphenoidFaceMeshes(scale = 1.05) {
+  const a = scale;
+  const b = scale * 0.72;
+  const h = a * 0.55;
+  const verts = [
+    new THREE.Vector3(a, 0, -h),
+    new THREE.Vector3(-a, 0, -h),
+    new THREE.Vector3(0, b, h),
+    new THREE.Vector3(0, -b, h),
+  ];
+  const faceIdx = [
+    [0, 2, 1],
+    [0, 1, 3],
+    [0, 3, 2],
+    [1, 2, 3],
+  ];
+  /** @type {THREE.Mesh[]} */
+  const faces = [];
+  /** @type {THREE.Vector3[]} */
+  const centroids = [];
+  for (const f of faceIdx) {
+    const geo = new THREE.BufferGeometry();
+    const pos = [];
+    let cx = 0;
+    let cy = 0;
+    let cz = 0;
+    for (const vi of f) {
+      const v = verts[vi];
+      pos.push(v.x, v.y, v.z);
+      cx += v.x;
+      cy += v.y;
+      cz += v.z;
+    }
+    geo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+    geo.computeVertexNormals();
+    const mat = new THREE.MeshBasicMaterial({
+      color: 0x7ec8e0,
+      transparent: true,
+      opacity: 0.88,
+      side: THREE.DoubleSide,
+      depthWrite: false,
+    });
+    faces.push(new THREE.Mesh(geo, mat));
+    centroids.push(new THREE.Vector3(cx / 3, cy / 3, cz / 3));
+  }
+  return { faces, centroids, verts };
+}
+
 export function createSigmaField(engine) {
   const group = new THREE.Group();
   group.visible = false;
   engine.root.add(group);
 
-  /** @type {"P" | "h" | "dip" | "strong"} */
+  /** @type {"P" | "h" | "dip" | "strong" | "weak"} */
   let regime = "P";
 
-  // Rejilla 2D de aristas (vértices fijos) — se colorea, no se mueve
-  const NX = 9;
-  const NZ = 9;
-  const SP = 0.42;
-  /** @type {{ mesh: THREE.Mesh, ix: number, iz: number, base: THREE.Vector3 }[]} */
+  // —— Layout: IZQUIERDA = disfenoides (esfuerzos) | DERECHA = efecto en la red ——
+  const LEFT_X = -2.55;
+  const RIGHT_X = 2.35;
+
+  // Separador vertical + flecha «mismo σ»
+  const dividerGeo = new THREE.BufferGeometry().setFromPoints([
+    new THREE.Vector3(0, -1.6, 0),
+    new THREE.Vector3(0, 1.9, 0),
+  ]);
+  group.add(
+    new THREE.Line(
+      dividerGeo,
+      new THREE.LineBasicMaterial({ color: 0x4a5a68, transparent: true, opacity: 0.55 })
+    )
+  );
+  const bridgeLbl = makeLabelSprite("mismo σ →", "#9ad7ff", "sm");
+  bridgeLbl.position.set(0, 0.15, 0.8);
+  group.add(bridgeLbl);
+
+  // —— Panel izquierdo: disfenoides ——
+  const leftPanel = new THREE.Group();
+  leftPanel.position.set(LEFT_X, 0, 0);
+  group.add(leftPanel);
+
+  const leftTitle = makeLabelSprite("① Celda · tensiones", "#e8a45a", "md");
+  leftTitle.position.set(0, 2.15, 0);
+  leftPanel.add(leftTitle);
+  const leftSub = makeLabelSprite("disfenoides · 4 caras · ẋᵥ=0", "#c5d6e4", "sm");
+  leftSub.position.set(0, 1.7, 0);
+  leftPanel.add(leftSub);
+
+  const tetGroup = new THREE.Group();
+  tetGroup.position.set(0, 0.15, 0);
+  tetGroup.scale.setScalar(1.35);
+  leftPanel.add(tetGroup);
+  const { faces: tetFaces, centroids: tetCents } = makeDisphenoidFaceMeshes(1.0);
+  for (const f of tetFaces) tetGroup.add(f);
+  const edgeMat = new THREE.LineBasicMaterial({ color: 0xc5d6e4, transparent: true, opacity: 0.75 });
+  const a0 = 1.0;
+  const b0 = 0.72;
+  const h0 = a0 * 0.55;
+  const wv = [
+    new THREE.Vector3(a0, 0, -h0),
+    new THREE.Vector3(-a0, 0, -h0),
+    new THREE.Vector3(0, b0, h0),
+    new THREE.Vector3(0, -b0, h0),
+  ];
+  for (const [i, j] of [
+    [0, 1],
+    [0, 2],
+    [0, 3],
+    [1, 2],
+    [1, 3],
+    [2, 3],
+  ]) {
+    tetGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([wv[i], wv[j]]), edgeMat));
+  }
+  const faceLbls = tetCents.map((c, i) => {
+    const lbl = makeLabelSprite(`f${i}`, "#e8f0f8", "sm");
+    lbl.position.copy(c).multiplyScalar(1.28);
+    tetGroup.add(lbl);
+    return lbl;
+  });
+  const legendPlus = makeLabelSprite("ámbar = +", "#e8a45a", "sm");
+  legendPlus.position.set(-1.15, -1.45, 0);
+  leftPanel.add(legendPlus);
+  const legendMinus = makeLabelSprite("cian = −", "#5ec4e0", "sm");
+  legendMinus.position.set(1.15, -1.45, 0);
+  leftPanel.add(legendMinus);
+
+  // —— Panel derecho: efecto en la red ——
+  const rightPanel = new THREE.Group();
+  rightPanel.position.set(RIGHT_X, 0, 0);
+  group.add(rightPanel);
+
+  const rightTitle = makeLabelSprite("② Efecto en la red", "#9ad7ff", "md");
+  rightTitle.position.set(0, 2.15, 0);
+  rightPanel.add(rightTitle);
+  const rightSub = makeLabelSprite("misma tensión · escala mayor", "#c5d6e4", "sm");
+  rightSub.position.set(0, 1.7, 0);
+  rightPanel.add(rightSub);
+
+  const NX = 8;
+  const NZ = 8;
+  const SP = 0.38;
+  /** @type {{ mesh: THREE.Mesh, ix: number, iz: number, base: THREE.Vector3, axis: string }[]} */
   const bars = [];
-  const barGeo = new THREE.BoxGeometry(SP * 0.12, SP * 0.12, SP * 0.92);
+  const barGeo = new THREE.BoxGeometry(SP * 0.12, SP * 0.12, SP * 0.88);
+  const latticeY = -0.35;
 
   for (let ix = 0; ix < NX; ix++) {
     for (let iz = 0; iz < NZ; iz++) {
       if (ix < NX - 1) {
         const m = new THREE.Mesh(
           barGeo,
-          new THREE.MeshBasicMaterial({ color: 0x7ec8e0, transparent: true, opacity: 0.75 })
+          new THREE.MeshBasicMaterial({ color: 0x7ec8e0, transparent: true, opacity: 0.6 })
         );
         m.rotation.y = Math.PI * 0.5;
         const x = (ix - (NX - 1) * 0.5 + 0.5) * SP;
         const z = (iz - (NZ - 1) * 0.5) * SP;
-        m.position.set(x, 0, z);
-        group.add(m);
+        m.position.set(x, latticeY, z);
+        rightPanel.add(m);
         bars.push({ mesh: m, ix, iz, base: m.position.clone(), axis: "x" });
       }
       if (iz < NZ - 1) {
         const m = new THREE.Mesh(
           barGeo.clone(),
-          new THREE.MeshBasicMaterial({ color: 0x7ec8e0, transparent: true, opacity: 0.75 })
+          new THREE.MeshBasicMaterial({ color: 0x7ec8e0, transparent: true, opacity: 0.6 })
         );
         const x = (ix - (NX - 1) * 0.5) * SP;
         const z = (iz - (NZ - 1) * 0.5 + 0.5) * SP;
-        m.position.set(x, 0, z);
-        group.add(m);
+        m.position.set(x, latticeY, z);
+        rightPanel.add(m);
         bars.push({ mesh: m, ix, iz, base: m.position.clone(), axis: "z" });
       }
     }
   }
 
   const core = new THREE.Mesh(
-    new THREE.SphereGeometry(0.28, 20, 14),
-    new THREE.MeshBasicMaterial({ color: 0xe8a45a })
+    new THREE.SphereGeometry(0.16, 16, 12),
+    new THREE.MeshBasicMaterial({ color: 0xe8a45a, transparent: true, opacity: 0.9 })
   );
-  group.add(core);
+  core.position.set(0, latticeY + 0.25, 0);
+  rightPanel.add(core);
 
   const dipA = new THREE.Mesh(
-    new THREE.SphereGeometry(0.2, 14, 10),
+    new THREE.SphereGeometry(0.14, 14, 10),
     new THREE.MeshBasicMaterial({ color: 0xe8a45a })
   );
   const dipB = new THREE.Mesh(
-    new THREE.SphereGeometry(0.2, 14, 10),
+    new THREE.SphereGeometry(0.14, 14, 10),
     new THREE.MeshBasicMaterial({ color: 0x5ec4e0 })
   );
-  dipA.position.set(-1.15, 0.15, 0);
-  dipB.position.set(1.15, 0.15, 0);
-  group.add(dipA, dipB);
+  dipA.position.set(-1.25, latticeY + 0.35, 0);
+  dipB.position.set(1.25, latticeY + 0.35, 0);
+  rightPanel.add(dipA, dipB);
 
   const strongRing = new THREE.Mesh(
-    new THREE.TorusGeometry(0.7, 0.04, 8, 48),
+    new THREE.TorusGeometry(0.75, 0.03, 8, 48),
     new THREE.MeshBasicMaterial({ color: 0xff9060, transparent: true, opacity: 0.85 })
   );
   strongRing.rotation.x = Math.PI * 0.5;
-  group.add(strongRing);
+  strongRing.position.y = latticeY + 0.2;
+  rightPanel.add(strongRing);
 
-  const arrows = makeArrowPool(group, 0x92d0de, 12);
+  const weakSpark = new THREE.Mesh(
+    new THREE.IcosahedronGeometry(0.18, 0),
+    new THREE.MeshBasicMaterial({ color: 0xb8d4a8, transparent: true, opacity: 0.85 })
+  );
+  weakSpark.position.set(0, latticeY + 0.35, 0);
+  rightPanel.add(weakSpark);
+
+  const arrows = makeArrowPool(rightPanel, 0x92d0de, 12);
+  const effectLbl = makeLabelSprite("efecto: —", "#ffe8b0", "sm");
+  effectLbl.position.set(0, -1.55, 0);
+  rightPanel.add(effectLbl);
+
   const titleLbl = makeLabelSprite("P · gravedad / empuje", "#e8a45a", "lg");
-  titleLbl.position.set(0, 2.35, 0);
+  titleLbl.position.set(0, 2.55, 0);
   group.add(titleLbl);
 
   const live = {
@@ -587,6 +764,14 @@ export function createSigmaField(engine) {
     hx: 0,
     dip: 0,
     strong: 0,
+    weak: 0,
+    faces: [0, 0, 0, 0],
+    matrix: [
+      [0, 0, 0],
+      [0, 0, 0],
+      [0, 0, 0],
+    ],
+    force: tuepFourForces.find((f) => f.id === "P") || tuepFourForces[3],
     omega: 2.4,
   };
 
@@ -594,31 +779,54 @@ export function createSigmaField(engine) {
     P: "P · gravedad / empuje",
     h: "h₊ / hₓ · ondas G",
     dip: "dipolar · EM esquemático",
-    strong: "fuerte · corto alcance",
+    strong: "fuerte · enclavamiento",
+    weak: "débil · reconfiguración",
   };
+  const titleColors = {
+    P: "#e8a45a",
+    h: "#c46ad0",
+    dip: "#8ec4d6",
+    strong: "#ff9060",
+    weak: "#b8d4a8",
+  };
+  const effectHints = {
+    P: "empuje → valle",
+    h: "estirón cruzado",
+    dip: "polos ± en la red",
+    strong: "corto alcance",
+    weak: "nudo inestable",
+  };
+
+  function forceForRegime(r) {
+    if (r === "h") return tuepFourForces.find((f) => f.id === "P");
+    return tuepFourForces.find((f) => f.id === r) || tuepFourForces[0];
+  }
 
   function applyRegime() {
     live.regime = regime;
+    live.force = forceForRegime(regime);
     const isP = regime === "P";
-    const isH = regime === "h";
     const isDip = regime === "dip";
     const isS = regime === "strong";
+    const isW = regime === "weak";
     core.visible = isP || isS;
     dipA.visible = isDip;
     dipB.visible = isDip;
     strongRing.visible = isS;
+    weakSpark.visible = isW;
     arrows.hideAll();
-    titleLbl.userData.setText(titles[regime], isP ? "#e8a45a" : isH ? "#c46ad0" : isDip ? "#8ec4d6" : "#ff9060");
+    titleLbl.userData.setText(titles[regime], titleColors[regime] || "#e8a45a");
+    effectLbl.userData.setText(`efecto: ${effectHints[regime] || "—"}`, titleColors[regime] || "#ffe8b0");
 
     if (isP) {
       for (let i = 0; i < 8; i++) {
         const a = (i / 8) * Math.PI * 2;
-        const from = new THREE.Vector3(Math.cos(a) * 2.3, 0.2, Math.sin(a) * 2.3);
-        arrows.set(i, from, new THREE.Vector3(0, 0, 0), 0.55);
+        const from = new THREE.Vector3(Math.cos(a) * 1.55, latticeY + 0.35, Math.sin(a) * 1.55);
+        arrows.set(i, from, new THREE.Vector3(0, latticeY + 0.25, 0), 0.45);
       }
     } else if (isDip) {
-      arrows.set(0, new THREE.Vector3(-2.0, 0.15, 0), dipA.position, 0.45);
-      arrows.set(1, new THREE.Vector3(2.0, 0.15, 0), dipB.position, 0.45);
+      arrows.set(0, new THREE.Vector3(-1.7, latticeY + 0.35, 0), dipA.position, 0.4);
+      arrows.set(1, new THREE.Vector3(1.7, latticeY + 0.35, 0), dipB.position, 0.4);
     }
   }
   applyRegime();
@@ -646,65 +854,96 @@ export function createSigmaField(engine) {
       if (!group.visible) return;
       const w = live.omega;
 
-      // Amplitudes — un régimen domina (los demás residuales)
       const P = regime === "P" ? 0.9 + 0.1 * Math.sin(t * w) : 0.08;
       const hp = regime === "h" ? Math.sin(t * w) : 0.04 * Math.sin(t * 0.5);
       const hx = regime === "h" ? Math.cos(t * w) : 0.04 * Math.cos(t * 0.5);
       const dip = regime === "dip" ? Math.sin(t * w * 0.9) : 0.03;
       const strong = regime === "strong" ? 0.5 + 0.5 * Math.sin(t * w * 2) : 0.02;
+      const weak = regime === "weak" ? 0.55 + 0.45 * Math.sin(t * w * 1.6) : 0.02;
 
-      live.P = P;
-      live.hp = hp;
-      live.hx = hx;
+      const decomp = tuepDecomposeSigma({ P, hPlus: hp, hCross: hx });
+      const M = tuepSigmaMatrix(decomp);
+      const amp =
+        regime === "P"
+          ? P
+          : regime === "h"
+            ? Math.hypot(hp, hx)
+            : regime === "dip"
+              ? dip
+              : regime === "strong"
+                ? strong
+                : weak;
+      const faceStress = tuepFaceStress(regime, amp);
+
+      live.P = decomp.P;
+      live.hp = decomp.hPlus;
+      live.hx = decomp.hCross;
       live.dip = dip;
       live.strong = strong;
+      live.weak = weak;
+      live.faces = faceStress.slice();
+      live.matrix = M;
+      live.force = forceForRegime(regime);
 
-      // Colorear aristas según régimen (vértices fijos — solo tensión visual)
+      // Izquierda: caras del disfenoides
+      for (let i = 0; i < tetFaces.length; i++) {
+        const ten = faceStress[i];
+        const mat = /** @type {THREE.MeshBasicMaterial} */ (tetFaces[i].material);
+        mat.color.copy(tensionColor(ten));
+        mat.opacity = 0.55 + 0.4 * Math.abs(ten);
+        faceLbls[i].userData.setText(
+          `f${i} ${ten >= 0 ? "+" : "−"}`,
+          ten >= 0 ? "#e8a45a" : "#5ec4e0"
+        );
+      }
+      tetGroup.rotation.y = t * 0.18;
+
+      // Derecha: patrón de tensión en la red (vértices fijos)
       for (const b of bars) {
         const mat = /** @type {THREE.MeshBasicMaterial} */ (b.mesh.material);
         const x = b.base.x;
         const z = b.base.z;
-        let ten = 0; // −1..+1
+        let ten = 0;
         if (regime === "P") {
           const r = Math.hypot(x, z) + 0.2;
           ten = (0.5 * P) / r - 0.25;
         } else if (regime === "h") {
-          // h₊: + en x, − en z (y al revés a medio ciclo); hₓ: ejes rotados 45°
           if (b.axis === "x") ten = 0.85 * hp;
           else ten = -0.85 * hp;
-          // mezcla hₓ
           const diag = (x + z) * 0.5;
           ten += 0.85 * hx * Math.sign(diag || 1) * (b.axis === "x" ? 0.5 : -0.5);
         } else if (regime === "dip") {
           ten = 0.9 * dip * Math.sign(x || 0.01);
+        } else if (regime === "weak") {
+          ten = 0.5 * weak * Math.sin(x * 3 + z * 2 + t * w);
         } else {
           const r = Math.hypot(x, z);
-          ten = r < 0.85 ? strong : -0.15;
+          ten = r < 0.75 ? strong : -0.15;
         }
-        // ámbar = tensión (+), cian = distensión (−)
-        const u = (ten + 1) * 0.5;
-        mat.color.setRGB(0.3 + 0.6 * u, 0.45 + 0.2 * (1 - Math.abs(ten)), 0.35 + 0.55 * (1 - u));
-        mat.opacity = 0.45 + 0.5 * Math.abs(ten);
-        // Escala de grosor visual (no mueve vértices de la red lógica)
-        const s = 1 + 0.35 * ten;
-        if (b.axis === "x") b.mesh.scale.set(1, s, 1);
-        else b.mesh.scale.set(1, s, 1);
+        mat.color.copy(tensionColor(ten));
+        mat.opacity = 0.35 + 0.5 * Math.abs(ten);
+        b.mesh.scale.set(1, 1 + 0.3 * ten, 1);
       }
 
       if (regime === "P") {
         for (let i = 0; i < 8; i++) arrows.pool[i].scale.setScalar(0.85 + 0.2 * P);
       }
       if (regime === "dip") {
-        dipA.position.y = 0.15 + 0.2 * dip;
-        dipB.position.y = 0.15 - 0.2 * dip;
+        dipA.position.y = latticeY + 0.35 + 0.2 * dip;
+        dipB.position.y = latticeY + 0.35 - 0.2 * dip;
       }
       if (regime === "strong") {
         strongRing.scale.setScalar(0.85 + 0.2 * strong);
         strongRing.material.opacity = 0.4 + 0.5 * strong;
       }
+      if (regime === "weak") {
+        weakSpark.rotation.x = t * w;
+        weakSpark.rotation.z = t * w * 0.7;
+        weakSpark.material.opacity = 0.45 + 0.45 * weak;
+      }
     },
     getLive() {
-      return { ...live };
+      return { ...live, faces: live.faces.slice(), matrix: live.matrix.map((r) => r.slice()) };
     },
     dispose() {
       engine.root.remove(group);
@@ -776,6 +1015,7 @@ export function createEntangleField(engine) {
   tauLbl.position.set(0, 2.9, 0);
   group.add(tauLbl);
 
+  const bell0 = backingEntangle();
   const live = {
     omega: OMEGA,
     sep: SEP,
@@ -785,8 +1025,8 @@ export function createEntangleField(engine) {
     corr: 1,
     shared: 1,
     flips: 0,
-    S_tuep: 2 * Math.SQRT2,
-    S_class: 2,
+    S_tuep: bell0.S,
+    S_class: bell0.Sclass,
   };
 
   let lastFlip = -1;
@@ -882,18 +1122,18 @@ export function createDarkMatterField(engine) {
   const R_H = 2.3;
 
   function Pesp(r) {
-    // Barión + halo gaussiano de tensión (lectura MO)
+    // Barión: Eq. 13 exacta (kernel). Halo: extensión gaussiana (lectura MO, no en informe).
     const rb = Math.max(r, 0.25);
-    const bary = (2 * G * T_B) / (rb * C * C);
+    const Pbar = tuepSpacePressure(T_B, rb, { P0, G, c: C });
     const halo = ((2 * G * T_H) / (C * C)) * Math.exp(-(r * r) / (R_H * R_H)) * 0.45;
-    return P0 * (1 - bary - halo);
+    return Pbar - P0 * halo;
   }
   function dPdr(r) {
     const h = 1e-3;
     return (Pesp(r + h) - Pesp(r - h)) / (2 * h);
   }
   function gPush(r) {
-    // Eq. 14: g = −(1/ρ₀) ∇P  → radial hacia el centro si P cae
+    // Eq. 14: g = −(1/ρ₀) ∇P
     return -(1 / RHO0) * dPdr(r);
   }
   function vCirc(r) {
@@ -901,10 +1141,8 @@ export function createDarkMatterField(engine) {
   }
   function vBaryOnly(r) {
     const rb = Math.max(r, 0.25);
-    const dPb = -P0 * ((2 * G * T_B) / (C * C)) * (-1 / (rb * rb)); // d/dr of −const/r
-    // P_bary ≈ P0 (1 − 2GT_B/(r c²)); dP/dr = P0 * 2GT_B/(r² c²)
-    const dP = P0 * ((2 * G * T_B) / (rb * rb * C * C));
-    const g = (1 / RHO0) * dP;
+    // |g| newtoniano solo barión (kernel)
+    const g = tuepNewtonG(T_B, rb, { G });
     return Math.sqrt(Math.max(0, r * g));
   }
 
@@ -1282,7 +1520,7 @@ export function createInertiaField(engine) {
         on ? 0.9 : 0.35 + Math.min(0.4, wake[i]);
     }
 
-    const E = Tcore * C * C;
+    const E = tuepEnergyFromTension(Tcore, C);
     const phaseEs =
       phase === "accel"
         ? "acelerando · 𝒯↑"
@@ -1540,226 +1778,369 @@ export function createMichelsonField(engine) {
   };
 }
 
-/** 8 · Cascada de escalas — mismo Espacio; solo cambia qué se dibuja */
-export function createCascadeField(engine) {
-  const group = new THREE.Group();
-  group.visible = false;
-  engine.root.add(group);
+/** 8 · Cascada Powers of Ten — Tierra+Luna → … → Planck */
+/**
+ * Un solo modelo 3D continuo (origen flotante, ver cascadeWorld.js).
+ * Tierra–Luna con espacio tenso → continente → bosque → hoja → célula → ADN → átomo → red Planck.
+ * Hipótesis formalizada, didáctico — imágenes procedurales, no calibradas.
+ */
+export function createCascadeField(engine, deps = {}) {
+  const world = deps.world ?? null;
+  const atomField = deps.atomField ?? null;
+  const cw = createCascadeWorld({ engine, world, atomField });
+  cw.group.visible = false;
+  engine.root.add(cw.group);
 
-  // Capa Planck: retícula de celdas
-  const planck = new THREE.Group();
-  const cellGeo = new THREE.BoxGeometry(0.22, 0.03, 0.22);
-  for (let ix = -3; ix <= 3; ix++) {
-    for (let iz = -3; iz <= 3; iz++) {
-      const m = new THREE.Mesh(
-        cellGeo,
-        new THREE.MeshBasicMaterial({
-          color: (ix + iz) % 2 === 0 ? 0x3a6a80 : 0x2a3a48,
-          transparent: true,
-          opacity: 0.75,
-        })
-      );
-      m.position.set(ix * 0.28, 0, iz * 0.28);
-      planck.add(m);
-    }
-  }
-  const train = new THREE.Mesh(
-    new THREE.SphereGeometry(0.1, 12, 10),
-    new THREE.MeshBasicMaterial({ color: 0xffe0a0 })
-  );
-  planck.add(train);
-  group.add(planck);
-
-  // Capa átomo: orbitales esquemáticos
-  const atom = new THREE.Group();
-  const nucleus = new THREE.Mesh(
-    new THREE.SphereGeometry(0.18, 14, 12),
-    new THREE.MeshBasicMaterial({ color: 0xe8a45a })
-  );
-  atom.add(nucleus);
-  const orbits = [];
-  for (const [rx, ry, color] of [
-    [0.85, 0.35, 0x8ec4d6],
-    [1.15, 0.5, 0xc46ad0],
-    [0.55, 1.05, 0xe8a45a],
-  ]) {
-    const ring = new THREE.Mesh(
-      new THREE.TorusGeometry(rx, 0.018, 8, 48),
-      new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0.85 })
-    );
-    ring.rotation.x = Math.PI / 2;
-    ring.rotation.y = ry;
-    atom.add(ring);
-    orbits.push(ring);
-  }
-  const eDot = new THREE.Mesh(
-    new THREE.SphereGeometry(0.07, 10, 8),
-    new THREE.MeshBasicMaterial({ color: 0xa8d8f0 })
-  );
-  atom.add(eDot);
-  atom.visible = false;
-  group.add(atom);
-
-  // Capa macro: valle de presión
-  const macro = new THREE.Group();
-  const valleyMat = new THREE.ShaderMaterial({
-    transparent: true,
-    depthWrite: false,
-    side: THREE.DoubleSide,
-    uniforms: { uTime: { value: 0 } },
-    vertexShader: /* glsl */ `
-varying vec2 vXy;
-void main() {
-  vXy = position.xy;
-  gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
-}
-`,
-    fragmentShader: /* glsl */ `
-uniform float uTime;
-varying vec2 vXy;
-void main() {
-  float r = length(vXy);
-  float fade = 1.0 - smoothstep(3.2, 4.0, r);
-  if (fade < 0.02) discard;
-  float dens = exp(-r * r * 0.35) * (0.85 + 0.15 * sin(uTime + r * 2.0));
-  vec3 col = mix(vec3(0.55, 0.32, 0.16), vec3(0.25, 0.75, 0.9), dens);
-  gl_FragColor = vec4(col, fade * (0.25 + 0.55 * dens));
-}
-`,
-  });
-  const valley = new THREE.Mesh(new THREE.PlaneGeometry(8, 8, 1, 1), valleyMat);
-  valley.rotation.x = -Math.PI / 2;
-  valley.position.y = -0.05;
-  macro.add(valley);
-  const body = new THREE.Mesh(
-    new THREE.SphereGeometry(0.35, 16, 12),
-    new THREE.MeshBasicMaterial({ color: 0xe8a45a })
-  );
-  body.position.y = 0.2;
-  macro.add(body);
-  macro.visible = false;
-  group.add(macro);
-
-  const lbl = makeLabelSprite("Planck · celdas", "#9ad7ff", "md");
-  lbl.position.set(0, 1.6, 0);
-  group.add(lbl);
+  // ~40 s: termina al tren de ondas (sin ~12 s de arrastre final)
+  const CYCLE = 40;
+  const rMp_a0 = mostProbableRadius(1, 0);
+  /** @type {Record<string, number>} */
+  const mpu = Object.fromEntries(SCALE_LODS.map((l) => [l.id, l.metersPerUnit]));
 
   const live = {
-    scale: "planck",
+    scale: "planet",
     zoom: 0,
-    layerPlanck: 1,
-    layerAtom: 0,
-    layerMacro: 0,
+    log10_m: 7,
+    view_m: 1e7,
+    viewLabel: "—",
+    decade: "—",
+    weights: {},
+    a0: tuepA0,
+    lP: tuepLP,
+    rMp_a0,
+    metersPerUnit: { ...mpu },
+    autoPlay: true,
     tau: 0,
+    layerPlanck: 0,
+    layerAtom: 0,
+    layerBody: 0,
+    layerPressure: 0,
+    tension: null,
   };
 
+  let visible = false;
   let t0 = 0;
+  let diveU = 0;
+  /** Reloj de buceo (s) — avanza a velocidad variable (lento en Tierra–Luna). */
+  let diveClock = 0;
+  let lastPaintT = null;
+  let autoPlay = true;
+  let saved = null;
+  let pointerBound = false;
+  let yaw = 0;
+  let pitch = 0;
+  // gesto
+  let ptrDown = false;
+  let gesture = null; // null | "zoom" | "orbit"
+  let sx = 0;
+  let sy = 0;
+  let lx = 0;
+  let ly = 0;
+  let sU = 0;
 
-  function setLayerOpacity(obj, a) {
-    obj.traverse((ch) => {
-      if (ch.isMesh && ch.material && "opacity" in ch.material) {
-        if (!ch.userData._baseOp) ch.userData._baseOp = ch.material.opacity ?? 1;
-        ch.material.transparent = true;
-        ch.material.opacity = ch.userData._baseOp * a;
-        ch.visible = a > 0.04;
+  const _d = new THREE.Vector3();
+  const _u = new THREE.Vector3();
+  const _r = new THREE.Vector3();
+
+  function stopAuto() {
+    autoPlay = false;
+    live.autoPlay = false;
+  }
+  function setDiveU(u) {
+    diveU = Math.min(1, Math.max(0, u));
+    diveClock = diveU * CYCLE;
+  }
+  function seekLog10(log10_m) {
+    stopAuto();
+    setDiveU(diveUFromLog10(log10_m));
+    cw.resetCameraSmooth?.();
+  }
+  function seekU(u) {
+    stopAuto();
+    setDiveU(u);
+    cw.resetCameraSmooth?.();
+  }
+  /**
+   * Velocidad autoplay:
+   * — ~3 s iniciales (universo) calmados
+   * — luego acelera hacia filamento/galaxia
+   * — átomo → núcleo ágil; cerca de ℓ_P se frena (malla disfenoide)
+   */
+  function diveSpeedAt(log10_m) {
+    // primeros ~3 s del ciclo (diveClock en segundos de buceo)
+    if (diveClock < 3) return 0.4;
+    if (diveClock < 4.2) return 0.85;
+    // aceleración cósmica tras la calma inicial
+    if (log10_m > 23) return 1.55;
+    if (log10_m > 20) return 1.3;
+    if (log10_m > 17) return 1.15;
+    // llegada a la red Planck: frena al acercarse; no se queda arrastrando
+    if (log10_m < -28) return 0.95;
+    if (log10_m < -22) return 0.42;
+    if (log10_m < -15) return 0.75;
+    // átomo → núcleo: aún ágil
+    if (log10_m < -9.5) return 1.55;
+    const d = Math.abs(log10_m - LOG10_EARTH_MOON);
+    if (d < 0.12) return 0.62;
+    if (d < 0.4) return 0.82;
+    return 1;
+  }
+
+  function onWheel(e) {
+    if (!visible) return;
+    e.preventDefault();
+    e.stopPropagation();
+    stopAuto();
+    setDiveU(diveU + (e.deltaY > 0 ? 1 : -1) * (e.shiftKey ? 0.045 : 0.018));
+  }
+  function onPtrDown(e) {
+    if (!visible || e.button !== 0) return;
+    ptrDown = true;
+    gesture = null;
+    sx = lx = e.clientX;
+    sy = ly = e.clientY;
+    sU = diveU;
+  }
+  function onPtrMove(e) {
+    if (!ptrDown || !visible) return;
+    const dx = e.clientX - sx;
+    const dy = e.clientY - sy;
+    if (!gesture) {
+      if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx) * 1.2) {
+        gesture = "zoom";
+        stopAuto();
+      } else if (Math.abs(dx) > 6 && Math.abs(dx) >= Math.abs(dy)) {
+        gesture = "orbit";
+      } else {
+        return;
       }
-    });
-    obj.visible = a > 0.04;
+    }
+    if (gesture === "zoom") {
+      const el = engine.renderer?.domElement;
+      const h = el?.clientHeight || 400;
+      setDiveU(sU - dy / h); // arrastre arriba → micro
+    } else {
+      yaw -= (e.clientX - lx) * 0.006;
+      pitch = Math.max(-1.15, Math.min(1.15, pitch + (e.clientY - ly) * 0.004));
+    }
+    lx = e.clientX;
+    ly = e.clientY;
+    e.preventDefault();
+  }
+  function onPtrUp() {
+    ptrDown = false;
+    gesture = null;
+  }
+  function bindPointers(on) {
+    const el = engine.renderer?.domElement;
+    if (!el) return;
+    if (on && !pointerBound) {
+      el.addEventListener("wheel", onWheel, { passive: false });
+      el.addEventListener("pointerdown", onPtrDown);
+      window.addEventListener("pointermove", onPtrMove);
+      window.addEventListener("pointerup", onPtrUp);
+      pointerBound = true;
+    } else if (!on && pointerBound) {
+      el.removeEventListener("wheel", onWheel);
+      el.removeEventListener("pointerdown", onPtrDown);
+      window.removeEventListener("pointermove", onPtrMove);
+      window.removeEventListener("pointerup", onPtrUp);
+      pointerBound = false;
+    }
+  }
+
+  function applyCamera(o) {
+    const cam = engine.camera;
+    // ortogonalizar «arriba» respecto a la dirección del buceo
+    _d.copy(o.dir).normalize();
+    _u.copy(o.up).addScaledVector(_d, -o.up.dot(_d));
+    if (_u.lengthSq() < 1e-8) _u.set(0, 1, 0).addScaledVector(_d, -_d.y);
+    _u.normalize();
+    // órbita del usuario: guiñada alrededor de «arriba», cabeceo alrededor de «derecha»
+    if (yaw) _d.applyAxisAngle(_u, yaw);
+    if (pitch) {
+      _r.crossVectors(_u, _d).normalize();
+      _d.applyAxisAngle(_r, pitch);
+    }
+    cam.up.copy(_u);
+    cam.position.copy(_d).multiplyScalar(CAM_DIST);
+    cam.lookAt(0, 0, 0);
+    cw.sky.userData.set(o.logV, cam.position);
+    if (engine.controls) engine.controls.target.set(0, 0, 0);
   }
 
   function paint(t) {
     const elapsed = Math.max(0, t - t0);
-    // Zoom continuo 0→1→0 en ciclo (Planck → átomo → macro →)
-    const cycle = 14;
-    const u = (elapsed % cycle) / cycle;
-    // 0–0.28 planck, 0.28–0.38 morph, 0.38–0.62 atom, 0.62–0.72 morph, 0.72–1.0 macro
-    let zp = 0;
-    let za = 0;
-    let zm = 0;
-    let name = "Planck · celdas";
-    let col = "#9ad7ff";
-    if (u < 0.28) {
-      zp = 1;
-      name = "Planck · celdas / trenes";
-      col = "#9ad7ff";
-    } else if (u < 0.38) {
-      const k = (u - 0.28) / 0.1;
-      zp = 1 - k;
-      za = k;
-      name = "transición · red→orbital";
-      col = "#c5d6e4";
-    } else if (u < 0.62) {
-      za = 1;
-      name = "Átomo · orbitales nℓ";
-      col = "#e8a45a";
-    } else if (u < 0.72) {
-      const k = (u - 0.62) / 0.1;
-      za = 1 - k;
-      zm = k;
-      name = "transición · átomo→valle";
-      col = "#c5d6e4";
+    if (autoPlay) {
+      if (lastPaintT == null) lastPaintT = t;
+      const dt = Math.min(0.08, Math.max(0, t - lastPaintT));
+      lastPaintT = t;
+      const peek = log10ViewAlongDive(diveU);
+      diveClock += dt * diveSpeedAt(peek);
+      if (diveClock >= CYCLE) diveClock = diveClock % CYCLE;
+      diveU = diveClock / CYCLE;
     } else {
-      zm = 1;
-      name = "Macro · valle (−∇P)";
-      col = "#5ec4e0";
+      lastPaintT = t;
     }
+    const u = diveU;
+    const log10_m = log10ViewAlongDive(u);
+    const view_m = 10 ** log10_m;
+    const dom = dominantLod(log10_m);
+    const w = dom.weights;
 
-    setLayerOpacity(planck, zp);
-    setLayerOpacity(atom, za);
-    // macro usa shader propio
-    macro.visible = zm > 0.04;
-    valleyMat.uniforms.uTime.value = t;
-    valleyMat.opacity = zm;
-    body.material.opacity = zm;
-    body.material.transparent = true;
+    const o = cw.update(log10_m, t, engine.camera.aspect || 1.6);
+    applyCamera(o);
 
-    train.position.set(Math.sin(t * 1.4) * 0.7, 0.12, Math.cos(t * 1.1) * 0.55);
-    for (let i = 0; i < orbits.length; i++) {
-      orbits[i].rotation.z = t * (0.4 + i * 0.15);
-    }
-    eDot.position.set(Math.cos(t * 2.2) * 0.85, 0.15, Math.sin(t * 2.2) * 0.35);
-    nucleus.scale.setScalar(0.95 + 0.05 * Math.sin(t * 3));
-
-    // Cámara didáctica: FOV/distancia simulada por escala del grupo
-    const camZoom = 1.15 - 0.35 * zm + 0.1 * zp;
-    group.scale.setScalar(camZoom);
-
-    lbl.userData.setText(name, col);
-    live.scale = zm > 0.55 ? "macro" : za > 0.55 ? "atom" : "planck";
+    const viewLabel = formatMeters(view_m);
+    const lodMeta = SCALE_LODS.find((l) => l.id === dom.id);
+    live.scale = dom.id;
+    live.scaleLabel = lodMeta?.label_es || dom.id;
+    live.scaleColor = lodMeta?.color || "#9ad7ff";
     live.zoom = u;
-    live.layerPlanck = zp;
-    live.layerAtom = za;
-    live.layerMacro = zm;
+    live.log10_m = log10_m;
+    live.view_m = view_m;
+    live.viewLabel = viewLabel;
+    live.decade = decadeLabel(log10_m);
+    live.weights = { ...w };
+    live.autoPlay = autoPlay;
+    live.layerPlanck = w.planck ?? 0;
+    live.layerAtom = Math.max(w.atom ?? 0, w.waves ?? 0);
+    live.layerBody = Math.max(w.tree ?? 0, w.forest ?? 0, w.leaf ?? 0);
+    live.layerPressure = w.planet ?? 0;
     live.tau = elapsed;
+    const ten = o.tension;
+    live.tension = ten
+      ? {
+          delta: ten.delta,
+          P_esp: ten.P_esp,
+          g: ten.g,
+          dominant: ten.dominant,
+          nSources: ten.nSources,
+          formula: ten.formula,
+        }
+      : null;
   }
 
-  return {
-    show() {
-      group.visible = true;
-      t0 = 0;
-      group.scale.setScalar(1);
+  const api = {
+    show(cfg = {}) {
+      visible = true;
+      cw.group.visible = true;
+      t0 = cfg.t0 ?? 0;
+      diveU = 0;
+      diveClock = 0;
+      lastPaintT = null;
+      yaw = 0;
+      pitch = 0;
+      cw.resetCameraSmooth?.();
+      autoPlay = cfg.autoPlay !== false;
+      live.autoPlay = autoPlay;
+      preloadCascadeTextures();
+      const cam = engine.camera;
+      if (!saved) {
+        saved = {
+          fov: cam.fov,
+          near: cam.near,
+          far: cam.far,
+          ctl: engine.controls
+            ? {
+                enabled: engine.controls.enabled,
+                minDistance: engine.controls.minDistance,
+                maxDistance: engine.controls.maxDistance,
+              }
+            : null,
+        };
+      }
+      cam.fov = CAM_FOV;
+      cam.near = 0.03;
+      cam.far = 2e5;
+      cam.updateProjectionMatrix();
+      if (engine.controls) {
+        engine.controls.enabled = false;
+        engine.controls.minDistance = 0.001;
+        engine.controls.maxDistance = 1e5;
+      }
+      bindPointers(true);
+      // malla Planck oculta hasta el final del buceo (Group padre siempre usable)
+      world?.setVisible?.(false);
+      if (engine.world) {
+        engine.world.visible = true;
+        engine.world.scale.setScalar(1);
+      }
     },
     hide() {
-      group.visible = false;
+      visible = false;
+      cw.group.visible = false;
+      bindPointers(false);
+      cw.releaseAtomField?.();
+      cw.hidePlanck();
+      if (saved) {
+        const cam = engine.camera;
+        cam.fov = saved.fov;
+        cam.near = saved.near;
+        cam.far = saved.far;
+        cam.up.set(0, 1, 0);
+        cam.updateProjectionMatrix();
+        if (engine.controls && saved.ctl) {
+          engine.controls.enabled = saved.ctl.enabled !== false;
+          engine.controls.minDistance = saved.ctl.minDistance;
+          engine.controls.maxDistance = saved.ctl.maxDistance;
+        }
+        engine.resetCamera?.();
+        saved = null;
+      }
     },
     reset(t = 0) {
       t0 = t;
+      diveU = 0;
+      diveClock = 0;
+      lastPaintT = null;
+      yaw = 0;
+      pitch = 0;
+      cw.resetCameraSmooth?.();
+      autoPlay = true;
+      live.autoPlay = true;
     },
+    setAutoPlay(v) {
+      autoPlay = !!v;
+      live.autoPlay = autoPlay;
+      if (autoPlay) {
+        live._syncAuto = true;
+        lastPaintT = null;
+      }
+    },
+    seekLog10,
+    seekU,
     tick(t) {
-      if (!group.visible) return;
-      if (t0 <= 0) t0 = t;
+      if (!visible) return;
+      if (t0 <= 0 && t > 0) t0 = t;
+      if (autoPlay && live._syncAuto) {
+        diveClock = diveU * CYCLE;
+        lastPaintT = t;
+        live._syncAuto = false;
+      }
       paint(t);
     },
     getLive() {
-      return { ...live };
+      return { ...live, weights: { ...live.weights }, metersPerUnit: { ...live.metersPerUnit } };
+    },
+    /**
+     * Descarga JSON (cámara/anclas) + GLB proxies para Blender.
+     * @param {{ fps?: number, durationS?: number }} [opts]
+     */
+    async exportBlender(opts = {}) {
+      const aspect = engine.camera?.aspect || 16 / 9;
+      return exportCascadeForBlender(cw, { aspect, durationS: CYCLE, ...opts });
     },
     dispose() {
-      engine.root.remove(group);
-      cellGeo.dispose();
-      valley.geometry.dispose();
-      valleyMat.dispose();
+      api.hide();
+      engine.root.remove(cw.group);
     },
+    /** depuración */
+    _world: cw,
+    _engine: engine,
   };
+  if (typeof window !== "undefined") window.__cascade = api;
+  return api;
 }
 
 /** 9 · Polarización h₊/hₓ + brazo detector (puente visual a cotas / F2) */
@@ -1889,9 +2270,11 @@ void main() {
     const phase = t * 2.4;
     const hp = polMode === 0 ? Math.sin(phase) * live.amp : 0.15 * Math.sin(phase);
     const hx = polMode === 1 ? Math.sin(phase) * live.amp : 0.15 * Math.cos(phase * 0.9);
-    // Strain en brazos ortogonales: h+ estira X y comprime Y
-    const sX = 1 + 0.12 * hp + 0.08 * hx;
-    const sY = 1 - 0.12 * hp + 0.08 * hx;
+    // Strain canónico kernel: δx,δy de h₊ y hₓ (superposición lineal)
+    const sp = tuepStrainPlus(hp);
+    const sc = tuepStrainCross(hx);
+    const sX = 1 + sp.dx + sc.dx;
+    const sY = 1 + sp.dy + sc.dy;
     senseX.scale.set(sX, 1, 1);
     senseY.scale.set(1, 1, sY);
     armX.scale.set(sX, 1, 1);
@@ -2204,7 +2587,10 @@ export function createCosmosField(engine) {
       "#e8a45a"
     );
 
-    live.a = 1;
+    const cx = tuepCosmosContrast(1 + elapsed, 1);
+    live.a = cx.aLattice;
+    live.aFlrw = cx.aFlrw;
+    live.aRatio = cx.ratio;
     live.H = H;
     live.z = z;
     live.vRec = vSrc;

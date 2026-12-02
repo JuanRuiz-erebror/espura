@@ -10,7 +10,7 @@ Para dar cuerpo operativo a una línea de trabajo que produjo la formalización 
 
 ## Cómo debe funcionar
 - `reports/` = documentos formales versionados.
-- `simulations/` = código y demos (preferible WebGL/Three.js o notebooks).
+- `simulations/` = demos y motores; consola Three.js en `web/simulations/`; kernel auditable en `simulations/tuep-kernel/`.
 - `studies/` = notas, contrastes bibliográficos, cálculos parciales.
 - `web/` = sitio de divulgación bilingüe ES/EN (toggle), marca **Espura** (no se traduce).
 - Todo informe debe declarar estatus hipotético y falsabilidad.
