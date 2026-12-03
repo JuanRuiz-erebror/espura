@@ -478,11 +478,32 @@ body {
   letter-spacing: -0.02em;
   line-height: 1.2;
 }
+.hud-here {
+  margin: 0 0 0.45rem;
+  color: #fff0d4;
+  font-size: 1.05rem;
+  font-weight: 650;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
 .hud-line {
   margin: 0;
   color: #d0e0ec;
   font-size: 1rem;
   line-height: 1.45;
+}
+.tour-restart-row {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.tour-restart-row[hidden] { display: none; }
+.tour-restart-row .chip {
+  cursor: pointer;
+  pointer-events: auto;
+  border-color: rgba(224, 176, 106, 0.4);
+  color: #ffe8c0;
 }
 
 .side-section--doing {

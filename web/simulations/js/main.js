@@ -50,6 +50,7 @@ import {
 
 const viewport = document.getElementById("viewport");
 const hudTitle = document.getElementById("hud-title");
+const hudHere = document.getElementById("hud-here");
 const hudLine = document.getElementById("hud-line");
 const tauBadge = document.getElementById("tau-badge");
 const dockOpts = document.getElementById("dock-opts");
@@ -1675,12 +1676,19 @@ function applyMacro() {
   }
 }
 
+function setScaleHere(scale) {
+  if (!hudHere) return;
+  const map = ui().scaleHere || {};
+  hudHere.textContent = map[scale] || map.min || "";
+}
+
 function activate(scale) {
   state.scale = scale;
   for (const btn of scaleBtns) {
     btn.classList.toggle("is-active", btn.dataset.scale === scale);
   }
   history.replaceState(null, "", `#${scale}`);
+  setScaleHere(scale);
   ensureMesh(scale);
   stage?.classList.toggle("stage--falsify", scale === "falsify");
   if (scale !== "falsify") {
@@ -1814,6 +1822,8 @@ const tourKicker = document.getElementById("tour-kicker");
 const tourText = document.getElementById("tour-text");
 const tourNextBtn = document.getElementById("tour-next");
 const tourSkipBtn = document.getElementById("tour-skip");
+const tourRestartBtn = document.getElementById("tour-restart");
+const tourRestartRow = document.getElementById("tour-restart-row");
 const liveFoldBtn = document.getElementById("live-fold-btn");
 const liveEqPreview = document.getElementById("sim-live-eq-preview");
 const sceneToast = document.getElementById("scene-toast");
@@ -1888,23 +1898,42 @@ function tourDismissed() {
   }
 }
 
+function syncTourChrome() {
+  const embed = isCascadeEmbed();
+  const done = tourDismissed();
+  const active = !done && !embed;
+  if (secTour) secTour.hidden = !active;
+  if (tourRestartRow) tourRestartRow.hidden = embed || !done;
+  if (tourRestartBtn) tourRestartBtn.textContent = ui().tourRestart;
+}
+
 function markTourDone() {
   try {
     localStorage.setItem(TOUR_KEY, "1");
   } catch {
     /* ignore */
   }
-  if (secTour) secTour.hidden = true;
+  syncTourChrome();
+}
+
+function restartTour() {
+  try {
+    localStorage.removeItem(TOUR_KEY);
+  } catch {
+    /* ignore */
+  }
+  runTourStep(0);
 }
 
 function paintTourStep() {
   if (!secTour || tourDismissed() || isCascadeEmbed()) {
-    if (secTour) secTour.hidden = true;
+    syncTourChrome();
     return;
   }
   const steps = ui().tourSteps;
   const step = steps[tourStep] || steps[0];
   secTour.hidden = false;
+  if (tourRestartRow) tourRestartRow.hidden = true;
   if (tourKicker) tourKicker.textContent = step.kicker;
   if (tourText) tourText.textContent = step.text;
   if (tourNextBtn) {
@@ -1962,6 +1991,9 @@ if (tourNextBtn) {
     runTourStep(tourStep + 1);
   });
 }
+if (tourRestartBtn) {
+  tourRestartBtn.addEventListener("click", () => restartTour());
+}
 
 const hashRaw = (location.hash || "").replace("#", "");
 const hash = hashRaw === "cascade" ? "global" : hashRaw;
@@ -1976,7 +2008,7 @@ if (!tourDismissed() && !isCascadeEmbed() && initial === "min") {
   runTourStep(0);
 } else {
   activate(initial);
-  if (secTour) secTour.hidden = true;
+  syncTourChrome();
 }
 
 const kernelBadge = document.getElementById("kernel-badge");
@@ -1988,6 +2020,7 @@ if (kernelBadge) {
 window.addEventListener("espura:lang", () => {
   syncColorStrip();
   syncLiveFoldUi();
+  syncTourChrome();
   paintTourStep();
   activate(state.scale);
 });

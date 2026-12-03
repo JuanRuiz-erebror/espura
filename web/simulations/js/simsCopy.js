@@ -344,6 +344,33 @@ export function ui() {
     tourSkip: S("Omitir", "Skip"),
     tourNext: S("Siguiente", "Next"),
     tourDone: S("Listo", "Done"),
+    tourRestart: S("Repetir tour", "Replay tour"),
+    scaleHere: {
+      global: S(
+        "Aquí ves un zoom continuo: del universo a la red Planck.",
+        "Here you see a continuous zoom: from the universe to the Planck lattice."
+      ),
+      min: S(
+        "Aquí ves ondas de tensión en la red fija (las piezas no se mueven).",
+        "Here you see tension waves on a fixed lattice (pieces do not move)."
+      ),
+      atom: S(
+        "Aquí ves el átomo como figuras de onda, no como bolitas.",
+        "Here you see the atom as wave figures, not little balls."
+      ),
+      macro: S(
+        "Aquí ves la gravedad como empuje del espacio hacia la zona más floja.",
+        "Here you see gravity as space pushing into the softer zone."
+      ),
+      bridges: S(
+        "Aquí ves ideas clave de TUEP en demos cortas (c, relojes, fuerzas…).",
+        "Here you see key TUEP ideas in short demos (c, clocks, forces…)."
+      ),
+      falsify: S(
+        "Aquí ves contrastes con datos: cotas, huecos y riesgos F1–F6.",
+        "Here you see data contrasts: bounds, gaps and F1–F6 risks."
+      ),
+    },
     tourSteps: [
       {
         kicker: S("Tour · 1/3", "Tour · 1/3"),
