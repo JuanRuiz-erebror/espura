@@ -24,8 +24,10 @@ A **photon** would not be a separate little ball, but a **packet of cycles**, a 
 
 - **What it is:** a hertzian wave (light, radio…) is a **transverse (dipolar, spin 1)** excitation of $\sigma_{ij}$ that propagates tension (+) / distension (−) at speed $c$ along a chain of faces.
 - **What it is not:** "something travelling through a vacuum"; it is rhythmic distension–compression of Space, with immobile vertices.
-- **Photon:** a packet of $N$ cycles, $E_\gamma=h\nu=\mathcal T_\gamma c^2$, with $\nu=1/(N\Delta\tau)$.
+- **Photon:** a packet of $N$ cycles (finite train), $E_\gamma=h\nu=\mathcal T_\gamma c^2$, with $\nu=1/(N\Delta\tau)$ — not a little ball of light.
 - **Atomic emission:** confined tension (beating between orbitals) released as a free train; $\nu=(E_i-E_f)/h$, as in Bohr–Einstein.
+- **Vs orbital:** the train **travels**; the knot/orbital **stays** (same Space, other regime). Landing FAQ q30–q32.
+- **Grating / double slit:** show **wave** behaviour (interference), not «wave only and nothing else»; single-photon hits rebuild the pattern (QM duality). FAQ q34.
 - **Status:** ontological reinterpretation; Maxwell, charge and the $U(1)$ group have **not** been derived.
 
 ## Where it sits on the path
@@ -185,6 +187,7 @@ Figures are paired with each formula block above; the `wave` demo shows the Hert
 | Classical aether (Michelson–Morley, 1887) | Historical contrast: a **mechanical** medium with velocity relative to the Earth was ruled out. TUEP proposes a lattice with $c$ as the lattice's own maximum, **not** a drag-able fluid; even so, it inherits the experimental pressure (F1, F6). |
 | Special relativity | Predicts isotropy of $c$ and no privileged frame; TUEP must show that a fixed lattice can **hide** this at low energy. |
 | Photon in QFT | A quantum of the electromagnetic field with no rest mass; the "packet of $N$ cycles" reading is an **interpretation**, not a different prediction (for now). |
+| Grating / double slit (wave optics + photons) | Consensus: the pattern needs **phase/superposition** (wave); weak detection shows **localised quanta**. Not a proof that light is «only a wave». TUEP re-reads the train; it does not replace QED. FAQ q34. |
 | Electrodynamics on a lattice / lattice gauge theory | Kinship of method, not of ontology. |
 
 ## Falsifiability and risks

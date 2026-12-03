@@ -19,6 +19,7 @@ Think of a trampoline with a heavy ball: the fabric sinks around it and nearby m
 ## At a glance
 
 - **Idea:** a confined tension $\mathcal{T}$ (matter) "spends" the elastic capacity of the lattice around it and creates a local **underpressure** $P_{\mathrm{esp}}<P_0$. Bodies do not attract each other through action at a distance: the surroundings at basal pressure $P_0$ **push** them toward the pressure valley.
+- **$P_0$ ≠ QFT vacuum:** $P_0$ is the lattice’s mechanical baseline pressure (ψ = 0), not the SM quantum-field vacuum. Landing FAQ q33.
 - **Four levels in this entry:** (1) static mechanics, (2) "quantum" scale with Newtonian form, (3) relativistic scale with effective index and weak-field metric, (4) spin-2 gravitational waves.
 - **Rigid mesh always:** the pressure valley and the waves are tension/distension patterns on faces and edges; $\dot{x}_v=0$.
 - **What is recovered (at the level of a sketch):** Newton's law, gravitational redshift, weak-field metric, lensing and horizon as qualitative limits.

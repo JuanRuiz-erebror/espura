@@ -7,6 +7,8 @@
  *   lang, langEs, langEn     — si hay langEs/langEn → enlaces; si no → botones i18n
  *   pdf, pdfLabel            — enlace PDF (wiki)
  */
+import { mountSiteSearch } from "./site-search.js";
+
 export function mountSiteHeader(el, opts = {}) {
   if (!el) return;
   const base = opts.base == null ? "./" : opts.base;
@@ -106,6 +108,7 @@ export function mountSiteHeader(el, opts = {}) {
       <a href="${link("simulations/")}"${cls("sims")} data-i18n="nav.sims">${labels.sims}</a>
     </nav>
     <div class="top-tools">
+      <div class="site-search-host" data-search-host></div>
       ${langSwitch}
       ${pdf}
       ${github}
@@ -117,6 +120,11 @@ export function mountSiteHeader(el, opts = {}) {
 </header>`.trim();
 
   wireSiteNav(el.querySelector(".top"));
+  mountSiteSearch(el.querySelector("[data-search-host]"), {
+    base: root,
+    lang,
+    lockLang: useLangLinks,
+  });
 
   // Si i18n ya corrió (o el idioma guardado ≠ el del mount), sincronizar textos del header.
   const applyLang = typeof window.applyEspuraLang === "function" ? window.applyEspuraLang : null;

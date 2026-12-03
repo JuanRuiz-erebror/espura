@@ -24,8 +24,10 @@ Un **fotón** no sería una bolita aparte, sino un **paquete de ciclos**, un «t
 
 - **Qué es:** una onda hertziana (luz, radio…) es una excitación **transversal (dipolar, espín 1)** de $\sigma_{ij}$ que propaga tensión (+) / distensión (−) a velocidad $c$ por una cadena de caras.
 - **Qué no es:** «algo que viaja por el vacío»; es distensión–compresión rítmica del Espacio, con vértices inmóviles.
-- **Fotón:** paquete de $N$ ciclos, $E_\gamma=h\nu=\mathcal T_\gamma c^2$, con $\nu=1/(N\Delta\tau)$.
+- **Fotón:** paquete de $N$ ciclos (tren finito), $E_\gamma=h\nu=\mathcal T_\gamma c^2$, con $\nu=1/(N\Delta\tau)$ — no bolita de luz.
 - **Emisión atómica:** tensión confinada (batido entre orbitales) que se libera como tren libre; $\nu=(E_i-E_f)/h$, como en Bohr–Einstein.
+- **Vs orbital:** el tren **viaja**; el nudo/orbital **se queda** (mismo Espacio, otro régimen). FAQ landing q30–q32.
+- **Rejilla / doble rendija:** prueban **onda** (interferencia), no «solo onda y nada más»; con fotones sueltos hay impactos localizados (dualidad MQ). FAQ q34.
 - **Estatus:** reinterpretación ontológica; **no** se han derivado Maxwell, la carga ni el grupo $U(1)$.
 
 ## Dónde encaja en el camino
@@ -185,6 +187,7 @@ Las figuras van emparejadas con cada bloque de fórmulas arriba; la demo `wave` 
 | Éter clásico (Michelson–Morley, 1887) | Contraste histórico: un medio **mecánico** con velocidad relativa a la Tierra fue descartado. TUEP propone una red con $c$ máxima de la propia red, **no** un fluido arrastrable; aun así, hereda la presión experimental (F1, F6). |
 | Relatividad especial | Predice isotropía de $c$ y ausencia de marco privilegiado; TUEP debe mostrar que una red fija puede **ocultarlo** a baja energía. |
 | Fotón en la QFT | Un cuanto del campo electromagnético sin masa en reposo; la lectura «paquete de $N$ ciclos» es una **interpretación**, no una predicción distinta (por ahora). |
+| Rejilla / doble rendija (óptica ondulatoria + fotones) | Consenso: el patrón exige **fase/superposición** (onda); la detección débil muestra **cuantos localizados**. No «prueba que la luz sea solo onda». TUEP relee el tren; no sustituye QED. FAQ q34. |
 | Electrodinámica con red / lattice gauge theory | Parentesco de método, no de ontología. |
 
 ## Falsabilidad y riesgos

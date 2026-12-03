@@ -24,6 +24,7 @@ TUEP speaks of **Space-as-substance**, not of a wind that can be dragged. The me
 - Michelson–Morley is a test to **respect**, not an automatic trophy ([contrast card](../contraste/eter-michelson-morley.md)).
 - In public copy, prefer “Space-as-substance” / “network” / “tension” over “ether.”
 - SpaXium sources may use medium metaphors; TUEP translates them into its own language.
+- Also do not confuse $P_0$ (baseline lattice pressure) with the Standard Model “quantum vacuum”: different readings (FAQ q33).
 
 ## Where it sits
 

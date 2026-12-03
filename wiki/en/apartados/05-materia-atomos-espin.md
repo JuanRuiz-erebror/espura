@@ -25,6 +25,8 @@ For the famous **spin ½**, this page uses an image: something connected to its 
 - **Nucleons:** topological knots (skyrmion-type solitons) of the tension; their identity is fixed by the baryon number $B\in\mathbb Z$. Mass is confined tension $\mathcal T_{\text{knot}}$ (section 06).
 - **Spin ½:** by an anchoring analogy (Dirac belt), the knot recovers its state after $720^\circ$, not $360^\circ$; hence $\Psi(\phi+2\pi)=-\Psi(\phi)$.
 - **Orbitals:** 3D standing modes $\Psi_{n\ell m}=R_{n\ell}(r)\,Y_\ell^m$ of the peripheral excitations: $s$ (spherical pulsation), $p$ (dipole), $d$, $f$.
+- **Vs free train:** orbital/knot localised (mass); free train = light that propagates. FAQ q32.
+- **± charge (reading):** tension state of Space around the figure — not a derived U(1). FAQ q31.
 - **Pauli:** the usual antisymmetrization; in TUEP it is **adopted**, not derived.
 - **Atomic scale:** Planck cells may be hidden in the representation; the field lives in the fixed lattice.
 - **Status:** the most speculative part of the 01–06 block.

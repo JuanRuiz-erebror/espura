@@ -1366,6 +1366,15 @@ function applyGlobal() {
     setHud(scene.hudTitle, scene.hudLine);
     setSimLegend(null);
     setLiveEq(null);
+    // Avisa a la landing: el iframe ya no basta; la cascada está montada.
+    const ping = () => {
+      try {
+        window.parent?.postMessage({ type: "espura-cascade-ready" }, "*");
+      } catch {
+        /* ignore */
+      }
+    };
+    requestAnimationFrame(() => requestAnimationFrame(ping));
   } else {
     applySceneCopy(scene);
     paintGlobalLiveEq(engine.tau ?? 0);

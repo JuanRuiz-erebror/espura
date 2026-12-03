@@ -1355,21 +1355,38 @@ main, footer { position: relative; z-index: 1; }
 }
 
 /* Visión Global embebida (tras Empieza aquí) */
-.vision-copy {
-  max-width: 44rem;
-  display: grid;
-  gap: 0.85rem;
-  margin-bottom: 0.35rem;
+.vision-section.teach h2 {
+  text-align: center;
 }
-.vision-section .section-lede {
+.vision-copy {
+  max-width: 42rem;
+  width: 100%;
+  display: grid;
+  gap: 0.95rem;
+  margin: 0 auto 0.35rem;
+  text-align: justify;
+  text-wrap: pretty;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+.vision-section .section-lede,
+.vision-section.teach .section-lede {
   max-width: none;
-  margin-bottom: 0;
+  margin: 0;
+  text-align: justify;
+  text-wrap: pretty;
+  hyphens: auto;
+  -webkit-hyphens: auto;
 }
 .vision-reflect {
   margin: 0;
   color: var(--muted);
   font-size: 1.02rem;
-  line-height: 1.6;
+  line-height: 1.65;
+  text-align: justify;
+  text-wrap: pretty;
+  hyphens: auto;
+  -webkit-hyphens: auto;
 }
 .vision-reflect strong {
   color: var(--ink);
@@ -1394,19 +1411,38 @@ main, footer { position: relative; z-index: 1; }
 .cascade-frame__placeholder {
   position: absolute;
   inset: 0;
-  z-index: 1;
+  z-index: 2;
   display: grid;
   place-items: center;
+  justify-items: center;
+  gap: 0.85rem;
   padding: 1rem;
-  color: rgba(180, 200, 215, 0.75);
+  color: rgba(180, 200, 215, 0.82);
   font-family: Outfit, "Source Sans 3", system-ui, sans-serif;
   font-size: 0.95rem;
   letter-spacing: 0.02em;
   pointer-events: none;
-  transition: opacity 0.35s ease;
+  background:
+    radial-gradient(ellipse at 50% 40%, rgba(8, 16, 22, 0.55), rgba(5, 10, 14, 0.88) 70%);
+  transition: opacity 0.45s ease, visibility 0.45s ease;
+}
+.cascade-frame__spinner {
+  width: 1.65rem;
+  height: 1.65rem;
+  border: 2px solid rgba(126, 182, 201, 0.22);
+  border-top-color: rgba(212, 163, 90, 0.9);
+  border-radius: 50%;
+  animation: cascade-spin 0.85s linear infinite;
+}
+@keyframes cascade-spin {
+  to { transform: rotate(360deg); }
+}
+.cascade-frame.is-booting .cascade-frame__placeholder span::after {
+  content: "";
 }
 .cascade-frame.is-ready .cascade-frame__placeholder {
   opacity: 0;
+  visibility: hidden;
 }
 .cascade-frame__iframe {
   display: block;
@@ -1804,9 +1840,14 @@ footer p { margin: 0; }
   .sources,
   .status-row,
   .faq details,
-  .contact-copy {
+  .contact-copy,
+  .vision-copy,
+  .vision-section .section-lede,
+  .vision-section.teach .section-lede,
+  .vision-reflect {
     text-align: left;
     text-wrap: pretty;
+    hyphens: manual;
   }
   .pillars,
   .sim-grid,

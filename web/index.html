@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="site-header.css?v=github1" />
-  <link rel="stylesheet" href="styles.css?v=wiki-tetra1" />
+  <link rel="stylesheet" href="site-header.css?v=search3" />
+  <link rel="stylesheet" href="styles.css?v=vision-j1" />
   <script type="importmap">
   {
     "imports": {
@@ -109,8 +109,9 @@
           </p>
         </div>
         <div class="cascade-frame" data-cascade-embed>
-          <div class="cascade-frame__placeholder" data-cascade-ph aria-hidden="true">
-            <span data-i18n="vision.loading">Cargando Visión Global…</span>
+          <div class="cascade-frame__placeholder" data-cascade-ph role="status" aria-live="polite">
+            <span class="cascade-frame__spinner" aria-hidden="true"></span>
+            <span data-cascade-ph-label data-i18n="vision.loading">Cargando Visión Global…</span>
           </div>
           <iframe
             class="cascade-frame__iframe"
@@ -873,20 +874,20 @@
           y lo que sigue abierto — sin maquillar el estatus hipotético.
         </p>
         <div class="faq-list">
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q1">
             <summary data-i18n="faq.q1">¿TUEP está demostrada o validada?</summary>
             <div class="faq-a" data-i18n="faq.a1" data-i18n-html>
               <strong>No.</strong> Es una hipótesis formalizada (axiomas, ecuaciones esquemáticas, F1–F6).
               No sustituye al Modelo Estándar ni a la Relatividad General. Las simulaciones son didácticas, no evidencia.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q2">
             <summary data-i18n="faq.q2">¿Por qué disfenoides y no tetraedros regulares?</summary>
             <div class="faq-a" data-i18n="faq.a2">
               El tetraedro regular no puede llenar el espacio euclídeo sin huecos. El disfenoides tetragonal sí forma un panal monohedral cerrado (cara–cara). Por eso TUEP lo elige como ladrillo: coherencia geométrica bajo los axiomas, no un gusto estético.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q3">
             <summary data-i18n="faq.q3">¿Por qué existe el Espacio?</summary>
             <div class="faq-a">
               <span class="faq-tag" data-i18n="faq.tag.open">Pregunta abierta</span>
@@ -895,7 +896,7 @@
               </p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q4">
             <summary data-i18n="faq.q4">¿De dónde sale el «latido» o ciclo τ (el tiempo)?</summary>
             <div class="faq-a">
               <span class="faq-tag" data-i18n="faq.tag.postulate">Postulado</span>
@@ -905,38 +906,38 @@
               </p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q5">
             <summary data-i18n="faq.q5">¿La gravedad es atracción o empuje del Espacio?</summary>
             <div class="faq-a" data-i18n="faq.a5" data-i18n-html>
               En TUEP (hipótesis): la materia es tensión confinada que deja un valle de <strong>subpresión</strong>;
               el entorno a presión normal <strong>empuja</strong> los cuerpos hacia ese valle (−∇P). Reproduce la forma newtoniana en campo débil; no es aún RG completa.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q6">
             <summary data-i18n="faq.q6">¿Qué es un átomo o la masa en este marco?</summary>
             <div class="faq-a" data-i18n="faq.a6">
               Lectura didáctica: la masa ≈ nudo de tensión que no se dispersa (subpresión local); los orbitales ≈ modos estacionarios / trenes enrollados a frecuencias de nivel. Es puente cualitativo a la MQ de un electrón, no un cálculo de espectro desde primeros principios.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q7">
             <summary data-i18n="faq.q7">¿Qué es la «ley de los topes»?</summary>
             <div class="faq-a" data-i18n="faq.a7" data-i18n-html>
               Intuición de fuentes (SpaXium): ningún efecto natural corre al infinito — velocidad, capas atómicas, estados, alcance… presentan <strong>topes</strong>. En TUEP eso se formaliza en parte: salto ≤ 1 celda por ciclo → <em>c ≡ ℓ<sub>P</sub>/Δτ</em>; magnitudes de red en ℕ; sin continuum lineal hasta ∞. El resto (alcance finito de G, topes de capas) sigue como hipótesis cualitativa, no como tabla medida.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q8">
             <summary data-i18n="faq.q8">¿Por qué una partícula no puede ir a la velocidad de la luz?</summary>
             <div class="faq-a" data-i18n="faq.a8" data-i18n-html>
               En el relato TUEP: un nudo de masa gasta presupuesto de actualización por ciclo en mantenerse y trasladarse; c es el máximo de un salto de celda por τ. Una configuración «enrollada» no puede usar todo el presupuesto solo en traslación como un tren libre. Es coherencia interna del modelo, no una prueba experimental nueva.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q9">
             <summary data-i18n="faq.q9">¿Temperatura y cambios de estado: por qué hay saltos?</summary>
             <div class="faq-a" data-i18n="faq.a9" data-i18n-html>
               Lectura didáctica (inspiración SpaXium + red TUEP): la temperatura es agitación de patrones de materia; el calor no es un fluido que «viaja» por el vacío. Al acumular excitación, el régimen de tensión salta (líquido→gas, aislante→conductor…) cuando se cruza un <strong>tope</strong> de estabilidad — no un continuo de estados intermedios. El cero absoluto es un límite asintótico; en la red queda un suelo residual de actividad mínima. Hipótesis cualitativa, no termodinámica calibrada.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q10">
             <summary data-i18n="faq.q10">¿Cómo explica TUEP la expansión del universo?</summary>
             <div class="faq-a">
               <span class="faq-tag" data-i18n="faq.tag.open">Pregunta abierta</span>
@@ -945,19 +946,19 @@
               </p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q11">
             <summary data-i18n="faq.q11">¿Qué es un agujero negro en este marco?</summary>
             <div class="faq-a" data-i18n="faq.a11" data-i18n-html>
               Lectura didáctica: un dominio de <strong>subpresión extrema</strong> donde la tensión confinada es tan densa que la luz (trenes libres) no escapa del valle −∇P. Las demos de la consola son visuales, no dinámica de horizontes ni termodinámica de Hawking. Falta el tratamiento RG completo.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q12">
             <summary data-i18n="faq.q12">¿Y una estrella de neutrones?</summary>
             <div class="faq-a" data-i18n="faq.a12">
               Como hipótesis cualitativa: materia en un régimen de tensión casi al límite de colapso (nudo densísimo, no aún horizonte). TUEP no calcula masas de Tolman–Oppenheimer–Volkoff ni ecuaciones de estado nucleares; solo sitúa esos objetos en la misma escala de subpresión que la gravedad.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q13">
             <summary data-i18n="faq.q13">¿Cómo encaja el entrelazamiento cuántico?</summary>
             <div class="faq-a">
               <span class="faq-tag" data-i18n="faq.tag.open">Pregunta abierta</span>
@@ -966,7 +967,7 @@
               </p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q14">
             <summary data-i18n="faq.q14">¿Hay Big Bang o singularidad inicial en TUEP?</summary>
             <div class="faq-a">
               <span class="faq-tag" data-i18n="faq.tag.open">Pregunta abierta</span>
@@ -975,19 +976,19 @@
               </p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q15">
             <summary data-i18n="faq.q15">¿La gravedad llega al infinito?</summary>
             <div class="faq-a" data-i18n="faq.a15" data-i18n-html>
               En el límite newtoniano débil TUEP recupera ~1/r² (esquema). SpaXium afirma además un <strong>tope de influencia</strong>: el valle de subpresión avanza a saltos y, bajo cierto umbral, no «engendra» la siguiente franja. Eso choca con el alcance infinito del potencial clásico; en Espura queda como hipótesis abierta — no hay radio de corte medido ni contraste cosmológico cerrado.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q16">
             <summary data-i18n="faq.q16">¿El calor viaja por el vacío a la velocidad de la luz?</summary>
             <div class="faq-a" data-i18n="faq.a16" data-i18n-html>
               Distinción didáctica: la <strong>luz</strong> son trenes libres (ondas hertzianas) que sí se propagan a ≤ c. El <strong>calor</strong> es agitación mecánica de materia; sin moléculas/nudos que lo porten no atraviesa el vacío. Lo que llega del Sol como «calor radiante» es información electromagnética que, al absorberse, agita la materia local. Coherente con el tope de velocidad para patrones masivos; no sustituye la radiometría estándar.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q17">
             <summary data-i18n="faq.q17">¿Cómo se representan los campos eléctrico y magnético?</summary>
             <div class="faq-a">
               <span class="faq-tag" data-i18n="faq.tag.postulate">Postulado</span>
@@ -996,7 +997,7 @@
               </p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q18">
             <summary data-i18n="faq.q18">¿Qué «ven» los colisionadores si no hay partículas-bolita?</summary>
             <div class="faq-a">
               <span class="faq-tag" data-i18n="faq.tag.open">Pregunta abierta</span>
@@ -1005,13 +1006,13 @@
               </p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q19">
             <summary data-i18n="faq.q19">¿El reposo es «presión cero» o vacío vacío?</summary>
             <div class="faq-a" data-i18n="faq.a19" data-i18n-html>
               <strong>No.</strong> En TUEP el reposo es presión basal uniforme P₀: la red está «tensa» pero equilibrada. ψ = 0 no significa «sin Espacio», sino sin ondas.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q20">
             <summary data-i18n="faq.q20">¿Quién activa la primera tensión?</summary>
             <div class="faq-a">
               <span class="faq-tag" data-i18n="faq.tag.open">Pregunta abierta</span>
@@ -1020,25 +1021,25 @@
               </p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q21">
             <summary data-i18n="faq.q21">¿Las piezas de la red se mueven?</summary>
             <div class="faq-a" data-i18n="faq.a21" data-i18n-html>
               <strong>No.</strong> Vértices fijos. Solo cambia el patrón de tensión — como una ola en el estadio.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q22">
             <summary data-i18n="faq.q22">¿Qué demuestra la simulación?</summary>
             <div class="faq-a" data-i18n="faq.a22" data-i18n-html>
               Coherencia numérica y pedagogía — no validación empírica. El sello EXACTO / PARCIAL / METÁFORA lo deja explícito.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q23">
             <summary data-i18n="faq.q23">¿Qué significa EXACTO, PARCIAL y METÁFORA?</summary>
             <div class="faq-a" data-i18n="faq.a23" data-i18n-html>
               EXACTO = sigue la fórmula; PARCIAL = números reales con dibujo simplificado; METÁFORA = imagen orientativa.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q24">
             <summary data-i18n="faq.q24">Si la red tiene ejes, ¿no rompe la relatividad?</summary>
             <div class="faq-a">
               <span class="faq-tag" data-i18n="faq.tag.open">Pregunta abierta</span>
@@ -1047,34 +1048,64 @@
               </p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q25">
             <summary data-i18n="faq.q25">¿Cómo se genera una onda a partir de tensiones en disfenoides?</summary>
             <div class="faq-a" data-i18n="faq.a25" data-i18n-html>
               La geometría no se ondula. Cada celda actualiza ψ con sus 4 vecinas; el cúmulo +/− se releva como ola del estadio. Demo: Planck · Red elástica.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q26">
             <summary data-i18n="faq.q26">¿Espura es lo mismo que SpaXium?</summary>
             <div class="faq-a" data-i18n="faq.a26" data-i18n-html>
               No. Espura = proyecto; TUEP = formalismo; SpaXium = fuente de intuición citada, no la marca.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q27">
             <summary data-i18n="faq.q27">¿Qué es la luz en este marco?</summary>
             <div class="faq-a" data-i18n="faq.a27" data-i18n-html>
               Tren libre de tensión / distensión (modo transversal) con tope c. Maxwell completo sigue abierto.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q28">
             <summary data-i18n="faq.q28">¿Qué es la materia oscura aquí?</summary>
             <div class="faq-a" data-i18n="faq.a28" data-i18n-html>
               Tensión que empuja el espacio sin emitir luz. Lectura didáctica, no ajuste cosmológico.
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" id="faq-q29">
             <summary data-i18n="faq.q29">¿Qué es la inercia en TUEP?</summary>
             <div class="faq-a" data-i18n="faq.a29" data-i18n-html>
               Masa ≈ tensión acumulada: cuesta más acelerarla; al frenar se reparte a vecinos. Puente a E=𝒯·c².
+            </div>
+          </details>
+          <details class="faq-item" id="faq-q30">
+            <summary data-i18n="faq.q30">¿Qué es un fotón / tren finito?</summary>
+            <div class="faq-a" data-i18n="faq.a30" data-i18n-html>
+              Paquete finito de ciclos de tensión / distensión — no una bolita de luz. No sustituye QED.
+            </div>
+          </details>
+          <details class="faq-item" id="faq-q31">
+            <summary data-i18n="faq.q31">¿Por qué hay carga + y −?</summary>
+            <div class="faq-a" data-i18n="faq.a31" data-i18n-html>
+              Lectura didáctica: +/− = estado de tensión del Espacio alrededor de la figura de onda, no etiqueta U(1).
+            </div>
+          </details>
+          <details class="faq-item" id="faq-q32">
+            <summary data-i18n="faq.q32">¿Qué diferencia un orbital de un tren libre?</summary>
+            <div class="faq-a" data-i18n="faq.a32" data-i18n-html>
+              Tren libre viaja; orbital/nudo se queda localizado. Misma red, distinto régimen.
+            </div>
+          </details>
+          <details class="faq-item" id="faq-q33">
+            <summary data-i18n="faq.q33">¿El vacío cuántico del Modelo Estándar es el mismo que P₀?</summary>
+            <div class="faq-a" data-i18n="faq.a33" data-i18n-html>
+              No. P₀ es presión basal mecánica de la red; el vacío QFT es otro concepto. Hipótesis vs consenso.
+            </div>
+          </details>
+          <details class="faq-item" id="faq-q34">
+            <summary data-i18n="faq.q34">¿La rejilla / doble rendija prueba que la luz es solo onda?</summary>
+            <div class="faq-a" data-i18n="faq.a34" data-i18n-html>
+              No. La rejilla muestra onda (interferencia); con fotones sueltos hay impactos localizados que reconstruyen el patrón. Dualidad = consenso MQ; TUEP lo relee como tren, sin sustituirlo.
             </div>
           </details>
         </div>
@@ -1140,14 +1171,14 @@
     </div>
   </div>
 
-  <script type="module" src="site-header.js?v=lang2"></script>
+  <script type="module" src="site-header.js?v=search1"></script>
   <script src="motion.js" defer></script>
-  <script src="i18n.js?v=faq-wave1" defer></script>
+  <script src="i18n.js?v=faq-q34" defer></script>
   <script src="contact.js" defer></script>
   <script src="axioms.js" defer></script>
   <script src="lightbox.js" defer></script>
   <script src="mesh-bg.js" defer></script>
   <script type="module" src="wave-demo.js"></script>
-  <script type="module" src="cascade-embed.js?v=1"></script>
+  <script type="module" src="cascade-embed.js?v=vision-j1"></script>
 </body>
 </html>

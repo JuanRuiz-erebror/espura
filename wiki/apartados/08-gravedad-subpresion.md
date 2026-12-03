@@ -19,6 +19,7 @@ Piensa en una cama elástica con una bola pesada: la tela se hunde alrededor y l
 ## En una mirada
 
 - **Idea:** una tensión confinada $\mathcal{T}$ (materia) «gasta» capacidad elástica de la red a su alrededor y crea una **subpresión** local $P_{\mathrm{esp}}<P_0$. Los cuerpos no se atraen por acción a distancia: el entorno a presión basal $P_0$ los **empuja** hacia el valle de presión.
+- **$P_0$ ≠ vacío QFT:** $P_0$ es presión basal mecánica de la red (ψ = 0), no el vacío de campos cuánticos del ME. FAQ landing q33.
 - **Cuatro niveles del apartado:** (1) mecánica estática, (2) escala «cuántica» con forma newtoniana, (3) escala relativista con índice efectivo y métrica débil, (4) ondas gravitatorias de espín 2.
 - **Malla rígida siempre:** el valle de presión y las ondas son patrones de tensión/distensión en caras y aristas; $\dot{x}_v=0$.
 - **Qué se recupera (a nivel de esquema):** ley de Newton, corrimiento al rojo gravitatorio, métrica de campo débil, lente y horizonte como límites cualitativos.

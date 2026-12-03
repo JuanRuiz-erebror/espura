@@ -78,6 +78,7 @@
       "vision.reflect":
         "Esta animación recorre ese hilo de un solo tirón: del horizonte cósmico —lo más lejos que podemos imaginar— hasta la <strong>distancia de Planck</strong>, la escala más pequeña con sentido físico conocido (~10<sup>−35</sup>&nbsp;m), donde la idea de un continuo suave deja de bastar. No se trata de llenar el espacio con objetos cada vez más diminutos. La pregunta de fondo es otra: ¿y si el espacio fuera lo único que hay?",
       "vision.loading": "Cargando Visión Global…",
+      "vision.booting": "Preparando la animación…",
       "vision.iframe.aria": "Animación Visión Global: del universo a la red Planck",
       "vision.caption":
         "Hipotético · el mismo espacio, a todas las escalas · abre a pantalla completa para explorar",
@@ -394,6 +395,21 @@
       "faq.q29": "¿Qué es la inercia en TUEP?",
       "faq.a29":
         "Hipótesis: la «masa» es tensión acumulada en un nudo. Cuanta más tensión lleva el patrón, más presupuesto de ciclo gasta en mantenerse y más le cuesta acelerar; al frenar, esa tensión se reparte a vecinos. Puente a E = 𝒯·c² sin partícula puntual. Didáctico — no mecánica relativista completa.",
+      "faq.q30": "¿Qué es un fotón / tren finito?",
+      "faq.a30":
+        "Hipótesis: un <strong>paquete de ciclos</strong> de tensión / distensión (tren hertziano) con duración finita — no una bolita de luz. La energía se lee E = hν (o N ciclos × presupuesto de red); la polarización, el modo transversal de σ<sub>ij</sub>. No sustituye QED: no hay amplitudes ni estadística de fotones derivadas. Wiki: <a href=\"wiki/pages/04-ondas-hertzianas.html\">04 · Ondas hertzianas</a>.",
+      "faq.q31": "¿Por qué hay carga + y −?",
+      "faq.a31":
+        "Lectura didáctica: la «carga» no es una etiqueta pegada a una bolita, sino el <strong>estado de tensión del Espacio alrededor</strong> de una figura de onda. Un tren abierto que <em>expulsa</em> presión se lee como (−); un nudo que <em>concentra</em> tensión, como (+). Es ontología SpaXium→TUEP, <strong>no</strong> la carga de Maxwell/QED ni el grupo U(1) derivado.",
+      "faq.q32": "¿Qué diferencia un orbital de un tren libre?",
+      "faq.a32":
+        "Un <strong>tren libre</strong> (luz) viaja y se propaga. Un <strong>orbital / nudo</strong> es un patrón que se mantiene localizado (estacionario o enrollado) y no se dispersa como onda libre: gasta presupuesto de ciclo en «seguir siendo» masa. Misma red; distinto régimen de tensión. Demo: consola · Átomo vs Planck · Viajero.",
+      "faq.q33": "¿El vacío cuántico del Modelo Estándar es el mismo que P₀?",
+      "faq.a33":
+        "<strong>No son lo mismo.</strong> En el ME/QFT el «vacío» es el estado de menor energía de campos cuánticos (con fluctuaciones, energía de punto cero, etc.). En TUEP, <code>P₀</code> es la <strong>presión basal</strong> de la red de Espacio — un vacío <em>mecánico</em> equilibrado (ψ = 0), no un mar de partículas virtuales. Hablar de equivalencia sería una especulación; hoy son lecturas distintas. Hipótesis vs consenso.",
+      "faq.q34": "¿La rejilla / doble rendija prueba que la luz es solo onda?",
+      "faq.a34":
+        "<strong>No.</strong> La <strong>rejilla</strong> (o la doble rendija) demuestra comportamiento <strong>ondulatorio</strong>: interferencia y difracción encajan con fase y superposición. Eso no prueba que la luz sea «solo onda» y nada más. Con luz muy débil (casi un fotón a la vez) se ven <strong>impactos localizados</strong> que, acumulados, reconstruyen el patrón — lectura estándar de la dualidad onda–partícula en MQ/QED. La rejilla refuerza el lado onda; la detección cuantizada, el lado «partícula». En TUEP (hipótesis) la luz se lee como tren de tensión en la red — más onda de Espacio que bolita — <strong>sin sustituir</strong> ese consenso. Wiki: <a href=\"wiki/pages/04-ondas-hertzianas.html\">04 · Ondas hertzianas</a>.",
       "faq.more": "Leer limitaciones en la wiki",
       "faq.f": "Criterios F1–F6",
       "nav.contact": "Contacto",
@@ -531,6 +547,7 @@
       "vision.reflect":
         "This animation follows that thread in one continuous dive: from the cosmic horizon —as far as we can imagine— down to the <strong>Planck length</strong>, the smallest scale with known physical meaning (~10<sup>−35</sup>&nbsp;m), where a smooth continuum stops being enough. It is not about packing space with ever-tinier objects. The deeper question is another: what if space is all there is?",
       "vision.loading": "Loading Global Vision…",
+      "vision.booting": "Preparing the animation…",
       "vision.iframe.aria": "Global Vision animation: from the universe to the Planck lattice",
       "vision.caption":
         "Hypothetical · the same space at every scale · open full screen to explore",
@@ -848,6 +865,21 @@
       "faq.q29": "What is inertia in TUEP?",
       "faq.a29":
         "Hypothesis: «mass» is tension stored in a knot. The more tension the pattern carries, the more cycle budget it spends to maintain itself and the harder it is to accelerate; when braking, that tension spreads to neighbours. Bridge to E = 𝒯·c² without a point particle. Didactic — not full relativistic mechanics.",
+      "faq.q30": "What is a photon / finite train?",
+      "faq.a30":
+        "Hypothesis: a <strong>finite packet of cycles</strong> of tension / distension (Hertzian train) — not a little ball of light. Energy is read as E = hν (or N cycles × lattice budget); polarisation, the transverse σ<sub>ij</sub> mode. It does not replace QED: no derived amplitudes or photon statistics. Wiki: <a href=\"wiki/pages/04-ondas-hertzianas.html\">04 · Hertzian waves</a>.",
+      "faq.q31": "Why is there + and − charge?",
+      "faq.a31":
+        "Didactic reading: «charge» is not a sticker on a little ball, but the <strong>tension state of the Space around</strong> a wave figure. An open train that <em>expels</em> pressure is read as (−); a knot that <em>concentrates</em> tension, as (+). SpaXium→TUEP ontology — <strong>not</strong> Maxwell/QED charge nor a derived U(1).",
+      "faq.q32": "How does an orbital differ from a free train?",
+      "faq.a32":
+        "A <strong>free train</strong> (light) travels and spreads. An <strong>orbital / knot</strong> is a pattern that stays localised (standing or coiled) and does not disperse like a free wave: it spends cycle budget on «keeping being» mass. Same lattice; different tension regime. Demo: console · Atom vs Planck · Travelling.",
+      "faq.q33": "Is the Standard Model quantum vacuum the same as P₀?",
+      "faq.a33":
+        "<strong>They are not the same.</strong> In the SM/QFT the «vacuum» is the lowest-energy state of quantum fields (with fluctuations, zero-point energy, etc.). In TUEP, <code>P₀</code> is the lattice’s <strong>baseline pressure</strong> — a balanced <em>mechanical</em> vacuum (ψ = 0), not a sea of virtual particles. Equating them would be speculation; today they are different readings. Hypothesis vs consensus.",
+      "faq.q34": "Does the grating / double slit prove light is only a wave?",
+      "faq.a34":
+        "<strong>No.</strong> A <strong>diffraction grating</strong> (or the double slit) shows <strong>wave</strong> behaviour: interference and diffraction fit phase and superposition. That does <em>not</em> prove light is «only a wave» and nothing else. With very weak light (nearly one photon at a time) one sees <strong>localised hits</strong> that, piled up, rebuild the pattern — the standard wave–particle reading in QM/QED. The grating backs the wave side; quantised detection, the «particle» side. In TUEP (hypothesis) light is read as a tension train on the lattice — more Space-wave than little ball — <strong>without replacing</strong> that consensus. Wiki: <a href=\"wiki/pages/04-ondas-hertzianas.html\">04 · Hertzian waves</a>.",
       "faq.more": "Read limitations in the wiki",
       "faq.f": "Criteria F1–F6",
       "nav.contact": "Contact",

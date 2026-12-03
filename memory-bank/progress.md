@@ -55,6 +55,9 @@
 - [x] Sim **mecánica de red** (elasticMesh + consola multiacceso + nota PDF)
 - [x] Mecánica v1.1 documentada: nota + wiki 03/Lorentz/Presente + informe §6.5 + PDFs (03/12/2026)
 - [x] Consola guide1 + FAQ q19–q24 (tour, live fold, colores, toast)
+- [x] FAQ q30–q33 (fotón, carga ±, orbital vs tren, P₀≠vacío QFT) + wiki 04/05/08/éter ES·EN + rebuild HTML/PDF
+- [x] FAQ q34 (rejilla/doble rendija ≠ «solo onda») + wiki 04 contraste ES·EN
+- [x] Buscador global header (wiki + FAQ + web + sims) con dropdown y `search-index.json`
 - [x] Contacto landing → SQLite (`data/contact.db`) + `serve.py` / `scripts/list_contacts.py`
 - [x] Sim AH: zooms 2D/3D independientes; lapso α en horizonte 2D; RT lente 3D esquemático (`horizonWell.js`)
 - [x] Escala Puentes TUEP: tope c, dilatación τ, σᵢⱼ, entrelazo, materia oscura (`tuepBridges.js`)

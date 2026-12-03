@@ -644,6 +644,14 @@ def main() -> int:
     for lang in ("es", "en"):
         total += build_lang(lang, entries)
     print(f"Built {total} pages (ES+EN)")
+
+    try:
+        from build_search_index import main as build_search
+
+        build_search()
+    except Exception as exc:  # noqa: BLE001
+        print(f"WARN search-index: {exc}", file=sys.stderr)
+
     return 0
 
 

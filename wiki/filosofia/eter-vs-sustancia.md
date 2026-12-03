@@ -24,6 +24,7 @@ TUEP habla de **Espacio-sustancia**, no de un viento que se pueda arrastrar. La 
 - Michelson–Morley es una prueba a **respetar**, no un trofeo automático ([ficha de contraste](../contraste/eter-michelson-morley.md)).
 - En texto público, preferir «Espacio-sustancia» / «red» / «tensión» frente a «éter».
 - Las fuentes SpaXium pueden usar metáforas de medio; TUEP las traduce a su propio lenguaje.
+- Tampoco confundir $P_0$ (presión basal de la red) con el «vacío cuántico» del Modelo Estándar: son lecturas distintas (FAQ q33).
 
 ## Dónde encaja
 

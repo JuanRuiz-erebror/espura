@@ -25,6 +25,8 @@ Para el famoso **espín ½**, esta página usa una imagen: algo conectado a su e
 - **Nucleones:** nudos topológicos (solitones tipo skyrmión) de la tensión; su identidad la fija el número bariónico $B\in\mathbb Z$. La masa es tensión confinada $\mathcal T_{\text{nudo}}$ (apartado 06).
 - **Espín ½:** por analogía de anclaje (cinturón de Dirac), el nudo recupera su estado tras $720^\circ$, no $360^\circ$; así $\Psi(\phi+2\pi)=-\Psi(\phi)$.
 - **Orbitales:** modos estacionarios 3D $\Psi_{n\ell m}=R_{n\ell}(r)\,Y_\ell^m$ de las excitaciones periféricas: $s$ (pulsación esférica), $p$ (dipolo), $d$, $f$.
+- **Vs tren libre:** orbital/nudo localizado (masa); tren libre = luz que se propaga. FAQ q32.
+- **Carga ± (lectura):** estado de tensión del Espacio alrededor de la figura — no U(1) derivado. FAQ q31.
 - **Pauli:** antisimetrización habitual; en TUEP **se adopta**, no se deduce.
 - **Escala atómica:** las celdas de Planck pueden ocultarse en la representación; el campo vive en la red fija.
 - **Estatus:** parte más especulativa del bloque 01–06.
