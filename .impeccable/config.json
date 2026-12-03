@@ -35,6 +35,15 @@
         ],
         "createdAt": "2026-11-30T15:01:34.063Z",
         "reason": "consola de sims: chips con glow sutil ya establecidos en el design system de la consola"
+      },
+      {
+        "rule": "overused-font",
+        "value": "space grotesk",
+        "files": [
+          "web/font-preview.html"
+        ],
+        "createdAt": "2026-12-03T16:13:26.454Z",
+        "reason": "Página de comparación de tipografías: Space Grotesk es una opción a evaluar, no la tipografía del producto"
       }
     ]
   }

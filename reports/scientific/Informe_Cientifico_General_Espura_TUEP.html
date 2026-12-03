@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"/>
-<title>Informe Científico Completo — Espura / TUEP v3.1</title>
+<title>Informe Científico General — Espura / TUEP</title>
 <script>
 window.MathJax = {
   tex: {inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']]},
@@ -108,20 +108,20 @@ window.MathJax = {
   </div>
   <div class="meta">
     <table>
-      <tr><td>Documento</td><td>Informe Científico Completo — Versión 3.1 (rev. 30/11/2026 marca Espura + candidatura; rev. 02/12/2026 ruta Lorentz efectivo + $\sigma$)</td></tr>
+      <tr><td>Documento</td><td><strong>Informe Científico General</strong> Espura / TUEP (rev. 03/12/2026: mecánica de red, Lorentz efectivo, dualidad / rejilla, $P_0$ vs vacío QFT)</td></tr>
       <tr><td>Proyecto / formalismo</td><td><strong>Espura</strong> (marca pública) · <strong>TUEP</strong> (Teoría Unificada del Espacio Puro)</td></tr>
       <tr><td>Clasificación</td><td>Propuesta teórica hipotética para análisis y falsabilidad experimental</td></tr>
       <tr><td>Inspiración citada</td><td>SpaXium / Mágnum Astron — ontología del Espacio-sustancia; <em>no</em> afiliación ni marca del proyecto</td></tr>
       <tr><td>Unidad primordial</td><td>Disfenoides tetragonal (tetragonal disphenoid)</td></tr>
       <tr><td>Ecuación maestra</td><td>$E=\mathcal{T}\,(l_P/\Delta\tau)^2 \equiv \mathcal{T}\,c^2$</td></tr>
-      <tr><td>Fecha</td><td>30 de noviembre de 2026 · revisión 2 de diciembre de 2026</td></tr>
+      <tr><td>Fecha</td><td>Revisión 3 de diciembre de 2026</td></tr>
       <tr><td>Estado</td><td>Memoria formal para revisión; <em>no</em> constituye resultado experimental validado</td></tr>
     </table>
   </div>
   <p class="center small" style="margin-top:12mm;">Este documento debe leerse como formalización matemática abierta a crítica,<br/>no como sustituto del Modelo Estándar ni de la Relatividad General.</p>
 </section>
 
-<header class="running">Espura / TUEP v3.1 · Informe científico completo para comité · Confidencialidad según protocolo del comité receptor</header>
+<header class="running">Espura / TUEP · Informe Científico General para comité · Confidencialidad según protocolo del comité receptor</header>
 
 <div class="disclaimer">
   <strong>Nota metodológica obligatoria.</strong> El presente informe pertenece al proyecto <strong>Espura</strong> y formaliza el marco <strong>TUEP</strong> con el lenguaje de la física matemática contemporánea (redes discretas, solitones de Skyrme, tensores elásticos, gravedad análoga / métricas acústicas, Shape Dynamics). La arquitectura se <em>inspira</em> en la intuición de SpaXium (Espacio como única sustancia, sin vacío absoluto, tiempo no dimensional), pero <strong>no la copia como dogma</strong>: la actualiza y la traduce a axiomas, geometría, dinámica y criterios F1–F6 para poder <em>estudiar su validez</em> frente al avance científico acumulado en física, cosmología y cosmogonía. Las ecuaciones son <em>consistentes internamente</em> como modelo; su correspondencia con la naturaleza queda sujeta a los criterios de falsabilidad del §15 (tabla F1–F6). Donde se invocan resultados académicos (LQG, CDT, teorema de Bell, LIGO, Fermi-LAT), se hace a título de contraste o préstamo matemático, <strong>no</strong> de aval institucional a SpaXium ni de validación empírica de TUEP.
@@ -140,7 +140,15 @@ window.MathJax = {
     <strong>Candidatura a la unificación (argumento de fundamento, no probabilidad medida).</strong>
     Entre los programas que aspiran a unificar la física, Espura sostiene que TUEP reúne hoy el mejor fundamento metodológico: (a) <em>economía ontológica</em> —una sola sustancia y un solo $\sigma_{ij}$—; (b) <em>continuidad con lo contrastado</em> —lecturas de Newton, Planck, Maxwell y Einstein en el límite adecuado—; (c) <em>falsabilidad explícita</em> —F1–F6—; (d) la gravedad como cuarto régimen de la misma red, no como anexo al Modelo Estándar. Esto <strong>no</strong> es victoria empírica: si otro marco cumple mejor esos filtros, Espura cede el puesto.
   </p>
-  <p><strong>Palabras clave:</strong> Espura; TUEP; espacio cuantizado; disfenoides tetragonal; SpaXium (fuente citada); unificación de fuerzas; presión espacial; solitones topológicos; presente absoluto; gravedad emergente; ondas hertzianas; falsabilidad F1–F6.</p>
+  <p>
+    <strong>Novedades de esta revisión (03/12/2026):</strong>
+    (i) demostración numérica auditable de la Eq.&nbsp;6 en panal BCC (§6.5; cúmulo→tren);
+    (ii) ruta Lorentz efectivo + $\sigma$ con contrato P6 (§12.1);
+    (iii) lectura honesta de la dualidad onda–partícula / rejilla (§7.5);
+    (iv) $P_0$ ≠ vacío QFT del ME (§16);
+    (v) contraste geométrico con tetraedros en GQ (material wiki auxiliar).
+  </p>
+  <p><strong>Palabras clave:</strong> Espura; TUEP; espacio cuantizado; disfenoides tetragonal; SpaXium (fuente citada); unificación de fuerzas; presión espacial; solitones topológicos; presente absoluto; gravedad emergente; ondas hertzianas; falsabilidad F1–F6; Lorentz efectivo; mecánica de red.</p>
 </section>
 
 <section class="toc" id="indice">
@@ -468,7 +476,22 @@ Existen panales euclidianos formados exclusivamente por tetraedros congruentes (
 
 <h3>6.5 Demostración numérica: mecánica de red (rev. 03/12/2026)</h3>
 <p>
-  Material auxiliar <strong>auditable</strong> (no prueba empírica): en el kernel <code>elasticMesh</code> se integra la Eq.&nbsp;6 linealizada ($\omega_0\to0$) por leapfrog sobre el grafo de adyacencia cara–cara de un panal BCC acotado, con $\kappa=0{,}2\,c^{2}$, Dirichlet en el borde y $K_{\mathrm{eff}}\equiv 2P_0$ (Apéndice C.1). El vacío basal es $\psi\equiv0$ ($P=P_0$ uniforme). Una condición inicial «cúmulo → tren» fija $\omega=2\arcsin(\sqrt{\kappa\bar\lambda}/2)$ exacta respecto al esquema y se contempla en la consola (vistas ①②③, hasta $\sim 3\cdot 10^{3}$ celdas). Límites: no Young continuum, no $\sigma_{ij}$ completo, no Lorentz 3D; la semilla $\psi\neq0$ es inyectada (cosmogénesis abierta). Nota: <code>Mecanica_red_disfenoides_v1</code>.
+  Material auxiliar <strong>auditable</strong> (no prueba empírica). Implementación: kernel <code>simulations/tuep-kernel</code> (<code>elasticMesh.js</code>) + consola didáctica (<code>web/simulations/</code>).
+</p>
+<table>
+  <thead><tr><th>Pieza</th><th>Contenido</th></tr></thead>
+  <tbody>
+    <tr><td>DOF</td><td>$\psi_i=P_i-P_0$ por celda; vértices fijos ($\dot x_v=0$); caras = lectura isótropa de $\psi$</td></tr>
+    <tr><td>Vacío basal</td><td>$\psi\equiv 0$ $\Leftrightarrow$ $P=P_0$ uniforme (reposo ≠ «presión cero» ni vacío QFT)</td></tr>
+    <tr><td>Módulo</td><td>$K_{\mathrm{eff}}\equiv 2P_0$ con $2P_0/\rho_0=c^{2}$ (Apéndice C.1)</td></tr>
+    <tr><td>Integrador</td><td>Leapfrog Eq.&nbsp;6 linealizada ($\omega_0\to0$) en grafo cara–cara; $\kappa=0{,}2\,c^{2}$; Dirichlet en el borde</td></tr>
+    <tr><td>Cúmulo → tren</td><td>CI con $\omega=2\arcsin(\sqrt{\kappa\bar\lambda}/2)$ exacta al esquema; la geometría <strong>no</strong> se ondula (relevo de $\psi$)</td></tr>
+    <tr><td>Escala / fidelidad</td><td>Vistas ①②③; amplia $\sim 3\cdot 10^{3}$ celdas; sello <strong>EXACTO</strong> para $\psi$/$K_{\mathrm{eff}}$; trenes/átomo en UI siguen <strong>PARCIAL</strong></td></tr>
+  </tbody>
+</table>
+<p>
+  <strong>Hueco ontológico declarado.</strong> No se deriva aún la primera semilla $\psi\neq0$; la simulación la inyecta. No hay agente externo: el Presente Global actualiza todas las celdas a la vez.
+  Límites: no Young continuum; no $\sigma_{ij}$ completo; no Lorentz 3D emergente. Nota: <code>Mecanica_red_disfenoides_v1</code> (v1.1).
 </p>
 
 <!-- ===================== §7 ===================== -->
@@ -504,6 +527,20 @@ Un tren de ondas hertziano es una excitación transversal (dipolar, espín 1) de
   Cuando un orbital excitado $\Psi_{n\ell m}$ y el fundamental coexisten brevemente, el batido dipolar actúa como fuente de Eq.&nbsp;8. La frecuencia emitida cumple
   $$\nu=(E_i-E_f)/h,$$
   idéntica en forma a la regla de Bohr–Einstein, interpretada aquí como liberación de tensión confinada hacia un tren libre en la red.
+</p>
+
+<h3 id="s7-5">7.5 Dualidad onda–partícula, rejilla y doble rendija (contraste)</h3>
+<p>
+  <strong>Consenso experimental (no es predicción TUEP).</strong>
+  La <strong>rejilla de difracción</strong> (o la doble rendija) demuestra comportamiento <strong>ondulatorio</strong>: máximos y mínimos encajan con fase y superposición.
+  Eso <strong>no</strong> prueba que la luz sea «solo onda y nada más».
+  Con intensidad muy baja (casi un fotón a la vez) se observan <strong>impactos localizados</strong> que, acumulados, reconstruyen el patrón: lectura estándar de la dualidad en MQ/QED.
+</p>
+<p>
+  <strong>Lectura TUEP (hipótesis).</strong>
+  El fotón es un <strong>tren finito</strong> de tensión / distensión (§7.3): más «onda de Espacio» que bolita.
+  Esta relectura <strong>no sustituye</strong> QED.
+  Distinción: tren <strong>libre</strong> (luz) vs <strong>orbital/nudo</strong> (masa). FAQ pública q30–q34; wiki 04.
 </p>
 
 <!-- ===================== §8 ===================== -->
@@ -547,6 +584,12 @@ Un tren de ondas hertziano es una excitación transversal (dipolar, espín 1) de
   $$\Psi_{\mathrm{total}}(\mathbf{r}_1,\mathbf{r}_2)=\frac{1}{\sqrt{2}}\big[\Psi_a(\mathbf{r}_1)\Psi_b(\mathbf{r}_2)-\Psi_b(\mathbf{r}_1)\Psi_a(\mathbf{r}_2)\big].$$
   Solo la torsión interna opuesta ($\uparrow\downarrow$) permite ocupación doble. La hibridación es superposición lineal $\sum c_k\Psi_k$ (enlaces $\sigma$, $\pi$).
 </p>
+
+<h3>8.5 Lecturas didácticas: orbital vs tren; carga $\pm$</h3>
+<ul>
+  <li><strong>Orbital / nudo vs tren libre.</strong> Misma red; distinto régimen: el orbital <strong>se queda</strong> (masa); el tren <strong>viaja</strong> (luz).</li>
+  <li><strong>Carga $\pm$ (lectura, no $U(1)$ derivado).</strong> Estado de tensión del Espacio alrededor de la figura — no etiqueta pegada a una bolita. Pendiente formal.</li>
+</ul>
 
 <!-- ===================== §9 ===================== -->
 <h2 id="s9">9. Ecuación maestra y equivalencia masa–tensión–energía</h2>
@@ -880,6 +923,12 @@ En el régimen $\lambda\gg l_P$, campo débil y número moderado de excitaciones
   </tbody>
 </table>
 
+<p><strong>Aclaraciones de contraste (rev. 03/12/2026):</strong></p>
+<ul>
+  <li><strong>$P_0$ ≠ vacío QFT del Modelo Estándar.</strong> $P_0$ es presión basal mecánica ($\psi=0$). El vacío ME/QFT es otro concepto.</li>
+  <li><strong>Rejilla / dualidad.</strong> El consenso MQ no queda anulado por la lectura «tren» (§7.5).</li>
+  <li><strong>Tetraedros en GQ.</strong> LQG/Regge/CDT ≠ disfenoides rígidos TUEP; contraste en wiki <code>tetraedros-gravedad-cuantica</code>.</li>
+</ul>
 <p><strong>Riesgos internos del formalismo:</strong></p>
 <ol>
   <li>Preservar Lorentz efectivo sin ajuste fino (§12.1: lemas parciales + P6; emergencia 3D y $A_L$ geométrico pendientes).</li>
@@ -887,6 +936,7 @@ En el régimen $\lambda\gg l_P$, campo débil y número moderado de excitaciones
   <li>Calcular amplitudes de dispersión con precisión comparable al Modelo Estándar.</li>
   <li>Derivar el espectro exacto de partículas (masas, mezclas CKM/PMNS) desde $\beta,\alpha,l_P$.</li>
   <li>Cerrar el sector vectorial (Maxwell de red) para que la unificación por $\sigma_{ij}$ no quede solo organizacional.</li>
+  <li>Propagar trenes/átomo como cascada $\sigma$ cara–cara <strong>EXACTA</strong> (hoy PARCIAL en UI; Eq.&nbsp;6 EXACTA en kernel elástico).</li>
 </ol>
 
 <!-- ===================== §17 ===================== -->
@@ -894,13 +944,13 @@ En el régimen $\lambda\gg l_P$, campo débil y número moderado de excitaciones
 
 <ol>
   <li><strong>Marca y fuente:</strong> El proyecto es <strong>Espura</strong>; el formalismo es <strong>TUEP</strong>; SpaXium es inspiración citada, no aval ni nombre propio del modelo (§1.2).</li>
-  <li><strong>Coherencia interna:</strong> Bajo los Axiomas I–VI, el disfenoides tetragonal, la dinámica de tensión/distensión, las ondas hertzianas, la materia solitónica y la unificación por $\sigma_{ij}$ forman un sistema matemático cerrado. La ruta Lorentz efectivo (§12.1) fija lemas parciales (paridad, P6) sin cerrar aún la emergencia 3D.</li>
+  <li><strong>Coherencia interna:</strong> Bajo los Axiomas I–VI, el disfenoides tetragonal, la dinámica de tensión/distensión, las ondas hertzianas, la materia solitónica y la unificación por $\sigma_{ij}$ forman un sistema matemático cerrado. La ruta Lorentz efectivo (§12.1) fija lemas parciales (paridad, P6) sin cerrar aún la emergencia 3D. La mecánica de red (§6.5) hace auditable la Eq.&nbsp;6 en panal BCC.</li>
   <li><strong>Geometría:</strong> Queda demostrado que el tetraedro regular no puede ser el ladrillo único; el disfenoides tetragonal sí puede.</li>
   <li><strong>Unificación:</strong> Las cuatro fuerzas se representan como sectores del mismo campo de presión espacial; la ecuación $E=\mathcal{T}c^2$ condensa masa, radiación y escala de red.</li>
   <li><strong>Candidatura (§1.5):</strong> El argumento de fundamento (economía, continuidad con lo medido, F1–F6, gravedad en la misma red) justifica examinar TUEP como candidata seria a la unificación; <strong>no</strong> sustituye el contraste experimental.</li>
   <li><strong>Correspondencia con la MQ:</strong> Los postulados de Dirac–von Neumann admiten traducción operativa a dinámica de red (§14); la MQ aceptada se conserva como límite efectivo, no se descarta.</li>
   <li><strong>Estatus científico:</strong> TUEP es una <em>propuesta hipotética formalizada</em>, útil como laboratorio conceptual y computacional, <strong>no</strong> una teoría validada.</li>
-  <li><strong>Recomendación:</strong> El comité puede (a) solicitar predicciones cuantitativas diferenciales; (b) encargar simulaciones de red a escala intermedia; (c) contrastar F1–F6; (d) no confundir elegancia ontológica ni argumento de candidatura con evidencia empírica.</li>
+  <li><strong>Recomendación:</strong> El comité puede (a) solicitar predicciones cuantitativas diferenciales; (b) auditar el kernel <code>elasticMesh</code> y F1–F6 en consola; (c) contrastar §7.5 / §12.1 / §16 con el consenso; (d) no confundir elegancia ontológica ni argumento de candidatura con evidencia empírica.</li>
 </ol>
 
 <p>
@@ -993,10 +1043,10 @@ En el régimen $\lambda\gg l_P$, campo débil y número moderado de excitaciones
 </ol>
 
 <div class="footer-note">
-  Fin del Informe Científico Completo Espura / TUEP v3.1 · Documento preparado para análisis por comité científico ·
-  Incluye §1.2 (SpaXium→Espura), §1.5 (candidatura a la unificación), §14 mapa postulado MQ (Dirac–von Neumann) ↔ TUEP ·
-  Las simulaciones interactivas 3D asociadas (malla de disfenoides, trenes de onda, átomos) son material auxiliar de visualización y no forman parte probatoria de este texto ·
-  Revisión editorial 30/11/2026 (marca Espura; SpaXium = fuente citada).
+  Fin del Informe Científico General Espura / TUEP · Documento preparado para análisis por comité científico ·
+  Incluye §1.2 (SpaXium→Espura), §1.5 (candidatura), §6.5 mecánica de red, §7.5 dualidad/rejilla, §12.1 Lorentz efectivo, §14 mapa MQ ↔ TUEP ·
+  Las simulaciones 3D y el kernel numérico son material auxiliar — auditable donde se marca EXACTO — y no constituyen validación empírica ·
+  Revisión 03/12/2026.
 </div>
 
 

@@ -3,10 +3,10 @@
 ## Qué funciona
 - [x] Repo `Projects/Espura` con git
 - [x] Memory bank completo
-- [x] Informes v3/v3.1 en `reports/scientific/` (revisión 30/11/2026: marca Espura + §1.5 candidatura)
+- [x] Informe Científico General Espura/TUEP (`Informe_Cientifico_General_Espura_TUEP.*`; sin nº de versión; rev. 03/12/2026)
 - [x] Borradores v1/v2 en `reports/drafts/`
 - [x] Web pública **Espura** con recorrido didáctico (axiomas, cuantización, luz/gravedad)
-- [x] PDF servible en `web/public/informe-tuep-v3.1.pdf`
+- [x] PDF servible en `web/public/informe-espura-tuep.pdf` (legacy `informe-tuep-v3.1.pdf`)
 - [x] Stubs de simulations/ y studies/
 - [x] README, AGENTS.md, WORKFLOW, .cursorrules
 - [x] Consola admin de simulaciones (`web/simulations/`)

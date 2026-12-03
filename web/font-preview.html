@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Espura — Comparar tipografías del hero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Aldrich&family=Audiowide&family=Bruno+Ace&family=Chakra+Petch:wght@700&family=Electrolize&family=Geo&family=Manrope:wght@700;800&family=Michroma&family=Orbitron:wght@700&family=Outfit:wght@700&family=Oxanium:wght@700;800&family=Rajdhani:wght@700&family=Sora:wght@700;800&family=Space+Grotesk:wght@700&family=Syne:wght@800&family=Tomorrow:wght@700&family=Turret+Road:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070d12;
+      --text: rgba(232, 238, 244, 0.92);
+      --muted: rgba(198, 214, 226, 0.55);
+      --line: rgba(180, 210, 230, 0.14);
+      --accent: #7eb6c9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse 80% 50% at 50% 0%, rgba(126, 182, 201, 0.08), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      font-family: Outfit, system-ui, sans-serif;
+      padding: 2rem 1.25rem 4rem;
+    }
+    header {
+      max-width: 52rem;
+      margin: 0 auto 2rem;
+    }
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+    p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.45;
+    }
+    a { color: var(--accent); }
+    .grid {
+      max-width: 52rem;
+      margin: 0 auto;
+      display: grid;
+      gap: 0.65rem;
+    }
+    .opt {
+      display: grid;
+      grid-template-columns: 2.5rem 1fr;
+      gap: 0.75rem 1rem;
+      align-items: center;
+      padding: 1rem 1.1rem 1.15rem;
+      border: 1px solid var(--line);
+      border-radius: 0.55rem;
+      background: rgba(12, 20, 28, 0.72);
+      text-decoration: none;
+      color: inherit;
+      cursor: default;
+    }
+    .opt .n {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .opt .meta {
+      grid-column: 2;
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+      margin-bottom: 0.15rem;
+    }
+    .opt .sample {
+      grid-column: 2;
+      margin: 0;
+      font-size: clamp(2rem, 7vw, 3.4rem);
+      line-height: 1;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(210, 224, 234, 0.88);
+      font-weight: 700;
+    }
+    .opt.current { border-color: rgba(126, 182, 201, 0.45); }
+    .opt.current .meta::after {
+      content: " · actual";
+      color: var(--accent);
+    }
+    .section {
+      max-width: 52rem;
+      margin: 2rem auto 0.75rem;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Comparar tipografías del hero</h1>
+    <p>Todas muestran <strong>ESPURA</strong> en mayúsculas. Dime el número (o el nombre) y la dejo fija. <a href="index.html">← Volver al sitio</a></p>
+  </header>
+
+  <p class="section">Angulares / tetraedro</p>
+  <div class="grid">
+    <div class="opt">
+      <span class="n">1</span>
+      <span class="meta">Aldrich</span>
+      <p class="sample" style="font-family: Aldrich, sans-serif; font-weight: 400;">ESPURA</p>
+    </div>
+    <div class="opt">
+      <span class="n">2</span>
+      <span class="meta">Bruno Ace</span>
+      <p class="sample" style="font-family: 'Bruno Ace', sans-serif; font-weight: 400;">ESPURA</p>
+    </div>
+    <div class="opt">
+      <span class="n">3</span>
+      <span class="meta">Tomorrow</span>
+      <p class="sample" style="font-family: Tomorrow, sans-serif;">ESPURA</p>
+    </div>
+    <div class="opt">
+      <span class="n">4</span>
+      <span class="meta">Turret Road</span>
+      <p class="sample" style="font-family: 'Turret Road', sans-serif;">ESPURA</p>
+    </div>
+    <div class="opt">
+      <span class="n">5</span>
+      <span class="meta">Michroma</span>
+      <p class="sample" style="font-family: Michroma, sans-serif; font-weight: 400; letter-spacing: 0.08em;">ESPURA</p>
+    </div>
+    <div class="opt">
+      <span class="n">6</span>
+      <span class="meta">Electrolize</span>
+      <p class="sample" style="font-family: Electrolize, sans-serif; font-weight: 400;">ESPURA</p>
+    </div>
+    <div class="opt">
+      <span class="n">7</span>
+      <span class="meta">Oxanium</span>
+      <p class="sample" style="font-family: Oxanium, sans-serif; font-weight: 800;">ESPURA</p>
+    </div>
+    <div class="opt">
+      <span class="n">8</span>
+      <span class="meta">Rajdhani</span>
+      <p class="sample" style="font-family: Rajdhani, sans-serif;">ESPURA</p>
+    </div>
+    <div class="opt">
+      <span class="n">9</span>
+      <span class="meta">Audiowide</span>
+      <p class="sample" style="font-family: Audiowide, sans-serif; font-weight: 400;">ESPURA</p>
+    </div>
+    <div class="opt">
+      <span class="n">10</span>
+      <span class="meta">Orbitron</span>
+      <p class="sample" style="font-family: Orbitron, sans-serif;">ESPURA</p>
+    </div>
+  </div>
+
+  <p class="section">Ya vistas / sobrias</p>
+  <div class="grid">
+    <div class="opt current">
+      <span class="n">11</span>
+      <span class="meta">Chakra Petch</span>
+      <p class="sample" style="font-family: 'Chakra Petch', sans-serif;">ESPURA</p>
+    </div>
+    <div class="opt">
+      <span class="n">12</span>
+      <span class="meta">Geo</span>
+      <p class="sample" style="font-family: Geo, sans-serif; font-weight: 400;">ESPURA</p>
+    </div>
+    <div class="opt">
+      <span class="n">13</span>
+      <span class="meta">Syne</span>
+      <p class="sample" style="font-family: Syne, sans-serif; font-weight: 800;">ESPURA</p>
+    </div>
+    <div class="opt">
+      <span class="n">14</span>
+      <span class="meta">Sora</span>
+      <p class="sample" style="font-family: Sora, sans-serif; font-weight: 800;">ESPURA</p>
+    </div>
+    <div class="opt">
+      <span class="n">15</span>
+      <span class="meta">Space Grotesk</span>
+      <p class="sample" style="font-family: 'Space Grotesk', sans-serif;">ESPURA</p>
+    </div>
+    <div class="opt">
+      <span class="n">16</span>
+      <span class="meta">Manrope</span>
+      <p class="sample" style="font-family: Manrope, sans-serif; font-weight: 800;">ESPURA</p>
+    </div>
+    <div class="opt">
+      <span class="n">17</span>
+      <span class="meta">Outfit (resto del sitio)</span>
+      <p class="sample" style="font-family: Outfit, sans-serif;">ESPURA</p>
+    </div>
+  </div>
+</body>
+</html>

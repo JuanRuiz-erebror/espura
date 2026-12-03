@@ -37,7 +37,7 @@ Adjuntar o enlazar:
 
 ## Mail 3 — profundidad
 
-- Informe v3.1: https://espura.vercel.app/public/informe-tuep-v3.1.pdf
+- Informe científico general: https://espura.vercel.app/public/informe-espura-tuep.pdf
 - F3 / F5 / F6 / dispersión 3D bajo `public/reports/`
 
 ## Fuentes editables

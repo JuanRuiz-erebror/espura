@@ -8,7 +8,7 @@ UX consola guide1: tour 3 pasos, franja de color fija, toast de modo, números e
 - Marca / proyecto: **Espura**
 - Formalismo: **TUEP** (Teoría Unificada del Espacio Puro); ladrillo = disfenoides tetragonal
 - SpaXium / Mágnum Astron = fuentes citadas, no marca
-- Informe canónico: v3.1 en `reports/scientific/` (incluye §6.5 mecánica de red, rev. 03/12/2026)
+- Informe canónico: **Informe Científico General** (`reports/scientific/Informe_Cientifico_General_Espura_TUEP.*`; PDF público `web/public/informe-espura-tuep.pdf`; rev. 03/12/2026)
 - **Dos capas de sim:** (1) `web/simulations/` + Three.js / `fieldMesh.js` = didáctica; (2) `simulations/tuep-kernel/` = fórmulas + tests Node (no validación empírica)
 - **Una sola malla** en consola (`worldMesh.js` + `lattice.js`): InstancedMesh BCC esférico; ẋ_v=0
 - Campo = uniforms/shader (`FieldMode`); dinamicas solo tensión/distensión
@@ -18,6 +18,7 @@ UX consola guide1: tour 3 pasos, franja de color fija, toast de modo, números e
 - **Honestidad ondas:** PARCIAL = Eq.7 exacta en params; dibujo = campo continuo, no σ por cara
 
 ## Reciente
+- **Informe Científico General** (sin v3.1): §6.5 mecánica, §7.5 dualidad/rejilla, §8.5 orbital/carga, §12.1 Lorentz, §16 P₀≠QFT; PDF regenerado.
 - **Buscador global:** header (`site-search.js` + `search-index.json`) en web/wiki/sims; dropdown → wiki, FAQ, secciones, sims.
 - **FAQ q34:** rejilla/doble rendija = onda, no «solo onda»; dualidad MQ; TUEP relee tren (wiki 04).
 - **FAQ/wiki tensión→onda:** FAQ q25–q34 + wiki 03 §7a; 04/05/08 + éter vs sustancia (fotón, carga, orbital, P₀≠vacío QFT).

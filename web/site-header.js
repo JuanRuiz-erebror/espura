@@ -126,6 +126,18 @@ export function mountSiteHeader(el, opts = {}) {
     lockLang: useLangLinks,
   });
 
+  const gh = el.querySelector("a.header-github");
+  if (gh) {
+    gh.setAttribute("target", "_blank");
+    gh.setAttribute("rel", "noopener noreferrer");
+    gh.addEventListener("click", (e) => {
+      const href = gh.getAttribute("href");
+      if (!href) return;
+      e.preventDefault();
+      window.open(href, "_blank", "noopener,noreferrer");
+    });
+  }
+
   // Si i18n ya corrió (o el idioma guardado ≠ el del mount), sincronizar textos del header.
   const applyLang = typeof window.applyEspuraLang === "function" ? window.applyEspuraLang : null;
   if (applyLang) {
