@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+f#!/usr/bin/env python3
 """Genera PDF A4 de los one-pagers Espura / TUEP (Chrome headless).
 
 Uso (desde la raíz del repo):

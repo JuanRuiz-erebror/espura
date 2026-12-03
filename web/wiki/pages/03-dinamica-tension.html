@@ -112,6 +112,7 @@
 <li>- <strong>Acoplo:</strong> cada celda con sus 4 vecinas por cara (apartado 01); el potencial periódico $\beta\sin\Theta_i$ admite <strong>solitones</strong> (base del 05).</li>
 <li>- <strong>Velocidad:</strong> linealizando aparece una ecuación de onda discreta con máximo $c=\ell_P/\Delta\tau$ (Axioma V); para $\lambda\gg\ell_P$, $\omega\approx ck$.</li>
 <li>- <strong>Estatus:</strong> modelo propuesto; $\alpha,\beta,\omega_0$ sin calibrar y derivación de Eq. 6 desde Eq. 5 incompleta.</li>
+<li>- <strong>Tensión → onda:</strong> la malla no se deforma; la onda es el relevo de $\psi$ (o de caras ±) entre vecinos — ola del estadio. Ver §7a.</li>
 <li>- <strong>Simulación mecánica (v1.1):</strong> panal acotado con $\psi=P-P_0$, $K_{\mathrm{eff}}=2P_0$ y leapfrog Eq. 6 (<code>elasticMesh</code>); CI «cúmulo → tren» con $\omega$ exacta del esquema; vistas ①②③ (hasta ~$3\cdot10^3$ celdas, render cristal); reposo = $P_0$ uniforme. Nota: <code>Mecanica_red_disfenoides_v1</code>.</li>
 </ul>
 <h2 id="dónde-encaja-en-el-camino">Dónde encaja en el camino</h2>
@@ -172,6 +173,17 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
           │ ▲ │───│ ▲ │───│ ▲ │───│ ▲ │     celdas (disfenoides): vértices
           └───┘   └───┘   └───┘   └───┘     fijos; solo cambia (+)/(−)</code></pre>
 <p>La demo <code>tension</code> del sitio (basada en <code>web/simulations/js/fieldMesh.js</code>) visualiza este régimen: caras y aristas se activan y relajan, con la geometría de la red inmutable.</p>
+<h3 id="7a-de-la-tensión-a-la-onda-lectura-canónica">7a. De la tensión a la onda (lectura canónica)</h3>
+<p><strong>La geometría del disfenoides no se ondula.</strong> Los vértices permanecen fijos ($\dot x_v=0$). Lo que viaja es solo el <strong>estado</strong> de cada celda.</p>
+<p>Cadena didáctica (hipótesis TUEP):</p>
+<ol>
+<li>1. Cada disfenoides lleva una desviación de presión $\psi=P-P_0$ (o un patrón en sus caras).</li>
+<li>2. Cada celda tiene <strong>4 vecinas por cara</strong>; en cada latido $\tau$ actualiza $\psi$ mirando a esas vecinas (Eq. 6).</li>
+<li>3. Un <strong>cúmulo</strong> con crestas (+) y valles (−) ordenados se <strong>releva</strong> a lo largo del grafo.</li>
+<li>4. Ese relevo es lo que llamamos <strong>tren de onda</strong>. Como la ola del estadio: nadie cambia de asiento; cambia quién está de pie.</li>
+</ol>
+<p>Papel de la geometría: fija <strong>quién toca a quién</strong> (panal BCC, 4 caras) y por tanto la forma de la dispersión / $c$ efectiva. No «escultura» una ondulación del sólido.</p>
+<p>Demo: consola Planck · <strong>Red elástica</strong> (vistas cerca → amplia). FAQ landing: <em>¿Cómo se genera una onda a partir de tensiones?</em> Wiki <a href="04-ondas-hertzianas.md">04 · Ondas hertzianas</a> para el modo transversal (luz).</p>
 <h3 id="7bis-mecánica-de-red-v1-1-cúmulo-tren">7bis. Mecánica de red (v1.1) — cúmulo → tren</h3>
 <p>Además de la demo didáctica de caras, el kernel implementa Eq. 6 en el <strong>grafo de celdas</strong> (adyacencia cara–cara) con leapfrog y $\kappa=0{,}2\,c^{2}$ (CFL-estable en el panal BCC acotado):</p>
 <div class="math-block">$$

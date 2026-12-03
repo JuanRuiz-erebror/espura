@@ -379,6 +379,21 @@
       "faq.q24": "Si la red tiene ejes, ¿no rompe la relatividad?",
       "faq.a24":
         "Homogeneidad del panal ≠ isotropía continua. TUEP no postula Lorentz como simetría fundamental: exige Lorentz <strong>efectivo</strong> a λ ≫ ℓ<sub>P</sub> (ruta P6 / F1–F6). Sigue abierto demostrar la emergencia 3D completa. Wiki: <a href=\"wiki/pages/lorentz-efectivo-sigma.html\">Lorentz efectivo + σ</a>.",
+      "faq.q25": "¿Cómo se genera una onda a partir de tensiones en disfenoides?",
+      "faq.a25":
+        "La geometría <strong>no</strong> se ondula: vértices fijos. Cada celda tiene una desviación ψ = P − P₀ y 4 vecinas por cara. En cada latido actualiza ψ mirando a esas vecinas (Eq. 6). Un cúmulo con crestas (+) y valles (−) se <strong>releva</strong> por la red — como la ola del estadio. Eso es el tren de onda. La forma del disfenoides fija <em>quién toca a quién</em>, no una ondulación del sólido. Demo: consola · Planck · Red elástica. Wiki: <a href=\"wiki/pages/03-dinamica-tension.html\">03 · Dinámica</a> §7a.",
+      "faq.q26": "¿Espura es lo mismo que SpaXium?",
+      "faq.a26":
+        "<strong>No.</strong> <strong>Espura</strong> es el proyecto y la marca pública; <strong>TUEP</strong> es el formalismo (axiomas, ecuaciones, F1–F6). SpaXium (y otras líneas) se citan como <em>fuentes de intuición</em>, no como nombre del modelo ni como validación. Donde SpaXium sugiere y TUEP formaliza, o donde quedan huecos, la wiki lo marca.",
+      "faq.q27": "¿Qué es la luz en este marco?",
+      "faq.a27":
+        "Hipótesis: un <strong>tren libre</strong> de tensión / distensión (modo transversal / dipolar de σ<sub>ij</sub>) que avanza a lo sumo una celda por ciclo → tope <em>c</em>. No es una bolita en el vacío ni un fluido E/B aparte. Recuperar Maxwell completo sigue abierto. Wiki: <a href=\"wiki/pages/04-ondas-hertzianas.html\">04 · Ondas hertzianas</a>.",
+      "faq.q28": "¿Qué es la materia oscura aquí?",
+      "faq.a28":
+        "Lectura didáctica: tensión / «masa» que <strong>empuja</strong> el espacio (subpresión) <strong>sin</strong> canal electromagnético — no emite trenes de luz. La demo de la consola es visual; no es un ajuste a curvas de rotación ni a lentes cosmológicas. Hipótesis cualitativa.",
+      "faq.q29": "¿Qué es la inercia en TUEP?",
+      "faq.a29":
+        "Hipótesis: la «masa» es tensión acumulada en un nudo. Cuanta más tensión lleva el patrón, más presupuesto de ciclo gasta en mantenerse y más le cuesta acelerar; al frenar, esa tensión se reparte a vecinos. Puente a E = 𝒯·c² sin partícula puntual. Didáctico — no mecánica relativista completa.",
       "faq.more": "Leer limitaciones en la wiki",
       "faq.f": "Criterios F1–F6",
       "nav.contact": "Contacto",
@@ -818,6 +833,21 @@
       "faq.q24": "If the lattice has axes, doesn’t that break relativity?",
       "faq.a24":
         "Honeycomb homogeneity ≠ continuous isotropy. TUEP does not postulate Lorentz as a fundamental symmetry: it requires <strong>effective</strong> Lorentz at λ ≫ ℓ<sub>P</sub> (P6 / F1–F6 path). Full 3D emergence is still open. Wiki: <a href=\"wiki/pages/lorentz-efectivo-sigma.html\">Effective Lorentz + σ</a>.",
+      "faq.q25": "How does a wave arise from tensions on disphenoids?",
+      "faq.a25":
+        "The geometry does <strong>not</strong> undulate: fixed vertices. Each cell has a deviation ψ = P − P₀ and 4 face neighbours. At each beat it updates ψ from those neighbours (Eq. 6). A cluster with crests (+) and troughs (−) is <strong>relayed</strong> across the lattice — like a stadium wave. That is the wave train. Disphenoid shape fixes <em>who touches whom</em>, not a solid ripple. Demo: console · Planck · Elastic lattice. Wiki: <a href=\"wiki/pages/03-dinamica-tension.html\">03 · Dynamics</a> §7a.",
+      "faq.q26": "Is Espura the same as SpaXium?",
+      "faq.a26":
+        "<strong>No.</strong> <strong>Espura</strong> is the project and public brand; <strong>TUEP</strong> is the formalism (axioms, equations, F1–F6). SpaXium (and related lines) are cited as <em>sources of intuition</em>, not as the model’s name or as validation. Where SpaXium suggests and TUEP formalizes — or where gaps remain — the wiki marks it.",
+      "faq.q27": "What is light in this frame?",
+      "faq.a27":
+        "Hypothesis: a <strong>free train</strong> of tension / distension (transverse / dipolar mode of σ<sub>ij</sub>) that advances at most one cell per cycle → cap <em>c</em>. Not a little ball in vacuum nor a separate E/B fluid. Full Maxwell recovery remains open. Wiki: <a href=\"wiki/pages/04-ondas-hertzianas.html\">04 · Hertzian waves</a>.",
+      "faq.q28": "What is dark matter here?",
+      "faq.a28":
+        "Didactic reading: tension / «mass» that <strong>pushes</strong> space (underpressure) <strong>without</strong> an electromagnetic channel — it emits no light trains. The console demo is visual; it is not a fit to rotation curves or cosmological lenses. Qualitative hypothesis.",
+      "faq.q29": "What is inertia in TUEP?",
+      "faq.a29":
+        "Hypothesis: «mass» is tension stored in a knot. The more tension the pattern carries, the more cycle budget it spends to maintain itself and the harder it is to accelerate; when braking, that tension spreads to neighbours. Bridge to E = 𝒯·c² without a point particle. Didactic — not full relativistic mechanics.",
       "faq.more": "Read limitations in the wiki",
       "faq.f": "Criteria F1–F6",
       "nav.contact": "Contact",

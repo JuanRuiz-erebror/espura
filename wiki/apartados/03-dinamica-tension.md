@@ -28,6 +28,7 @@ Dos cosas salen de esta regla. Primero, un **límite de velocidad natural**: com
 - **Acoplo:** cada celda con sus 4 vecinas por cara (apartado 01); el potencial periódico $\beta\sin\Theta_i$ admite **solitones** (base del 05).
 - **Velocidad:** linealizando aparece una ecuación de onda discreta con máximo $c=\ell_P/\Delta\tau$ (Axioma V); para $\lambda\gg\ell_P$, $\omega\approx ck$.
 - **Estatus:** modelo propuesto; $\alpha,\beta,\omega_0$ sin calibrar y derivación de Eq. 6 desde Eq. 5 incompleta.
+- **Tensión → onda:** la malla no se deforma; la onda es el relevo de $\psi$ (o de caras ±) entre vecinos — ola del estadio. Ver §7a.
 - **Simulación mecánica (v1.1):** panal acotado con $\psi=P-P_0$, $K_{\mathrm{eff}}=2P_0$ y leapfrog Eq. 6 (`elasticMesh`); CI «cúmulo → tren» con $\omega$ exacta del esquema; vistas ①②③ (hasta ~$3\cdot10^3$ celdas, render cristal); reposo = $P_0$ uniforme. Nota: `Mecanica_red_disfenoides_v1`.
 
 ## Dónde encaja en el camino
@@ -124,6 +125,21 @@ La velocidad de fase para $\lambda\gg\ell_P$ es $c$; la **velocidad máxima de p
 ```
 
 La demo `tension` del sitio (basada en `web/simulations/js/fieldMesh.js`) visualiza este régimen: caras y aristas se activan y relajan, con la geometría de la red inmutable.
+
+### 7a. De la tensión a la onda (lectura canónica)
+
+**La geometría del disfenoides no se ondula.** Los vértices permanecen fijos ($\dot x_v=0$). Lo que viaja es solo el **estado** de cada celda.
+
+Cadena didáctica (hipótesis TUEP):
+
+1. Cada disfenoides lleva una desviación de presión $\psi=P-P_0$ (o un patrón en sus caras).
+2. Cada celda tiene **4 vecinas por cara**; en cada latido $\tau$ actualiza $\psi$ mirando a esas vecinas (Eq. 6).
+3. Un **cúmulo** con crestas (+) y valles (−) ordenados se **releva** a lo largo del grafo.
+4. Ese relevo es lo que llamamos **tren de onda**. Como la ola del estadio: nadie cambia de asiento; cambia quién está de pie.
+
+Papel de la geometría: fija **quién toca a quién** (panal BCC, 4 caras) y por tanto la forma de la dispersión / $c$ efectiva. No «escultura» una ondulación del sólido.
+
+Demo: consola Planck · **Red elástica** (vistas cerca → amplia). FAQ landing: *¿Cómo se genera una onda a partir de tensiones?* Wiki [04 · Ondas hertzianas](04-ondas-hertzianas.md) para el modo transversal (luz).
 
 ### 7bis. Mecánica de red (v1.1) — cúmulo → tren
 

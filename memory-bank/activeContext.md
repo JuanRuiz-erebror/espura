@@ -18,6 +18,7 @@ UX consola guide1: tour 3 pasos, franja de color fija, toast de modo, números e
 - **Honestidad ondas:** PARCIAL = Eq.7 exacta en params; dibujo = campo continuo, no σ por cara
 
 ## Reciente
+- **FAQ/wiki tensión→onda:** FAQ q25–q29 + wiki 03 §7a (ola del estadio; geometría no se ondula).
 - **Consola guide3:** «Aquí ves…» fijo por escala + chip Repetir tour.
 - **Consola guide2:** fix click «Ver detalle» (pointer-events); sello también abre; preview plegada.
 - **Consola guide1:** tour 1→onda · 2→elástica amplia · 3→2 cuerpos; live fold; color-strip; toast; FAQ q19–q24.

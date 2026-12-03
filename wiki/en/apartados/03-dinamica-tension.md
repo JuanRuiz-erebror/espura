@@ -28,6 +28,7 @@ Two things come out of this rule. First, a **natural speed limit**: since a dist
 - **Coupling:** each cell with its 4 face neighbors (section 01); the periodic potential $\beta\sin\Theta_i$ admits **solitons** (the basis of 05).
 - **Speed:** linearizing gives a discrete wave equation with maximum $c=\ell_P/\Delta\tau$ (Axiom V); for $\lambda\gg\ell_P$, $\omega\approx ck$.
 - **Status:** proposed model; $\alpha,\beta,\omega_0$ uncalibrated and the derivation of Eq. 6 from Eq. 5 incomplete.
+- **Tension → wave:** the mesh does not deform; the wave is the relay of $\psi$ (or ± faces) among neighbours — stadium wave. See §7a.
 - **Mechanical simulation (v1.1):** bounded honeycomb with $\psi=P-P_0$, $K_{\mathrm{eff}}=2P_0$ and Eq. 6 leapfrog (`elasticMesh`); “cluster → train” IC with scheme-exact $\omega$; views ①②③ (up to ~$3\cdot10^3$ cells, glass render); rest = uniform $P_0$. Note: `Mecanica_red_disfenoides_v1`.
 
 ## Where it sits on the path
@@ -124,6 +125,21 @@ The phase velocity for $\lambda\gg\ell_P$ is $c$; the **maximum propagation spee
 ```
 
 The site's `tension` demo (based on `web/simulations/js/fieldMesh.js`) visualizes this regime: faces and edges activate and relax, with the lattice geometry unchanged.
+
+### 7a. From tension to wave (canonical reading)
+
+**The disphenoid geometry does not undulate.** Vertices stay fixed ($\dot x_v=0$). What travels is only each cell’s **state**.
+
+Didactic chain (TUEP hypothesis):
+
+1. Each disphenoid carries a pressure deviation $\psi=P-P_0$ (or a pattern on its faces).
+2. Each cell has **4 face neighbours**; at every beat $\tau$ it updates $\psi$ from those neighbours (Eq. 6).
+3. A **cluster** with ordered crests (+) and troughs (−) is **relayed** along the graph.
+4. That relay is what we call a **wave train**. Like a stadium wave: nobody changes seats; who is standing changes.
+
+Role of geometry: it fixes **who touches whom** (BCC honeycomb, 4 faces) and thus the shape of dispersion / effective $c$. It does not “sculpt” a solid undulation.
+
+Demo: console Planck · **Elastic lattice** (close → wide views). Landing FAQ: *How does a wave arise from tensions?* Wiki [04 · Hertzian waves](04-ondas-hertzianas.md) for the transverse (light) mode.
 
 ### 7bis. Lattice mechanics (v1.1) — cluster → train
 

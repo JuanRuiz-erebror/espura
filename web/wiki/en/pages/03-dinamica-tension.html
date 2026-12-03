@@ -112,6 +112,7 @@
 <li>- <strong>Coupling:</strong> each cell with its 4 face neighbors (section 01); the periodic potential $\beta\sin\Theta_i$ admits <strong>solitons</strong> (the basis of 05).</li>
 <li>- <strong>Speed:</strong> linearizing gives a discrete wave equation with maximum $c=\ell_P/\Delta\tau$ (Axiom V); for $\lambda\gg\ell_P$, $\omega\approx ck$.</li>
 <li>- <strong>Status:</strong> proposed model; $\alpha,\beta,\omega_0$ uncalibrated and the derivation of Eq. 6 from Eq. 5 incomplete.</li>
+<li>- <strong>Tension → wave:</strong> the mesh does not deform; the wave is the relay of $\psi$ (or ± faces) among neighbours — stadium wave. See §7a.</li>
 <li>- <strong>Mechanical simulation (v1.1):</strong> bounded honeycomb with $\psi=P-P_0$, $K_{\mathrm{eff}}=2P_0$ and Eq. 6 leapfrog (<code>elasticMesh</code>); “cluster → train” IC with scheme-exact $\omega$; views ①②③ (up to ~$3\cdot10^3$ cells, glass render); rest = uniform $P_0$. Note: <code>Mecanica_red_disfenoides_v1</code>.</li>
 </ul>
 <h2 id="where-it-sits-on-the-path">Where it sits on the path</h2>
@@ -172,6 +173,17 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
           │ ▲ │───│ ▲ │───│ ▲ │───│ ▲ │     cells (disphenoids): fixed
           └───┘   └───┘   └───┘   └───┘     vertices; only (+)/(−) changes</code></pre>
 <p>The site's <code>tension</code> demo (based on <code>web/simulations/js/fieldMesh.js</code>) visualizes this regime: faces and edges activate and relax, with the lattice geometry unchanged.</p>
+<h3 id="7a-from-tension-to-wave-canonical-reading">7a. From tension to wave (canonical reading)</h3>
+<p><strong>The disphenoid geometry does not undulate.</strong> Vertices stay fixed ($\dot x_v=0$). What travels is only each cell’s <strong>state</strong>.</p>
+<p>Didactic chain (TUEP hypothesis):</p>
+<ol>
+<li>1. Each disphenoid carries a pressure deviation $\psi=P-P_0$ (or a pattern on its faces).</li>
+<li>2. Each cell has <strong>4 face neighbours</strong>; at every beat $\tau$ it updates $\psi$ from those neighbours (Eq. 6).</li>
+<li>3. A <strong>cluster</strong> with ordered crests (+) and troughs (−) is <strong>relayed</strong> along the graph.</li>
+<li>4. That relay is what we call a <strong>wave train</strong>. Like a stadium wave: nobody changes seats; who is standing changes.</li>
+</ol>
+<p>Role of geometry: it fixes <strong>who touches whom</strong> (BCC honeycomb, 4 faces) and thus the shape of dispersion / effective $c$. It does not “sculpt” a solid undulation.</p>
+<p>Demo: console Planck · <strong>Elastic lattice</strong> (close → wide views). Landing FAQ: <em>How does a wave arise from tensions?</em> Wiki <a href="04-ondas-hertzianas.md">04 · Hertzian waves</a> for the transverse (light) mode.</p>
 <h3 id="7bis-lattice-mechanics-v1-1-cluster-train">7bis. Lattice mechanics (v1.1) — cluster → train</h3>
 <p>Beyond the face-colour didactic demo, the kernel implements Eq. 6 on the <strong>cell graph</strong> (face–face adjacency) with leapfrog and $\kappa=0.2\,c^{2}$ (CFL-stable on the bounded BCC honeycomb):</p>
 <div class="math-block">$$
