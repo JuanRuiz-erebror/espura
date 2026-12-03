@@ -146,7 +146,7 @@ const state = {
   orbitalId: "100",
   pol: 0,
   meshKey: "min",
-  minWave: "coil",
+  minWave: "travel",
   /** @type {"bodies" | "well" | "gwaves"} */
   macroMode: "bodies",
   gwPol: 0,
@@ -348,6 +348,8 @@ function applySceneCopy(scene) {
   setHud(scene.hudTitle, scene.hudLine);
   if (scene.doing) setDoing(scene.doing);
   setSimLegend(scene.legend);
+  const toastLine = scene.doing || scene.hudLine;
+  if (toastLine) showSceneToast(toastLine);
 }
 
 function setDoing(text) {
@@ -469,7 +471,11 @@ function setLiveEq(htmlOrNull, caption = "") {
   simLiveEq.hidden = false;
   if (secLive) secLive.hidden = false;
   const { lab } = paintFidelitySeal();
-  simLiveEqBody.innerHTML = htmlOrNull;
+  // Quitar el bloque eq-doing duplicado del panel «En pantalla»; dejar solo cifras.
+  const cleaned = String(htmlOrNull).replace(/<div class="eq-doing">[\s\S]*?<\/div>/, "").trim();
+  simLiveEqBody.innerHTML = cleaned || htmlOrNull;
+  liveCaption = caption || lab || "";
+  syncLiveFoldUi();
   if (viewportKernel) {
     const line = caption ? `${lab} · ${caption}` : lab;
     viewportKernel.hidden = false;
@@ -1797,12 +1803,181 @@ engine.setFrame((t, tau, meta = {}) => {
   }
 });
 
+/* ------------------------------------------------------------------ */
+/* Tour · toast · números plegados · franja de color                   */
+/* ------------------------------------------------------------------ */
+
+const TOUR_KEY = "espura-sim-tour-v1";
+const LIVE_FOLD_KEY = "espura-live-fold-v1";
+const secTour = document.getElementById("sec-tour");
+const tourKicker = document.getElementById("tour-kicker");
+const tourText = document.getElementById("tour-text");
+const tourNextBtn = document.getElementById("tour-next");
+const tourSkipBtn = document.getElementById("tour-skip");
+const liveFoldBtn = document.getElementById("live-fold-btn");
+const liveEqPreview = document.getElementById("sim-live-eq-preview");
+const sceneToast = document.getElementById("scene-toast");
+const colorStrip = document.getElementById("color-strip");
+
+let tourStep = 0;
+let toastTimer = 0;
+let liveFoldOpen = sessionStorage.getItem(LIVE_FOLD_KEY) === "1";
+let liveCaption = "";
+
+function syncColorStrip() {
+  if (!colorStrip) return;
+  const U = ui();
+  colorStrip.innerHTML =
+    `<span class="color-strip__item"><i style="background:#e8a45a"></i> ${U.colorMore}</span>` +
+    `<span class="color-strip__item"><i style="background:#5ec4e0"></i> ${U.colorLess}</span>` +
+    `<span class="color-strip__item color-strip__item--mute">${U.colorFixed}</span>`;
+}
+
+function syncLiveFoldUi() {
+  if (!liveFoldBtn || !simLiveEqBody) return;
+  const U = ui();
+  liveFoldBtn.textContent = liveFoldOpen ? U.liveHide : U.liveShow;
+  liveFoldBtn.setAttribute("aria-expanded", liveFoldOpen ? "true" : "false");
+  simLiveEqBody.hidden = !liveFoldOpen;
+  if (simLiveEq) simLiveEq.classList.toggle("is-open", liveFoldOpen);
+  if (liveEqPreview) {
+    if (liveFoldOpen) {
+      liveEqPreview.hidden = true;
+    } else {
+      liveEqPreview.hidden = false;
+      liveEqPreview.textContent = liveCaption
+        ? `${liveCaption} · ${U.livePreview}`
+        : U.livePreview;
+    }
+  }
+  if (fidelitySeal) {
+    fidelitySeal.title = liveFoldOpen ? U.liveHide : U.liveShow;
+    fidelitySeal.setAttribute("aria-expanded", liveFoldOpen ? "true" : "false");
+  }
+}
+
+function setLiveFold(open) {
+  liveFoldOpen = !!open;
+  sessionStorage.setItem(LIVE_FOLD_KEY, liveFoldOpen ? "1" : "0");
+  syncLiveFoldUi();
+}
+
+function toggleLiveFold() {
+  setLiveFold(!liveFoldOpen);
+}
+
+function showSceneToast(text) {
+  if (!sceneToast || isCascadeEmbed()) return;
+  const line = String(text || "").trim();
+  if (!line) return;
+  sceneToast.hidden = false;
+  sceneToast.textContent = line.length > 140 ? `${line.slice(0, 137)}…` : line;
+  sceneToast.classList.add("is-on");
+  window.clearTimeout(toastTimer);
+  toastTimer = window.setTimeout(() => {
+    sceneToast.classList.remove("is-on");
+    sceneToast.hidden = true;
+  }, 2800);
+}
+
+function tourDismissed() {
+  try {
+    return localStorage.getItem(TOUR_KEY) === "1";
+  } catch {
+    return true;
+  }
+}
+
+function markTourDone() {
+  try {
+    localStorage.setItem(TOUR_KEY, "1");
+  } catch {
+    /* ignore */
+  }
+  if (secTour) secTour.hidden = true;
+}
+
+function paintTourStep() {
+  if (!secTour || tourDismissed() || isCascadeEmbed()) {
+    if (secTour) secTour.hidden = true;
+    return;
+  }
+  const steps = ui().tourSteps;
+  const step = steps[tourStep] || steps[0];
+  secTour.hidden = false;
+  if (tourKicker) tourKicker.textContent = step.kicker;
+  if (tourText) tourText.textContent = step.text;
+  if (tourNextBtn) {
+    tourNextBtn.textContent = tourStep >= steps.length - 1 ? ui().tourDone : ui().tourNext;
+  }
+  if (tourSkipBtn) tourSkipBtn.textContent = ui().tourSkip;
+}
+
+function runTourStep(i) {
+  tourStep = i;
+  paintTourStep();
+  if (i === 0) {
+    state.minWave = "travel";
+    activate("min");
+  } else if (i === 1) {
+    state.minWave = "elastic";
+    state.elasticScale = 6;
+    state.elasticDrive = "train";
+    activate("min");
+  } else if (i === 2) {
+    state.macroMode = "bodies";
+    activate("macro");
+  }
+}
+
+if (liveFoldBtn) {
+  liveFoldBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    toggleLiveFold();
+  });
+}
+if (fidelitySeal) {
+  fidelitySeal.addEventListener("click", (e) => {
+    e.preventDefault();
+    toggleLiveFold();
+  });
+  fidelitySeal.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      toggleLiveFold();
+    }
+  });
+}
+if (tourSkipBtn) {
+  tourSkipBtn.addEventListener("click", () => markTourDone());
+}
+if (tourNextBtn) {
+  tourNextBtn.addEventListener("click", () => {
+    const steps = ui().tourSteps;
+    if (tourStep >= steps.length - 1) {
+      markTourDone();
+      return;
+    }
+    runTourStep(tourStep + 1);
+  });
+}
+
 const hashRaw = (location.hash || "").replace("#", "");
 const hash = hashRaw === "cascade" ? "global" : hashRaw;
 const initial = ["min", "atom", "macro", "global", "bridges", "falsify"].includes(hash)
   ? hash
   : "min";
-activate(initial);
+
+syncColorStrip();
+syncLiveFoldUi();
+
+if (!tourDismissed() && !isCascadeEmbed() && initial === "min") {
+  runTourStep(0);
+} else {
+  activate(initial);
+  if (secTour) secTour.hidden = true;
+}
 
 const kernelBadge = document.getElementById("kernel-badge");
 if (kernelBadge) {
@@ -1810,7 +1985,9 @@ if (kernelBadge) {
 }
 
 // Cambio de idioma: re-pintar todo el copy dinámico (chips, HUD, leyenda, submenús).
-// falsifyPanel escucha el mismo evento por su cuenta; activate("falsify") re-aplica el HUD.
 window.addEventListener("espura:lang", () => {
+  syncColorStrip();
+  syncLiveFoldUi();
+  paintTourStep();
   activate(state.scale);
 });

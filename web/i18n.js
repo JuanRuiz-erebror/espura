@@ -361,6 +361,24 @@
       "faq.q18": "¿Qué «ven» los colisionadores si no hay partículas-bolita?",
       "faq.a18":
         "En el Modelo Estándar, un colisionador (LHC…) crea y cataloga <strong>partículas</strong> como excitaciones de campos. SpaXium (fuente citada) lee otra cosa: al romper un átomo no salen corpúsculos nuevos, sino <strong>armónicos / tramos de onda</strong> del mismo patrón; lo que el ME lista como cientos de especies serían modos amortiguados que el átomo recicla en calor u otra radiación.<br><br>TUEP recoge esa intuición como hipótesis cualitativa: masa = nudo de tensión; un exceso de energía abre el nudo y libera <strong>trenes libres</strong> a distintas frecuencias. <strong>No</strong> deriva el espectro, las amplitudes de dispersión ni las simetrías gauge — ahí el ME gana por goleada empírica. Demo didáctica: consola → escala atómica → <a href=\"simulations/#atom\">Colisión</a>.",
+      "faq.q19": "¿El reposo es «presión cero» o vacío vacío?",
+      "faq.a19":
+        "<strong>No.</strong> En TUEP el reposo es presión basal uniforme <code>P₀</code>: la red está «tensa» pero equilibrada. La desviación se escribe ψ = P − P₀; ψ = 0 no significa «sin Espacio», sino sin ondas. Vacío absoluto no existe en este marco (Axioma I).",
+      "faq.q20": "¿Quién activa la primera tensión?",
+      "faq.a20":
+        "Hueco ontológico declarado. El formalismo <strong>no</strong> deduce aún cosmogénesis desde ψ ≡ 0. En cada latido el Presente Global actualiza <em>todas</em> las celdas a la vez; no hay un agente externo que «encienda» un disfenoides. La consola <strong>inyecta</strong> la semilla como condición inicial didáctica.",
+      "faq.q21": "¿Las piezas de la red se mueven?",
+      "faq.a21":
+        "<strong>No.</strong> Los vértices están fijos (ẋ<sub>v</sub> = 0). Solo cambia el patrón de tensión / distensión en caras y celdas — como una ola en el estadio: nadie corre, pero la ola avanza.",
+      "faq.q22": "¿Qué demuestra la simulación?",
+      "faq.a22":
+        "Coherencia numérica y pedagogía: que la misma regla (p. ej. Eq. 6) puede producir un tren de onda sobre disfenoides rígidos. <strong>No</strong> es validación empírica ni prueba de laboratorio. El sello EXACTO / PARCIAL / METÁFORA lo deja explícito.",
+      "faq.q23": "¿Qué significa EXACTO, PARCIAL y METÁFORA?",
+      "faq.a23":
+        "<strong>EXACTO</strong>: lo que ves sigue la fórmula citada (p. ej. ψ y ω del leapfrog). <strong>PARCIAL</strong>: hay números reales, pero el dibujo simplifica (campo continuo, no cada cara). <strong>METÁFORA</strong>: imagen orientativa; no tomes el detalle como predicción. Siempre hipotético.",
+      "faq.q24": "Si la red tiene ejes, ¿no rompe la relatividad?",
+      "faq.a24":
+        "Homogeneidad del panal ≠ isotropía continua. TUEP no postula Lorentz como simetría fundamental: exige Lorentz <strong>efectivo</strong> a λ ≫ ℓ<sub>P</sub> (ruta P6 / F1–F6). Sigue abierto demostrar la emergencia 3D completa. Wiki: <a href=\"wiki/pages/lorentz-efectivo-sigma.html\">Lorentz efectivo + σ</a>.",
       "faq.more": "Leer limitaciones en la wiki",
       "faq.f": "Criterios F1–F6",
       "nav.contact": "Contacto",
@@ -782,6 +800,24 @@
       "faq.q18": "What do colliders “see” if there are no little-ball particles?",
       "faq.a18":
         "In the Standard Model, a collider (LHC…) creates and catalogs <strong>particles</strong> as field excitations. SpaXium (cited source) reads it differently: breaking an atom does not yield new corpuscles, but <strong>harmonics / wave segments</strong> of the same pattern; what the SM lists as hundreds of species would be damped modes the atom recycles as heat or other radiation.<br><br>TUEP takes that intuition as a qualitative hypothesis: mass = a tension knot; excess energy opens the knot and frees <strong>wave trains</strong> at different frequencies. It does <strong>not</strong> derive the spectrum, scattering amplitudes, or gauge symmetries — there the SM wins by empirical knockout. Didactic demo: console → atomic scale → <a href=\"simulations/#atom\">Collision</a>.",
+      "faq.q19": "Is rest “zero pressure” or empty void?",
+      "faq.a19":
+        "<strong>No.</strong> In TUEP rest is uniform baseline pressure <code>P₀</code>: the lattice is “tense” but balanced. The deviation is ψ = P − P₀; ψ = 0 does not mean “no Space”, but no waves. Absolute void does not exist in this frame (Axiom I).",
+      "faq.q20": "Who activates the first tension?",
+      "faq.a20":
+        "A declared ontological gap. The formalism does <strong>not</strong> yet derive cosmogenesis from ψ ≡ 0. At each beat the Global Present updates <em>all</em> cells at once; there is no external agent that “turns on” a disphenoid. The console <strong>injects</strong> the seed as a didactic initial condition.",
+      "faq.q21": "Do the lattice pieces move?",
+      "faq.a21":
+        "<strong>No.</strong> Vertices are fixed (ẋ<sub>v</sub> = 0). Only the tension / distension pattern on faces and cells changes — like a stadium wave: nobody runs, yet the wave advances.",
+      "faq.q22": "What does the simulation prove?",
+      "faq.a22":
+        "Numerical coherence and pedagogy: that the same rule (e.g. Eq. 6) can produce a wave train on rigid disphenoids. It is <strong>not</strong> empirical validation or a lab proof. The EXACT / PARTIAL / METAPHOR seal makes that explicit.",
+      "faq.q23": "What do EXACT, PARTIAL and METAPHOR mean?",
+      "faq.a23":
+        "<strong>EXACT</strong>: what you see follows the cited formula (e.g. leapfrog ψ and ω). <strong>PARTIAL</strong>: real numbers, but the drawing simplifies (continuous field, not every face). <strong>METAPHOR</strong>: orienting image; do not treat the detail as a prediction. Always hypothetical.",
+      "faq.q24": "If the lattice has axes, doesn’t that break relativity?",
+      "faq.a24":
+        "Honeycomb homogeneity ≠ continuous isotropy. TUEP does not postulate Lorentz as a fundamental symmetry: it requires <strong>effective</strong> Lorentz at λ ≫ ℓ<sub>P</sub> (P6 / F1–F6 path). Full 3D emergence is still open. Wiki: <a href=\"wiki/pages/lorentz-efectivo-sigma.html\">Effective Lorentz + σ</a>.",
       "faq.more": "Read limitations in the wiki",
       "faq.f": "Criteria F1–F6",
       "nav.contact": "Contact",

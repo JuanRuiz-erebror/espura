@@ -335,6 +335,38 @@ export function ui() {
       "Hipótesis TUEP · didáctico · no validado",
       "TUEP hypothesis · didactic · not validated"
     ),
+    colorMore: S("más tensión", "more tension"),
+    colorLess: S("menos", "less"),
+    colorFixed: S("piezas fijas", "fixed pieces"),
+    liveShow: S("Ver detalle ▾", "Show detail ▾"),
+    liveHide: S("Ocultar ▴", "Hide ▴"),
+    livePreview: S("Pulsa el sello o «Ver detalle» para las cifras.", "Tap the seal or “Show detail” for the numbers."),
+    tourSkip: S("Omitir", "Skip"),
+    tourNext: S("Siguiente", "Next"),
+    tourDone: S("Listo", "Done"),
+    tourSteps: [
+      {
+        kicker: S("Tour · 1/3", "Tour · 1/3"),
+        text: S(
+          "Mira la onda viajera: las piezas no se mueven; solo late la tensión.",
+          "Watch the travelling wave: pieces stay put; only tension pulses."
+        ),
+      },
+      {
+        kicker: S("Tour · 2/3", "Tour · 2/3"),
+        text: S(
+          "Red elástica: cada celda empuja a sus vecinas. Amplía la vista para ver el tren.",
+          "Elastic lattice: each cell pushes its neighbours. Zoom out to see the train."
+        ),
+      },
+      {
+        kicker: S("Tour · 3/3", "Tour · 3/3"),
+        text: S(
+          "Macro · 2 cuerpos: el espacio empuja hacia la zona más «floja» (cian).",
+          "Macro · 2 bodies: space pushes toward the softer (cyan) zone."
+        ),
+      },
+    ],
     // Submenú σᵢⱼ
     sigmaKicker: S("① Celda  →  ② Red", "① Cell  →  ② Lattice"),
     sigmaHint: S(

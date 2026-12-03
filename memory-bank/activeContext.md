@@ -1,7 +1,7 @@
 # Active Context — Espura
 
 ## Foco actual
-UX consola: botón Planck = «Tensión / ondas en la red fija»; panel izquierdo en lenguaje claro («En pantalla» + números en vivo); badge kernel oculto. Fidelidad: trenes/átomo **no** son aún cascada σ cara–cara.
+UX consola guide1: tour 3 pasos, franja de color fija, toast de modo, números en vivo plegados, 6 FAQ nuevas (reposo/semilla/malla/sim/sellos/Lorentz). Fidelidad: trenes/átomo **no** son aún cascada σ cara–cara.
 
 ## Decisiones activas
 - Carpeta en disco: `/home/erebror/Projects/Espura`
@@ -18,6 +18,8 @@ UX consola: botón Planck = «Tensión / ondas en la red fija»; panel izquierdo
 - **Honestidad ondas:** PARCIAL = Eq.7 exacta en params; dibujo = campo continuo, no σ por cara
 
 ## Reciente
+- **Consola guide2:** fix click «Ver detalle» (pointer-events); sello también abre; preview plegada.
+- **Consola guide1:** tour 1→onda · 2→elástica amplia · 3→2 cuerpos; live fold; color-strip; toast; FAQ q19–q24.
 - **Consola panel-plain1:** título Planck «Tensión»; copy sidebar no experto; kernel badge hidden.
 - **Docs sync 03/12/2026:** nota `Mecanica_red_disfenoides_v1` → **v1.1** (reposo $P_0$, cúmulo→tren, ω leapfrog, vistas ①②③ / ~3025 celdas cristal, hueco primera semilla); wiki 03 ES/EN §7bis; Lorentz refs; filosofía Presente global; informe §6.5 MD/HTML/PDF; rebuild wiki HTML+PDF árbitro.
 - **Elastic amplia densa:** layers=16 (~3025 celdas), render 1-mesh + vertex colors; ~6 ciclos en el cúmulo; cap honeycomb 18; CI Eq.6 exacta.
