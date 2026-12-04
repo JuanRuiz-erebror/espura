@@ -9,7 +9,7 @@ demo: null
 
 # Éter clásico y Michelson–Morley
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 
@@ -48,7 +48,7 @@ La relatividad especial interpreta ese resultado como **invariancia de $c$** e i
 | $c$ | $c\equiv\ell_P/\Delta\tau$: un salto de celda por ciclo (Axioma V) |
 | Arrastre | **No** hay velocidad del medio respecto a la Tierra; la red no es un fluido |
 
-### 3. Lectura PureSpace del resultado nulo
+### 3. Lectura TUEP del resultado nulo
 
 La pregunta histórica era: «si hay medio, ¿por qué no se ve?». TUEP responde así:
 

@@ -9,13 +9,13 @@ demo: null
 
 # Fuente · Sistema hexa-numérico
 
-> Estatus: hipótesis de trabajo dentro del laboratorio PureSpace. No es axioma I–VI ni validación empírica.
+> Estatus: hipótesis de trabajo dentro del laboratorio TUEP. No es axioma I–VI ni validación empírica.
 
 ## La idea simple
 
 Se puede contar la red del Universo en **base 6** (hexa-numérico), no en base 10. El motivo no es tipográfico: el **hexágono** aparece una y otra vez en estructuras naturales densas (nieve, panales, carbono, grafeno), y el decimal solo refleja que el ser humano tiene diez dedos. En paralelo, el cero como «ausencia total» y los decimales/quebrados se tratan como útiles del mundo relativo, no como magnitudes fundamentales de la red.
 
-PureSpace puede definir esa aritmética con rigor y enlazarla a la malla cuantizada. **Todavía no** es un axioma I–VI: queda como hipótesis de conteo geométrico (**H-hexa**). La intuición proviene de fuentes citadas (SpaXium); la formalización, si llega, es de PureSpace / TUEP.
+TUEP puede definir esa aritmética con rigor y enlazarla a la malla cuantizada. **Todavía no** es un axioma I–VI: queda como hipótesis de conteo geométrico (**H-hexa**). La intuición proviene de fuentes citadas (SpaXium); la formalización, si llega, es de TUEP.
 
 ## En una mirada
 
@@ -40,7 +40,7 @@ Grupo **Fuentes citadas**. Complementa la ontología del Espacio-sustancia y el 
 
 Ejemplo: \(24_{10}=40_6\) porque \(4\cdot 6+0=24\).
 
-**Sobre el «sin cero».** En notación posicional el dígito \(0\) es indispensable. La lectura PureSpace es ontológica: el cero etiqueta un **estado nulo** (cara en \(j=0\), tensión sin excitación), no «vacío absoluto».
+**Sobre el «sin cero».** En notación posicional el dígito \(0\) es indispensable. La lectura TUEP es ontológica: el cero etiqueta un **estado nulo** (cara en \(j=0\), tensión sin excitación), no «vacío absoluto».
 
 **Sobre el «sin decimales».** En la red, las magnitudes topológicas (número de celdas, ciclos \(\tau\), longitud de tren \(N\)) viven en \(\mathbb{N}\). Los reales siguen siendo útiles como **límite continuo** \(\lambda\gg\ell_P\).
 
@@ -50,7 +50,7 @@ Ejemplo: \(24_{10}=40_6\) porque \(4\cdot 6+0=24\).
 
 ### 3. Integración con espacio cuantizado y ondas
 
-PureSpace ya es discreto: \(\tau\in\mathbb{N}\), salto ≤ 1 celda por ciclo, \(c\equiv\ell_P/\Delta\tau\), ondas = activación \((+)\leftrightarrow(-)\) en malla rígida (\(\dot x_v=0\)).
+TUEP ya es discreto: \(\tau\in\mathbb{N}\), salto ≤ 1 celda por ciclo, \(c\equiv\ell_P/\Delta\tau\), ondas = activación \((+)\leftrightarrow(-)\) en malla rígida (\(\dot x_v=0\)).
 
 | Cantidad | Rol del hexa / enteros |
 |---|---|

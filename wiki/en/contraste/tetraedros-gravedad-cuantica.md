@@ -9,13 +9,13 @@ demo: disphenoid3d
 
 # Tetrahedra in quantum gravity · LQG, Regge/CDT and TUPS
 
-> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation. This page **checks** claims about the literature; it does **not** claim that TUPS is validated or that it “beats” LQG or CDT.
+> Status: formalized hypothesis (TUPS). Not empirical validation. This page **checks** claims about the literature; it does **not** claim that TUPS is validated or that it “beats” LQG or CDT.
 
 ## The simple idea
 
-Academic physics **has** studied in depth the idea that space (or spacetime) is made of tetrahedral pieces at the Planck scale. That does **not** mean PureSpace’s **rigid disphenoid** is the accepted brick: that specific choice is **not** part of the consensus. It **does** mean TUPS is not inventing the topic from scratch: it sits in a **family of programmes** already developed (LQG, Regge calculus, causal dynamical triangulations) and states clearly where it **diverges**.
+Academic physics **has** studied in depth the idea that space (or spacetime) is made of tetrahedral pieces at the Planck scale. That does **not** mean TUPS’s **rigid disphenoid** is the accepted brick: that specific choice is **not** part of the consensus. It **does** mean TUPS is not inventing the topic from scratch: it sits in a **family of programmes** already developed (LQG, Regge calculus, causal dynamical triangulations) and states clearly where it **diverges**.
 
-The key distinction: in those programmes tetrahedra are usually **dynamical, quantum or combinatorial**; in TUPS the tetragonal disphenoid is a **fixed geometric brick** (immobile vertices) and dynamics lives only in face and edge tension. That rigidity is both PureSpace’s ontological bet and its main risk against Lorentz invariance.
+The key distinction: in those programmes tetrahedra are usually **dynamical, quantum or combinatorial**; in TUPS the tetragonal disphenoid is a **fixed geometric brick** (immobile vertices) and dynamics lives only in face and edge tension. That rigidity is both TUPS’s ontological bet and its main risk against Lorentz invariance.
 
 ![Three roles of the tetrahedron: LQG, Regge/CDT and TUPS](../../../web/img/illustrations/eq-tetra-compare.en.svg)
 
@@ -25,7 +25,7 @@ The key distinction: in those programmes tetrahedra are usually **dynamical, qua
 - There is tetrahedral or simplicial geometry in LQG, Regge calculus and CDT.
 - A fixed crystal-like lattice breaks Lorentz a priori; that is why the literature usually avoids rigid Euclidean packings as fundamental geometry.
 - Outside consensus: the *Emergence Theory* programme (Quantum Gravity Research / Klee Irwin) with tetrahedral quasicrystals.
-- PureSpace gains conceptual genealogy (the topic is studied); it does not gain empirical endorsement or academic priority over LQG/CDT.
+- TUPS gains conceptual genealogy (the topic is studied); it does not gain empirical endorsement or academic priority over LQG/CDT.
 
 ## Where it fits on the path
 
@@ -58,7 +58,7 @@ A **4-valent** node is interpreted geometrically as a **tetrahedron** whose four
 
 ![Area spectrum A(j) (operational analogy)](../../../web/img/illustrations/eq-area-j.en.svg)
 
-**Difference from TUPS:** in LQG geometry is a **quantum state** (it can fluctuate; there is no fixed Euclidean honeycomb of disphenoids). In TUPS the mesh is **rigid** ($\dot x_v=0$) and only $\sigma_{ij}$ changes. The area spectrum $A(j)=8\pi\gamma\ell_P^2\sqrt{j(j+1)}$ used in PureSpace section 02 is an **operational analogy**, not identity with LQG and not an LQG endorsement of TUPS.
+**Difference from TUPS:** in LQG geometry is a **quantum state** (it can fluctuate; there is no fixed Euclidean honeycomb of disphenoids). In TUPS the mesh is **rigid** ($\dot x_v=0$) and only $\sigma_{ij}$ changes. The area spectrum $A(j)=8\pi\gamma\ell_P^2\sqrt{j(j+1)}$ used in TUPS section 02 is an **operational analogy**, not identity with LQG and not an LQG endorsement of TUPS.
 
 ### 3. Regge calculus and causal dynamical triangulations (CDT)
 
@@ -86,9 +86,9 @@ TUPS **owns** that tension: the tetragonal-disphenoid network is **not** isotrop
 
 This independent group proposes a 3D quasicrystal of tetrahedral “pixels” at the Planck scale, obtained by projecting structure related to the $E_8$ lattice. There are group materials and some crystallography publications; it does **not** constitute a consensus quantum-gravity programme (not at LQG/CDT level in acceptance, contrasted predictions or standard community use).
 
-**Use in PureSpace:** citable as an **intuition example** close to a tetrahedral packing; **not** as endorsement or as a peer-reviewed precedent equivalent to LQG.
+**Use in TUPS:** citable as an **intuition example** close to a tetrahedral packing; **not** as endorsement or as a peer-reviewed precedent equivalent to LQG.
 
-### 6. What this adds to PureSpace / TUPS “solidity”
+### 6. What this adds to TUPS “solidity”
 
 Honest reading (the one for committees or the public site):
 
@@ -100,13 +100,13 @@ Honest reading (the one for committees or the public site):
 | Empirical evidence for TUPS | **No** |
 | Theoretical superiority over LQG/CDT | **No** — those programmes are more mature in quantum formalism and literature |
 
-PureSpace is not “alone inventing tetrahedra.” It is **choosing a different hypothesis** (rigid brick + tension) inside a landscape where tetrahedra already matter. That strengthens the **seriousness of the topic**, not the **validation of the model**.
+TUPS is not “alone inventing tetrahedra.” It is **choosing a different hypothesis** (rigid brick + tension) inside a landscape where tetrahedra already matter. That strengthens the **seriousness of the topic**, not the **validation of the model**.
 
 ## Contrast with accepted physics
 
 | Line | Honest relation |
 |------|-----------------|
-| LQG | Same geometric family (tetrahedron / area–volume quanta); different ontology and dynamics; PureSpace **borrows** the form of the area spectrum |
+| LQG | Same geometric family (tetrahedron / area–volume quanta); different ontology and dynamics; TUPS **borrows** the form of the area spectrum |
 | Regge / CDT | Same idea of simplicial blocks; in CDT spacetime is **summed**, not fixed as a crystal |
 | Special relativity / Lorentz | Consensus: no observable preferred frame; TUPS must achieve emergent isotropy or fall on F1/F6 |
 | Irwin / QGR | Superficial affinity (tetrahedra / Planck); **outside consensus**; do not cite as strong scientific backing |
@@ -126,5 +126,5 @@ PureSpace is not “alone inventing tetrahedra.” It is **choosing a different 
 - T. Regge, *General relativity without coordinates*, Nuovo Cimento (1961).
 - Ambjørn, Jurkiewicz, Loll — CDT; e.g. arXiv:2401.09399 (*Causal Dynamical Triangulations: Gateway to Nonperturbative Quantum Gravity*).
 - Quantum Gravity Research / Klee Irwin — *Emergence Theory* (group materials); status: **speculative, not consensus**.
-- PureSpace / TUPS scientific report v3 (§4–5, §15): disphenoids; LQG analogy; Lorentz risks.
-- PureSpace wiki: [02 · Quantization](02-cuantizacion-area-volumen.html), [12 · Limitations](12-limitaciones-contraste.html), [Axiom II](II-disfenoides.html).
+- TUPS scientific report v3 (§4–5, §15): disphenoids; LQG analogy; Lorentz risks.
+- TUPS wiki: [02 · Quantization](02-cuantizacion-area-volumen.html), [12 · Limitations](12-limitaciones-contraste.html), [Axiom II](II-disfenoides.html).

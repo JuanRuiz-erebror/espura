@@ -9,11 +9,11 @@ demo: tension
 
 # Lorentz efectivo + σ · ruta de coherencia
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica. Esta ficha fija el **programa** que conecta red de disfenoides, isotropía efectiva y unificación por tensión; no afirma que Lorentz ni el Modelo Estándar estén demostrados desde TUEP.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica. Esta ficha fija el **programa** que conecta red de disfenoides, isotropía efectiva y unificación por tensión; no afirma que Lorentz ni el Modelo Estándar estén demostrados desde TUEP.
 
 ## La idea simple
 
-La red fija de PureSpace **elige** un marco. La relatividad observada exige que ese marco no se note. La salida coherente no es fingir que el panal es isótropo «porque hay tetraedros en todas direcciones» (eso es falso: es un cristal), sino mostrar que, a longitudes mucho mayores que la celda, la dinámica de tensión se comporta como un medio efectivo con una sola $c$ y sin eje de laboratorio detectable — mientras las cuatro fuerzas son **patrones locales** de la misma tensión, no cuatro vacíos distintos.
+La red fija de TUEP **elige** un marco. La relatividad observada exige que ese marco no se note. La salida coherente no es fingir que el panal es isótropo «porque hay tetraedros en todas direcciones» (eso es falso: es un cristal), sino mostrar que, a longitudes mucho mayores que la celda, la dinámica de tensión se comporta como un medio efectivo con una sola $c$ y sin eje de laboratorio detectable — mientras las cuatro fuerzas son **patrones locales** de la misma tensión, no cuatro vacíos distintos.
 
 ![Capas Lorentz sobre la red](../../web/img/illustrations/eq-lorentz-layers.svg)
 

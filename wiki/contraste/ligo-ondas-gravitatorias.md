@@ -9,7 +9,7 @@ demo: gravity
 
 # LIGO y ondas gravitatorias
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 

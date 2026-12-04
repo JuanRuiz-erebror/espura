@@ -9,7 +9,7 @@ demo: mesh
 
 # Axioma II · Disfenoides rígidos
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica. La realizabilidad **geométrica** de la teselación está demostrada; su viabilidad **física** no lo está.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica. La realizabilidad **geométrica** de la teselación está demostrada; su viabilidad **física** no lo está.
 
 ## La idea simple
 
@@ -178,7 +178,7 @@ Rigidez: \(\dot{\mathbf{x}}_v=0\). La dinámica se describe con \(\psi_i(\tau)\)
 
 ## Referencias
 
-- Informe Científico General PureSpace / TUEP, §3 (Axioma II), §4 (demostración geométrica; Teoremas 1–2), §5, §14.
+- Informe Científico General TUEP, §3 (Axioma II), §4 (demostración geométrica; Teoremas 1–2), §5, §14.
 - Memoria técnica: `studies/defense/axiomas/II-disfenoides/memoria.md`.
 - Literatura de panales: tetragonal disphenoid honeycomb (isohedral); Sommerville / Hill; tetraedros de Kuhn (ortosquemas).
 - LQG: operadores de área y volumen (referencias en Apéndice E del informe).

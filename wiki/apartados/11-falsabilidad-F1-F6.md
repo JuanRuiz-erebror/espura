@@ -11,7 +11,7 @@ sims: "../../web/simulations/index.html#falsify"
 
 # 11 · Falsabilidad F1–F6
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 

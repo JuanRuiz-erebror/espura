@@ -10,11 +10,11 @@ fig: ../img/illustrations/eq-master.svg
 
 # $E=mc^{2}$ and the master equation
 
-> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation.
+> Status: formalized hypothesis (TUPS). Not empirical validation.
 
 ## The simple idea
 
-The relation $E=mc^{2}$ is tested physics: fission, fusion, annihilation, accelerators. PureSpace does not claim to “discover it again”. It offers another reading of *what* mass is: not a separate substance, but topological tension confined on the lattice. The same numerical formula; a different ontology.
+The relation $E=mc^{2}$ is tested physics: fission, fusion, annihilation, accelerators. TUPS does not claim to “discover it again”. It offers another reading of *what* mass is: not a separate substance, but topological tension confined on the lattice. The same numerical formula; a different ontology.
 
 ## At a glance
 
@@ -34,7 +34,7 @@ The relation $E=mc^{2}$ is tested physics: fission, fusion, annihilation, accele
 | $c$ | Invariant | $\ell_P/\Delta\tau$ |
 | Photon | $m=0$, $E=pc=h\nu$ | Travelling train; equivalent mass $h\nu/c^{2}$, no rest mass |
 
-### 2. What PureSpace contributes (and what it does not)
+### 2. What TUPS contributes (and what it does not)
 
 **Contributes (conceptually).** One language for mass, light and network: if tension travels, it is radiation; if trapped, matter; if it deforms neighbouring pressure, gravity (sections 04–08).
 

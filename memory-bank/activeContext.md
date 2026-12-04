@@ -1,12 +1,12 @@
-# Active Context — PureSpace
+# Active Context — TUEP / TUPS
 
 ## Foco actual
-Piel web **oscura académica / sobria** (menos oro y glow; Outfit; malla 2D conservada). Marca **PureSpace**; formalismo **TUEP** (ES) / **TUPS** (EN). Fidelidad sims: trenes/átomo **no** son aún cascada σ cara–cara.
+**Sin marca-producto:** la web se presenta como investigación independiente bajo el formalismo **TUEP** (ES) / **TUPS** (EN). Piel oscura académica. Fidelidad sims: trenes/átomo **no** son aún cascada σ cara–cara.
 
 ## Decisiones activas
 - Carpeta en disco (histórica): `/home/erebror/Projects/Espura` — pendiente renombrar repo/carpeta si se desea
-- Marca pública: **PureSpace** (igual en ES/EN)
-- Formalismo: **TUEP** (ES) / **TUPS** (EN — *Theory of Unified Pure Space*); ladrillo = disfenoides tetragonal
+- Identidad pública: **sin marca** · solo formalismo **TUEP** (ES) / **TUPS** (EN)
+- Ladrillo = disfenoides tetragonal
 - SpaXium / Mágnum Astron = fuentes citadas, no marca
 - Informe canónico: **Informe Científico General** (`reports/scientific/Informe_Cientifico_General_Espura_TUEP.*`; PDF público `web/public/informe-espura-tuep.pdf`; rev. 03/12/2026)
 - **Dos capas de sim:** (1) `web/simulations/` + Three.js / `fieldMesh.js` = didáctica; (2) `simulations/tuep-kernel/` = fórmulas + tests Node (no validación empírica)
@@ -18,6 +18,8 @@ Piel web **oscura académica / sobria** (menos oro y glow; Outfit; malla 2D cons
 - **Honestidad ondas:** PARCIAL = Eq.7 exacta en params; dibujo = campo continuo, no σ por cara
 
 ## Reciente
+- **Toque académico web (04/12/2026):** Source Serif 4 (display/brand) + Source Sans 3 (cuerpo); Outfit retirado del chrome; acento cian-slate primario / ámbar solo CTA·disfenoides; hero/header más quietos (onda atenuada, sin top-line-drift); CTAs menos pill; wiki rebuild + `?v=acad1` / hash CSS.
+- **Sin marca-producto (04/12/2026):** PureSpace retirado de hero/nav/i18n/wiki/outreach; lead = TUEP/TUPS + «investigación independiente». Repo/GitHub/carpeta pueden seguir `espura`.
 - **Ilustraciones wiki pase amplio (04/12/2026):** auditoría de densidad; huecos en filosofía/consenso/contraste/SpaXium cubiertos (nuevos: `eq-me-vs-tuep`, `eq-me-open`, `eq-ether-vs-substance`, `eq-determinism-layers`, `eq-lorentz-layers`, `eq-three-registers`, `eq-presente-film` + reuso). Rebuild 90 páginas. Índice/glosario siguen sin figs (no hace falta).
 - **Ilustraciones contraste LQG/CDT (04/12/2026):** ficha `tetraedros-gravedad-cuantica` ES+EN con 4 esquemas nuevos (`eq-tetra-compare`, `eq-lqg-spinnet`, `eq-regge-cdt`, `eq-crystal-lorentz`) + espectro área; wiki rebuild; figs más anchas (`max-width: 36rem`).
 - **Pase anti-gurú copy (04/12/2026):** hero/meta/candidato/estatus ES+EN → hipótesis de trabajo + examen crítico (sin «mejor candidato» ni «teoría de unificación» en lead); one-pagers PureSpace/TUEP·TUPS; firma+emails PureSpace; borradores outbox regenerados. Física intacta. **No enviar** hasta OK humano.

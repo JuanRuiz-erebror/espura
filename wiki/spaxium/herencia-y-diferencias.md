@@ -9,7 +9,7 @@ demo: null
 
 # Fuente · Qué se formaliza en TUEP
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 
@@ -20,7 +20,7 @@ Algunas intuiciones sobre el Espacio-sustancia, los saltos enteros y las ondas e
 ## En una mirada
 
 - Entra: Espacio-sustancia, presente sin tiempo dimensional, ondas en un medio, gravedad por presión, materia como figura de ondas, saltos enteros.
-- Formaliza PureSpace: disfenoides, malla rígida, ciclos, origen de $c$, ecuación maestra, F1–F6.
+- Formaliza TUEP: disfenoides, malla rígida, ciclos, origen de $c$, ecuación maestra, F1–F6.
 - Hipótesis de conteo: [hexa-numérico](sistema-hexa-numerico.md) (H-hexa).
 - Fuera a propósito: numerología 9–72–25920, consciencia como unidad cuántica, rechazo retórico del ME sin sustituto cuantitativo.
 - Pendiente: cronicuidad, atenuación de la luz, termodinámica del calor, cosmología.
@@ -31,7 +31,7 @@ Grupo **Fuentes citadas**. Léela con [ontología](ontologia-espacio-sustancia.m
 
 ## Desarrollo
 
-### 1. Tabla maestra → PureSpace / TUEP
+### 1. Tabla maestra → TUEP
 
 | Concepto | ¿En wiki / TUEP? | Destino |
 |---|---|---|
@@ -48,12 +48,12 @@ Grupo **Fuentes citadas**. Léela con [ontología](ontologia-espacio-sustancia.m
 | Armónicos 12/18/24; cadena 9…25920 | No (a propósito) | Numerología; fuera de axiomas y F1–F6 |
 | Cronicuidad (ritmo de saltos ↔ velocidad aparente) | Débil | Toque en dilatación; sin formalismo |
 | Alcance / «muerte» de la luz | Débil | Atenuación en la red no modelada |
-| Calor no ondulatorio | No | Termodinámica PureSpace no desarrollada; no adoptado |
+| Calor no ondulatorio | No | Termodinámica TUEP no desarrollada; no adoptado |
 | Cosmología alternativa al Big Bang | Hueco | Cosmología TUEP sin desarrollar (apartado 12) |
 | Consciencia / vida como unidad física | No | Fuera del núcleo científico |
 | Rechazo retórico de neutrinos, quarks, … | No | Sin sustituto cuantitativo |
 
-### 2. Qué añade PureSpace (no está en la prosa de inspiración)
+### 2. Qué añade TUEP (no está en la prosa de inspiración)
 
 - Ladrillo = **disfenoides tetragonal**; teselación demostrable.
 - Espectro de área/volumen (analogía LQG).
@@ -88,7 +88,7 @@ $$
 
 - Tratar cualquier fila de la tabla como «demostrada».
 - Colar numerología o tesis no formalizadas en presentaciones a comité.
-- Regla de higiene: si una intuición no tiene ecuación, demo o F-criterio, es **inspiración**, no resultado PureSpace.
+- Regla de higiene: si una intuición no tiene ecuación, demo o F-criterio, es **inspiración**, no resultado TUEP.
 
 ## Referencias
 

@@ -10,7 +10,7 @@ demo: null
 
 # 12 · Limitaciones y contraste
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 
@@ -35,7 +35,7 @@ Es el cierre del recorrido 07–12: la unificación ([07](07-unificacion-fuerzas
 
 ### 1. Contraste con el consenso (informe §15)
 
-| Aspecto | TUEP / PureSpace | Consenso actual |
+| Aspecto | TUEP / TUEP | Consenso actual |
 |---------|------------------|-----------------|
 | Espacio | Sustancia / red rígida de disfenoides tetragonales | Geometría dinámica + vacío de la teoría cuántica de campos |
 | Tiempo | No dimensional; contador del Presente Global | Parte de \(x^\mu\) (espacio-tiempo) |
@@ -125,7 +125,7 @@ Las simulaciones del proyecto son **didácticas**: visualizan las ideas sobre la
 | «Hipótesis formalizada, abierta a crítica» | «Teoría validada» / «demostrada experimentalmente» |
 | «Propone reinterpretar X; no resuelve aún Y» | «Resuelve Bell / unifica las fuerzas» |
 | «Reproduce a nivel de esquema el límite de campo débil» | «Reproduce la RG» |
-| «SpaXium es una fuente de intuición citada» | «PureSpace es SpaXium» / «SpaXium avala el formalismo» |
+| «SpaXium es una fuente de intuición citada» | «TUEP es SpaXium» / «SpaXium avala el formalismo» |
 | «F1–F6 son criterios de falsación» | «TUEP ha superado F1–F6» |
 
 ## Fórmulas

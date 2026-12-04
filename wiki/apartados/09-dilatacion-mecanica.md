@@ -10,7 +10,7 @@ demo: null
 
 # 09 · Dilatación mecánica
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 

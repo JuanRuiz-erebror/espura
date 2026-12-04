@@ -10,7 +10,7 @@ demo: gravity
 
 # 08 · Gravedad por subpresión
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 

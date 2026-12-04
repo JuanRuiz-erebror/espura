@@ -9,7 +9,7 @@ demo: wave
 
 # Axioma V · Origen de c
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica. Recuperar la invariancia de \(c\) y la isotropía observada sobre una red fija es un reto abierto (F1, F2, F6).
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica. Recuperar la invariancia de \(c\) y la isotropía observada sobre una red fija es un reto abierto (F1, F2, F6).
 
 ## La idea simple
 
@@ -204,6 +204,6 @@ Emisión atómica (batido de orbitales como fuente): \(\nu=(E_i-E_f)/h\).
 
 ## Referencias
 
-- Informe Científico General PureSpace / TUEP, §3 (Axioma V), §6.4 (Eq. 7), §7 (Eq. 8–9), §9, §11.3 (Eq. 16), §14.
+- Informe Científico General TUEP, §3 (Axioma V), §6.4 (Eq. 7), §7 (Eq. 8–9), §9, §11.3 (Eq. 16), §14.
 - Memoria técnica: `studies/defense/axiomas/V-velocidad-c/memoria.md`.
 - Michelson–Morley (1887); Einstein (1905); Fermi-LAT (GRB); Holometer; ver Apéndice E del informe.

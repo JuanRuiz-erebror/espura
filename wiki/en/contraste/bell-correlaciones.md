@@ -9,7 +9,7 @@ demo: null
 
 # Bell and correlations
 
-> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation.
+> Status: formalized hypothesis (TUPS). Not empirical validation.
 
 ## The simple idea
 
@@ -49,9 +49,9 @@ $$
 | Network superdeterminism | Measurement independence | Speculative |
 | Simultaneous present $\tau$ | Dynamical locality (global state) | Speculative |
 
-### 3. Where PureSpace sits
+### 3. Where TUPS sits
 
-The usual objection is: “a local 3D network cannot carry entanglement”. PureSpace does **not** deny that as a theorem; it proposes reinterpretation lines and requires, to close them:
+The usual objection is: “a local 3D network cannot carry entanglement”. TUPS does **not** deny that as a theorem; it proposes reinterpretation lines and requires, to close them:
 
 1. Explicit model with $E(a,b)=-\cos(a-b)$.
 2. Born rule.
@@ -100,7 +100,7 @@ $$
 ## Falsifiability and risks
 
 - Practical failure criterion: requiring a naive local-realist network model **without** dropping any Bell premise ⇒ incompatible with experiment.
-- Communication risk: never present this topic as “PureSpace explains entanglement”.
+- Communication risk: never present this topic as “TUPS explains entanglement”.
 
 ## References
 

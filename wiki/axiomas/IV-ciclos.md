@@ -9,7 +9,7 @@ demo: null
 
 # Axioma IV · Ciclos discretos
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica. Las ecuaciones de actualización son un modelo propuesto; su estabilidad numérica y su medida de «tensión total» siguen por fijar.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica. Las ecuaciones de actualización son un modelo propuesto; su estabilidad numérica y su medida de «tensión total» siguen por fijar.
 
 ## La idea simple
 
@@ -180,6 +180,6 @@ $$
 
 ## Referencias
 
-- Informe Científico General PureSpace / TUEP, §3 (Axioma IV), §6 (Eq. 5–7), §8.1 (solitones), Apéndice C.1 (límite continuo), §14.
+- Informe Científico General TUEP, §3 (Axioma IV), §6 (Eq. 5–7), §8.1 (solitones), Apéndice C.1 (límite continuo), §14.
 - Memoria técnica: `studies/defense/axiomas/IV-ciclos/memoria.md`.
 - 't Hooft (superdeterminismo, autómatas celulares); Skyrme; ver Apéndice E del informe.

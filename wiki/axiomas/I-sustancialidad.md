@@ -9,7 +9,7 @@ demo: null
 
 # Axioma I · Sustancialidad única
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica. Este axioma es un postulado de partida, no un resultado demostrado ni contrastado experimentalmente.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica. Este axioma es un postulado de partida, no un resultado demostrado ni contrastado experimentalmente.
 
 ## La idea simple
 
@@ -60,7 +60,7 @@ Quedan fuera, de entrada:
 - campos «de otra pasta» que no sean estados del Espacio;
 - huecos de «nada» entre celdas: si el Espacio está estructurado, las piezas se acoplan (Axioma II) y no dejan zonas vacías entre ellas.
 
-La idea de un medio espacial tiene antecedentes (éter del XIX, lecturas modernas del vacío). PureSpace / TUEP la formula como axioma dentro de un sistema de seis, con consecuencias matemáticas. No es una prueba experimental: su contraste con la naturaleza pasa por los criterios F1–F6.
+La idea de un medio espacial tiene antecedentes (éter del XIX, lecturas modernas del vacío). TUEP la formula como axioma dentro de un sistema de seis, con consecuencias matemáticas. No es una prueba experimental: su contraste con la naturaleza pasa por los criterios F1–F6.
 
 A longitudes mucho mayores que la escala de Planck el Espacio se comporta como un medio continuo; a esa escala mínima aparece la estructura de disfenoides (Axioma II). Son el mismo sustrato visto a distinta resolución.
 
@@ -99,7 +99,7 @@ $$
 | Éter clásico (Maxwell, Kelvin, Lorentz) | Analogía histórica. Michelson–Morley (1887) no halló «viento de éter»; en TUEP el medio no es un marco absoluto observable *a priori* y debe reproducir la isotropía de \(c\) (F1) o predecir una anisotropía residual falsable. |
 | Vacío de la teoría cuántica de campos | Afinidad parcial («no hay nada realmente vacío»), pero no es la misma teoría: QFT mantiene campos distintos sobre un espacio-tiempo dado. |
 | Relatividad General | La RG trata la geometría como entidad dinámica continua; TUEP intenta recuperar una métrica efectiva desde el medio (§11.3), todavía en esquema. |
-| Gravedad de bucles (LQG), Shape Dynamics, gravedad emergente/análoga | Préstamos de herramientas o afinidades conceptuales; **no** constituyen aval a PureSpace. |
+| Gravedad de bucles (LQG), Shape Dynamics, gravedad emergente/análoga | Préstamos de herramientas o afinidades conceptuales; **no** constituyen aval a TUEP. |
 | Modelo Estándar | Consenso experimental de altísima precisión. TUEP **no** ha derivado aún sus campos ni su espectro de partículas. |
 
 ## Falsabilidad y riesgos
@@ -112,7 +112,7 @@ $$
 
 ## Referencias
 
-- Informe Científico General PureSpace / TUEP, §1–3, §9, §14–15.
+- Informe Científico General TUEP, §1–3, §9, §14–15.
 - Memoria técnica: `studies/defense/axiomas/I-sustancialidad/memoria.md`.
 - Antecedentes citados en el informe: Maxwell, Kelvin, Lorentz; Michelson–Morley (1887); Einstein (1905); LQG; Shape Dynamics; gravedad emergente/análoga.
 - Capa filosófica: [Sustancia única](../filosofia/sustancia-unica.md), [Éter vs sustancia](../filosofia/eter-vs-sustancia.md), [Estatus hipotético](../filosofia/estatus-hipotetico.md).

@@ -9,7 +9,7 @@ demo: tension
 
 # Axiom VI · Tensor σᵢⱼ
 
-> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation. The unification is **operational** (by sectors of the same field), not a derivation of the gauge groups or of the coupling constants.
+> Status: formalized hypothesis (TUPS). Does not constitute empirical validation. The unification is **operational** (by sectors of the same field), not a derivation of the gauge groups or of the coupling constants.
 
 ## The simple idea
 
@@ -200,6 +200,6 @@ Master equation: \(E=\mathcal{T}c^{2}\).
 
 ## References
 
-- PureSpace / TUPS Scientific General Report, §3 (Axiom VI), §10 (Eq. 12; unification table; Proposition 1), §8.1 (Eq. 10), §9, §11 (Eq. 13–17), §14–16.
+- TUPS Scientific General Report, §3 (Axiom VI), §10 (Eq. 12; unification table; Proposition 1), §8.1 (Eq. 10), §9, §11 (Eq. 13–17), §14–16.
 - Technical memorandum: `studies/defense/axiomas/VI-tensor-sigma/memoria.md`.
 - LIGO / Virgo (polarizations); Skyrme; Unruh, Volovik, Verlinde; see Appendix E of the report.

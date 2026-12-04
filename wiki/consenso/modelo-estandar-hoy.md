@@ -9,8 +9,8 @@ demo: null
 
 # Modelo Estándar · qué dice hoy
 
-> Estatus de **esta** página: resumen del **consenso experimental** (física aceptada). No es una hipótesis PureSpace/TUEP.  
-> PureSpace se confronta con este mapa en [Comparación PureSpace ↔ ME](../contraste/comparacion-espura-modelo-estandar.md); no lo sustituye.
+> Estatus de **esta** página: resumen del **consenso experimental** (física aceptada). No es una hipótesis TUEP.  
+> TUEP se confronta con este mapa en [Comparación TUEP ↔ ME](../contraste/comparacion-espura-modelo-estandar.md); no lo sustituye.
 
 ## La idea simple
 
@@ -31,7 +31,7 @@ No incluye la gravedad. No pretende ser «la teoría de todo». Es la teoría qu
 
 ## Dónde encaja
 
-Sección **Modelo Estándar (consenso)**. Léela **antes** del contraste PureSpace↔ME si quieres el mapa aceptado sin mezclar hipótesis. Después: [Partículas y fuerzas](particulas-y-fuerzas.md) → [Límites abiertos](limites-abiertos-del-me.md) → [Comparación PureSpace ↔ ME](../contraste/comparacion-espura-modelo-estandar.md).
+Sección **Modelo Estándar (consenso)**. Léela **antes** del contraste TUEP↔ME si quieres el mapa aceptado sin mezclar hipótesis. Después: [Partículas y fuerzas](particulas-y-fuerzas.md) → [Límites abiertos](limites-abiertos-del-me.md) → [Comparación TUEP ↔ ME](../contraste/comparacion-espura-modelo-estandar.md).
 
 ## Desarrollo
 
@@ -93,24 +93,24 @@ $$
 
 *Polarización e perpendicular a la propagación k; malla fija.*
 
-## Contraste con PureSpace (solo orientación)
+## Contraste con TUEP (solo orientación)
 
-| | Modelo Estándar | PureSpace / TUEP |
+| | Modelo Estándar | TUEP |
 |--|-----------------|---------------|
 | Estatus | Consenso contrastado | Hipótesis formalizada |
 | Ontología | Campos sobre espacio-tiempo | Espacio-sustancia en red |
 | Gravedad | Fuera | 4.º régimen de \(\sigma_{ij}\) (propuesta) |
 
-Tabla cara a cara: [Comparación PureSpace ↔ ME](../contraste/comparacion-espura-modelo-estandar.md).
+Tabla cara a cara: [Comparación TUEP ↔ ME](../contraste/comparacion-espura-modelo-estandar.md).
 
 ## Falsabilidad y riesgos (de comunicación)
 
-- Esta sección describe el **consenso**, no lo «aprueba» PureSpace ni lo «derrota».
-- No presentar el ME como «obsoleto» porque PureSpace exista: PureSpace aún no reproduce amplitudes ni el grupo gauge.
+- Esta sección describe el **consenso**, no lo «aprueba» TUEP ni lo «derrota».
+- No presentar el ME como «obsoleto» porque TUEP exista: TUEP aún no reproduce amplitudes ni el grupo gauge.
 - No presentar GUT, supersimetría o cuerdas como si fueran el ME.
 
 ## Referencias
 
 - PDG (*Review of Particle Physics*); libros estándar (Peskin–Schroeder; Schwartz).
-- Informe PureSpace v3 §1–2 (problema abierto ME+gravedad).
+- Informe TUEP v3 §1–2 (problema abierto ME+gravedad).
 - Siguiente: [Partículas y fuerzas](particulas-y-fuerzas.md).

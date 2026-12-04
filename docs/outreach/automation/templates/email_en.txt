@@ -4,7 +4,7 @@ Dear {NAME},
 
 {HOOK}
 
-I am an independent researcher developing PureSpace / TUPS: a formalized working hypothesis that physical space is a rigid lattice of tetragonal disphenoids whose only dynamics is tension / distension (vertices fixed). Status: hypothesis — not a validated theory or closed program. SpaXium is cited as inspiration, not affiliation.
+I am an independent researcher developing TUPS (Theory of Unified Pure Space): a formalized working hypothesis that physical space is a rigid lattice of tetragonal disphenoids whose only dynamics is tension / distension (vertices fixed). Status: hypothesis — not a validated theory or closed program. SpaXium is cited as inspiration, not affiliation.
 
 I am not asking for endorsement. I am asking whether the formalism is internally coherent and whether the F1–F6 / P1–P3 pack is a fair minimal route to reject or continue the idea.
 

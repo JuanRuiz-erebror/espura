@@ -9,13 +9,13 @@ demo: disphenoid3d
 
 # Tetraedros en gravedad cuántica · LQG, Regge/CDT y TUEP
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica. Esta ficha **verifica** afirmaciones sobre la literatura; **no** afirma que TUEP esté validada ni que «supere» a LQG o a CDT.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica. Esta ficha **verifica** afirmaciones sobre la literatura; **no** afirma que TUEP esté validada ni que «supere» a LQG o a CDT.
 
 ## La idea simple
 
-La física académica **sí** ha estudiado a fondo la idea de que el espacio (o el espaciotiempo) esté hecho de piezas tetraédricas a escala de Planck. Eso no significa que el **disfenoides rígido** de PureSpace sea el ladrillo aceptado: esa elección concreta **no** forma parte del consenso. Sí significa que TUEP no inventa el tema de la cero: se sitúa en una **familia de programas** ya trabajados (LQG, cálculo de Regge, triangulaciones dinámicas causales) y declara con claridad dónde se **separa** de ellos.
+La física académica **sí** ha estudiado a fondo la idea de que el espacio (o el espaciotiempo) esté hecho de piezas tetraédricas a escala de Planck. Eso no significa que el **disfenoides rígido** de TUEP sea el ladrillo aceptado: esa elección concreta **no** forma parte del consenso. Sí significa que TUEP no inventa el tema de la cero: se sitúa en una **familia de programas** ya trabajados (LQG, cálculo de Regge, triangulaciones dinámicas causales) y declara con claridad dónde se **separa** de ellos.
 
-La distinción clave: en esos programas los tetraedros suelen ser **dinámicos, cuánticos o combinatorios**; en TUEP el disfenoides tetragonal es un **ladrillo geométrico fijo** (vértices inmóviles) y la dinámica vive solo en la tensión de caras y aristas. Esa rígidez es a la vez la apuesta ontológica de PureSpace y su riesgo principal frente a la invariancia de Lorentz.
+La distinción clave: en esos programas los tetraedros suelen ser **dinámicos, cuánticos o combinatorios**; en TUEP el disfenoides tetragonal es un **ladrillo geométrico fijo** (vértices inmóviles) y la dinámica vive solo en la tensión de caras y aristas. Esa rígidez es a la vez la apuesta ontológica de TUEP y su riesgo principal frente a la invariancia de Lorentz.
 
 ![Tres papeles del tetraedro: LQG, Regge/CDT y TUEP](../../web/img/illustrations/eq-tetra-compare.svg)
 
@@ -25,7 +25,7 @@ La distinción clave: en esos programas los tetraedros suelen ser **dinámicos, 
 - Sí hay geometría tetraédrica o simplicial en LQG, cálculo de Regge y CDT.
 - Una red fija tipo cristal rompe Lorentz a priori; por eso la literatura suele evitar empaquetamientos rígidos euclidianos como geometría fundamental.
 - Fuera de consenso: el programa de *Emergence Theory* (Quantum Gravity Research / Klee Irwin) con cuasicristales tetraédricos.
-- PureSpace gana genealogía conceptual (el tema está estudiado); no gana aval empírico ni prioridad académica sobre LQG/CDT.
+- TUEP gana genealogía conceptual (el tema está estudiado); no gana aval empírico ni prioridad académica sobre LQG/CDT.
 
 ## Dónde encaja en el camino
 
@@ -58,7 +58,7 @@ Un nodo **4-valente** se interpreta geométricamente como un **tetraedro** cuyas
 
 ![Espectro de área A(j) (analogía operativa)](../../web/img/illustrations/eq-area-j.svg)
 
-**Diferencia con TUEP:** en LQG la geometría es un **estado cuántico** (puede fluctuar; no hay un panal euclidiano fijo de disfenoides). En TUEP la malla es **rígida** ($\dot x_v=0$) y solo cambia $\sigma_{ij}$. El espectro de área $A(j)=8\pi\gamma\ell_P^2\sqrt{j(j+1)}$ que usa PureSpace en el apartado 02 es **analogía operativa**, no identidad con LQG ni aval de LQG a TUEP.
+**Diferencia con TUEP:** en LQG la geometría es un **estado cuántico** (puede fluctuar; no hay un panal euclidiano fijo de disfenoides). En TUEP la malla es **rígida** ($\dot x_v=0$) y solo cambia $\sigma_{ij}$. El espectro de área $A(j)=8\pi\gamma\ell_P^2\sqrt{j(j+1)}$ que usa TUEP en el apartado 02 es **analogía operativa**, no identidad con LQG ni aval de LQG a TUEP.
 
 ### 3. Cálculo de Regge y triangulaciones dinámicas causales (CDT)
 
@@ -86,9 +86,9 @@ TUEP **asume** esa tensión: la red de disfenoides tetragonales **no** es isótr
 
 Este grupo independiente propone un cuasicristal 3D de «píxeles» tetraédricos a escala de Planck, obtenido proyectando estructura relacionada con la red $E_8$. Hay materiales propios del grupo y alguna geometría publicada en revistas de cristalografía; **no** constituye un programa de gravedad cuántica del consenso académico (no está al nivel de LQG/CDT en aceptación, predicciones contrastadas ni uso estándar en la comunidad).
 
-**Uso en PureSpace:** se puede citar como **ejemplo de intuición** cercana a un empaquetamiento tetraédrico; **no** como aval ni como precedente peer-reviewed equivalente a LQG.
+**Uso en TUEP:** se puede citar como **ejemplo de intuición** cercana a un empaquetamiento tetraédrico; **no** como aval ni como precedente peer-reviewed equivalente a LQG.
 
-### 6. Qué aporta esto a la «solidez» de PureSpace / TUEP
+### 6. Qué aporta esto a la «solidez» de TUEP
 
 Lectura **honesta** (la que debe usarse ante comité o en la web):
 
@@ -100,13 +100,13 @@ Lectura **honesta** (la que debe usarse ante comité o en la web):
 | Evidencia empírica a favor de TUEP | **No** |
 | Superioridad teórica frente a LQG/CDT | **No** — esos programas son más maduros en formalismo cuántico y literatura |
 
-PureSpace no está «sola inventando tetraedros». Está **eligiendo una hipótesis distinta** (ladrillo rígido + tensión) dentro de un paisaje donde los tetraedros ya importan. Eso refuerza la **seriedad del tema**, no la **validación del modelo**.
+TUEP no está «sola inventando tetraedros». Está **eligiendo una hipótesis distinta** (ladrillo rígido + tensión) dentro de un paisaje donde los tetraedros ya importan. Eso refuerza la **seriedad del tema**, no la **validación del modelo**.
 
 ## Contraste con lo aceptado
 
 | Línea | Relación honesta |
 |-------|------------------|
-| LQG | Misma familia geométrica (tetraedro / cuantos de área-volumen); ontología y dinámica distintas; PureSpace **toma prestada** la forma del espectro de área |
+| LQG | Misma familia geométrica (tetraedro / cuantos de área-volumen); ontología y dinámica distintas; TUEP **toma prestada** la forma del espectro de área |
 | Regge / CDT | Misma idea de bloques simpliciales; en CDT el espaciotiempo se **suma**, no se fija un cristal |
 | Relatividad especial / Lorentz | Consenso: no hay marco preferido observable; TUEP debe lograr isotropía emergente o caer en F1/F6 |
 | Irwin / QGR | Afinidad superficial (tetraedros / Planck); **fuera de consenso**; no citar como respaldo científico fuerte |
@@ -126,5 +126,5 @@ PureSpace no está «sola inventando tetraedros». Está **eligiendo una hipóte
 - T. Regge, *General relativity without coordinates*, Nuovo Cimento (1961).
 - Ambjørn, Jurkiewicz, Loll — CDT; p. ej. arXiv:2401.09399 (*Causal Dynamical Triangulations: Gateway to Nonperturbative Quantum Gravity*).
 - Quantum Gravity Research / Klee Irwin — *Emergence Theory* (materiales del grupo); estatus: **especulativo, no consenso**.
-- Informe científico PureSpace / TUEP v3 (§4–5, §15): disfenoides; analogía LQG; riesgos Lorentz.
-- Wiki PureSpace: [02 · Cuantización](02-cuantizacion-area-volumen.html), [12 · Limitaciones](12-limitaciones-contraste.html), [Axioma II](II-disfenoides.html).
+- Informe científico TUEP v3 (§4–5, §15): disfenoides; analogía LQG; riesgos Lorentz.
+- Wiki TUEP: [02 · Cuantización](02-cuantizacion-area-volumen.html), [12 · Limitaciones](12-limitaciones-contraste.html), [Axioma II](II-disfenoides.html).

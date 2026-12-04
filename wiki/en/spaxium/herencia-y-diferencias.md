@@ -9,7 +9,7 @@ demo: null
 
 # Source · What TUPS formalizes
 
-> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation.
+> Status: formalized hypothesis (TUPS). Not empirical validation.
 
 ## The simple idea
 
@@ -20,7 +20,7 @@ Some intuitions about Space-as-substance, integer jumps and waves in a medium ar
 ## At a glance
 
 - In: Space-as-substance, present without dimensional time, waves in a medium, gravity by pressure, matter as wave figures, integer jumps.
-- PureSpace formalizes: disphenoids, rigid mesh, cycles, origin of \(c\), master equation, F1–F6.
+- TUPS formalizes: disphenoids, rigid mesh, cycles, origin of \(c\), master equation, F1–F6.
 - Counting hypothesis: [hexa-numeric](sistema-hexa-numerico.md) (H-hexa).
 - Out on purpose: 9–72–25920 numerology, consciousness as a quantum unit, rhetorical SM rejection without a quantitative substitute.
 - Pending: chroninity, light attenuation, heat thermodynamics, cosmology.
@@ -31,7 +31,7 @@ Some intuitions about Space-as-substance, integer jumps and waves in a medium ar
 
 ## Development
 
-### 1. Master table → PureSpace / TUPS
+### 1. Master table → TUPS
 
 | Concept | In wiki / TUPS? | Destination |
 |---|---|---|
@@ -48,12 +48,12 @@ Some intuitions about Space-as-substance, integer jumps and waves in a medium ar
 | Harmonics 12/18/24; chain 9…25920 | No (on purpose) | Numerology; outside axioms and F1–F6 |
 | Chroninity (jump rhythm ↔ apparent speed) | Weak | Touched in dilation; no formalism |
 | Range / “death” of light | Weak | Attenuation on the lattice not modelled |
-| Non-wave heat | No | PureSpace thermodynamics undeveloped; not adopted |
+| Non-wave heat | No | TUPS thermodynamics undeveloped; not adopted |
 | Cosmology alternative to the Big Bang | Gap | TUPS cosmology undeveloped (section 12) |
 | Consciousness / life as a physical unit | No | Outside the scientific core |
 | Rhetorical rejection of neutrinos, quarks, … | No | No quantitative substitute |
 
-### 2. What PureSpace adds (not in the inspiration prose)
+### 2. What TUPS adds (not in the inspiration prose)
 
 - Brick = tetragonal **disphenoid**; demonstrable tiling.
 - Area/volume spectrum (LQG analogy).
@@ -88,7 +88,7 @@ $$
 
 - Treating any table row as “proven”.
 - Smuggling numerology or unformalized theses into committee talks.
-- Hygiene rule: if an intuition has no equation, demo or F-criterion, it is **inspiration**, not a PureSpace result.
+- Hygiene rule: if an intuition has no equation, demo or F-criterion, it is **inspiration**, not a TUPS result.
 
 ## References
 

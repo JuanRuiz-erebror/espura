@@ -10,7 +10,7 @@ fig: ../img/illustrations/q-discrete.svg
 
 # Óptica continua vs red discreta
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 
@@ -44,7 +44,7 @@ La óptica y la QED tratan el vacío como continuo a las escalas que medimos: la
 
 ### 3. Por qué la red no se ve a GeV
 
-Si hay red, ¿por qué la luz no se dispersa de forma visible? PureSpace responde:
+Si hay red, ¿por qué la luz no se dispersa de forma visible? TUEP responde:
 
 1. La relación $\omega(k)=\frac{2c}{\ell_P}|\sin(k\ell_P/2)|$ da $v_g\approx c[1-(k\ell_P)^2/8]$.
 2. Para $E\sim\mathrm{GeV}$, $E/E_P\sim10^{-19}$ ⇒ corrección $\sim10^{-37}$: **indetectable** con F2 actual.

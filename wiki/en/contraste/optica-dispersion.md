@@ -10,7 +10,7 @@ fig: ../img/illustrations/q-discrete.svg
 
 # Continuous optics vs discrete network
 
-> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation.
+> Status: formalized hypothesis (TUPS). Not empirical validation.
 
 ## The simple idea
 
@@ -44,7 +44,7 @@ Optics and QED treat the vacuum as continuous at the scales we measure: light tr
 
 ### 3. Why the lattice is unseen at GeV
 
-If there is a lattice, why does light not disperse visibly? PureSpace answers:
+If there is a lattice, why does light not disperse visibly? TUPS answers:
 
 1. The relation $\omega(k)=\frac{2c}{\ell_P}|\sin(k\ell_P/2)|$ gives $v_g\approx c[1-(k\ell_P)^2/8]$.
 2. For $E\sim\mathrm{GeV}$, $E/E_P\sim10^{-19}$ ⇒ correction $\sim10^{-37}$: **undetectable** with current F2.

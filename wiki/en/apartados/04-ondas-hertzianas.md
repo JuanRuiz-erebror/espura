@@ -10,11 +10,11 @@ demo: wave
 
 # 04 · Hertzian waves
 
-> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation.
+> Status: formalized hypothesis (TUPS). Does not constitute empirical validation.
 
 ## The simple idea
 
-What is light if the only thing that exists is Space? In PureSpace / TUPS the answer is easy to picture: **light is Space itself trembling in a concrete way**. On a taut rope, the pulse runs and the rope stays; here the “rope” is the lattice of cells, and what runs is a rhythmic pattern of tension and distension.
+What is light if the only thing that exists is Space? In TUPS the answer is easy to picture: **light is Space itself trembling in a concrete way**. On a taut rope, the pulse runs and the rope stays; here the “rope” is the lattice of cells, and what runs is a rhythmic pattern of tension and distension.
 
 That tremor is **transverse**: it oscillates sideways with respect to the direction in which it advances, like a rope shaken up and down while the pulse goes forward. That fits the two polarizations of real light. And it advances at the maximum speed of the lattice — the one from the previous section.
 

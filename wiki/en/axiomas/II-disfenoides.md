@@ -9,7 +9,7 @@ demo: mesh
 
 # Axiom II · Rigid Disphenoids
 
-> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation. The **geometric** realizability of the tessellation is demonstrated; its **physical** viability is not.
+> Status: formalized hypothesis (TUPS). Does not constitute empirical validation. The **geometric** realizability of the tessellation is demonstrated; its **physical** viability is not.
 
 ## The simple idea
 
@@ -178,7 +178,7 @@ Rigidity: \(\dot{\mathbf{x}}_v=0\). The dynamics is described with \(\psi_i(\tau
 
 ## References
 
-- PureSpace / TUPS Scientific General Report, §3 (Axiom II), §4 (geometric proof; Theorems 1–2), §5, §14.
+- TUPS Scientific General Report, §3 (Axiom II), §4 (geometric proof; Theorems 1–2), §5, §14.
 - Technical memorandum: `studies/defense/axiomas/II-disfenoides/memoria.md`.
 - Honeycomb literature: tetragonal disphenoid honeycomb (isohedral); Sommerville / Hill; Kuhn tetrahedra (orthoschemes).
 - LQG: area and volume operators (references in Appendix E of the report).

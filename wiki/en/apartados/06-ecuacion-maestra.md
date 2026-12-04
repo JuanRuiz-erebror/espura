@@ -11,13 +11,13 @@ fig: ../../img/illustrations/eq-master.svg
 
 # 06 · Master equation $E=\mathcal T\cdot c^{2}$
 
-> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation.
+> Status: formalized hypothesis (TUPS). Does not constitute empirical validation.
 
 ## The simple idea
 
 After five sections the picture is this: a single substance, Space, made of rigid cells; the only thing that changes is its tension. Sometimes it **travels** (light); sometimes it **stays trapped** in knots (matter); sometimes it gently **pushes** its neighbors (gravity). The three would be the same thing seen in three ways. The common label: **energy** is that tension measured with the maximum rhythm of the lattice.
 
-That label is written as tension times the square of the maximum speed — and it deliberately resembles the famous mass–energy equivalence. If confined tension is identified with mass, the numbers coincide. The nuance matters: PureSpace / TUPS does **not prove** that equivalence; it offers another **reading** of what mass is. Same measured phrase, different story behind it.
+That label is written as tension times the square of the maximum speed — and it deliberately resembles the famous mass–energy equivalence. If confined tension is identified with mass, the numbers coincide. The nuance matters: TUPS does **not prove** that equivalence; it offers another **reading** of what mass is. Same measured phrase, different story behind it.
 
 Be clear: this is a **conceptual synthesis**. On its own it cannot be tested in the laboratory; the tests arrive with the dynamical sections and with the criteria F1–F6.
 
@@ -61,7 +61,7 @@ Axiom V establishes that no perturbation jumps more than one cell per cycle; $c$
 
 ### 3. Conceptual correspondences
 
-| Quantity | In Einstein / GR–QFT (accepted) | In TUPS–PureSpace (hypothesis) |
+| Quantity | In Einstein / GR–QFT (accepted) | In TUPS–TUPS (hypothesis) |
 |---|---|---|
 | Mass $m$ | Inertial and gravitational charge | $\mathcal T$: tension confined in a configuration (knot) |
 | $c$ | Spacetime invariant | $\ell_P/\Delta\tau$: maximum jump per cycle |

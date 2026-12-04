@@ -1,29 +1,29 @@
 ---
 id: ct-cmp-sm
-title: "PureSpace ↔ Standard Model comparison"
+title: "TUPS ↔ Standard Model comparison"
 status: complete
 group: contraste
 report: "§1–2, §8, §10–11, §15–16"
 demo: tension
 ---
 
-# PureSpace ↔ Standard Model comparison
+# TUPS ↔ Standard Model comparison
 
-> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation.  
-> The **Standard Model (SM)** is tested physics; PureSpace/TUPS is an ontological proposal that *aims* to recover it — it does not replace it today.
+> Status: formalized hypothesis (TUPS). Not empirical validation.  
+> The **Standard Model (SM)** is tested physics; TUPS is an ontological proposal that *aims* to recover it — it does not replace it today.
 
 ## The simple idea
 
-The Standard Model is the map that works: quarks, leptons, photons, gluons, $W/Z$, Higgs, and three quantum forces measured to extraordinary precision. PureSpace says something else about the *background*: there is only Space, and those particles and forces would be **tension patterns** of one rigid disphenoid lattice.
+The Standard Model is the map that works: quarks, leptons, photons, gluons, $W/Z$, Higgs, and three quantum forces measured to extraordinary precision. TUPS says something else about the *background*: there is only Space, and those particles and forces would be **tension patterns** of one rigid disphenoid lattice.
 
-This page puts both maps **side by side**. Not to crown PureSpace, but to see clearly what is already consensus, what is only hypothesis, and what remains open. If PureSpace does not recover the SM (symmetries, amplitudes, spectrum), it cannot compete as a particle theory.
+This page puts both maps **side by side**. Not to crown TUPS, but to see clearly what is already consensus, what is only hypothesis, and what remains open. If TUPS does not recover the SM (symmetries, amplitudes, spectrum), it cannot compete as a particle theory.
 
 ![Standard Model vs TUPS hypothesis](../../../web/img/illustrations/eq-me-vs-tuep.en.svg)
 
 ## At a glance
 
 - The SM is a tested quantum field theory (three forces + Higgs); it does not include gravity.
-- PureSpace / TUPS: one substance (Space), rigid lattice, dynamics = tension/distension; four forces = regimes of the same tensor.
+- TUPS: one substance (Space), rigid lattice, dynamics = tension/distension; four forces = regimes of the same tensor.
 - The SM is the phenomenological target; TUPS is a conceptual reorganization that does not yet reproduce couplings, gauge group or amplitudes.
 - Gravity lives in GR outside the SM; in TUPS it would be the fourth regime — see [SM + gravity](modelo-estandar-gravedad.html).
 - In the tables, “consensus” is SM data, “hypothesis” is a TUPS proposal, “open” means no calculation or evidence.
@@ -36,7 +36,7 @@ After the core path (axioms + sections 01–12) and after the consensus section 
 
 ### 1. Ontology
 
-| Aspect | Standard Model (consensus) | PureSpace / TUPS (hypothesis) | Status |
+| Aspect | Standard Model (consensus) | TUPS (hypothesis) | Status |
 |--------|----------------------------|----------------------------|--------|
 | Substance of the world | Quantum fields on spacetime; “vacuum” = lowest-energy state of those fields | Space-substance only; no absolute void | consensus / hypothesis |
 | Geometry | Continuum (effective); UV open | Discrete network of tetragonal **disphenoids**; fixed vertices ($\dot x_v=0$) | consensus / hypothesis |
@@ -49,7 +49,7 @@ After the core path (axioms + sections 01–12) and after the consensus section 
 
 ![Lorentz layers on the lattice](../../../web/img/illustrations/eq-lorentz-layers.en.svg)
 
-| Aspect | SM (+ usual relativistic frame) | PureSpace / TUPS | Status |
+| Aspect | SM (+ usual relativistic frame) | TUPS | Status |
 |--------|---------------------------------|---------------|--------|
 | Time | Coordinate of $x^\mu$; special/general relativity | Not a physical dimension; Global Present indexed by $\tau\in\mathbb N$ | consensus / hypothesis |
 | $c$ | Experimental invariant; QFT limiting propagation speed | $c\equiv \ell_P/\Delta\tau$ (max one-cell jump per cycle) | consensus / hypothesis |
@@ -58,7 +58,7 @@ After the core path (axioms + sections 01–12) and after the consensus section 
 
 ### 3. Matter and spectrum
 
-| Aspect | Standard Model | PureSpace / TUPS | Status |
+| Aspect | Standard Model | TUPS | Status |
 |--------|----------------|---------------|--------|
 | Quarks (6) | Color $SU(3)$ fields; confined in hadrons | Not derived as color fields; nucleons ≈ solitons / knots ($B\in\mathbb Z$) | consensus / open |
 | Leptons (6) | $e,\mu,\tau$ + neutrinos; fixed charges/hypercharges | Electron ≈ standing modes / orbitals; spectrum not computed from $\alpha,\beta,\ell_P$ | consensus / open |
@@ -77,7 +77,7 @@ Matter detail: [05 · Matter, atoms and spin](05-materia-atomos-espin.html). Mas
 
 ![σᵢⱼ regime matrix](../../../web/img/illustrations/eq-sigma-matrix.en.svg)
 
-| Force | Standard Model (consensus) | PureSpace / TUPS (hypothesis) | Status |
+| Force | Standard Model (consensus) | TUPS (hypothesis) | Status |
 |-------|----------------------------|----------------------------|--------|
 | Strong (QCD) | $SU(3)_c$; gluons; confinement; $\alpha_s$ | Nonlinear topological lock-in; knot $B\ge 1$; range $\sim 10^{-15}$ m | consensus / hypothesis |
 | Electromagnetic (QED) | $U(1)_{\mathrm{EM}}$; photon; $\alpha$; Maxwell + loops | Transverse dipolar mode (spin 1); trains at $c$; $1/r^2$ | consensus / hypothesis |
@@ -112,7 +112,7 @@ $$
 
 ![Open limits of the Standard Model](../../../web/img/illustrations/eq-me-open.en.svg)
 
-| Aspect | Accepted physics | PureSpace / TUPS | Status |
+| Aspect | Accepted physics | TUPS | Status |
 |--------|------------------|---------------|--------|
 | Where gravity lives | **Outside the SM**; General Relativity | 4th regime of the same $\sigma_{ij}$ | consensus / hypothesis |
 | Weak field | Newton / PPN / waves $h_+,h_\times$ (LIGO) | Under-pressure $P_{\mathrm{esp}}$ + polarizations; F4 | consensus / hypothesis |
@@ -122,7 +122,7 @@ See: [Standard Model + gravity](modelo-estandar-gravedad.html), [08 · Gravity](
 
 ### 6. Quantum theory, measurement and correlations
 
-| Aspect | SM / accepted QM | PureSpace / TUPS | Status |
+| Aspect | SM / accepted QM | TUPS | Status |
 |--------|------------------|---------------|--------|
 | Amplitudes | Feynman rules; renormalization | No scattering amplitudes | consensus / open |
 | Entanglement / Bell | $|S|\le 2\sqrt2$; experiments | Speculative readings; do not solve Bell | consensus / open |
@@ -133,7 +133,7 @@ See: [10 · Correlations](10-correlaciones-cuanticas.html), [Bell](bell-correlac
 
 ### 7. Predictions, precision and falsifiability
 
-| Front | Standard Model | PureSpace / TUPS | Status |
+| Front | Standard Model | TUPS | Status |
 |-------|----------------|---------------|--------|
 | Empirical success | Extreme (colliders, precision QED, lattice QCD…) | No external success yet | consensus / open |
 | New differential prediction | Ongoing (channels, rarities…) | F1–F6 posed; TUPS-specific numeric bounds pending | consensus / open |
@@ -142,7 +142,7 @@ See: [10 · Correlations](10-correlaciones-cuanticas.html), [Bell](bell-correlac
 
 TUPS falsifiability: [11 · F1–F6](11-falsabilidad-F1-F6.html). Limitations matrix: [12](12-limitaciones-contraste.html).
 
-### 8. What PureSpace recovers *in principle* vs what remains to prove
+### 8. What TUPS recovers *in principle* vs what remains to prove
 
 **In principle (programme, not a closed theorem):**
 
@@ -164,7 +164,7 @@ TUPS falsifiability: [11 · F1–F6](11-falsabilidad-F1-F6.html). Limitations ma
 
 | Incorrect claim | Correct reading |
 |-----------------|-----------------|
-| “PureSpace already unifies the SM” | It is an ontological-unification **hypothesis**; no couplings or amplitudes |
+| “TUPS already unifies the SM” | It is an ontological-unification **hypothesis**; no couplings or amplitudes |
 | “The SM is incomplete, so TUPS wins” | The SM is incomplete *wrt gravity*; that validates no candidate |
 | “Same $E=mc^2$ means same theory” | Same numeric relation; different, uncontrasted ontology |
 | “The sims prove the SM from the mesh” | Sims are **didactic**, not a physical engine or evidence |

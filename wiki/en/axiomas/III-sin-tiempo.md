@@ -9,7 +9,7 @@ demo: null
 
 # Axiom III · No Dimensional Time
 
-> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation. Recovery of the relativistic formulas is, today, a **working outline**, not a closed derivation.
+> Status: formalized hypothesis (TUPS). Does not constitute empirical validation. Recovery of the relativistic formulas is, today, a **working outline**, not a closed derivation.
 
 ## The simple idea
 
@@ -167,6 +167,6 @@ $$
 
 ## References
 
-- PureSpace / TUPS Scientific General Report, §3 (Axiom III), §11.3 (Eq. 16–17), §12 (mechanical dilation; Proposition 2), §13, §14.
+- TUPS Scientific General Report, §3 (Axiom III), §11.3 (Eq. 16–17), §12 (mechanical dilation; Proposition 2), §13, §14.
 - Technical memorandum: `studies/defense/axiomas/III-sin-tiempo/memoria.md`.
 - Shape Dynamics (Barbour et al.); Einstein (1905); see Appendix E of the report.

@@ -11,7 +11,7 @@ sims: "../../../web/simulations/index.html#falsify"
 
 # 11 · Falsifiability F1–F6
 
-> Status: formalized hypothesis (PureSpace / TUPS). It does not constitute empirical validation.
+> Status: formalized hypothesis (TUPS). It does not constitute empirical validation.
 
 ## The simple idea
 

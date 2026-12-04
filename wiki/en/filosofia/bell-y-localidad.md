@@ -9,7 +9,7 @@ demo: null
 
 # Philosophy · Bell and locality
 
-> Status: formalized hypothesis (PureSpace / TUPS). **Highest-risk** zone. Not an explanation of entanglement.
+> Status: formalized hypothesis (TUPS). **Highest-risk** zone. Not an explanation of entanglement.
 
 ## The simple idea
 
@@ -55,7 +55,7 @@ Directions of thought, not proofs.
 
 ![Many-particle configuration vs field](../../../web/img/illustrations/eq-bell-config.en.svg)
 
-Strange correlation ≠ instant telephone. Anyone who says the second in PureSpace’s name betrays the project. See also [hypothetical status](estatus-hipotetico.md).
+Strange correlation ≠ instant telephone. Anyone who says the second in TUPS’s name betrays the project. See also [hypothetical status](estatus-hipotetico.md).
 
 ## Contrast
 

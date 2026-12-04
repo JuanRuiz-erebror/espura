@@ -10,7 +10,7 @@ fig: ../img/illustrations/ph-layers.svg
 
 # Filosofía · Sustancia única
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). Esta ficha es **ontología** — una forma de pensar qué hay —, no una demostración de laboratorio.
+> Estatus: hipótesis formalizada (TUEP). Esta ficha es **ontología** — una forma de pensar qué hay —, no una demostración de laboratorio.
 
 ## La idea simple
 

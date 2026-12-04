@@ -9,7 +9,7 @@ demo: null
 
 # Modelo Estándar · partículas y fuerzas
 
-> Estatus: resumen del **consenso experimental**. No es hipótesis PureSpace/TUEP.
+> Estatus: resumen del **consenso experimental**. No es hipótesis TUEP.
 
 ## La idea simple
 
@@ -23,7 +23,7 @@ En el ME la materia viene en **tres familias** (generaciones) casi iguales, cada
 - Bosones gauge: ocho gluones, W±, Z y el fotón.
 - Un Higgs escalar observado (~125 GeV).
 - Cargas: color, isospín débil, hipercarga → carga eléctrica.
-- Otra ontología (PureSpace): [05 · Materia](../apartados/05-materia-atomos-espin.md); cara a cara: [Comparación](../contraste/comparacion-espura-modelo-estandar.md).
+- Otra ontología (TUEP): [05 · Materia](../apartados/05-materia-atomos-espin.md); cara a cara: [Comparación](../contraste/comparacion-espura-modelo-estandar.md).
 
 ## Dónde encaja
 
@@ -94,9 +94,9 @@ $$
 
 Masa de los \(W\) (esquema): \(m_W=\tfrac12 g\,v\), con \(v\simeq 246\,\mathrm{GeV}\) el vev del Higgs.
 
-## Contraste breve con PureSpace
+## Contraste breve con TUEP
 
-| ME (consenso) | PureSpace (hipótesis) |
+| ME (consenso) | TUEP (hipótesis) |
 |---------------|-------------------|
 | Campos de color / sabor | Nudos / modos de \(\sigma_{ij}\); espectro **no** derivado |
 | Higgs con vev | Sin análogo formalizado |

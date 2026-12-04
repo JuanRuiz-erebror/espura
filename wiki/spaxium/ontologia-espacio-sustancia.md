@@ -9,11 +9,11 @@ demo: null
 
 # Fuente · Ontología del Espacio-sustancia
 
-> Estatus: formalización hipotética (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: formalización hipotética (TUEP). No constituye validación empírica.
 
 ## La idea simple
 
-**El Espacio no está vacío; es la sustancia.** Luz, materia y gravedad no flotarían en la nada: serían estados o tensiones de un único medio. Esa idea se convierte, en PureSpace, en el [Axioma I](../axiomas/I-sustancialidad.md), con consecuencias geométricas y dinámicas propias. SpaXium aporta la intuición citada; el formalismo que la opera es TUEP.
+**El Espacio no está vacío; es la sustancia.** Luz, materia y gravedad no flotarían en la nada: serían estados o tensiones de un único medio. Esa idea se convierte, en TUEP, en el [Axioma I](../axiomas/I-sustancialidad.md), con consecuencias geométricas y dinámicas propias. SpaXium aporta la intuición citada; el formalismo que la opera es TUEP.
 
 ## En una mirada
 

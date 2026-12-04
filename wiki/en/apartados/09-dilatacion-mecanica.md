@@ -10,7 +10,7 @@ demo: null
 
 # 09 · Mechanical dilation
 
-> Status: formalized hypothesis (PureSpace / TUPS). It does not constitute empirical validation.
+> Status: formalized hypothesis (TUPS). It does not constitute empirical validation.
 
 ## The simple idea
 

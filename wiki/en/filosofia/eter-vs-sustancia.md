@@ -9,7 +9,7 @@ demo: null
 
 # Philosophy · Ether vs substance
 
-> Status: formalized hypothesis (PureSpace / TUPS). Words carry history: a bad name can kill an idea before the argument.
+> Status: formalized hypothesis (TUPS). Words carry history: a bad name can kill an idea before the argument.
 
 ## The simple idea
 
@@ -38,7 +38,7 @@ After [Bell and locality](bell-y-localidad.md). Links [Axiom I](../axiomas/I-sus
 
 | Better avoid (without nuance) | Better say |
 |-------------------------------|------------|
-| “PureSpace’s ether” | Space-as-substance, substrate, TUPS network |
+| “TUPS’s ether” | Space-as-substance, substrate, TUPS network |
 | “Ether wind” | Possible anisotropy to measure or bound (F1) |
 | “Dragable fluid” | Fixed mesh; tension and distension only |
 

@@ -10,13 +10,13 @@ demo: mesh
 
 # 01 · Geometría del disfenoides
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 
 Imagina embaldosar no un suelo, sino una habitación entera: bloques idénticos, sin rendijas y sin que dos se pisen. ¿Qué forma sirve? La pirámide de cuatro caras iguales parece la respuesta obvia, pero al apilar cinco alrededor de una arista siempre queda un hueco pequeño: como cerrar un abanico al que le falta un gajo.
 
-Hay otra pieza de cuatro caras que sí encaja: el **disfenoides tetragonal**. Sus caras son cuatro triángulos iguales (isósceles, un poco «achatados») y los ángulos entre caras suman justo una vuelta completa en cada arista. PureSpace / TUEP propone pensar el Espacio como una malla de esas celdas, pegadas cara con cara y arista con arista.
+Hay otra pieza de cuatro caras que sí encaja: el **disfenoides tetragonal**. Sus caras son cuatro triángulos iguales (isósceles, un poco «achatados») y los ángulos entre caras suman justo una vuelta completa en cada arista. TUEP propone pensar el Espacio como una malla de esas celdas, pegadas cara con cara y arista con arista.
 
 Lo decisivo para lo que sigue: la malla es **rígida**. Los vértices no se mueven. Lo que cambia no es la forma de la red, sino cuán tensa o distendida está cada celda — como una trama de cuerda fija por la que pasan temblores. Aquí solo hay geometría elemental, comprobable con lápiz y papel. Que la naturaleza use esta red a escala de Planck es una **hipótesis**, sin respaldo empírico.
 

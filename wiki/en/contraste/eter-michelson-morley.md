@@ -9,7 +9,7 @@ demo: null
 
 # Classical aether and Michelson–Morley
 
-> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation.
+> Status: formalized hypothesis (TUPS). Not empirical validation.
 
 ## The simple idea
 
@@ -48,7 +48,7 @@ Special relativity reads that as **invariance of $c$** and no privileged frame d
 | $c$ | $c\equiv\ell_P/\Delta\tau$: one cell hop per cycle (Axiom V) |
 | Drag | **No** medium velocity relative to Earth; the network is not a fluid |
 
-### 3. PureSpace reading of the null result
+### 3. TUPS reading of the null result
 
 The historical question was: “if there is a medium, why is it unseen?”. TUPS answers:
 

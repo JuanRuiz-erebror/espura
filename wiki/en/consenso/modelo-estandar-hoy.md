@@ -9,8 +9,8 @@ demo: null
 
 # Standard Model · what it says today
 
-> Status of **this** page: summary of **experimental consensus** (accepted physics). Not a PureSpace/TUPS hypothesis.  
-> PureSpace is set against this map in [PureSpace ↔ SM comparison](../contraste/comparacion-espura-modelo-estandar.md); it does not replace it.
+> Status of **this** page: summary of **experimental consensus** (accepted physics). Not a TUPS hypothesis.  
+> TUPS is set against this map in [TUPS ↔ SM comparison](../contraste/comparacion-espura-modelo-estandar.md); it does not replace it.
 
 ## The simple idea
 
@@ -31,7 +31,7 @@ It does not include gravity. It does not claim to be a “theory of everything�
 
 ## Where it sits
 
-**Standard Model (consensus)** section. Read it **before** the PureSpace↔SM contrast if you want the accepted map without mixing hypotheses. Next: [Particles and forces](particulas-y-fuerzas.md) → [Open limits](limites-abiertos-del-me.md) → [PureSpace ↔ SM comparison](../contraste/comparacion-espura-modelo-estandar.md).
+**Standard Model (consensus)** section. Read it **before** the TUPS↔SM contrast if you want the accepted map without mixing hypotheses. Next: [Particles and forces](particulas-y-fuerzas.md) → [Open limits](limites-abiertos-del-me.md) → [TUPS ↔ SM comparison](../contraste/comparacion-espura-modelo-estandar.md).
 
 ## Development
 
@@ -93,24 +93,24 @@ $$
 
 *Polarization e perpendicular to propagation k; fixed lattice.*
 
-## Orientation vs PureSpace
+## Orientation vs TUPS
 
-| | Standard Model | PureSpace / TUPS |
+| | Standard Model | TUPS |
 |--|----------------|------------------|
 | Status | Tested consensus | Formalized hypothesis |
 | Ontology | Fields on spacetime | Space-as-substance on a lattice |
 | Gravity | Outside | 4th regime of \(\sigma_{ij}\) (proposal) |
 
-Side-by-side table: [PureSpace ↔ SM comparison](../contraste/comparacion-espura-modelo-estandar.md).
+Side-by-side table: [TUPS ↔ SM comparison](../contraste/comparacion-espura-modelo-estandar.md).
 
 ## Falsifiability and communication risks
 
-- This section describes **consensus**; PureSpace neither “approves” nor “defeats” it.
-- Do not call the SM obsolete because PureSpace exists: PureSpace does not yet reproduce amplitudes or the gauge group.
+- This section describes **consensus**; TUPS neither “approves” nor “defeats” it.
+- Do not call the SM obsolete because TUPS exists: TUPS does not yet reproduce amplitudes or the gauge group.
 - Do not present GUT, supersymmetry or strings as if they were the SM.
 
 ## References
 
 - PDG (*Review of Particle Physics*); standard texts (Peskin–Schroeder; Schwartz).
-- PureSpace scientific report §1–2 (open SM+gravity problem).
+- TUPS scientific report §1–2 (open SM+gravity problem).
 - Next: [Particles and forces](particulas-y-fuerzas.md).

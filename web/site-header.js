@@ -1,5 +1,5 @@
 /**
- * Header de sitio Espura — único componente para landing, wiki y sims.
+ * Header de sitio TUEP/TUPS — único componente para landing, wiki y sims.
  *
  * mountSiteHeader(el, opts)
  *   base, active
@@ -26,6 +26,7 @@ export function mountSiteHeader(el, opts = {}) {
 
   const brandHref = root === "./" || root === "" ? "./" : root;
   const cls = (id) => (active === id ? ' class="is-active"' : "");
+  const brandName = lang === "en" ? "TUPS" : "TUEP";
   const labels =
     lang === "en"
       ? {
@@ -94,10 +95,10 @@ export function mountSiteHeader(el, opts = {}) {
           <path class="brand-tet-face c" d="M60 8 L60 55 L108 92 Z" />
           <path class="brand-tet-edge" d="M60 8 L108 92 L12 92 Z M60 8 L60 55 M60 55 L12 92 M60 55 L108 92" />
         </svg>
-        <span class="brand-name">PureSpace</span>
+        <span class="brand-name" data-i18n="nav.brand">${brandName}</span>
       </a>
     </div>
-    <nav class="top-nav" id="site-top-nav" aria-label="PureSpace">
+    <nav class="top-nav" id="site-top-nav" aria-label="${brandName}">
       <a href="${link("", "camino")}" data-i18n="nav.start">${labels.start}</a>
       <a href="${link("", "idea")}" data-i18n="nav.foundations">${labels.idea}</a>
       <a href="${link("", "emerge")}" data-i18n="nav.physics">${labels.physics}</a>

@@ -9,7 +9,7 @@ demo: wave
 
 # $c$ and relativity (measured vs TUPS)
 
-> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation.
+> Status: formalized hypothesis (TUPS). Not empirical validation.
 
 ## The simple idea
 
@@ -20,7 +20,7 @@ In accepted physics, $c$ is invariant: it defines the metre, limits signalling a
 - In consensus physics, $c$ is invariant and definitional for the metre.
 - In TUPS, $c$ is the network hop cap (Axiom V).
 - Dilation, isotropy and no signalling >$c$ must emerge from the dynamics (section 09; F1/F6).
-- PureSpace does not compete with the numerical value of $c$; it competes on the reading of what $c$ is.
+- TUPS does not compete with the numerical value of $c$; it competes on the reading of what $c$ is.
 
 ## Development
 
@@ -34,7 +34,7 @@ In accepted physics, $c$ is invariant: it defines the metre, limits signalling a
 
 ### 2. Definitions (TUPS)
 
-| Symbol | PureSpace / TUPS hypothesis |
+| Symbol | TUPS hypothesis |
 |--------|-----------------------------|
 | $\ell_P$ | Cell scale (Planck length as disphenoid size) |
 | $\Delta\tau$ | Duration of one global update cycle |
@@ -43,7 +43,7 @@ In accepted physics, $c$ is invariant: it defines the metre, limits signalling a
 
 ### 3. Observed relativity and a fixed lattice
 
-The natural objection is: “a fixed lattice breaks Lorentz”. PureSpace answers in two layers:
+The natural objection is: “a fixed lattice breaks Lorentz”. TUPS answers in two layers:
 
 1. **Effective kinematics.** At lengths much larger than the cell, the network must look isotropic with a unique $c$ (F1); dilation is read as stress dynamics (section 09), not as a fundamental “proper time”.
 2. **No signalling.** Axiom V forbids hops of more than one cell per cycle: a hard $c$ bound for $\sigma_{ij}$ perturbations.

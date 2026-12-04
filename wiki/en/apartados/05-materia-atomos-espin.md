@@ -10,7 +10,7 @@ demo: knot
 
 # 05 · Matter, atoms and spin ½
 
-> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation.
+> Status: formalized hypothesis (TUPS). Does not constitute empirical validation.
 
 ## The simple idea
 

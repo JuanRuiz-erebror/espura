@@ -9,7 +9,7 @@ demo: null
 
 # Modelo Estándar · lo que no cubre
 
-> Estatus: **límites del consenso** reconocidos por la física aceptada. No son «victorias» de PureSpace: son problemas abiertos que cualquier alternativa (incluida TUEP) debe respetar o superar con predicciones.
+> Estatus: **límites del consenso** reconocidos por la física aceptada. No son «victorias» de TUEP: son problemas abiertos que cualquier alternativa (incluida TUEP) debe respetar o superar con predicciones.
 
 ## La idea simple
 
@@ -23,7 +23,7 @@ El ME es extraordinariamente bueno en su dominio… y **calla** fuera de él. No
 - Materia oscura / energía oscura: fenomenología cosmológica; sin candidato ME obligatorio.
 - Masas y mezclas: parámetros libres; neutrinos añadidos a mano.
 - Jerarquía del Higgs, CP fuerte, bariogénesis completa: abiertos.
-- PureSpace puede *aspirar* a unificar ontológicamente; hoy **no** resuelve estos puntos con números → [Comparación](../contraste/comparacion-espura-modelo-estandar.md), [12 · Limitaciones](../apartados/12-limitaciones-contraste.md).
+- TUEP puede *aspirar* a unificar ontológicamente; hoy **no** resuelve estos puntos con números → [Comparación](../contraste/comparacion-espura-modelo-estandar.md), [12 · Limitaciones](../apartados/12-limitaciones-contraste.md).
 
 ## Dónde encaja
 
@@ -33,7 +33,7 @@ Cierra la sección de consenso. Puente natural hacia **Física de contraste** y 
 
 ### 1. Gravedad
 
-El ME no cuantiza la gravitación. La RG funciona clásicamente (órbitas, lentes, LIGO/Virgo/KAGRA). Unir ambos sin contradicción experimental es el **problema abierto** central de la física fundamental contemporánea — no un veredicto a favor de ninguna candidata de unificación, incluida PureSpace.
+El ME no cuantiza la gravitación. La RG funciona clásicamente (órbitas, lentes, LIGO/Virgo/KAGRA). Unir ambos sin contradicción experimental es el **problema abierto** central de la física fundamental contemporánea — no un veredicto a favor de ninguna candidata de unificación, incluida TUEP.
 
 ### 2. Sector oscuro y cosmología
 
@@ -61,7 +61,7 @@ Cualquier teoría nueva (cuerdas, SUSY, LQG, TUEP, …) debe **reproducir** el M
 
 ![Modelo Estándar vs hipótesis TUEP](../../web/img/illustrations/eq-me-vs-tuep.svg)
 
-## Contraste con PureSpace
+## Contraste con TUEP
 
 | Problema abierto del consenso | ¿TUEP lo resuelve hoy? |
 |-------------------------------|-------------------------|
@@ -72,10 +72,10 @@ Cualquier teoría nueva (cuerdas, SUSY, LQG, TUEP, …) debe **reproducir** el M
 
 ## Falsabilidad y riesgos
 
-- Usar «el ME está incompleto» como si eso validara PureSpace.
+- Usar «el ME está incompleto» como si eso validara TUEP.
 - Confundir *problema abierto del consenso* con *resultado de SpaXium/TUEP*.
 
 ## Referencias
 
 - PDG; informes de física de partículas y cosmología observacional.
-- [Qué dice hoy](modelo-estandar-hoy.md); [ME + gravedad](../contraste/modelo-estandar-gravedad.md); [Comparación PureSpace ↔ ME](../contraste/comparacion-espura-modelo-estandar.md); [12 · Limitaciones](../apartados/12-limitaciones-contraste.md).
+- [Qué dice hoy](modelo-estandar-hoy.md); [ME + gravedad](../contraste/modelo-estandar-gravedad.md); [Comparación TUEP ↔ ME](../contraste/comparacion-espura-modelo-estandar.md); [12 · Limitaciones](../apartados/12-limitaciones-contraste.md).

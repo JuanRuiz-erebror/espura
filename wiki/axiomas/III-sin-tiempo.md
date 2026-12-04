@@ -9,7 +9,7 @@ demo: null
 
 # Axioma III · Sin tiempo dimensional
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica. La recuperación de las fórmulas relativistas es, hoy, un **esquema de trabajo**, no una derivación cerrada.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica. La recuperación de las fórmulas relativistas es, hoy, un **esquema de trabajo**, no una derivación cerrada.
 
 ## La idea simple
 
@@ -167,6 +167,6 @@ $$
 
 ## Referencias
 
-- Informe Científico General PureSpace / TUEP, §3 (Axioma III), §11.3 (Eq. 16–17), §12 (dilatación mecánica; Proposición 2), §13, §14.
+- Informe Científico General TUEP, §3 (Axioma III), §11.3 (Eq. 16–17), §12 (dilatación mecánica; Proposición 2), §13, §14.
 - Memoria técnica: `studies/defense/axiomas/III-sin-tiempo/memoria.md`.
 - Shape Dynamics (Barbour et al.); Einstein (1905); ver Apéndice E del informe.

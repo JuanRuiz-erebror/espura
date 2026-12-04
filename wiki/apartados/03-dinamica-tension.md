@@ -10,11 +10,11 @@ demo: tension
 
 # 03 · Dinámica de tensión / distensión
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 
-Hasta ahora había un tablero fijo y una escala. Falta lo que lo hace vivo: **que algo ocurra**. En PureSpace / TUEP el «movimiento» no desplaza piezas: es como una pantalla de píxeles en la que cada celda cambia su nivel de tensión en cada fotograma. En cada ciclo, todas miran a sus cuatro vecinas por cara y se actualizan a la vez, con la misma regla.
+Hasta ahora había un tablero fijo y una escala. Falta lo que lo hace vivo: **que algo ocurra**. En TUEP el «movimiento» no desplaza piezas: es como una pantalla de píxeles en la que cada celda cambia su nivel de tensión en cada fotograma. En cada ciclo, todas miran a sus cuatro vecinas por cara y se actualizan a la vez, con la misma regla.
 
 Una **onda** no viaja por un vacío: es el **relevo** de un patrón de tensión y distensión de celda en celda — la ola del estadio: nadie corre por las gradas y la ola da la vuelta. La red no se deforma; los vértices no se mueven.
 

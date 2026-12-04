@@ -11,7 +11,7 @@ fig: ../../img/illustrations/eq-constants-status.svg
 
 # Constants $h$, $G$, $\ell_P$ in TUPS
 
-> Status: formalized hypothesis (PureSpace / TUPS). It does **not** explain today the numerical value of $h$ or $G$. Not empirical validation.
+> Status: formalized hypothesis (TUPS). It does **not** explain today the numerical value of $h$ or $G$. Not empirical validation.
 
 ## The simple idea
 

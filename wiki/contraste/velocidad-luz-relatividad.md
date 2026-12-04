@@ -9,7 +9,7 @@ demo: wave
 
 # $c$ y relatividad (lo medido vs TUEP)
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 
@@ -20,7 +20,7 @@ En física aceptada, $c$ es invariante: define el metro, limita la señalizació
 - En el consenso, $c$ es invariante y definitorio del metro.
 - En TUEP, $c$ es el tope de salto de la red (Axioma V).
 - Dilatación, isotropía y no señalización >$c$ deben emerger de la dinámica (apartado 09; F1/F6).
-- PureSpace no compite con el valor numérico de $c$; compite con la lectura de qué es.
+- TUEP no compite con el valor numérico de $c$; compite con la lectura de qué es.
 
 ## Desarrollo
 
@@ -34,7 +34,7 @@ En física aceptada, $c$ es invariante: define el metro, limita la señalizació
 
 ### 2. Definiciones (TUEP)
 
-| Símbolo | Hipótesis PureSpace / TUEP |
+| Símbolo | Hipótesis TUEP |
 |---------|-------------------------|
 | $\ell_P$ | Escala de celda (longitud de Planck como tamaño de disfenoides) |
 | $\Delta\tau$ | Duración de un ciclo de actualización global |
@@ -43,7 +43,7 @@ En física aceptada, $c$ es invariante: define el metro, limita la señalizació
 
 ### 3. Relatividad observada y red fija
 
-La objeción natural es: «una red fija rompe Lorentz». PureSpace responde en dos capas:
+La objeción natural es: «una red fija rompe Lorentz». TUEP responde en dos capas:
 
 1. **Cinemática efectiva.** A longitudes mucho mayores que la celda, la red debe parecer isótropa y con una sola $c$ (F1); la dilatación se lee como dinámica de tensión (apartado 09), no como «tiempo propio» fundamental.
 2. **No señalización.** El Axioma V impide saltos de más de una celda por ciclo: cota dura de $c$ para perturbaciones de $\sigma_{ij}$.

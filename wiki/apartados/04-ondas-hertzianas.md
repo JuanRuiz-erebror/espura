@@ -10,11 +10,11 @@ demo: wave
 
 # 04 · Ondas hertzianas
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 
-¿Qué es la luz si lo único que existe es el Espacio? En PureSpace / TUEP la respuesta se imagina así: **luz es el propio Espacio temblando de una forma concreta**. En una cuerda tensa, el pulso corre y la cuerda se queda; aquí la «cuerda» es la red de celdas y lo que corre es un patrón rítmico de tensión y distensión.
+¿Qué es la luz si lo único que existe es el Espacio? En TUEP la respuesta se imagina así: **luz es el propio Espacio temblando de una forma concreta**. En una cuerda tensa, el pulso corre y la cuerda se queda; aquí la «cuerda» es la red de celdas y lo que corre es un patrón rítmico de tensión y distensión.
 
 Ese temblor es **transversal**: oscila de lado respecto de la dirección en que avanza, como una cuerda sacudida arriba y abajo mientras el pulso va hacia delante. Encaja con las dos polarizaciones de la luz real. Y avanza a la velocidad máxima de la red — la del apartado anterior.
 

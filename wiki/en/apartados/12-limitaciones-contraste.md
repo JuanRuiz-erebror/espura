@@ -10,7 +10,7 @@ demo: null
 
 # 12 · Limitations and contrast
 
-> Status: formalized hypothesis (PureSpace / TUPS). It does not constitute empirical validation.
+> Status: formalized hypothesis (TUPS). It does not constitute empirical validation.
 
 ## The simple idea
 
@@ -35,7 +35,7 @@ It closes the 07–12 stretch: unification ([07](07-unificacion-fuerzas.html)), 
 
 ### 1. Contrast with the consensus (report §15)
 
-| Aspect | TUPS / PureSpace | Current consensus |
+| Aspect | TUPS / TUPS | Current consensus |
 |--------|------------------|-------------------|
 | Space | Substance / rigid lattice of tetragonal disphenoids | Dynamical geometry + quantum-field-theory vacuum |
 | Time | Non-dimensional; Global Present counter | Part of \(x^\mu\) (spacetime) |
@@ -125,7 +125,7 @@ The project’s simulations are **didactic**: they visualize the ideas on the sa
 | “Formalized hypothesis, open to criticism” | “Validated theory” / “experimentally demonstrated” |
 | “Proposes to reinterpret X; does not yet resolve Y” | “Resolves Bell / unifies the forces” |
 | “Reproduces the weak-field limit at the level of a sketch” | “Reproduces GR” |
-| “SpaXium is a cited source of intuition” | “PureSpace is SpaXium” / “SpaXium endorses the formalism” |
+| “SpaXium is a cited source of intuition” | “TUPS is SpaXium” / “SpaXium endorses the formalism” |
 | “F1–F6 are falsification criteria” | “TUPS has passed F1–F6” |
 
 ## Formulas
@@ -219,4 +219,4 @@ Glossary: **Status** = formalized hypothesis; **internal success** = axiomatic c
 - Rovelli, C. (2004). *Quantum Gravity.* Cambridge University Press.
 - Ambjørn, J., Jurkiewicz, J. & Loll, R. — Causal Dynamical Triangulations.
 - Mágnum Astron / Vélez, H. — *SpaXium: Teoría Global del Universo* (conceptual reference work, not peer reviewed).
-- Related entries: [PureSpace ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html), [07](07-unificacion-fuerzas.html), [08](08-gravedad-subpresion.html), [09](09-dilatacion-mecanica.html), [10](10-correlaciones-cuanticas.html), [11](11-falsabilidad-F1-F6.html).
+- Related entries: [TUPS ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html), [07](07-unificacion-fuerzas.html), [08](08-gravedad-subpresion.html), [09](09-dilatacion-mecanica.html), [10](10-correlaciones-cuanticas.html), [11](11-falsabilidad-F1-F6.html).

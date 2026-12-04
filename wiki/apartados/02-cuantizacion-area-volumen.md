@@ -10,13 +10,13 @@ demo: null
 
 # 02 · Cuantización de área y volumen
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 
 Ya tenemos el ladrillo y la malla: la forma. Ahora toca el **tamaño**. ¿Puede una cara tener cualquier área, o solo ciertos valores? La propuesta es una escalera: peldaño 1, 2 o 3, pero no el 2,37. Cada cara lleva un «nivel» y a cada nivel le corresponde un área concreta, siempre múltiplo de un mínimo diminuto — del orden de la longitud de Planck al cuadrado.
 
-Esa escalera no la inventa PureSpace: la **toma prestada** de la gravedad cuántica de lazos, que llega a una fórmula de la misma forma. Aquí es **analogía de trabajo**, no identidad: no decimos que la red de TUEP *sea* una red de espín ni que herede sus resultados. Solo usamos ese lenguaje para hablar de niveles de excitación por cara. El contraste con LQG, Regge/CDT y el riesgo de red rígida está en [Tetraedros en gravedad cuántica](tetraedros-gravedad-cuantica.html).
+Esa escalera no la inventa TUEP: la **toma prestada** de la gravedad cuántica de lazos, que llega a una fórmula de la misma forma. Aquí es **analogía de trabajo**, no identidad: no decimos que la red de TUEP *sea* una red de espín ni que herede sus resultados. Solo usamos ese lenguaje para hablar de niveles de excitación por cara. El contraste con LQG, Regge/CDT y el riesgo de red rígida está en [Tetraedros en gravedad cuántica](tetraedros-gravedad-cuantica.html).
 
 El interior de la celda no es una caja vacía: es **Espacio con más o menos tensión**. Si todas las caras están en el peldaño cero, la celda está en reposo: no hay extensión excitada. Los números de este apartado fijan la escala; aún no son una medición ni una predicción contrastada.
 
@@ -83,7 +83,7 @@ El informe v3 §5.1 escribe «$A_{\min}\sim5\times10^{-70}\,\mathrm{m}^2$». Tom
 
 En LQG el operador de área sobre una superficie atravesada por enlaces con espines $j_i$ tiene espectro $A=8\pi\gamma\ell_P^2\sum_i\sqrt{j_i(j_i+1)}$ (resultado de la cuantización canónica, con sus supuestos propios). TUEP toma **solo la forma matemática** para una cara. Las diferencias de fondo:
 
-| Aspecto | LQG | TUEP (PureSpace) |
+| Aspecto | LQG | TUEP (TUEP) |
 |---|---|---|
 | Estatus del espacio | Geometría **cuántica** dinámica (red de espín, estados de superposición) | Red **rígida** de disfenoides; dinámica = tensión/distensión |
 | Dónde viven los $j$ | Etiquetas de aristas de una red de espín (estados de la gravedad) | Etiquetas de **caras** de una teselación fija |

@@ -10,13 +10,13 @@ demo: null
 
 # 02 · Quantization of area and volume
 
-> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation.
+> Status: formalized hypothesis (TUPS). Does not constitute empirical validation.
 
 ## The simple idea
 
 We already have the brick and the mesh: the shape. Now comes **size**. Can a face have any area at all, or only certain values? The proposal is a staircase: step 1, 2 or 3, but not 2.37. Each face carries a “level”, and each level corresponds to a concrete area, always a multiple of a tiny minimum — of order the Planck length squared.
 
-PureSpace does not invent that staircase: it **borrows** it from loop quantum gravity, which arrives at a formula of the same form. Here it is a **working analogy**, not an identity: we do not say that the TUPS lattice *is* a spin network or that it inherits that theory’s results. We only use that language to talk about excitation levels per face. The contrast with LQG, Regge/CDT and the rigid-lattice risk is in [Tetrahedra in quantum gravity](tetraedros-gravedad-cuantica.html).
+TUPS does not invent that staircase: it **borrows** it from loop quantum gravity, which arrives at a formula of the same form. Here it is a **working analogy**, not an identity: we do not say that the TUPS lattice *is* a spin network or that it inherits that theory’s results. We only use that language to talk about excitation levels per face. The contrast with LQG, Regge/CDT and the rigid-lattice risk is in [Tetrahedra in quantum gravity](tetraedros-gravedad-cuantica.html).
 
 The interior of the cell is not an empty box: it is **Space with more or less tension**. If all faces sit on step zero, the cell is at rest: there is no excited extension. The numbers in this section set the scale; they are not yet a measurement or a tested prediction.
 
@@ -83,7 +83,7 @@ Report v3 §5.1 writes “$A_{\min}\sim5\times10^{-70}\,\mathrm{m}^2$”. Taken 
 
 In LQG the area operator on a surface pierced by links with spins $j_i$ has spectrum $A=8\pi\gamma\ell_P^2\sum_i\sqrt{j_i(j_i+1)}$ (a result of canonical quantization, with its own assumptions). TUPS takes **only the mathematical form** for a single face. The fundamental differences:
 
-| Aspect | LQG | TUPS (PureSpace) |
+| Aspect | LQG | TUPS (TUPS) |
 |---|---|---|
 | Status of space | Dynamical **quantum** geometry (spin network, superposition states) | **Rigid** lattice of disphenoids; dynamics = tension/distension |
 | Where the $j$ live | Labels on the edges of a spin network (states of gravity) | Labels on the **faces** of a fixed tessellation |

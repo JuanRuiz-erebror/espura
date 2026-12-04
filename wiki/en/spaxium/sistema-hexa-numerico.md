@@ -9,13 +9,13 @@ demo: null
 
 # Source · Hexa-numeric system
 
-> Status: working hypothesis inside the PureSpace laboratory. Not an I–VI axiom and not empirical validation.
+> Status: working hypothesis inside the TUPS laboratory. Not an I–VI axiom and not empirical validation.
 
 ## The simple idea
 
 The lattice of the Universe can be counted in **base 6** (hexa-numeric), not base 10. The point is not typographic: the **hexagon** recurs in dense natural structures (snow, honeycombs, carbon, graphene), while decimal only mirrors ten human fingers. In parallel, zero as “total absence” and decimals/fractions are treated as tools of the relative world, not as fundamental lattice magnitudes.
 
-PureSpace can define that arithmetic cleanly and link it to the quantized mesh. It is **not** yet an I–VI axiom: it remains a geometric counting hypothesis (**H-hexa**). The intuition comes from cited sources (SpaXium); formalization, if it arrives, belongs to PureSpace / TUPS.
+TUPS can define that arithmetic cleanly and link it to the quantized mesh. It is **not** yet an I–VI axiom: it remains a geometric counting hypothesis (**H-hexa**). The intuition comes from cited sources (SpaXium); formalization, if it arrives, belongs to TUPS.
 
 ## At a glance
 
@@ -40,7 +40,7 @@ PureSpace can define that arithmetic cleanly and link it to the quantized mesh. 
 
 Example: \(24_{10}=40_6\) because \(4\cdot 6+0=24\).
 
-**On “no zero”.** Positional notation needs the digit \(0\). PureSpace’s reading is ontological: zero labels a **null state** (face with \(j=0\), tension without excitation), not absolute vacuum.
+**On “no zero”.** Positional notation needs the digit \(0\). TUPS’s reading is ontological: zero labels a **null state** (face with \(j=0\), tension without excitation), not absolute vacuum.
 
 **On “no decimals”.** On the lattice, topological magnitudes (cell counts, cycles \(\tau\), train length \(N\)) live in \(\mathbb{N}\). Reals remain useful as the **continuum limit** \(\lambda\gg\ell_P\).
 
@@ -50,7 +50,7 @@ Example: \(24_{10}=40_6\) because \(4\cdot 6+0=24\).
 
 ### 3. Integration with quantized space and waves
 
-PureSpace is already discrete: \(\tau\in\mathbb{N}\), ≤1 cell jump per cycle, \(c\equiv\ell_P/\Delta\tau\), waves = \((+)\leftrightarrow(-)\) activation on a rigid mesh (\(\dot x_v=0\)).
+TUPS is already discrete: \(\tau\in\mathbb{N}\), ≤1 cell jump per cycle, \(c\equiv\ell_P/\Delta\tau\), waves = \((+)\leftrightarrow(-)\) activation on a rigid mesh (\(\dot x_v=0\)).
 
 | Quantity | Role of hexa / integers |
 |---|---|

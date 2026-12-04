@@ -9,11 +9,11 @@ demo: tension
 
 # Effective Lorentz + σ · coherence route
 
-> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation. This page states the **programme** that connects the disphenoid lattice, effective isotropy and unification by tension; it does not claim that Lorentz or the Standard Model are derived from TUPS.
+> Status: formalized hypothesis (TUPS). Not empirical validation. This page states the **programme** that connects the disphenoid lattice, effective isotropy and unification by tension; it does not claim that Lorentz or the Standard Model are derived from TUPS.
 
 ## The simple idea
 
-PureSpace’s fixed lattice **picks** a frame. Observed relativity requires that frame to stay invisible. The coherent way out is not to pretend the honeycomb is isotropic “because tetrahedra point every which way” (false: it is a crystal), but to show that at lengths much larger than the cell, tension dynamics behave as an effective medium with a single $c$ and no detectable lab axis — while the four forces are **local patterns** of the same tension, not four different vacua.
+TUPS’s fixed lattice **picks** a frame. Observed relativity requires that frame to stay invisible. The coherent way out is not to pretend the honeycomb is isotropic “because tetrahedra point every which way” (false: it is a crystal), but to show that at lengths much larger than the cell, tension dynamics behave as an effective medium with a single $c$ and no detectable lab axis — while the four forces are **local patterns** of the same tension, not four different vacua.
 
 ![Lorentz layers on the lattice](../../../web/img/illustrations/eq-lorentz-layers.en.svg)
 

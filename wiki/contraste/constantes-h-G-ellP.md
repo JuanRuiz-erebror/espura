@@ -11,7 +11,7 @@ fig: ../img/illustrations/eq-constants-status.svg
 
 # Constantes $h$, $G$, $\ell_P$ en TUEP
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). **No** explica hoy el valor numérico de $h$ ni de $G$. No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). **No** explica hoy el valor numérico de $h$ ni de $G$. No constituye validación empírica.
 
 ## La idea simple
 

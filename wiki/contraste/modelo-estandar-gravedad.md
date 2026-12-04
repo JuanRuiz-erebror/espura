@@ -9,7 +9,7 @@ demo: tension
 
 # Modelo Estándar + gravedad (problema abierto)
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 
@@ -18,7 +18,7 @@ El Modelo Estándar describe con gran éxito tres fuerzas cuánticas y la materi
 ## En una mirada
 
 - El ME cubre tres fuerzas cuánticas; la gravedad vive en la RG clásica.
-- Mapa del ME sin hipótesis PureSpace: [qué dice hoy](modelo-estandar-hoy.html) · [partículas y fuerzas](particulas-y-fuerzas.html) · [lo que no cubre](limites-abiertos-del-me.html).
+- Mapa del ME sin hipótesis TUEP: [qué dice hoy](modelo-estandar-hoy.html) · [partículas y fuerzas](particulas-y-fuerzas.html) · [lo que no cubre](limites-abiertos-del-me.html).
 - El problema abierto motiva candidatas; no corona a ninguna.
 - TUEP: cuatro fuerzas = cuatro regímenes del mismo tensor (Axioma VI; apartado 07).
 - Honestidad: aún no hay constantes, gauge ni amplitudes.
@@ -54,7 +54,7 @@ $$
 
 *Sector isótropo del mismo tensor.*
 
-### 3. Qué aporta PureSpace (y qué queda)
+### 3. Qué aporta TUEP (y qué queda)
 
 **Aporta (ontológico).** No hace falta «otra sustancia» para la gravedad ni campos ajenos al Espacio: un solo medio, un solo tensor.
 
@@ -115,4 +115,4 @@ $$
 
 ## Referencias
 
-- Informe v3 §1–2, §10–11; [Comparación PureSpace ↔ Modelo Estándar](comparacion-espura-modelo-estandar.html); [07 · Unificación](07-unificacion-fuerzas.html); [08 · Gravedad](08-gravedad-subpresion.html); [Axioma VI](VI-tensor-sigma.html).
+- Informe v3 §1–2, §10–11; [Comparación TUEP ↔ Modelo Estándar](comparacion-espura-modelo-estandar.html); [07 · Unificación](07-unificacion-fuerzas.html); [08 · Gravedad](08-gravedad-subpresion.html); [Axioma VI](VI-tensor-sigma.html).

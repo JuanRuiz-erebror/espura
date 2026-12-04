@@ -1,6 +1,6 @@
 # Preview campaña Espura / TUEP
 
-Generado: `2026-12-03T23:49:46Z`  
+Generado: `2026-12-04T09:46:40Z`  
 From: `espura.tuep@gmail.com`  
 Borradores: `docs/outreach/automation/outbox`
 
@@ -15,9 +15,9 @@ Borradores: `docs/outreach/automation/outbox`
 | `bailey` | Quentin G. Bailey | baileyq@erau.edu | en | 2 | NO | Request for critical review: lattice-space hypot… |
 | `tasson` | Jay D. Tasson | jtasson@carleton.edu | en | 2 | NO | Request for critical review: lattice-space hypot… |
 | `vitale` | Salvatore Vitale | salvatore.vitale@ligo.mit.edu | en | 2 | NO | Request for critical review: lattice-space hypot… |
-| `sanchezm` | Miguel Sánchez Caja | sanchezm@ugr.es | es | 1 | NO | Solicitud de revisión crítica: hipótesis PureSpa… |
-| `senovilla` | José M. Martín Senovilla | josemm.senovilla@ehu.eus | es | 1 | NO | Solicitud de revisión crítica: hipótesis PureSpa… |
-| `alvarez` | Enrique Álvarez Vázquez | enrique.alvarez@uam.es | es | 1 | NO | Solicitud de revisión crítica: hipótesis PureSpa… |
+| `sanchezm` | Miguel Sánchez Caja | sanchezm@ugr.es | es | 1 | NO | Solicitud de revisión crítica: hipótesis TUEP (f… |
+| `senovilla` | José M. Martín Senovilla | josemm.senovilla@ehu.eus | es | 1 | NO | Solicitud de revisión crítica: hipótesis TUEP (f… |
+| `alvarez` | Enrique Álvarez Vázquez | enrique.alvarez@uam.es | es | 1 | NO | Solicitud de revisión crítica: hipótesis TUEP (f… |
 
 ## Antes de enviar
 

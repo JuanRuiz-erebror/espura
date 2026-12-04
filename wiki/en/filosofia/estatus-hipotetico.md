@@ -10,7 +10,7 @@ fig: ../img/illustrations/ph-layers.en.svg
 
 # Philosophy · Hypothetical status
 
-> Status: formalized hypothesis (PureSpace / TUPS). This card fixes **when** an idea is thought or pedagogy, and **when** it would deserve to be called tested physics.
+> Status: formalized hypothesis (TUPS). This card fixes **when** an idea is thought or pedagogy, and **when** it would deserve to be called tested physics.
 
 ## The simple idea
 

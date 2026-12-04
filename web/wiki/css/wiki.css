@@ -1,13 +1,13 @@
 :root {
   --bg: #070d12;
-  --ink: #e8eef4;
-  --muted: #a8bac8;
-  --line: rgba(180, 210, 230, 0.2);
-  --accent: #c4a06a;
-  --accent-2: #6f93a6;
+  --ink: #e6edf3;
+  --muted: #9eb0c0;
+  --line: rgba(150, 175, 195, 0.16);
+  --accent: #b8955c;
+  --accent-2: #7a9aab;
   --panel: #0e1620;
   --side: #0a121a;
-  --font-display: Outfit, "Segoe UI", sans-serif;
+  --font-display: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, serif;
   --font-body: "Source Sans 3", "Segoe UI", sans-serif;
   --side-w: 19.5rem;
   --site-header-h: 56px;
@@ -30,11 +30,12 @@ body {
   color: var(--ink);
   background: var(--bg);
   font-family: var(--font-body);
-  line-height: 1.6;
+  line-height: 1.65;
   font-size: 20px;
+  font-feature-settings: "kern" 1, "liga" 1;
 }
 a { color: var(--accent-2); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
-a:hover { color: var(--accent); }
+a:hover { color: var(--accent-2); filter: brightness(1.12); }
 
 /* —— Scrollbars (Firefox + WebKit) —— */
 .wiki-main,
@@ -171,21 +172,22 @@ a:hover { color: var(--accent); }
 }
 
 .wiki-kicker {
-  margin: 0 0 0.35rem;
-  color: var(--accent);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  font-weight: 600;
+  margin: 0 0 0.4rem;
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+  text-transform: none;
+  font-weight: 500;
 }
 .wiki-article-head h1,
 .wiki-hub-main h1 {
   margin: 0 0 0.55rem;
   font-family: var(--font-display);
-  font-weight: 400;
-  letter-spacing: -0.03em;
-  font-size: clamp(1.45rem, 2.6vw, 2rem);
-  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  font-size: clamp(1.5rem, 2.6vw, 2.05rem);
+  line-height: 1.22;
 }
 .wiki-lede {
   max-width: 40rem;
@@ -292,19 +294,20 @@ a:hover { color: var(--accent); }
 /* Article body */
 .wiki-body { margin-top: 0.85rem; }
 .wiki-body h2 {
-  margin: 1.35rem 0 0.5rem;
+  margin: 1.55rem 0 0.5rem;
   font-family: var(--font-display);
-  font-weight: 500;
-  font-size: clamp(1.35rem, 2.2vw, 1.55rem);
+  font-weight: 600;
+  font-size: clamp(1.32rem, 2.1vw, 1.5rem);
   letter-spacing: -0.02em;
-  line-height: 1.25;
+  line-height: 1.28;
 }
 .wiki-body h3 {
-  margin: 1rem 0 0.4rem;
-  font-size: 1.18rem;
+  margin: 1.1rem 0 0.4rem;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
   font-weight: 600;
   color: #dce7f0;
-  line-height: 1.3;
+  line-height: 1.32;
 }
 .wiki-body h4 {
   margin: 0.85rem 0 0.35rem;

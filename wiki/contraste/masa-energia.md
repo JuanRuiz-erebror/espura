@@ -10,11 +10,11 @@ fig: ../img/illustrations/eq-master.svg
 
 # $E=mc^{2}$ y la ecuación maestra
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 
-La relación $E=mc^{2}$ es física contrastada: fisión, fusión, aniquilación, aceleradores. PureSpace no pretende «descubrirla otra vez». Propone otra lectura de *qué* es la masa: no una sustancia aparte, sino tensión topológica confinada en la red. La misma fórmula numérica; otra ontología.
+La relación $E=mc^{2}$ es física contrastada: fisión, fusión, aniquilación, aceleradores. TUEP no pretende «descubrirla otra vez». Propone otra lectura de *qué* es la masa: no una sustancia aparte, sino tensión topológica confinada en la red. La misma fórmula numérica; otra ontología.
 
 ## En una mirada
 
@@ -34,7 +34,7 @@ La relación $E=mc^{2}$ es física contrastada: fisión, fusión, aniquilación,
 | $c$ | Invariante | $\ell_P/\Delta\tau$ |
 | Fotón | $m=0$, $E=pc=h\nu$ | Tren viajero; masa equivalente $h\nu/c^{2}$, sin masa en reposo |
 
-### 2. Qué aporta PureSpace (y qué no)
+### 2. Qué aporta TUEP (y qué no)
 
 **Aporta (conceptual).** Un solo lenguaje para masa, luz y red: si la tensión viaja, es radiación; si queda atrapada, es materia; si deforma la presión vecina, es gravedad (apartados 04–08).
 

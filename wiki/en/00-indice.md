@@ -9,11 +9,11 @@ demo: null
 
 # Start here · the path
 
-> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation.
+> Status: formalized hypothesis (TUPS). Does not constitute empirical validation.
 
 ## What this wiki is for
 
-PureSpace offers one way to look at the universe: **there is only Space**. Light, matter and gravity would not be separate ingredients, but forms of tension in that Space.
+TUPS offers one way to look at the universe: **there is only Space**. Light, matter and gravity would not be separate ingredients, but forms of tension in that Space.
 
 The wiki is meant to be read **from scratch**. Every page opens in plain language; the technical detail follows if you want it.
 
@@ -57,7 +57,7 @@ Follow the order. You need not read everything at once.
 
 ### Step 5 — Standard Model (consensus)
 
-Before contrasting PureSpace, it helps to recall what **accepted** physics says today:
+Before contrasting TUPS, it helps to recall what **accepted** physics says today:
 
 19. [Standard Model · what it says today](modelo-estandar-hoy.html)  
 20. [Particles and forces](particulas-y-fuerzas.html)  
@@ -65,7 +65,7 @@ Before contrasting PureSpace, it helps to recall what **accepted** physics says 
 
 ### Step 6 — Contrast with experiments
 
-Start with the [PureSpace ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html) and the [correlation with Newton · Planck · Maxwell · Einstein](correlacion-newton-planck-maxwell-einstein.html). Then constants, Michelson–Morley, \(c\), Bell, LIGO, [tetrahedra in quantum gravity](tetraedros-gravedad-cuantica.html) and the [effective Lorentz + σ route](lorentz-efectivo-sigma.html). They help keep **hypothesis** distinct from **measured fact**.
+Start with the [TUPS ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html) and the [correlation with Newton · Planck · Maxwell · Einstein](correlacion-newton-planck-maxwell-einstein.html). Then constants, Michelson–Morley, \(c\), Bell, LIGO, [tetrahedra in quantum gravity](tetraedros-gravedad-cuantica.html) and the [effective Lorentz + σ route](lorentz-efectivo-sigma.html). They help keep **hypothesis** distinct from **measured fact**.
 
 ### Step 7 — Philosophy (a separate layer)
 
@@ -98,5 +98,5 @@ On the **second**, open the formulas and tables. That keeps the thread intact.
 
 ## References
 
-- PureSpace / TUPS Scientific General Report  
+- TUPS Scientific General Report  
 - Glossary: [glossary](glosario.html)  

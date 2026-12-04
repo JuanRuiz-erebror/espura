@@ -10,7 +10,7 @@ fig: ../img/illustrations/ph-layers.en.svg
 
 # Philosophy · Single substance
 
-> Status: formalized hypothesis (PureSpace / TUPS). This card is **ontology** — a way of thinking about what there is — not a lab proof.
+> Status: formalized hypothesis (TUPS). This card is **ontology** — a way of thinking about what there is — not a lab proof.
 
 ## The simple idea
 

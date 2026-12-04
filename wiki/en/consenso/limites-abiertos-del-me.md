@@ -9,7 +9,7 @@ demo: null
 
 # Standard Model · what it does not cover
 
-> Status: **limits of consensus** recognized by accepted physics. These are not “wins” for PureSpace: they are open problems that any alternative (including TUPS) must respect or surpass with predictions.
+> Status: **limits of consensus** recognized by accepted physics. These are not “wins” for TUPS: they are open problems that any alternative (including TUPS) must respect or surpass with predictions.
 
 ## The simple idea
 
@@ -23,7 +23,7 @@ The SM is extraordinarily good in its domain… and **silent** outside it. It do
 - Dark matter / dark energy: cosmological phenomenology; no mandatory SM candidate.
 - Masses and mixings: free parameters; neutrinos added by hand.
 - Higgs hierarchy, strong \(CP\), full baryogenesis: open.
-- PureSpace may *aspire* to ontological unification; today it does **not** solve these points with numbers → [Comparison](../contraste/comparacion-espura-modelo-estandar.md), [12 · Limitations](../apartados/12-limitaciones-contraste.md).
+- TUPS may *aspire* to ontological unification; today it does **not** solve these points with numbers → [Comparison](../contraste/comparacion-espura-modelo-estandar.md), [12 · Limitations](../apartados/12-limitaciones-contraste.md).
 
 ## Where it sits
 
@@ -33,7 +33,7 @@ Closes the consensus section. Natural bridge to **Physics contrast** and to TUPS
 
 ### 1. Gravity
 
-The SM does not quantize gravitation. GR works classically (orbits, lenses, LIGO/Virgo/KAGRA). Uniting both without experimental contradiction is the central **open problem** of contemporary fundamental physics — not a verdict for any unification candidate, including PureSpace.
+The SM does not quantize gravitation. GR works classically (orbits, lenses, LIGO/Virgo/KAGRA). Uniting both without experimental contradiction is the central **open problem** of contemporary fundamental physics — not a verdict for any unification candidate, including TUPS.
 
 ### 2. Dark sector and cosmology
 
@@ -61,7 +61,7 @@ Any new theory (strings, SUSY, LQG, TUPS, …) must **reproduce** the SM in the 
 
 ![Standard Model vs TUPS hypothesis](../../../web/img/illustrations/eq-me-vs-tuep.en.svg)
 
-## Contrast with PureSpace
+## Contrast with TUPS
 
 | Consensus open problem | Does TUPS solve it today? |
 |------------------------|---------------------------|
@@ -72,10 +72,10 @@ Any new theory (strings, SUSY, LQG, TUPS, …) must **reproduce** the SM in the 
 
 ## Falsifiability and risks
 
-- Using “the SM is incomplete” as if that validated PureSpace.
+- Using “the SM is incomplete” as if that validated TUPS.
 - Confusing a *consensus open problem* with a *SpaXium/TUPS result*.
 
 ## References
 
 - PDG; particle physics and observational cosmology reports.
-- [What it says today](modelo-estandar-hoy.md); [SM + gravity](../contraste/modelo-estandar-gravedad.md); [PureSpace ↔ SM comparison](../contraste/comparacion-espura-modelo-estandar.md); [12 · Limitations](../apartados/12-limitaciones-contraste.md).
+- [What it says today](modelo-estandar-hoy.md); [SM + gravity](../contraste/modelo-estandar-gravedad.md); [TUPS ↔ SM comparison](../contraste/comparacion-espura-modelo-estandar.md); [12 · Limitations](../apartados/12-limitaciones-contraste.md).

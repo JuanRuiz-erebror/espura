@@ -9,19 +9,19 @@ demo: null
 
 # Source · Affiliation limits
 
-> Status: PureSpace project attribution hygiene. Not empirical validation.
+> Status: TUPS project attribution hygiene. Not empirical validation.
 
 ## The simple idea
 
-The public name of the project is **PureSpace**; the formalism is **TUPS**. Works cited in this group — including SpaXium / Mágnum Astron — are **inspiration**, not co-authorship or endorsement. For committee or public web: always **hypothetical** status and contrast with accepted physics.
+The public name of the project is **TUPS**; the formalism is **TUPS**. Works cited in this group — including SpaXium / Mágnum Astron — are **inspiration**, not co-authorship or endorsement. For committee or public web: always **hypothetical** status and contrast with accepted physics.
 
 ![Three registers · do not confuse affiliation](../../../web/img/illustrations/eq-three-registers.en.svg)
 
 ## At a glance
 
-- Brand: **PureSpace**. Formalism: **TUPS**.
+- Brand: **TUPS**. Formalism: **TUPS**.
 - Citing a source ≠ endorsing its numerology, thermodynamics or cosmology.
-- H-hexa is a PureSpace working hypothesis, not a “fact of nature”.
+- H-hexa is a TUPS working hypothesis, not a “fact of nature”.
 - F1–F6 are failure criteria, not medals already won.
 
 ## Where it sits
@@ -34,7 +34,7 @@ Closes the sources block. Before: [ontology](ontologia-espacio-sustancia.md), [h
 
 | Say | Don’t say |
 |---|---|
-| “PureSpace formalizes hypotheses inspired by…” | “PureSpace is that work” / “that work endorses the formalism” |
+| “TUPS formalizes hypotheses inspired by…” | “TUPS is that work” / “that work endorses the formalism” |
 | “H-hexa is a working hypothesis” | “Nature is in base 6 (fact)” |
 | “F1–F6 are failure criteria” | “TUPS already passed F1–F6” |
 

@@ -9,7 +9,7 @@ demo: null
 
 # Axiom IV · Discrete Cycles
 
-> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation. The update equations are a proposed model; their numerical stability and their measure of “total tension” remain to be fixed.
+> Status: formalized hypothesis (TUPS). Does not constitute empirical validation. The update equations are a proposed model; their numerical stability and their measure of “total tension” remain to be fixed.
 
 ## The simple idea
 
@@ -180,6 +180,6 @@ $$
 
 ## References
 
-- PureSpace / TUPS Scientific General Report, §3 (Axiom IV), §6 (Eq. 5–7), §8.1 (solitons), Appendix C.1 (continuum limit), §14.
+- TUPS Scientific General Report, §3 (Axiom IV), §6 (Eq. 5–7), §8.1 (solitons), Appendix C.1 (continuum limit), §14.
 - Technical memorandum: `studies/defense/axiomas/IV-ciclos/memoria.md`.
 - 't Hooft (superdeterminism, cellular automata); Skyrme; see Appendix E of the report.

@@ -100,6 +100,7 @@
 - [ ] Pulir suelo bosque / contraste malla Planck en Cascada
 
 ## Pendiente
+- [x] Toque académico tipográfico (04/12/2026): Source Serif 4 + Sans 3; header/hero/CTAs dossier; wiki+panel tokens; cache-bust acad1
 - [x] Look sobrio oscuro académico (landing + wiki + sims; malla 2D conservada)
 - [x] Wiki ES: reescritura de claridad (idea simple / en una mirada / menos plantilla IA); HTML rebuild
 - [ ] Wiki EN: mismo pase de voz que ES

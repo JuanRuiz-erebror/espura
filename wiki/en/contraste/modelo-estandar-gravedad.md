@@ -9,7 +9,7 @@ demo: tension
 
 # Standard Model + gravity (open problem)
 
-> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation.
+> Status: formalized hypothesis (TUPS). Not empirical validation.
 
 ## The simple idea
 
@@ -18,7 +18,7 @@ The Standard Model describes three quantum forces and fermionic matter with grea
 ## At a glance
 
 - The SM covers three quantum forces; gravity lives in classical GR.
-- SM map without PureSpace hypotheses: [what it says today](modelo-estandar-hoy.html) · [particles and forces](particulas-y-fuerzas.html) · [what it does not cover](limites-abiertos-del-me.html).
+- SM map without TUPS hypotheses: [what it says today](modelo-estandar-hoy.html) · [particles and forces](particulas-y-fuerzas.html) · [what it does not cover](limites-abiertos-del-me.html).
 - The open problem motivates candidates; it crowns none of them.
 - TUPS: four forces = four regimes of the same tensor (Axiom VI; section 07).
 - Honesty: still no couplings, gauge group or amplitudes.
@@ -54,7 +54,7 @@ $$
 
 *Isotropic sector of the same tensor.*
 
-### 3. What PureSpace contributes (and what remains)
+### 3. What TUPS contributes (and what remains)
 
 **Contributes (ontologically).** No need for “another substance” for gravity nor fields foreign to Space: one medium, one tensor.
 
@@ -115,4 +115,4 @@ $$
 
 ## References
 
-- Report v3 §1–2, §10–11; [PureSpace ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html); [07 · Unification](07-unificacion-fuerzas.html); [08 · Gravity](08-gravedad-subpresion.html); [Axiom VI](VI-tensor-sigma.html).
+- Report v3 §1–2, §10–11; [TUPS ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html); [07 · Unification](07-unificacion-fuerzas.html); [08 · Gravity](08-gravedad-subpresion.html); [Axiom VI](VI-tensor-sigma.html).

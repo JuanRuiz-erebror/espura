@@ -9,15 +9,15 @@ demo: null
 
 # Glosario TUEP
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 
-Este glosario recoge el vocabulario operativo de PureSpace / TUEP en lenguaje llano. Aún es un **stub**: la lista completa y las definiciones formales viven en el Apéndice A del informe; aquí hay un primer mapa para no perderse al leer la wiki.
+Este glosario recoge el vocabulario operativo de TUEP en lenguaje llano. Aún es un **stub**: la lista completa y las definiciones formales viven en el Apéndice A del informe; aquí hay un primer mapa para no perderse al leer la wiki.
 
 ## En una mirada
 
-- Marca del proyecto: **PureSpace**; formalismo: **TUEP**.
+- Marca del proyecto: **TUEP**; formalismo: **TUEP**.
 - Pieza mínima: **disfenoides**; malla **rígida** (vértices fijos).
 - Cambio indexado por ciclos τ; tope de propagación c = ℓ_P / Δτ.
 - Campo de esfuerzos σᵢⱼ; tensión 𝒯; Presente Global.
@@ -53,7 +53,7 @@ $$
 
 | Línea | Relación honesta |
 |-------|------------------|
-| Consenso experimental | Se respeta como contraste; PureSpace no lo sustituye. |
+| Consenso experimental | Se respeta como contraste; TUEP no lo sustituye. |
 | Hipótesis TUEP | Se declara siempre como tal. |
 
 ## Falsabilidad y riesgos
@@ -63,5 +63,5 @@ $$
 
 ## Referencias
 
-- Informe Científico General PureSpace / TUEP, Apéndice A.
+- Informe Científico General TUEP, Apéndice A.
 - Wiki índice: [Empieza aquí](00-indice.html).

@@ -9,11 +9,11 @@ demo: null
 
 # Empieza aquí · el camino
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea de esta wiki
 
-PureSpace presenta una forma de mirar el universo: **solo hay Espacio**. La luz, la materia y la gravedad no serían «cosas aparte», sino formas de tensión de ese Espacio.
+TUEP presenta una forma de mirar el universo: **solo hay Espacio**. La luz, la materia y la gravedad no serían «cosas aparte», sino formas de tensión de ese Espacio.
 
 La wiki está pensada para leerse **desde cero**. Cada página empieza en lenguaje sencillo; el detalle técnico viene después, si lo quieres.
 
@@ -57,7 +57,7 @@ Sigue el orden. No hace falta leerlo todo de una vez.
 
 ### Paso 5 — Modelo Estándar (consenso)
 
-Antes de contrastar PureSpace, conviene recordar qué dice **hoy** la física aceptada:
+Antes de contrastar TUEP, conviene recordar qué dice **hoy** la física aceptada:
 
 19. [Modelo Estándar · qué dice hoy](modelo-estandar-hoy.html)  
 20. [Partículas y fuerzas](particulas-y-fuerzas.html)  
@@ -65,7 +65,7 @@ Antes de contrastar PureSpace, conviene recordar qué dice **hoy** la física ac
 
 ### Paso 6 — Contraste con experimentos
 
-Empieza por la [comparación PureSpace ↔ Modelo Estándar](comparacion-espura-modelo-estandar.html) y la [correlación con Newton · Planck · Maxwell · Einstein](correlacion-newton-planck-maxwell-einstein.html). Luego constantes, Michelson–Morley, c, Bell, LIGO, [tetraedros en gravedad cuántica](tetraedros-gravedad-cuantica.html) y la [ruta Lorentz efectivo + σ](lorentz-efectivo-sigma.html). Sirven para no confundir **hipótesis** con **hecho medido**.
+Empieza por la [comparación TUEP ↔ Modelo Estándar](comparacion-espura-modelo-estandar.html) y la [correlación con Newton · Planck · Maxwell · Einstein](correlacion-newton-planck-maxwell-einstein.html). Luego constantes, Michelson–Morley, c, Bell, LIGO, [tetraedros en gravedad cuántica](tetraedros-gravedad-cuantica.html) y la [ruta Lorentz efectivo + σ](lorentz-efectivo-sigma.html). Sirven para no confundir **hipótesis** con **hecho medido**.
 
 ### Paso 7 — Filosofía (capa aparte)
 
@@ -98,5 +98,5 @@ En la **segunda**, entra en fórmulas y tablas. Así el hilo no se rompe.
 
 ## Referencias
 
-- Informe Científico General PureSpace / TUEP  
+- Informe Científico General TUEP  
 - Glosario: [glosario](glosario.html)  

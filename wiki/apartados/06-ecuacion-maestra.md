@@ -11,13 +11,13 @@ fig: ../img/illustrations/eq-master.svg
 
 # 06 · Ecuación maestra $E=\mathcal T\cdot c^{2}$
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 
 Tras cinco apartados la imagen es esta: una sola sustancia, el Espacio, hecha de celdas rígidas; lo único que cambia es su tensión. A veces **viaja** (luz); a veces **queda atrapada** en nudos (materia); a veces **empuja** suavemente a las vecinas (gravedad). Las tres serían la misma cosa vista de tres maneras. La etiqueta común: la **energía** es esa tensión medida con el ritmo máximo de la red.
 
-Esa etiqueta se escribe como tensión por el cuadrado de la velocidad máxima — y se parece a propósito a la célebre equivalencia masa–energía. Si la tensión confinada se identifica con la masa, los números coinciden. El matiz importa: PureSpace / TUEP **no demuestra** esa equivalencia; ofrece otra **lectura** de qué es la masa. Misma frase medida, otra historia detrás.
+Esa etiqueta se escribe como tensión por el cuadrado de la velocidad máxima — y se parece a propósito a la célebre equivalencia masa–energía. Si la tensión confinada se identifica con la masa, los números coinciden. El matiz importa: TUEP **no demuestra** esa equivalencia; ofrece otra **lectura** de qué es la masa. Misma frase medida, otra historia detrás.
 
 Hay que ser claros: es una **síntesis conceptual**. Por sí sola no se contrasta en el laboratorio; las pruebas llegan con los apartados dinámicos y con los criterios F1–F6.
 
@@ -61,7 +61,7 @@ El Axioma V establece que ninguna perturbación salta más de una celda por cicl
 
 ### 3. Correspondencias conceptuales
 
-| Cantidad | En Einstein / RG–QFT (aceptado) | En TUEP–PureSpace (hipótesis) |
+| Cantidad | En Einstein / RG–QFT (aceptado) | En TUEP–TUEP (hipótesis) |
 |---|---|---|
 | Masa $m$ | Carga inercial y gravitatoria | $\mathcal T$: tensión confinada en una configuración (nudo) |
 | $c$ | Invariante del espacio-tiempo | $\ell_P/\Delta\tau$: salto máximo por ciclo |

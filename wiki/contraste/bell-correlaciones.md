@@ -9,7 +9,7 @@ demo: null
 
 # Bell y correlaciones
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 ## La idea simple
 
@@ -49,9 +49,9 @@ $$
 | Superdeterminismo de red | Independencia de medida | Especulativo |
 | Presente simultáneo $\tau$ | Localidad dinámica (estado global) | Especulativo |
 
-### 3. Dónde se sitúa PureSpace
+### 3. Dónde se sitúa TUEP
 
-La objeción habitual es: «una red local 3D no puede llevar entrelazamiento». PureSpace **no lo niega como teorema**; propone líneas de reinterpretación y exige, para cerrarlas:
+La objeción habitual es: «una red local 3D no puede llevar entrelazamiento». TUEP **no lo niega como teorema**; propone líneas de reinterpretación y exige, para cerrarlas:
 
 1. Modelo explícito con $E(a,b)=-\cos(a-b)$.
 2. Regla de Born.
@@ -100,7 +100,7 @@ $$
 ## Falsabilidad y riesgos
 
 - Criterio de caída práctico: si se exige un modelo local-realista ingenuo sobre la red **sin** abandonar ninguna premisa de Bell ⇒ incompatible con experimento.
-- Riesgo de comunicación: nunca presentar este tema como «PureSpace explica el entrelazamiento».
+- Riesgo de comunicación: nunca presentar este tema como «TUEP explica el entrelazamiento».
 
 ## Referencias
 

@@ -9,7 +9,7 @@ demo: null
 
 # Filosofía · Éter vs sustancia
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). Las palabras arrastran historia: elegir mal el nombre puede matar la idea antes del argumento.
+> Estatus: hipótesis formalizada (TUEP). Las palabras arrastran historia: elegir mal el nombre puede matar la idea antes del argumento.
 
 ## La idea simple
 
@@ -38,7 +38,7 @@ Tras [Bell y localidad](bell-y-localidad.md). Enlaza [Axioma I](../axiomas/I-sus
 
 | Mejor evitar (sin matices) | Mejor decir |
 |----------------------------|-------------|
-| «El éter de PureSpace» | Espacio-sustancia, sustrato, red TUEP |
+| «El éter de TUEP» | Espacio-sustancia, sustrato, red TUEP |
 | «Viento de éter» | Posible anisotropía a medir o acotar (F1) |
 | «Fluido que se arrastra» | Malla fija; solo tensión y distensión |
 

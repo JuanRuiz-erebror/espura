@@ -9,7 +9,7 @@ demo: wave
 
 # Axiom V · Origin of c
 
-> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation. Recovering the invariance of \(c\) and the observed isotropy on a fixed lattice is an open challenge (F1, F2, F6).
+> Status: formalized hypothesis (TUPS). Does not constitute empirical validation. Recovering the invariance of \(c\) and the observed isotropy on a fixed lattice is an open challenge (F1, F2, F6).
 
 ## The simple idea
 
@@ -204,6 +204,6 @@ Atomic emission (orbital beating as the source): \(\nu=(E_i-E_f)/h\).
 
 ## References
 
-- PureSpace / TUPS Scientific General Report, §3 (Axiom V), §6.4 (Eq. 7), §7 (Eq. 8–9), §9, §11.3 (Eq. 16), §14.
+- TUPS Scientific General Report, §3 (Axiom V), §6.4 (Eq. 7), §7 (Eq. 8–9), §9, §11.3 (Eq. 16), §14.
 - Technical memorandum: `studies/defense/axiomas/V-velocidad-c/memoria.md`.
 - Michelson–Morley (1887); Einstein (1905); Fermi-LAT (GRB); Holometer; see Appendix E of the report.

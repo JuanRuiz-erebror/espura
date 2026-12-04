@@ -10,7 +10,7 @@ fig: ../img/illustrations/ph-layers.svg
 
 # Filosofía · Estatus hipotético
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). Esta ficha fija **cuándo** una idea es pensamiento o pedagogía, y **cuándo** merecería llamarse física contrastada.
+> Estatus: hipótesis formalizada (TUEP). Esta ficha fija **cuándo** una idea es pensamiento o pedagogía, y **cuándo** merecería llamarse física contrastada.
 
 ## La idea simple
 

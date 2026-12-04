@@ -10,13 +10,13 @@ demo: mesh
 
 # 01 · Geometry of the disphenoid
 
-> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation.
+> Status: formalized hypothesis (TUPS). Does not constitute empirical validation.
 
 ## The simple idea
 
 Imagine tiling not a floor, but an entire room: identical blocks, no gaps, and no two overlapping. What shape works? The four-faced pyramid with equal faces looks like the obvious answer, but five stacked around an edge always leave a small gap — like closing a fan that is missing a wedge.
 
-There is another four-faced piece that does fit: the **tetragonal disphenoid**. Its faces are four equal triangles (isosceles, slightly “flattened”), and the angles between faces add up to exactly one full turn around every edge. PureSpace / TUPS proposes thinking of Space as a mesh of those cells, glued face to face and edge to edge.
+There is another four-faced piece that does fit: the **tetragonal disphenoid**. Its faces are four equal triangles (isosceles, slightly “flattened”), and the angles between faces add up to exactly one full turn around every edge. TUPS proposes thinking of Space as a mesh of those cells, glued face to face and edge to edge.
 
 What matters for everything that follows: the mesh is **rigid**. The vertices do not move. What changes is not the shape of the lattice, but how tense or relaxed each cell is — like a fixed web of cord along which tremors pass. Here there is only elementary geometry, checkable with pencil and paper. That nature uses this lattice at the Planck scale is a **hypothesis**, with no empirical support.
 

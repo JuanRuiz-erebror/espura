@@ -9,15 +9,15 @@ demo: null
 
 # TUPS glossary
 
-> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation.
+> Status: formalized hypothesis (TUPS). Does not constitute empirical validation.
 
 ## The simple idea
 
-This glossary gathers the working vocabulary of PureSpace / TUPS in plain language. It is still a **stub**: the full list and the formal definitions live in Appendix A of the report; here is a first map so you do not get lost while reading the wiki.
+This glossary gathers the working vocabulary of TUPS in plain language. It is still a **stub**: the full list and the formal definitions live in Appendix A of the report; here is a first map so you do not get lost while reading the wiki.
 
 ## At a glance
 
-- Project brand: **PureSpace**; formalism: **TUPS**.
+- Project brand: **TUPS**; formalism: **TUPS**.
 - Minimal brick: **disphenoid**; **rigid** mesh (fixed vertices).
 - Change indexed by cycles τ; propagation bound \(c = \ell_P / \Delta\tau\).
 - Stress field σᵢⱼ; tension 𝒯; Global Present.
@@ -53,7 +53,7 @@ $$
 
 | Line | Honest relationship |
 |------|---------------------|
-| Experimental consensus | Respected as contrast; PureSpace does not replace it. |
+| Experimental consensus | Respected as contrast; TUPS does not replace it. |
 | TUPS hypothesis | Always declared as such. |
 
 ## Falsifiability and risks
@@ -63,5 +63,5 @@ $$
 
 ## References
 
-- PureSpace / TUPS Scientific General Report, Appendix A.
+- TUPS Scientific General Report, Appendix A.
 - Wiki index: [Start here](00-indice.html).

@@ -9,7 +9,7 @@ demo: tension
 
 # Axioma VI · Tensor σᵢⱼ
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica. La unificación es **operativa** (por sectores del mismo campo), no una derivación de los grupos gauge ni de las constantes de acoplamiento.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica. La unificación es **operativa** (por sectores del mismo campo), no una derivación de los grupos gauge ni de las constantes de acoplamiento.
 
 ## La idea simple
 
@@ -200,6 +200,6 @@ Ecuación maestra: \(E=\mathcal{T}c^{2}\).
 
 ## Referencias
 
-- Informe Científico General PureSpace / TUEP, §3 (Axioma VI), §10 (Eq. 12; tabla de unificación; Proposición 1), §8.1 (Eq. 10), §9, §11 (Eq. 13–17), §14–16.
+- Informe Científico General TUEP, §3 (Axioma VI), §10 (Eq. 12; tabla de unificación; Proposición 1), §8.1 (Eq. 10), §9, §11 (Eq. 13–17), §14–16.
 - Memoria técnica: `studies/defense/axiomas/VI-tensor-sigma/memoria.md`.
 - LIGO / Virgo (polarizaciones); Skyrme; Unruh, Volovik, Verlinde; ver Apéndice E del informe.

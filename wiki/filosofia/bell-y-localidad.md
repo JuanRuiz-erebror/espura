@@ -9,7 +9,7 @@ demo: null
 
 # Filosofía · Bell y localidad
 
-> Estatus: hipótesis formalizada (PureSpace / TUEP). Zona de **máximo riesgo**. No es una explicación del entrelazamiento.
+> Estatus: hipótesis formalizada (TUEP). Zona de **máximo riesgo**. No es una explicación del entrelazamiento.
 
 ## La idea simple
 
@@ -55,7 +55,7 @@ Son direcciones de pensamiento, no demostraciones.
 
 ![Configuración multipartícula vs campo](../../web/img/illustrations/eq-bell-config.svg)
 
-Correlación extraña ≠ teléfono instantáneo. Quien diga lo segundo en nombre de PureSpace traiciona el proyecto. Ver también el [estatus hipotético](estatus-hipotetico.md).
+Correlación extraña ≠ teléfono instantáneo. Quien diga lo segundo en nombre de TUEP traiciona el proyecto. Ver también el [estatus hipotético](estatus-hipotetico.md).
 
 ## Contraste
 

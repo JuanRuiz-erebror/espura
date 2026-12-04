@@ -9,7 +9,7 @@ demo: gravity
 
 # LIGO and gravitational waves
 
-> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation.
+> Status: formalized hypothesis (TUPS). Not empirical validation.
 
 ## The simple idea
 

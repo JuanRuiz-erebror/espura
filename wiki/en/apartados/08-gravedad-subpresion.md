@@ -10,7 +10,7 @@ demo: gravity
 
 # 08 · Gravity by underpressure
 
-> Status: formalized hypothesis (PureSpace / TUPS). It does not constitute empirical validation.
+> Status: formalized hypothesis (TUPS). It does not constitute empirical validation.
 
 ## The simple idea
 

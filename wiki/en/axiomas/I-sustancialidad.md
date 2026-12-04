@@ -9,7 +9,7 @@ demo: null
 
 # Axiom I · Single Substance
 
-> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation. This axiom is a starting postulate, not a demonstrated result and not one tested experimentally.
+> Status: formalized hypothesis (TUPS). Does not constitute empirical validation. This axiom is a starting postulate, not a demonstrated result and not one tested experimentally.
 
 ## The simple idea
 
@@ -60,7 +60,7 @@ Ruled out from the start:
 - fields “of another stuff” that are not states of Space;
 - gaps of “nothing” between cells: if Space is structured, the pieces couple (Axiom II) and leave no empty zones between them.
 
-The idea of a spatial medium has antecedents (nineteenth-century ether, modern readings of the vacuum). PureSpace / TUPS states it as an axiom within a system of six, with mathematical consequences. It is not an experimental proof: its contrast with nature runs through the criteria F1–F6.
+The idea of a spatial medium has antecedents (nineteenth-century ether, modern readings of the vacuum). TUPS states it as an axiom within a system of six, with mathematical consequences. It is not an experimental proof: its contrast with nature runs through the criteria F1–F6.
 
 At lengths much larger than the Planck scale, Space behaves as a continuous medium; at that minimal scale the disphenoid structure appears (Axiom II). They are the same substrate seen at different resolution.
 
@@ -99,7 +99,7 @@ $$
 | Classical ether (Maxwell, Kelvin, Lorentz) | Historical analogy. Michelson–Morley (1887) found no “ether wind”; in TUPS the medium is not an *a priori* observable absolute frame and must reproduce the isotropy of \(c\) (F1) or predict a falsifiable residual anisotropy. |
 | Quantum field theory vacuum | Partial affinity (“nothing is really empty”), but not the same theory: QFT keeps distinct fields on a given spacetime. |
 | General Relativity | GR treats geometry as a dynamical continuous entity; TUPS tries to recover an effective metric from the medium (§11.3), still only in outline. |
-| Loop quantum gravity (LQG), Shape Dynamics, emergent/analogue gravity | Borrowed tools or conceptual affinities; they do **not** constitute endorsement of PureSpace. |
+| Loop quantum gravity (LQG), Shape Dynamics, emergent/analogue gravity | Borrowed tools or conceptual affinities; they do **not** constitute endorsement of TUPS. |
 | Standard Model | Experimental consensus of very high precision. TUPS has **not** yet derived its fields or its particle spectrum. |
 
 ## Falsifiability and risks
@@ -112,7 +112,7 @@ $$
 
 ## References
 
-- PureSpace / TUPS Scientific General Report, §1–3, §9, §14–15.
+- TUPS Scientific General Report, §1–3, §9, §14–15.
 - Technical memorandum: `studies/defense/axiomas/I-sustancialidad/memoria.md`.
 - Background cited in the report: Maxwell, Kelvin, Lorentz; Michelson–Morley (1887); Einstein (1905); LQG; Shape Dynamics; emergent/analogue gravity.
 - Philosophical layer: [Single substance](../filosofia/sustancia-unica.md), [Ether vs substance](../filosofia/eter-vs-sustancia.md), [Hypothetical status](../filosofia/estatus-hipotetico.md).

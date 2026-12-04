@@ -10,11 +10,11 @@ demo: tension
 
 # 03 · Tension / distension dynamics
 
-> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation.
+> Status: formalized hypothesis (TUPS). Does not constitute empirical validation.
 
 ## The simple idea
 
-So far there was a fixed board and a scale. What is missing is what makes it alive: **something has to happen**. In PureSpace / TUPS, “motion” does not move pieces around: it is like a screen of pixels where each cell changes its tension level every frame. At each cycle, all cells look at their four face neighbors and update at once, with the same rule.
+So far there was a fixed board and a scale. What is missing is what makes it alive: **something has to happen**. In TUPS, “motion” does not move pieces around: it is like a screen of pixels where each cell changes its tension level every frame. At each cycle, all cells look at their four face neighbors and update at once, with the same rule.
 
 A **wave** does not travel through a vacuum: it is the **relay** of a pattern of tension and distension from cell to cell — the stadium wave: nobody runs along the stands, yet the wave goes all the way around. The lattice does not deform; the vertices do not move.
 

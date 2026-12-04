@@ -9,11 +9,11 @@ demo: null
 
 # Source · Space-as-substance ontology
 
-> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation.
+> Status: formalized hypothesis (TUPS). Not empirical validation.
 
 ## The simple idea
 
-**Space is not empty; it is the substance.** Light, matter and gravity would not float in nothing: they would be states or tensions of a single medium. In PureSpace that idea becomes [Axiom I](../axiomas/I-sustancialidad.md), with its own geometric and dynamical consequences. SpaXium supplies the cited intuition; the formalism that operates it is TUPS.
+**Space is not empty; it is the substance.** Light, matter and gravity would not float in nothing: they would be states or tensions of a single medium. In TUPS that idea becomes [Axiom I](../axiomas/I-sustancialidad.md), with its own geometric and dynamical consequences. SpaXium supplies the cited intuition; the formalism that operates it is TUPS.
 
 ## At a glance
 

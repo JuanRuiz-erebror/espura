@@ -9,7 +9,7 @@ demo: null
 
 # Standard Model · particles and forces
 
-> Status: **experimental consensus** summary. Not a PureSpace/TUPS hypothesis.
+> Status: **experimental consensus** summary. Not a TUPS hypothesis.
 
 ## The simple idea
 
@@ -23,7 +23,7 @@ In the SM, matter comes in **three families** (generations) that look almost ali
 - Gauge bosons: eight gluons, W±, Z and the photon.
 - One observed scalar Higgs (~125 GeV).
 - Charges: colour, weak isospin, hypercharge → electric charge.
-- Another ontology (PureSpace): [05 · Matter](../apartados/05-materia-atomos-espin.md); side by side: [Comparison](../contraste/comparacion-espura-modelo-estandar.md).
+- Another ontology (TUPS): [05 · Matter](../apartados/05-materia-atomos-espin.md); side by side: [Comparison](../contraste/comparacion-espura-modelo-estandar.md).
 
 ## Where it sits
 
@@ -94,9 +94,9 @@ $$
 
 Schematic \(W\) mass: \(m_W=\tfrac12 g\,v\), with \(v\simeq 246\,\mathrm{GeV}\) the Higgs vev.
 
-## Brief contrast with PureSpace
+## Brief contrast with TUPS
 
-| SM (consensus) | PureSpace (hypothesis) |
+| SM (consensus) | TUPS (hypothesis) |
 |----------------|------------------------|
 | Colour / flavour fields | Knots / \(\sigma_{ij}\) modes; spectrum **not** derived |
 | Higgs with vev | No formalized analogue |
