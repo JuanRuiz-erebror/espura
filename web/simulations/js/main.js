@@ -52,6 +52,11 @@ const viewport = document.getElementById("viewport");
 const hudTitle = document.getElementById("hud-title");
 const hudHere = document.getElementById("hud-here");
 const hudLine = document.getElementById("hud-line");
+const hudMoreBtn = document.getElementById("hud-more-btn");
+const hudMore = document.getElementById("hud-more");
+const hudMoreText = document.getElementById("hud-more-text");
+let hudMoreOpen = false;
+let hudMoreBody = "";
 const tauBadge = document.getElementById("tau-badge");
 const dockOpts = document.getElementById("dock-opts");
 const atomTools = document.getElementById("atom-tools");
@@ -338,24 +343,78 @@ function orbitalThumbSvg(n, l, m) {
 }
 
 function setHud(title, line) {
-  hudTitle.textContent = title;
-  hudLine.textContent = line;
+  if (hudTitle) hudTitle.textContent = title || "";
+  // Una sola frase bajo el título (hud-here); hud-line queda apagado
+  if (hudHere) hudHere.textContent = line || "";
+  if (hudLine) {
+    hudLine.textContent = "";
+    hudLine.hidden = true;
+  }
 }
 
-/** Explicación en lenguaje claro de lo que hace la sim ahora. */
-/** Aplica título, subtítulo, «en pantalla» y leyenda de una escena. */
+function syncHudMoreUi() {
+  const U = ui();
+  const has = Boolean(hudMoreBody);
+  if (hudMoreBtn) {
+    hudMoreBtn.hidden = !has;
+    hudMoreBtn.textContent = hudMoreOpen ? U.learnLess : U.learnMore;
+    hudMoreBtn.setAttribute("aria-expanded", hudMoreOpen ? "true" : "false");
+  }
+  if (hudMore) {
+    hudMore.hidden = !has || !hudMoreOpen;
+  }
+  if (hudMoreText) {
+    hudMoreText.textContent = hudMoreBody;
+  }
+}
+
+function setHudMore(text, { keepOpen = false } = {}) {
+  const next = String(text || "")
+    .replace(/\s+/g, " ")
+    .trim();
+  hudMoreBody = next;
+  if (!keepOpen) hudMoreOpen = false;
+  if (!next) hudMoreOpen = false;
+  syncHudMoreUi();
+}
+
+function toggleHudMore() {
+  if (!hudMoreBody) return;
+  hudMoreOpen = !hudMoreOpen;
+  syncHudMoreUi();
+}
+
+/** Texto largo para «Saber más» a partir de la escena. */
+function sceneMoreText(scene, shortLine) {
+  if (!scene) return "";
+  const leg = scene.legend || {};
+  const short = String(shortLine || "").trim();
+  // Preferir prosa dedicada (detallada y llana)
+  const dedicated = String(scene.more || leg.more || "").trim();
+  if (dedicated) return dedicated;
+  const parts = [];
+  if (leg.idea) parts.push(String(leg.idea).trim());
+  if (leg.what) parts.push(String(leg.what).trim());
+  if (leg.note) parts.push(String(leg.note).trim());
+  const uniq = [...new Set(parts.filter(Boolean))];
+  return uniq.filter((p) => p !== short).join("\n\n");
+}
+
+/** Aplica título + frase corta + «Saber más» + franja de colores. */
 function applySceneCopy(scene) {
   if (!scene) return;
-  setHud(scene.hudTitle, scene.hudLine);
-  if (scene.doing) setDoing(scene.doing);
+  const line = scene.doing || scene.hudLine || "";
+  setHud(scene.hudTitle, line);
+  setHudMore(sceneMoreText(scene, line));
   setSimLegend(scene.legend);
-  const toastLine = scene.doing || scene.hudLine;
-  if (toastLine) showSceneToast(toastLine);
 }
 
+/** Estado «en pantalla» → misma frase del header (no hay sección aparte). */
 function setDoing(text) {
-  if (simDoing) simDoing.textContent = text || "—";
-  if (secDoing) secDoing.hidden = !text;
+  const line = String(text || "").trim();
+  if (hudHere && line) hudHere.textContent = line;
+  if (simDoing) simDoing.textContent = line;
+  if (secDoing) secDoing.hidden = true;
 }
 
 /**
@@ -396,35 +455,25 @@ function addChipTo(parent, label, active, onClick) {
 }
 
 /**
- * Leyenda fija por sim: idea en lenguaje claro + detalle + claves de color.
- * @param {{ idea?: string, what: string, keys?: { color: string, label: string }[], note?: string } | null} cfg
+ * Leyenda → solo franja de colores (sin panel de texto).
+ * @param {{ idea?: string, what?: string, keys?: { color: string, label: string }[], note?: string } | null} cfg
  */
 function setSimLegend(cfg) {
-  if (!simLegend) return;
-  if (!cfg) {
-    simLegend.hidden = true;
-    if (secLegend) secLegend.hidden = true;
-    return;
-  }
-  simLegend.hidden = false;
-  if (secLegend) secLegend.hidden = false;
-  if (simLegendWhat) {
-    const idea = cfg.idea
-      ? `<strong class="sim-legend__idea">${cfg.idea}</strong>`
-      : "";
-    const detail = cfg.what ? `<span class="sim-legend__detail">${cfg.what}</span>` : "";
-    simLegendWhat.innerHTML = idea && detail ? `${idea} ${detail}` : idea || detail;
-  }
-  if (simLegendKeys) {
-    simLegendKeys.innerHTML = (cfg.keys || [])
+  if (simLegend) simLegend.hidden = true;
+  if (secLegend) secLegend.hidden = true;
+  if (!colorStrip) return;
+  const keys = cfg?.keys?.filter((k) => k?.color && k?.label) || [];
+  if (keys.length) {
+    colorStrip.hidden = false;
+    colorStrip.innerHTML = keys
+      .slice(0, 4)
       .map(
         (k) =>
-          `<li><span class="sim-legend__swatch" style="background:${k.color}"></span><span>${k.label}</span></li>`
+          `<span class="color-strip__item"><i style="background:${k.color}"></i> ${k.label}</span>`
       )
       .join("");
-  }
-  if (simLegendNote) {
-    simLegendNote.textContent = cfg.note || ui().legendNote;
+  } else {
+    syncColorStrip();
   }
 }
 
@@ -477,10 +526,10 @@ function setLiveEq(htmlOrNull, caption = "") {
   simLiveEqBody.innerHTML = cleaned || htmlOrNull;
   liveCaption = caption || lab || "";
   syncLiveFoldUi();
+  // Sin badge flotante en el canvas: el sello del sidebar basta
   if (viewportKernel) {
-    const line = caption ? `${lab} · ${caption}` : lab;
-    viewportKernel.hidden = false;
-    viewportKernel.textContent = line;
+    viewportKernel.hidden = true;
+    viewportKernel.textContent = "";
   }
 }
 
@@ -507,32 +556,34 @@ function paintLiveEq(tau) {
   const T = liveEqLabels();
   if (state.scale === "min") {
     const wave = minWaves().find((w) => w.id === state.minWave) || minWaves()[0];
-    if (wave.id === "elastic") {
+    const faceCascade = ["travel", "radial", "stand", "elastic"].includes(wave.id);
+    if (faceCascade) {
       const m = elasticMesh.getLive?.();
       if (!m) {
         setLiveEq(null);
         return;
       }
-      const doing = minDoing("elastic", {
+      const doingId =
+        wave.id === "elastic" ? "elastic" : wave.id === "radial" ? "radial" : wave.id === "stand" ? "stand" : "travel";
+      const doing = minDoing(doingId, {
         scale: m.scaleKey,
         drive: m.drive,
         n: m.n,
         nCrestFlips: m.nCrestFlips,
+        pattern: m.pattern,
       });
       setDoing(doing);
       const train =
-        m.drive === "train" && m.omega != null
+        m.omega != null
           ? `<div class="eq-line"><code>ω</code>=${fmt(m.omega, 3)} · k=${fmt(m.k, 2)} · +/−=${m.nCrestFlips ?? 0}</div>`
           : `<div class="eq-line">${S("impulso local (sin crestas)", "local pulse (no crests)")}</div>`;
       setLiveEq(
         `<div class="eq-doing">${doing}</div>` +
-          `<div class="eq-line">${S("Calculado ahora", "Computed now")}: <code>ψ</code> ${fmt(m.min, 2)}…${fmt(m.max, 2)} · ${m.n} ${S("celdas", "cells")}</div>` +
+          `<div class="eq-line">${S("Cascada cara–cara", "Face–face cascade")} · <code>ψ</code> ${fmt(m.min, 2)}…${fmt(m.max, 2)} · ${m.n} ${S("celdas", "cells")}</div>` +
           `<div class="eq-line">${S("rigidez", "stiffness")} K=${fmt(m.Keff, 2)} · κ=${fmt(m.kappa, 2)}</div>` +
           train +
-          `<div class="eq-line muted">τ=${m.tau} · ${S("piezas fijas", "fixed pieces")}</div>`,
-        m.drive === "train"
-          ? `+/−=${m.nCrestFlips ?? 0} · n=${m.n}`
-          : `n=${m.n}`
+          `<div class="eq-line muted">τ=${m.tau} · Eq.6 · ${S("piezas fijas", "fixed pieces")}</div>`,
+        m.omega != null ? `+/−=${m.nCrestFlips ?? 0} · n=${m.n}` : `n=${m.n}`
       );
       return;
     }
@@ -541,13 +592,10 @@ function paintLiveEq(tau) {
     setDoing(doing);
     setLiveEq(
       `<div class="eq-doing">${doing}</div>` +
-        `<div class="eq-line">${S("Modo", "Mode")}: ${wave.label} · ${S("tope", "cap")} c=${fmt(b.cDef, 0)}</div>` +
-        `<div class="eq-line">${S("frecuencia", "frequency")} ω=${fmt(b.omega, 3)} · k=${fmt(b.k, 2)}</div>` +
-        (b.vg != null
-          ? `<div class="eq-line">${S("velocidad de grupo", "group speed")} v_g=${fmt(b.vg, 3)}</div>`
-          : `<div class="eq-line muted">${b.formula}</div>`) +
+        `<div class="eq-line">${S("Modo", "Mode")}: ${wave.label} · ${S("metáfora visual", "visual metaphor")}</div>` +
+        `<div class="eq-line muted">${b.formula}</div>` +
         `<div class="eq-line muted">τ=${tau}</div>`,
-      `ω=${fmt(b.omega, 3)} · k=${fmt(b.k, 2)}`
+      wave.label
     );
     return;
   }
@@ -572,6 +620,11 @@ function paintLiveEq(tau) {
         (densZ != null
           ? `<div class="eq-line">|ψ|² ${S("eje z", "z-axis")}≈${fmt(densZ, 4)}${densX != null ? ` · x≈${fmt(densX, 4)}` : ""}</div>`
           : "") +
+        (b.sampleCount
+          ? `<div class="eq-line">${S("muestras ψ", "ψ samples")}=${b.sampleCount}${
+              b.densPeak != null ? ` · |ψ|²<sub>máx</sub>≈${fmt(b.densPeak, 4)}` : ""
+            }</div>`
+          : "") +
         `<div class="eq-line muted">${T.chargeNote}${state.paused ? " · " + T.pause : ""}</div>`,
       `${orbitalSpectro(orb.n, orb.l)}`
     );
@@ -589,7 +642,7 @@ function paintLiveEq(tau) {
         `<div class="eq-line"><code>r_ph = 1.5 Rₛ</code> · <code>b_c = (3√3/2) Rₛ</code></div>` +
         `<div class="eq-line">${T.wellParabola} · <code>α≈${fmt(m.alpha ?? 1, 3)}</code> ${T.wellBrakes}</div>` +
         (m.alphaKernel != null
-          ? `<div class="eq-line"><code>α=√(P_esp/P₀)</code> ≈ ${fmt(m.alphaKernel, 3)} · P≈${fmt(m.Pesp ?? 0, 3)}</div>`
+          ? `<div class="eq-line"><code>α=√(P_esp/P₀)</code> ≈ ${fmt(m.alphaKernel, 3)} · P≈${fmt(m.Pesp ?? 0, 3)} · ${S("tick visual acoplado", "visual tick coupled")}</div>`
           : "") +
         `<div class="eq-line">Rₛ ≈ ${fmt(m.rs, 2)} · ${T.wellElev} ≈ ${fmt(elevDeg, 0)}° · τ = ${tau}</div>`,
       `AH · α≈${fmt(m.alpha ?? 1, 3)} · Rₛ=${fmt(m.rs, 2)}`
@@ -1009,6 +1062,46 @@ function addMacroChip(mode, active, onClick) {
   return btn;
 }
 
+/** Miniaturas Planck (mismo formato que átomo / macro). */
+const MIN_WAVE_THUMBS = {
+  travel: () =>
+    `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><path d="M3 14 C7 6, 11 22, 15 14 S23 6, 27 14 S33 22, 35 14" fill="none" stroke="#e8a45a" stroke-width="2" stroke-linecap="round"/><path d="M3 18 C7 10, 11 26, 15 18 S23 10, 27 18 S33 26, 35 18" fill="none" stroke="#5ec4e0" stroke-width="1.4" opacity="0.75"/><path d="M28 8 L34 14 L28 20" fill="none" stroke="#ffe8b0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  radial: () =>
+    `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><circle cx="18" cy="14" r="2.2" fill="#ffe8b0"/><circle cx="18" cy="14" r="5.5" fill="none" stroke="#e8a45a" stroke-width="1.5"/><circle cx="18" cy="14" r="9" fill="none" stroke="#5ec4e0" stroke-width="1.3" opacity="0.85"/><circle cx="18" cy="14" r="12.2" fill="none" stroke="#3a6a80" stroke-width="1.1" opacity="0.7"/></svg>`,
+  stand: () =>
+    `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><path d="M5 14 V8 M11 14 V4 M17 14 V7 M23 14 V4 M29 14 V8" stroke="#e8a45a" stroke-width="2.2" stroke-linecap="round"/><path d="M5 14 V20 M11 14 V24 M17 14 V21 M23 14 V24 M29 14 V20" stroke="#5ec4e0" stroke-width="2.2" stroke-linecap="round"/><line x1="3" y1="14" x2="33" y2="14" stroke="#6a8090" stroke-width="1" opacity="0.7"/></svg>`,
+  coil: () =>
+    `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><path d="M18 14 m-2 0 a2 2 0 1 1 4 0 a4 4 0 1 1 -8 0 a6.5 6.5 0 1 1 13 0 a9 9 0 1 1 -18 0" fill="none" stroke="#c46ad0" stroke-width="1.6" stroke-linecap="round"/><circle cx="18" cy="14" r="1.6" fill="#ffe8b0"/></svg>`,
+  elastic: () =>
+    `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><path d="M8 20 L18 6 L28 20 Z" fill="none" stroke="#e8a45a" stroke-width="1.4"/><path d="M12 18 L18 10 L24 18 Z" fill="#5ec4e0" opacity="0.55"/><circle cx="18" cy="14" r="2" fill="#ffe8b0"/></svg>`,
+};
+
+/** Chip Planck con miniatura (como orbitales). */
+function addMinWaveChip(wave, active, onClick) {
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "chip chip--orbital" + (active ? " active" : "");
+  const thumb = (MIN_WAVE_THUMBS[wave.id] || MIN_WAVE_THUMBS.travel)();
+  const sub = wave.hint || "";
+  btn.innerHTML = `<span class="chip-thumb" aria-hidden="true">${thumb}</span><span class="chip-copy"><span class="chip-type">${wave.label}</span><span class="chip-shape">${sub}</span></span>`;
+  btn.title = `${wave.label}${sub ? " · " + sub : ""}`;
+  btn.addEventListener("click", onClick);
+  dockOpts.append(btn);
+  return btn;
+}
+
+/** Chip con miniatura dentro del submenú (vista / CI). */
+function addThumbSubChip(parent, { thumb, title, sub, active, onClick }) {
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "chip chip--orbital chip--subthumb" + (active ? " active" : "");
+  btn.innerHTML = `<span class="chip-thumb" aria-hidden="true">${thumb}</span><span class="chip-copy"><span class="chip-type">${title}</span><span class="chip-shape">${sub}</span></span>`;
+  btn.title = `${title} · ${sub}`;
+  btn.addEventListener("click", onClick);
+  parent.append(btn);
+  return btn;
+}
+
 function ensureMesh(scale) {
   // Solo escala de Planck usa malla de tets
   if (scale !== "min") return;
@@ -1046,101 +1139,108 @@ function hideBridges() {
 function paintElasticSubmenu() {
   if (!bridgeSub || !bridgeSubOpts) return;
   bridgeSubOpts.innerHTML = "";
+  bridgeSubOpts.classList.add("bridge-sub__opts--thumbs");
+  const waveId = state.minWave;
+  const showCi = waveId === "elastic";
+
   if (bridgeSubKicker)
-    bridgeSubKicker.textContent = S("Red elástica — guía de botones", "Elastic lattice — button guide");
+    bridgeSubKicker.textContent = S("Vista de la red", "Lattice view");
   if (bridgeSubHint) {
-    bridgeSubHint.innerHTML = S(
-      `<strong>Vista</strong> = cuántos disfenoides ves (zoom).<br>` +
-        `① <em>Cerca</em>: zoom a pocas celdas — lees la tensión de cada cara.<br>` +
-        `② <em>Media</em>: más vecinos — el cúmulo ya parece una onda corta.<br>` +
-        `③ <em>Amplia</em>: tramo real de tren — varias crestas ámbar/cian avanzando.<br><br>` +
-        `<strong>Condición inicial</strong> (siempre Eq.6 exacta del kernel):<br>` +
-        `· <em>Cúmulo → tren</em>: tensiones ψ = A·env·cos(kx) con ω del leapfrog; el cúmulo <em>es</em> el tren.<br>` +
-        `· <em>Impulso</em>: un solo empujón de presión que se reparte (sin crestas previas).`,
-      `<strong>View</strong> = how many disphenoids you see (zoom).<br>` +
-        `① <em>Close</em>: zoom on few cells — read each face tension.<br>` +
-        `② <em>Mid</em>: more neighbours — the cluster already looks like a short wave.<br>` +
-        `③ <em>Wide</em>: real train stretch — several amber/cyan crests advancing.<br><br>` +
-        `<strong>Initial condition</strong> (always exact kernel Eq.6):<br>` +
-        `· <em>Cluster → train</em>: tensions ψ = A·env·cos(kx) with leapfrog ω; the cluster <em>is</em> the train.<br>` +
-        `· <em>Pulse</em>: one pressure shove that spreads (no prior crests).`
-    );
+    bridgeSubHint.textContent = showCi
+      ? S("Zoom · condición inicial", "Zoom · initial condition")
+      : S("Zoom", "Zoom");
   }
 
-  const mk = (active, title, sub, onClick) => {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "chip chip--sigma-regime" + (active ? " active" : "");
-    btn.innerHTML = `<span class="chip-copy"><span class="chip-type">${title}</span><span class="chip-shape">${sub}</span></span>`;
-    btn.addEventListener("click", onClick);
-    bridgeSubOpts.append(btn);
-  };
+  const thumbClose = () =>
+    `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><path d="M10 22 L18 8 L26 22 Z" fill="rgba(232,164,90,0.35)" stroke="#e8a45a" stroke-width="1.3"/><path d="M14 20 L18 12 L22 20 Z" fill="#5ec4e0" opacity="0.55"/><circle cx="18" cy="16" r="1.5" fill="#ffe8b0"/></svg>`;
+  const thumbMid = () =>
+    `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><path d="M4 22 L10 10 L16 22 Z" fill="rgba(232,164,90,0.4)" stroke="#e8a45a" stroke-width="1"/><path d="M12 22 L18 9 L24 22 Z" fill="rgba(94,196,224,0.35)" stroke="#5ec4e0" stroke-width="1"/><path d="M20 22 L26 10 L32 22 Z" fill="rgba(232,164,90,0.35)" stroke="#e8a45a" stroke-width="1"/></svg>`;
+  const thumbWide = () =>
+    `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><path d="M2 16 C6 8,10 24,14 16 S22 8,26 16 S32 24,36 16" fill="none" stroke="#e8a45a" stroke-width="1.6"/><path d="M2 20 C6 12,10 28,14 20 S22 12,26 20 S32 28,36 20" fill="none" stroke="#5ec4e0" stroke-width="1.2" opacity="0.8"/><circle cx="8" cy="14" r="1.2" fill="#e8a45a"/><circle cx="18" cy="18" r="1.2" fill="#5ec4e0"/><circle cx="28" cy="14" r="1.2" fill="#e8a45a"/></svg>`;
+  const thumbTrain = () => MIN_WAVE_THUMBS.travel();
+  const thumbPulse = () => MIN_WAVE_THUMBS.radial();
+  const thumbFlip = () =>
+    `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><circle cx="13" cy="14" r="6" fill="#e8a45a" opacity="0.85"/><circle cx="23" cy="14" r="6" fill="#5ec4e0" opacity="0.85"/><path d="M11 9 L15 14 L11 19 M25 9 L21 14 L25 19" fill="none" stroke="#070c11" stroke-width="1.4" stroke-linecap="round"/></svg>`;
+  const thumbReset = () =>
+    `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><path d="M26 10 A9 9 0 1 0 27 18" fill="none" stroke="#8ec4d6" stroke-width="2" stroke-linecap="round"/><path d="M22 7 L27 10 L23 14" fill="none" stroke="#ffe8b0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
   for (const s of /** @type {const} */ ([2, 4, 6])) {
     const title =
-      s === 2
-        ? S("① Vista cerca", "① Close view")
-        : s === 4
-          ? S("② Vista media", "② Mid view")
-          : S("③ Vista amplia", "③ Wide view");
+      s === 2 ? S("Cerca", "Close") : s === 4 ? S("Media", "Mid") : S("Amplia", "Wide");
     const sub =
       s === 2
-        ? S("Zoom: pocas celdas · leer ψ cara a cara", "Zoom: few cells · read face ψ")
+        ? S("Pocas celdas", "Few cells")
         : s === 4
-          ? S("Más disfenoides · cúmulo corto", "More disphenoids · short cluster")
-          : S("~3000 disfenoides · tren largo +/−", "~3000 disphenoids · long +/− train");
-    mk(state.elasticScale === s, title, sub, () => {
-      state.elasticScale = s;
-      // En amplia, el modo útil por defecto es cúmulo→tren
-      if (s === 6) {
-        state.elasticDrive = "train";
-        elasticMesh.setDrive("train");
-      }
-      elasticMesh.setScale(s);
-      paintElasticSubmenu();
-      paintLiveEq(engine.tau ?? 0);
-      const scene = minScene("elastic");
-      applySceneCopy(scene);
+          ? S("Cúmulo corto", "Short cluster")
+          : S("~3000 celdas", "~3000 cells");
+    const thumb = s === 2 ? thumbClose : s === 4 ? thumbMid : thumbWide;
+    addThumbSubChip(bridgeSubOpts, {
+      thumb: thumb(),
+      title,
+      sub,
+      active: state.elasticScale === s,
+      onClick: () => {
+        state.elasticScale = s;
+        if (s === 6 && showCi) {
+          state.elasticDrive = "train";
+          elasticMesh.setDrive("train");
+        }
+        elasticMesh.setScale(s);
+        paintElasticSubmenu();
+        paintLiveEq(engine.tau ?? 0);
+        applySceneCopy(minScene(waveId));
+      },
     });
   }
-  mk(
-    state.elasticDrive === "train",
-    S("CI: cúmulo → tren", "IC: cluster → train"),
-    S("ψ=A env cos(kx−ωτ) · ω leapfrog exacta", "ψ=A env cos(kx−ωτ) · exact leapfrog ω"),
-    () => {
-      state.elasticDrive = "train";
-      elasticMesh.setDrive("train");
-      paintElasticSubmenu();
-      paintLiveEq(engine.tau ?? 0);
-    }
-  );
-  mk(
-    state.elasticDrive === "local",
-    S("CI: impulso solo", "IC: pulse only"),
-    S("Un empujón · se reparte sin crestas iniciales", "One shove · spreads with no initial crests"),
-    () => {
-      state.elasticDrive = "local";
-      elasticMesh.setDrive("local");
-      paintElasticSubmenu();
-      paintLiveEq(engine.tau ?? 0);
-    }
-  );
-  mk(
-    false,
-    state.elasticPulse === "under"
-      ? S("Invertir → empezar en sobrepresión", "Flip → start over-pressure")
-      : S("Invertir → empezar en subpresión", "Flip → start under-pressure"),
-    S("Cambia el signo de todo el cúmulo/impulso", "Flips the sign of the whole cluster/pulse"),
-    () => {
+
+  if (showCi) {
+    addThumbSubChip(bridgeSubOpts, {
+      thumb: thumbTrain(),
+      title: S("Tren", "Train"),
+      sub: S("Cúmulo → onda", "Cluster → wave"),
+      active: state.elasticDrive === "train",
+      onClick: () => {
+        state.elasticDrive = "train";
+        elasticMesh.setDrive("train");
+        paintElasticSubmenu();
+        paintLiveEq(engine.tau ?? 0);
+      },
+    });
+    addThumbSubChip(bridgeSubOpts, {
+      thumb: thumbPulse(),
+      title: S("Impulso", "Pulse"),
+      sub: S("Un empujón", "One shove"),
+      active: state.elasticDrive === "local",
+      onClick: () => {
+        state.elasticDrive = "local";
+        elasticMesh.setDrive("local");
+        paintElasticSubmenu();
+        paintLiveEq(engine.tau ?? 0);
+      },
+    });
+  }
+
+  addThumbSubChip(bridgeSubOpts, {
+    thumb: thumbFlip(),
+    title: state.elasticPulse === "under" ? S("→ Sobre+", "→ Over+") : S("→ Sub−", "→ Under−"),
+    sub: S("Invertir signo", "Flip sign"),
+    active: false,
+    onClick: () => {
       state.elasticPulse = state.elasticPulse === "under" ? "over" : "under";
       elasticMesh.setPulse(state.elasticPulse);
       paintElasticSubmenu();
       paintLiveEq(engine.tau ?? 0);
-    }
-  );
-  mk(false, ui().reset, S("Repetir desde τ=0", "Replay from τ=0"), () => {
-    elasticMesh.reset();
-    paintLiveEq(engine.tau ?? 0);
+    },
+  });
+  addThumbSubChip(bridgeSubOpts, {
+    thumb: thumbReset(),
+    title: ui().reset,
+    sub: S("Desde τ=0", "From τ=0"),
+    active: false,
+    onClick: () => {
+      elasticMesh.reset();
+      paintLiveEq(engine.tau ?? 0);
+    },
   });
   setBridgeSubVisible(true);
 }
@@ -1364,6 +1464,7 @@ function applyGlobal() {
   const scene = bridgeScene({ mode: "cascade" });
   if (embed) {
     setHud(scene.hudTitle, scene.hudLine);
+    setHudMore("");
     setSimLegend(null);
     setLiveEq(null);
     // Avisa a la landing: el iframe ya no basta; la cascada está montada.
@@ -1400,41 +1501,45 @@ function applyMin() {
   setCollideLegendVisible(false);
   clearOpts();
   setOptsVisible(true, ui().optsMin);
-  dockOpts.classList.add("dock-opts--min");
+  // Misma rejilla 2×N con miniaturas que el átomo
+  dockOpts.classList.add("dock-opts--orbitals", "dock-opts--min");
 
-  const U = ui();
   const waves = minWaves();
-  const wave = waves.find((w) => w.id === state.minWave) || waves[2];
-  const trainIds = ["travel", "radial", "coil", "stand"];
-  const trains = waves.filter((w) => trainIds.includes(w.id));
-  const elastic = waves.find((w) => w.id === "elastic");
-
-  const trainBox = addOptGroup(U.optsMinTrains, U.optsMinTrainsHint);
-  for (const w of trains) {
-    addChipTo(trainBox, w.label, w.id === wave.id, () => {
+  const wave = waves.find((w) => w.id === state.minWave) || waves[0];
+  const order = ["travel", "radial", "stand", "coil", "elastic"];
+  for (const id of order) {
+    const w = waves.find((x) => x.id === id);
+    if (!w) continue;
+    addMinWaveChip(w, w.id === wave.id, () => {
       state.minWave = w.id;
       applyMin();
     });
   }
-  if (elastic) {
-    const elBox = addOptGroup(U.optsMinElastic, U.optsMinElasticHint);
-    addChipTo(elBox, elastic.label, wave.id === "elastic", () => {
-      state.minWave = "elastic";
-      applyMin();
-    });
-  }
 
-  if (wave.id === "elastic") {
+  // travel / radial / stand / elastic → leapfrog cara–cara (EXACTO)
+  // coil → campo GPU continuo (METÁFORA)
+  const faceCascade = ["travel", "radial", "stand", "elastic"].includes(wave.id);
+  if (faceCascade) {
     world.setVisible(false);
+    const pattern =
+      wave.id === "radial" ? "radial" : wave.id === "stand" ? "standing" : "train";
+    const drive =
+      wave.id === "elastic"
+        ? state.elasticDrive
+        : wave.id === "radial"
+          ? "local"
+          : "train";
     elasticMesh.show({
       scale: state.elasticScale,
       pulse: state.elasticPulse,
-      drive: state.elasticDrive,
+      drive,
+      pattern,
       camera: true,
     });
     paintElasticSubmenu();
     paintLiveEq(engine.tau ?? 0);
   } else {
+    elasticMesh.hide();
     setBridgeSubVisible(false);
     world.setVisible(true);
     engine.camera.fov = 60;
@@ -1443,49 +1548,16 @@ function applyMin() {
     engine.controls.minDistance = 4.0;
     engine.resetCamera([24.5, 14.2, 26.5], [0, 0, 0]);
 
-    // Misma malla rígida; ω desde Eq. 7 (omegaSim) salvo serpentina/coil (= metáfora)
     const bWave = backingMinWave(wave.id);
-    if (wave.id === "travel") {
-      world.setField({
-        mode: FieldMode.WAVE_PLANE,
-        amp: 1.4,
-        k: bWave.k,
-        omega: bWave.omega,
-        colorMode: 2,
-        opacity: 0.95,
-        nuclear: 0,
-      });
-    } else if (wave.id === "radial") {
-      world.setField({
-        mode: FieldMode.WAVE_RADIAL,
-        amp: 1.55,
-        k: bWave.k,
-        omega: bWave.omega,
-        colorMode: 2,
-        opacity: 0.95,
-        nuclear: 0,
-      });
-    } else if (wave.id === "stand") {
-      world.setField({
-        mode: FieldMode.WAVE_STANDING,
-        amp: 1.6,
-        k: bWave.k,
-        omega: bWave.omega,
-        colorMode: 2,
-        opacity: 0.95,
-        nuclear: 0,
-      });
-    } else {
-      world.setField({
-        mode: FieldMode.WAVE_SERPENTINE,
-        amp: 4.0,
-        k: bWave.k ?? 1.25,
-        omega: bWave.omega ?? 3.4,
-        colorMode: 2,
-        opacity: 1.0,
-        nuclear: 0,
-      });
-    }
+    world.setField({
+      mode: FieldMode.WAVE_SERPENTINE,
+      amp: 4.0,
+      k: bWave.k ?? 1.25,
+      omega: bWave.omega ?? 3.4,
+      colorMode: 2,
+      opacity: 1.0,
+      nuclear: 0,
+    });
     setDoing(minDoing(wave.id));
   }
   const scene = minScene(wave);
@@ -1600,6 +1672,7 @@ function applyFalsify() {
   if (engine.controls) engine.controls.enabled = false;
   falsify.show();
   setHud(ui().falsifyTitle, ui().falsifyLine);
+  setHudMore("");
   // El panel F1–F6 ya trae su propia explicación; ocultamos la leyenda flotante
   setSimLegend(null);
   setLiveEq(null);
@@ -1885,18 +1958,12 @@ function toggleLiveFold() {
   setLiveFold(!liveFoldOpen);
 }
 
-function showSceneToast(text) {
-  if (!sceneToast || isCascadeEmbed()) return;
-  const line = String(text || "").trim();
-  if (!line) return;
-  sceneToast.hidden = false;
-  sceneToast.textContent = line.length > 140 ? `${line.slice(0, 137)}…` : line;
-  sceneToast.classList.add("is-on");
-  window.clearTimeout(toastTimer);
-  toastTimer = window.setTimeout(() => {
-    sceneToast.classList.remove("is-on");
+function showSceneToast(_text) {
+  // Silenciado: el header ya dice qué hay en pantalla.
+  if (sceneToast) {
     sceneToast.hidden = true;
-  }, 2800);
+    sceneToast.classList.remove("is-on");
+  }
 }
 
 function tourDismissed() {
@@ -1912,7 +1979,9 @@ function syncTourChrome() {
   const done = tourDismissed();
   const active = !done && !embed;
   if (secTour) secTour.hidden = !active;
-  if (tourRestartRow) tourRestartRow.hidden = embed || !done;
+  // «Repetir tour» solo con ?tour=1 (no como ruido permanente)
+  const wantRestart = !embed && new URLSearchParams(location.search).get("tour") === "1";
+  if (tourRestartRow) tourRestartRow.hidden = !wantRestart;
   if (tourRestartBtn) tourRestartBtn.textContent = ui().tourRestart;
 }
 
@@ -1968,6 +2037,13 @@ function runTourStep(i) {
   }
 }
 
+if (hudMoreBtn) {
+  hudMoreBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    toggleHudMore();
+  });
+}
 if (liveFoldBtn) {
   liveFoldBtn.addEventListener("click", (e) => {
     e.preventDefault();

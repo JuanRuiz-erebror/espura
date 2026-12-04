@@ -640,16 +640,38 @@ void main() {
       const cloud = new THREE.Mesh(sharedSphere.clone(), cloudMat);
       cloud.scale.setScalar(R);
       root.add(cloud);
+      // Muestreo ψ en el radio de cáscara → boost suave de la nube (estilo conservado)
+      let densPeak = 0;
+      if (lv.n <= 3) {
+        const ell = Math.min(lv.l, Math.max(0, lv.n - 1));
+        const scale = 0.4;
+        const a = R / scale;
+        for (const [x, y, z] of [
+          [0, 0, a],
+          [a, 0, 0],
+          [0, a, 0],
+          [a * 0.7, a * 0.7, 0],
+          [a * 0.5, a * 0.5, a * 0.5],
+        ]) {
+          const psi = hydrogenAmplitude(lv.n, ell, lv.m, x, y, z, scale);
+          densPeak = Math.max(densPeak, psi * psi);
+        }
+      }
+      const psiBoost = densPeak > 0 ? 0.88 + 0.4 * Math.min(1, densPeak * 8) : 1;
+      if (cloudMat.uniforms.uGain) {
+        cloudMat.uniforms.uGain.value *= psiBoost;
+      }
       levelClouds.push({
         mesh: cloud,
         mat: cloudMat,
         driftSpeed: new THREE.Vector3(0, 0, 0),
         _baseScale: R,
         _baseGain: cloudMat.uniforms.uGain.value,
+        _psiBoost: psiBoost,
       });
 
-      // e⁻ = trenes abiertos; polos ponderados por |Yℓm|² del kernel
-      const drawN = Math.min(lv.electrons, 6);
+      // e⁻ = trenes abiertos; más polos en el nivel activo (mejor muestreo |Yℓm|²)
+      const drawN = Math.min(lv.electrons, lv.active ? 10 : 6);
       const poles = sampleAngularDirections(lv.l, lv.m, drawN);
       for (let i = 0; i < drawN; i++) {
         electronRipples.push(
@@ -699,7 +721,7 @@ void main() {
       c.mesh.visible = true;
       if (c._baseScale != null) c.mesh.scale.setScalar(c._baseScale);
       if (c.mat.uniforms.uGain && c._baseGain != null) {
-        c.mat.uniforms.uGain.value = c._baseGain;
+        c.mat.uniforms.uGain.value = c._baseGain * (c._psiBoost ?? 1);
       }
     }
     if (coreGlow) {
@@ -885,14 +907,37 @@ void main() {
       const ok = n <= 3 && ell < n && Math.abs(m) <= ell;
       const rMp = ok ? mostProbableRadius(n, ell) : null;
       const rSample = rMp ?? n * 1.2;
+      const scale = 0.4;
       let R = null;
       let psiZ = null;
       let psiX = null;
+      /** Muestras ψ en ejes ± y diagonales (HUD + contraste nube). */
+      const psiSamples = [];
       if (ok) {
         R = radialHydrogen(n, ell, rSample);
-        psiZ = hydrogenAmplitude(n, ell, m, 0, 0, rSample / 0.4, 0.4);
-        psiX = hydrogenAmplitude(n, ell, m, rSample / 0.4, 0, 0, 0.4);
+        const a = rSample / scale;
+        const dirs = [
+          [0, 0, a],
+          [a, 0, 0],
+          [0, a, 0],
+          [-a, 0, 0],
+          [0, -a, 0],
+          [0, 0, -a],
+          [a * 0.7, a * 0.7, 0],
+          [a * 0.7, 0, a * 0.7],
+          [0, a * 0.7, a * 0.7],
+          [-a * 0.7, a * 0.7, 0],
+          [a * 0.5, a * 0.5, a * 0.5],
+          [-a * 0.5, a * 0.5, -a * 0.5],
+        ];
+        for (const [x, y, z] of dirs) {
+          const psi = hydrogenAmplitude(n, ell, m, x, y, z, scale);
+          psiSamples.push({ x, y, z, psi, dens: psi * psi });
+        }
+        psiZ = psiSamples[0]?.psi ?? null;
+        psiX = psiSamples[1]?.psi ?? null;
       }
+      const densPeak = psiSamples.reduce((mx, s) => Math.max(mx, s.dens), 0);
       return {
         n,
         l,
@@ -906,10 +951,13 @@ void main() {
         psiX,
         densZ: psiZ != null ? psiZ * psiZ : null,
         densX: psiX != null ? psiX * psiX : null,
+        psiSamples,
+        densPeak,
+        sampleCount: psiSamples.length,
         kernel: META.kernel,
-        status: ok ? "shell+angles-from-kernel" : "visual-shell-scaled",
+        status: ok ? "shell+angles+psi-grid-from-kernel" : "visual-shell-scaled",
         criterion: ok
-          ? "Cáscara = r más probable (r²R²). e⁻ en direcciones ~|Yℓm|². Estilo ondas = SpaXium."
+          ? "Cáscara = r_mp; e⁻ ~|Yℓm|²; ψ muestreada en 12 puntos del kernel. Nube = estilo SpaXium."
           : "n>3: radio extrapolado; kernel hidrogenoide solo hasta n=3.",
       };
     },

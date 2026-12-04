@@ -120,9 +120,9 @@
       "uni.t5.when": "hoy",
       "uni.t5.title": "El problema abierto",
       "uni.t5.body":
-        "No existe aún una teoría de unificación aceptada. TUEP propone una vía: un solo Espacio cuantizado cuyo tensor de presión σ<sub>ij</sub> genera las cuatro fuerzas.",
+        "No existe aún una teoría de unificación aceptada. TUEP es una <em>hipótesis de trabajo no validada</em>: un solo Espacio cuantizado cuyo tensor de presión σ<sub>ij</sub> <em>se lee</em> como las cuatro fuerzas — sin superioridad empírica frente a otras líneas.",
       "uni.callout":
-        "TUEP no afirma haber cerrado ese capítulo. Afirma que merece examinarse como candidata: con axiomas, ecuación maestra, falsabilidad y simulaciones didácticas.",
+        "TUEP no afirma haber cerrado ese capítulo ni superar a otras propuestas. Ofrece axiomas, ecuación maestra, criterios F1–F6 y simulaciones didácticas para examen crítico — no un veredicto de unificación.",
       "idea.title": "La idea en una mirada",
       "idea.lede":
         "En TUEP no hay «partículas en el vacío». Solo hay Espacio. Todo lo demás es un patrón de presión en esa red.",
@@ -606,9 +606,9 @@
       "uni.t5.when": "today",
       "uni.t5.title": "The open problem",
       "uni.t5.body":
-        "There is still no accepted unification theory. TUPS proposes a path: a single quantized Space whose pressure tensor σ<sub>ij</sub> generates the four forces.",
+        "There is still no accepted unification theory. TUPS is an <em>unvalidated working hypothesis</em>: a single quantized Space whose pressure tensor σ<sub>ij</sub> is <em>read as</em> the four forces — with no empirical superiority over other lines.",
       "uni.callout":
-        "TUPS does not claim to have closed that chapter. It claims the idea deserves scrutiny as a candidate: with axioms, a master equation, falsifiability, and didactic simulations.",
+        "TUPS does not claim to have closed that chapter or to outrank other proposals. It offers axioms, a master equation, F1–F6 criteria, and didactic simulations for critical scrutiny — not a unification verdict.",
       "idea.title": "The idea at a glance",
       "idea.lede":
         "In TUPS there are no “particles in the void.” There is only Space. Everything else is a pressure pattern in that network.",
@@ -1061,11 +1061,11 @@
 
   window.TUEP_I18N = STRINGS;
   window.ESPURA_I18N = STRINGS; // alias legacy (contact.js, cascade-embed)
-  window.PURESPACE_I18N = STRINGS; // alias legacy
+  window.PURESPACE_I18N = STRINGS; // alias legacy — no marca pública
   window.applyTuepLang = apply;
   window.applyTUPSLang = apply;
   window.applyEspuraLang = apply;
-  window.applyPureSpaceLang = apply;
+  window.applyPureSpaceLang = apply; // alias legacy
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);

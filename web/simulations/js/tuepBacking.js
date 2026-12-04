@@ -76,12 +76,33 @@ export function backingAtom(n, ell, m = 0, scale = 0.4) {
   const rMp = ok ? mostProbableRadius(n, ell) : null;
   const rSample = rMp ?? n * 1.2;
   const R = ok ? radialHydrogen(n, ell, rSample) : null;
-  const psiZ = ok ? hydrogenAmplitude(n, ell, m, 0, 0, rSample / scale, scale) : null;
+  const a = rSample / scale;
+  const dirs = ok
+    ? [
+        [0, 0, a],
+        [a, 0, 0],
+        [0, a, 0],
+        [-a, 0, 0],
+        [0, -a, 0],
+        [0, 0, -a],
+        [a * 0.7, a * 0.7, 0],
+        [a * 0.7, 0, a * 0.7],
+        [0, a * 0.7, a * 0.7],
+        [-a * 0.7, a * 0.7, 0],
+        [a * 0.5, a * 0.5, a * 0.5],
+        [-a * 0.5, a * 0.5, -a * 0.5],
+      ]
+    : [];
+  const psiSamples = dirs.map(([x, y, z]) => {
+    const psi = hydrogenAmplitude(n, ell, m, x, y, z, scale);
+    return { x, y, z, psi, dens: psi * psi };
+  });
+  const psiZ = psiSamples[0]?.psi ?? null;
   return {
-    status: ok ? "shell+angles-from-kernel" : "visual-shell-scaled",
-    formula: "cáscara 3D ← r_mp(r²R²); e⁻ ← |Yℓm|²; estilo ondas = SpaXium",
+    status: ok ? "shell+angles+psi-grid-from-kernel" : "visual-shell-scaled",
+    formula: "cáscara 3D ← r_mp(r²R²); e⁻ ← |Yℓm|²; ψ en 12 puntos; estilo ondas = SpaXium",
     criterion: ok
-      ? "Cáscara = r más probable. e⁻ ~|Yℓm|². No confundir con el viz 2D de centroides."
+      ? "Cáscara = r_mp; e⁻ ~|Yℓm|²; ψ muestreada en rejilla angular. No confundir con viz 2D de centroides."
       : "n>3 extrapolado; kernel hidrogenoide hasta n=3.",
     n,
     ell,
@@ -91,6 +112,9 @@ export function backingAtom(n, ell, m = 0, scale = 0.4) {
     rSample,
     R,
     psiZ,
+    psiSamples,
+    densPeak: psiSamples.reduce((mx, s) => Math.max(mx, s.dens), 0),
+    sampleCount: psiSamples.length,
   };
 }
 

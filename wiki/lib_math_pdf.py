@@ -75,7 +75,11 @@ def prepare_mathtext(tex: str) -> str:
     return s
 
 
-_SUB = str.maketrans("0123456789+-=()nijkxyzabcmstuv", "₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎ₙᵢⱼₖₓᵧ₂ₐᵦᶜₘₛₜᵤᵥ")
+# Subíndices Unicode (DejaVu: dígitos + latinos frecuentes; P/E/H mayúsculas)
+_SUB = str.maketrans(
+    "0123456789+-=()nijkxyzabcmstuvpehPEH",
+    "₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎ₙᵢⱼₖₓᵧ₂ₐᵦᶜₘₛₜᵤᵥₚₑₕₚₑₕ",
+)
 _SUP = str.maketrans("0123456789+-=()ni", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱ")
 
 _CMD_UNI = {
@@ -113,12 +117,14 @@ _CMD_UNI = {
     r"\Phi": "Φ",
     r"\Psi": "Ψ",
     r"\Omega": "Ω",
-    # DejaVu carece de script letters; usamos ASCII legible en fallback
+    # DejaVu: ℓ OK; script letters (𝒯…) faltan → ASCII en fallback
+    r"\ell": "ℓ",
+    r"\hbar": "ħ",
     r"\mathcal{T}": "T",
     r"\mathcal{C}": "C",
-    r"\mathbb{N}": "N",
-    r"\mathbb{R}": "R",
-    r"\mathbb{Z}": "Z",
+    r"\mathbb{N}": "ℕ",
+    r"\mathbb{R}": "ℝ",
+    r"\mathbb{Z}": "ℤ",
     r"\partial": "∂",
     r"\nabla": "∇",
     r"\infty": "∞",
@@ -137,6 +143,8 @@ _CMD_UNI = {
     r"\sim": "∼",
     r"\propto": "∝",
     r"\perp": "⊥",
+    r"\ll": "≪",
+    r"\gg": "≫",
     r"\in": "∈",
     r"\notin": "∉",
     r"\subset": "⊂",

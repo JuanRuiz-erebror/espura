@@ -1,7 +1,7 @@
-# Project Brief — PureSpace
+# Project Brief — TUEP / TUPS
 
 ## Qué es
-**PureSpace** es la marca pública de un proyecto de investigación y divulgación alrededor de la ontología del Espacio como sustancia única. El formalismo se nombra según idioma:
+Investigación independiente alrededor de la ontología del Espacio como sustancia única. **Sin marca-producto.** El formalismo se nombra según idioma:
 
 - **ES:** **TUEP** (Teoría Unificada del Espacio Puro)
 - **EN:** **TUPS** (Theory of Unified Pure Space)
@@ -25,7 +25,7 @@ Gestionar en un solo repositorio:
 - Formalización hipotética y material educativo/visual.
 - Criterios de falsabilidad explícitos.
 - **No** presentar TUEP/TUPS como teoría empíricamente cerrada.
-- Marca: **PureSpace**; carpeta histórica aún `Espura`; SpaXium solo como fuente citada.
+- Identidad: solo formalismo TUEP/TUPS; carpeta histórica aún `Espura`; SpaXium solo como fuente citada.
 
 ## Éxito medible
 - Estructura de proyecto usable por el agente y por el autor.

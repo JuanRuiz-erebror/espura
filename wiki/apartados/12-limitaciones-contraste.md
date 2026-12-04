@@ -31,11 +31,13 @@ Los dos obstáculos más altos son la **mecánica cuántica multipartícula con 
 
 Es el cierre del recorrido 07–12: la unificación ([07](07-unificacion-fuerzas.html)), la gravedad ([08](08-gravedad-subpresion.html)), la dilatación ([09](09-dilatacion-mecanica.html)), las correlaciones cuánticas ([10](10-correlaciones-cuanticas.html)) y las pruebas que podrían refutarlo ([11](11-falsabilidad-F1-F6.html)). Resume lo que falta por hacer y debe acompañar cualquier presentación seria ante comité.
 
+**Contraste wiki ↔ informe canónico (comité):** las fichas 07–12 están alineadas con el Informe Científico General (§10–§16): unificación = reorganización por \(\sigma_{ij}\) (no ME derivado); gravedad = subpresión esquemática; dilatación = Prop. 2 / presupuesto de ciclo; Bell = lecturas especulativas sin cierre; F1–F6 = criterios, no resultados; limitaciones = higiene §15–16. Ante duda, manda el informe PDF, no la prosa didáctica de la wiki.
+
 ## Desarrollo
 
 ### 1. Contraste con el consenso (informe §15)
 
-| Aspecto | TUEP / TUEP | Consenso actual |
+| Aspecto | TUEP (hipótesis) | Consenso actual |
 |---------|------------------|-----------------|
 | Espacio | Sustancia / red rígida de disfenoides tetragonales | Geometría dinámica + vacío de la teoría cuántica de campos |
 | Tiempo | No dimensional; contador del Presente Global | Parte de \(x^\mu\) (espacio-tiempo) |
@@ -219,4 +221,4 @@ Glosario: **Estatus** = hipótesis formalizada; **éxito interno** = cierre axio
 - Rovelli, C. (2004). *Quantum Gravity.* Cambridge University Press.
 - Ambjørn, J., Jurkiewicz, J. & Loll, R. — Causal Dynamical Triangulations.
 - Mágnum Astron / Vélez, H. — *SpaXium: Teoría Global del Universo* (obra de referencia conceptual no peer-reviewed).
-- Entradas relacionadas: [Comparación Espura ↔ Modelo Estándar](comparacion-espura-modelo-estandar.html), [07](07-unificacion-fuerzas.html), [08](08-gravedad-subpresion.html), [09](09-dilatacion-mecanica.html), [10](10-correlaciones-cuanticas.html), [11](11-falsabilidad-F1-F6.html).
+- Entradas relacionadas: [Comparación TUEP ↔ Modelo Estándar](comparacion-espura-modelo-estandar.html), [07](07-unificacion-fuerzas.html), [08](08-gravedad-subpresion.html), [09](09-dilatacion-mecanica.html), [10](10-correlaciones-cuanticas.html), [11](11-falsabilidad-F1-F6.html).

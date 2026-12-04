@@ -23,7 +23,7 @@
 <p class="wiki-toc-group">Empieza aquí</p>
 <ul>
 <li><a href="00-indice.html">Empieza aquí · el camino</a></li>
-<li class="is-active"><a href="glosario.html">Glosario TUEP</a> <span class="stub-tag">stub</span></li>
+<li class="is-active"><a href="glosario.html">Glosario TUEP</a></li>
 </ul>
 <p class="wiki-toc-group">1 · Axiomas (la base)</p>
 <ul>
@@ -94,52 +94,66 @@
     <main class="wiki-main">
       <article class="wiki-article">
         <header class="wiki-article-head">
-          <p class="wiki-kicker">Empieza aquí <span class="stub-tag">stub</span></p>
+          <p class="wiki-kicker">Empieza aquí</p>
           <h1>Glosario TUEP</h1>
           <p class="wiki-report">Informe canónico: Apéndice A</p>
         </header>
         <div class="wiki-body">
           <blockquote class="status-banner">Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.</blockquote>
 <h2 id="la-idea-simple">La idea simple</h2>
-<p>Este glosario recoge el vocabulario operativo de TUEP en lenguaje llano. Aún es un <strong>stub</strong>: la lista completa y las definiciones formales viven en el Apéndice A del informe; aquí hay un primer mapa para no perderse al leer la wiki.</p>
+<p>Vocabulario operativo de TUEP en lenguaje llano. Las definiciones formales y referencias viven en el Apéndice A del informe; esta página es el mapa de lectura de la wiki.</p>
 <h2 id="en-una-mirada">En una mirada</h2>
 <ul>
-<li>Marca del proyecto: <strong>TUEP</strong>; formalismo: <strong>TUEP</strong>.</li>
-<li>Pieza mínima: <strong>disfenoides</strong>; malla <strong>rígida</strong> (vértices fijos).</li>
-<li>Cambio indexado por ciclos τ; tope de propagación c = ℓ_P / Δτ.</li>
-<li>Campo de esfuerzos σᵢⱼ; tensión 𝒯; Presente Global.</li>
-<li>Criterios de caída: F1–F6.</li>
-<li>Página incompleta: ampliar en la siguiente pasada.</li>
+<li>Formalismo: <strong>TUEP</strong> (ES) / <strong>TUPS</strong> (EN) — investigación independiente, sin marca-producto.</li>
+<li>Pieza mínima: <strong>disfenoides</strong>; malla <strong>rígida</strong> (\(\dot{\mathbf{x}}_v=0\)).</li>
+<li>Cambio indexado por ciclos \(\tau\); tope \(c=\ell_P/\Delta\tau\).</li>
+<li>Campo de esfuerzos \(\sigma_{ij}\); tensión \(\mathcal{T}\); <strong>Presente Global</strong>.</li>
+<li>Criterios de caída: <strong>F1–F6</strong>.</li>
 </ul>
 <h2 id="desarrollo">Desarrollo</h2>
-<p>Términos clave (borrador):</p>
+<h3 id="ontología-y-geometría">Ontología y geometría</h3>
 <ul>
 <li><strong>Espacio:</strong> única sustancia postulada; sin vacío absoluto.</li>
-<li><strong>Disfenoides:</strong> celda mínima de la malla (tetraedro especial) que tesela el volumen.</li>
+<li><strong>Disfenoides:</strong> celda mínima (tetraedro especial) que tesela el volumen; en copy pública se dice <em>disfenoides</em>, sin coletillas.</li>
 <li><strong>Malla rígida:</strong> los vértices no se mueven; solo cambia la tensión en caras y aristas.</li>
-<li><strong>Presente Global:</strong> configuración completa de la red en un mismo paso τ.</li>
-<li><strong>Ciclo (τ):</strong> actualización simultánea de toda la red.</li>
-<li><strong>c:</strong> velocidad máxima = una celda por ciclo (ℓ_P / Δτ).</li>
-<li><strong>𝒯 (tensión):</strong> magnitud de esfuerzo del Espacio; entra en E = 𝒯 · c².</li>
-<li><strong>σᵢⱼ:</strong> tensor de esfuerzos; sus regímenes se leen como fuerzas.</li>
-<li><strong>F1–F6:</strong> criterios de falsabilidad del informe.</li>
+<li><strong>Acoplamiento cara–cara / arista–arista:</strong> teselación cerrada; la dinámica se propaga entre celdas vecinas.</li>
+<li><strong>Presente Global:</strong> configuración completa de la red en un mismo paso \(\tau\).</li>
+<li><strong>Ciclo (\(\tau\)):</strong> actualización simultánea de toda la red; el tiempo no es dimensión física.</li>
 </ul>
-<p>Para definiciones matemáticas y referencias, consultar el informe (Apéndice A) y las fichas de axiomas.</p>
+<h3 id="dinámica-y-escalas">Dinámica y escalas</h3>
+<ul>
+<li><strong>\(c\):</strong> velocidad máxima = una celda por ciclo (\(\ell_P/\Delta\tau\)).</li>
+<li><strong>\(\mathcal{T}\) (tensión):</strong> magnitud de esfuerzo del Espacio; entra en \(E=\mathcal{T}\,c^{2}\).</li>
+<li><strong>\(P_0\):</strong> presión de reposo de la red (fondo); las ondas se leen sobre \(\psi=P-P_0\).</li>
+<li><strong>\(\sigma_{ij}\):</strong> tensor de esfuerzos; regímenes (presión, \(h_+\), \(h_\times\), dipolos…) se leen como las cuatro fuerzas — reinterpretación operativa, no teoría validada.</li>
+<li><strong>Tren de onda:</strong> patrón \(+/-\) que avanza; en la consola, la <strong>red elástica</strong> (Eq. 6 leapfrog) es la demo EXACTA cara–cara; los trenes GPU continuos son PARCIALES.</li>
+<li><strong>Lapso \(\alpha=\sqrt{P/P_0}\):</strong> lectura didáctica de dilatación / horizonte análogo (Eq. 13–16).</li>
+</ul>
+<h3 id="contraste-y-método">Contraste y método</h3>
+<ul>
+<li><strong>F1–F6:</strong> criterios de falsabilidad (isotropía, dispersión, Holometer, polarización GW, BMV, marco Lorentz/SME).</li>
+<li><strong>Cota de consenso:</strong> límite experimental aceptado; <strong>no</strong> es un «sí» a TUEP.</li>
+<li><strong>Predicción TUEP:</strong> número o escala que el formalismo propone (hipótesis); debe contrastarse con la cota. Si la UI marca <em>hueco</em>, aún no hay predicción propia cerrada.</li>
+<li><strong>Lorentz efectivo:</strong> SR como límite de onda larga (\(\lambda\gg\ell_P\)), no simetría fundamental de la red; lemas parciales (paridad / sin LIV lineal); emergencia 3D <strong>abierta</strong>.</li>
+<li><strong>Diccionario SME:</strong> mapa TUEP ↔ operadores del Standard-Model Extension; contrato experimental (P6), aún no teorema.</li>
+<li><strong>EXACTO / PARCIAL / METÁFORA:</strong> sellos de fidelidad de las sims (fórmula vs dibujo).</li>
+<li><strong>SpaXium / Mágnum Astron:</strong> fuentes o inspiración citadas; no son el nombre del formalismo ni marca del trabajo.</li>
+</ul>
 <h2 id="fórmulas">Fórmulas</h2>
-<p>Símbolos frecuentes (sin tipografía completa aún):</p>
 <div class="math-block">$$
-c\equiv\frac{l_P}{\Delta\tau},\qquad E=\mathcal{T}\,c^{2},\qquad \dot{\mathbf{x}}_v=0.
+c\equiv\frac{\ell_P}{\Delta\tau},\qquad E=\mathcal{T}\,c^{2},\qquad \dot{\mathbf{x}}_v=0,\qquad \alpha=\sqrt{P/P_0}.
 $$</div>
 <h2 id="contraste-con-lo-aceptado">Contraste con lo aceptado</h2>
 <div class="table-wrap"><table>
 <tr><th>Línea</th><th>Relación honesta</th></tr>
-<tr><td>Consenso experimental</td><td>Se respeta como contraste; TUEP no lo sustituye.</td></tr>
-<tr><td>Hipótesis TUEP</td><td>Se declara siempre como tal.</td></tr>
+<tr><td>Consenso experimental (SM+RG, cotas)</td><td>Se respeta como contraste; TUEP no lo sustituye.</td></tr>
+<tr><td>Hipótesis TUEP</td><td>Se declara siempre como tal; F1–F6 marcan cómo puede caer.</td></tr>
+<tr><td>Otras unificaciones (LQG, cuerdas, …)</td><td>Contraste geométrico/conceptual; no se afirma superioridad empírica.</td></tr>
 </table></div>
 <h2 id="falsabilidad-y-riesgos">Falsabilidad y riesgos</h2>
 <ul>
-<li>Ampliar con criterios F1–F6 cuando el texto deje de ser stub.</li>
-<li>Riesgo de lectura: tomar este borrador como catálogo cerrado o como validación.</li>
+<li>Usar este glosario junto a <a href="apartados/11-falsabilidad-F1-F6.html">F1–F6</a> y <a href="apartados/12-limitaciones-contraste.html">limitaciones</a>.</li>
+<li>Riesgo de lectura: tomar definiciones didácticas como catálogo cerrado o como validación.</li>
 </ul>
 <h2 id="referencias">Referencias</h2>
 <ul>

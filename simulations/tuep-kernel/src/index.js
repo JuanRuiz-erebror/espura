@@ -56,6 +56,7 @@ export {
   injectUnderpressure,
   injectWaveTrain,
   injectTensionCluster,
+  injectStandingWave,
   planeWaveGraphLambda,
   omegaLeapfrog,
   stepElasticDisphenoid,

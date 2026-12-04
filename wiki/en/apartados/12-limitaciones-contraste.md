@@ -31,11 +31,13 @@ The two highest obstacles are **multiparticle quantum mechanics with Bell** and 
 
 It closes the 07–12 stretch: unification ([07](07-unificacion-fuerzas.html)), gravity ([08](08-gravedad-subpresion.html)), dilation ([09](09-dilatacion-mecanica.html)), quantum correlations ([10](10-correlaciones-cuanticas.html)) and the tests that could refute it ([11](11-falsabilidad-F1-F6.html)). It summarizes what remains to be done and must accompany any serious presentation to a committee.
 
+**Wiki ↔ canonical report (committee):** entries 07–12 track the Scientific General Report (§10–§16): unification = reorganization via \(\sigma_{ij}\) (not a derived SM); gravity = schematic under-pressure; dilation = Prop. 2 / cycle budget; Bell = speculative readings without closure; F1–F6 = criteria, not results; limitations = §15–16 hygiene. If wording conflicts, the report PDF wins over didactic wiki prose.
+
 ## Development
 
 ### 1. Contrast with the consensus (report §15)
 
-| Aspect | TUPS / TUPS | Current consensus |
+| Aspect | TUPS (hypothesis) | Current consensus |
 |--------|------------------|-------------------|
 | Space | Substance / rigid lattice of tetragonal disphenoids | Dynamical geometry + quantum-field-theory vacuum |
 | Time | Non-dimensional; Global Present counter | Part of \(x^\mu\) (spacetime) |

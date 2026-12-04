@@ -26,10 +26,10 @@ const COPY = {
     howTitle: "Cómo leer esto (importante)",
     how: [
       { cls: "ok", label: "Aún no excluido", text: "La lectura actual queda bajo la cota experimental. No significa «demostrado»: solo que los datos aún no lo matan." },
-      { cls: "gap", label: "Aún no se puede probar", text: "Falta predicción propia (p. ej. F3, F5). Sin número no hay test real." },
+      { cls: "gap", label: "Aún no se puede probar", text: "Falta predicción propia cerrada. Sin número TUEP no hay test real — la cota de consenso sola no basta." },
       { cls: "fail", label: "Tensión / podría fallar", text: "Si la predicción supera la cota, o el punto es una amenaza abierta, esa rama queda en peligro." },
     ],
-    never: "Ninguna pantalla de esta consola demuestra que TUEP sea verdad. P1–P3 están en reports/scientific/.",
+    never: "Distingue siempre: cota de consenso ≠ predicción TUEP. Nada aquí demuestra que TUEP sea verdad. P1–P3 en reports/scientific/.",
     tabs: {
       F1: "F1 · Isotropía",
       F2: "F2 · Dispersión",
@@ -53,10 +53,10 @@ const COPY = {
     howTitle: "How to read this (important)",
     how: [
       { cls: "ok", label: "Not excluded yet", text: "The current reading sits under the experimental bound. That does not mean “proven” — only that data have not killed it yet." },
-      { cls: "gap", label: "Cannot test yet", text: "Still missing a prediction (e.g. F3, F5). Without a number there is no real test." },
+      { cls: "gap", label: "Cannot test yet", text: "Still missing a closed prediction. Without a TUPS number there is no real test — a consensus bound alone is not enough." },
       { cls: "fail", label: "Tension / could fail", text: "If the prediction exceeds the bound, or the point is an open threat, that branch is in danger." },
     ],
-    never: "Nothing on this console proves that TUEP is true. P1–P3 live in reports/scientific/.",
+    never: "Always separate: consensus bound ≠ TUPS prediction. Nothing here proves TUPS is true. P1–P3 in reports/scientific/.",
     tabs: {
       F1: "F1 · Isotropy",
       F2: "F2 · Dispersion",

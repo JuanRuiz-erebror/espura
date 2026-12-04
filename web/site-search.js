@@ -1,5 +1,5 @@
 /**
- * Buscador global Espura — dropdown sobre search-index.json
+ * Buscador global TUEP / TUPS — dropdown sobre search-index.json
  * mountSiteSearch(host, { base, lang })
  */
 
@@ -10,7 +10,7 @@ function searchLabels(lang) {
   return lang === "en"
     ? {
         placeholder: "Search wiki, FAQ…",
-        aria: "Search PureSpace",
+        aria: "Search site",
         empty: "No matches",
         hint: "Type to search",
         wiki: "Wiki",
@@ -20,7 +20,7 @@ function searchLabels(lang) {
       }
     : {
         placeholder: "Buscar wiki, FAQ…",
-        aria: "Buscar en PureSpace",
+        aria: "Buscar en el sitio",
         empty: "Sin resultados",
         hint: "Escribe para buscar",
         wiki: "Wiki",

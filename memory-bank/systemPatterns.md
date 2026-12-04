@@ -1,4 +1,4 @@
-# System Patterns — PureSpace (carpeta histórica Espura)
+# System Patterns — TUEP / TUPS (carpeta histórica Espura)
 
 ## Arquitectura del repositorio
 ```

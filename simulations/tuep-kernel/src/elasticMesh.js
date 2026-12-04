@@ -222,6 +222,66 @@ export function injectTensionCluster(field, opts = {}) {
 }
 
 /**
+ * Modo estacionario cara–cara (CI leapfrog):
+ *   ψ(x,τ) = A env(x) cos(k x) cos(ω τ)
+ * con ω = omegaLeapfrog(κ, λ̄(k)). ψPrev = ψ(·,τ=−1).
+ * Hipótesis formalizada — demo numérica en la malla.
+ */
+export function injectStandingWave(
+  field,
+  { k = null, amp = 1, width = null, cycles = 2.4, sign = 1 } = {}
+) {
+  const A = Math.abs(amp) * (sign < 0 ? -1 : 1);
+  let xmin = Infinity;
+  let xmax = -Infinity;
+  for (let i = 0; i < field.n; i++) {
+    if (field.boundary[i]) continue;
+    const x = field.centroids[i].x;
+    if (x < xmin) xmin = x;
+    if (x > xmax) xmax = x;
+  }
+  const span = Math.max(1e-6, xmax - xmin);
+  const cx = 0.5 * (xmin + xmax);
+  const w = width > 0 ? width : 0.42 * span;
+  const kk =
+    k != null && k > 0
+      ? k
+      : cycles > 0
+        ? (2 * Math.PI * cycles) / Math.max(1e-6, 2.2 * w)
+        : 1.15;
+  const lambda = planeWaveGraphLambda(field, kk, 0, 0);
+  const omega = omegaLeapfrog(field.kappa, lambda);
+  const cosOm = Math.cos(omega);
+
+  for (let i = 0; i < field.n; i++) {
+    if (field.boundary[i]) {
+      field.psi[i] = 0;
+      field.psiPrev[i] = 0;
+      continue;
+    }
+    const x = field.centroids[i].x;
+    const env = Math.exp(-0.5 * ((x - cx) / w) ** 2);
+    const spatial = Math.cos(kk * x);
+    field.psi[i] = A * env * spatial;
+    // τ=−1 de cos(ωτ) → cos(−ω)=cos(ω)
+    field.psiPrev[i] = A * env * spatial * cosOm;
+  }
+  field.tau = 0;
+  field.lastFrontSpeed = null;
+  field.waveMeta = {
+    k: kk,
+    omega,
+    lambda,
+    amp: A,
+    width: w,
+    x0: cx,
+    cycles: cycles ?? (kk * 2.2 * w) / (2 * Math.PI),
+    kind: "standing",
+  };
+  return field;
+}
+
+/**
  * Un ciclo τ: leapfrog + Dirichlet en borde.
  * Vértices no se tocan.
  */

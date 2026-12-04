@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |-------|--------|
-| Proyecto | **Espura** / formalismo **TUEP** |
+| Proyecto | Formalismo **TUEP** / **TUPS** (investigación independiente) |
 | Estatus | **Hipótesis formalizada** — no validación empírica |
 | Fecha | 2026-12-02 |
 | Anclas | §10 · §12 · §15–16 del informe v3.1; F1/F2/F6; P1–P3 · P6–P6c |
@@ -166,4 +166,4 @@ Hasta (5)–(6), la unificación es **reorganización coherente**, no ME derivad
 
 ---
 
-*Espura / TUEP · Ruta_Lorentz_efectivo_sigma_v1 · hipótesis formalizada · 2026-12-02.*
+*TUEP / TUPS · Ruta_Lorentz_efectivo_sigma_v1 · hipótesis formalizada · 2026-12-02.*

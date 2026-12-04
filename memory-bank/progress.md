@@ -1,11 +1,11 @@
-# Progress — PureSpace
+# Progress — TUEP / TUPS
 
 ## Qué funciona
-- [x] Repo `Projects/Espura` con git (carpeta histórica; marca pública **PureSpace**)
+- [x] Repo `Projects/Espura` con git (carpeta histórica; identidad pública **sin marca-producto**)
 - [x] Memory bank completo
 - [x] Informe Científico General Espura/TUEP (`Informe_Cientifico_General_Espura_TUEP.*`; sin nº de versión; rev. 03/12/2026)
 - [x] Borradores v1/v2 en `reports/drafts/`
-- [x] Web pública **PureSpace** (TUEP ES / TUPS EN) con recorrido didáctico (axiomas, cuantización, luz/gravedad)
+- [x] Web pública TUEP/TUPS (investigación independiente) con recorrido didáctico (axiomas, cuantización, luz/gravedad)
 - [x] PDF servible en `web/public/informe-espura-tuep.pdf` (legacy `informe-tuep-v3.1.pdf`)
 - [x] Stubs de simulations/ y studies/
 - [x] README, AGENTS.md, WORKFLOW, .cursorrules
@@ -95,24 +95,25 @@
 - [x] Cascada LOD átomo = `atomField` (misma sim); núcleo sin bolitas RGB
 - [x] Amazonia sin disco; átomo más pequeño; Planck malla crece + tren ondas (`cascade-amazon-planck1`)
 - [x] Export Cascada → Blender (JSON/GLB + `setup_vision_global_short.py` stages/visibilidad/Short)
-- [ ] Completar stub wiki del glosario
-- [ ] Cascada cara–cara de tensión (trenes → EXACTO); muestreo ψ átomo en más puntos
-- [ ] Pulir suelo bosque / contraste malla Planck en Cascada
+- [x] Glosario wiki ES+EN (status draft; fuera de stub) + rebuild HTML
+- [x] Muestreo ψ átomo (12 puntos) + más polos e⁻; AH α en tick visual reforzado
+- [x] Cascada: contraste malla Planck + suelo bosque (pase 04/12/2026)
+- [x] Trenes Planck travel/radial/stand → leapfrog cara–cara EXACTO (coil = metáfora GPU)
 
 ## Pendiente
 - [x] Toque académico tipográfico (04/12/2026): Source Serif 4 + Sans 3; header/hero/CTAs dossier; wiki+panel tokens; cache-bust acad1
 - [x] Look sobrio oscuro académico (landing + wiki + sims; malla 2D conservada)
 - [x] Wiki ES: reescritura de claridad (idea simple / en una mirada / menos plantilla IA); HTML rebuild
-- [ ] Wiki EN: mismo pase de voz que ES
-- [ ] Propagar rebrand PureSpace/TUPS a informes PDF y dominio/email si aplica
-- [ ] Push + redeploy Vercel para publicar one-pagers en espura.vercel.app
+- [x] Wiki EN: mismo pase de voz que ES (04/12/2026)
+- [x] Copy pública sin PureSpace (search/sims/uni.t5/F1–F6 cota≠pred); PDFs wiki banner TUEP/TUPS
+- [x] Glosario complete + PDF `\ell`/𝒯 + one-pagers/firma sin PureSpace + §07–12 contraste + Lorentz post-P6 UI (04/12/2026)
+- [ ] Push + redeploy Vercel — commit local `9e4e178` listo; falta auth GitHub/SSH en este entorno
+- [ ] Propagar renombre de ficheros PDF legacy `Espura_*` / dominio si se pide (títulos ya TUEP/TUPS)
 - [ ] Envío manual del pack outreach (gmail; no automatizar spam)
 - [ ] Ampliar informe (BN, materia oscura) si se pide
 - [ ] Demostración fina χ=0 / A_L / diccionario SME (trabajo post-P6)
-- [ ] Commit (esperar petición del usuario)
 
 ## Issues conocidos
 - Sims del panel son didácticas (no motor físico completo); el kernel aporta reproducibilidad de fórmulas, no validación empírica
 - Muro teórico MQ multipartícula / Lorentz (F6)
-- PDFs wiki: algunos glifos matemáticos (ℓ, 𝒯) faltan en DejaVu → revisar sanitización
-- Apartados 07–12 incluyen lecturas críticas propias del agente; contrastar con informe v3 antes de comité
+- Lorentz efectivo / emergencia 3D / diccionario SME: lemas parciales, no teorema (post-P6)

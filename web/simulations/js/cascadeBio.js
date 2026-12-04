@@ -167,23 +167,23 @@ export function buildForestLod() {
   floorTex.repeat.set(22, 22);
   const floorMat = new THREE.MeshBasicMaterial({
     map: floorTex,
-    color: 0x2f6b2a,
+    color: 0x356f30,
     transparent: true,
-    opacity: 0.88,
+    opacity: 0.94,
     depthWrite: false,
   });
-  const floor = new THREE.Mesh(new THREE.CircleGeometry(R_MAX * 1.15, 64), floorMat);
+  const floor = new THREE.Mesh(new THREE.CircleGeometry(R_MAX * 1.2, 72), floorMat);
   floor.rotation.x = -Math.PI / 2;
   floor.position.y = -0.06;
   floor.name = "forestFloor";
   g.add(floor);
-  // anillo de fundido con la textura polar Amazonia
+  // anillo de fundido con la textura polar Amazonia (menos hueco negro)
   const blend = new THREE.Mesh(
-    new THREE.RingGeometry(R_MAX * 0.85, R_MAX * 1.45, 64),
+    new THREE.RingGeometry(R_MAX * 0.78, R_MAX * 1.55, 72),
     new THREE.MeshBasicMaterial({
-      color: 0x1e4a1c,
+      color: 0x245528,
       transparent: true,
-      opacity: 0.55,
+      opacity: 0.68,
       depthWrite: false,
       side: THREE.DoubleSide,
     })

@@ -23,7 +23,7 @@
 <p class="wiki-toc-group">Start here</p>
 <ul>
 <li><a href="00-indice.html">Start here · the path</a></li>
-<li class="is-active"><a href="glosario.html">TUPS glossary</a> <span class="stub-tag">stub</span></li>
+<li class="is-active"><a href="glosario.html">TUPS glossary</a></li>
 </ul>
 <p class="wiki-toc-group">1 · Axioms (the ground)</p>
 <ul>
@@ -94,52 +94,66 @@
     <main class="wiki-main">
       <article class="wiki-article">
         <header class="wiki-article-head">
-          <p class="wiki-kicker">Start here <span class="stub-tag">stub</span></p>
+          <p class="wiki-kicker">Start here</p>
           <h1>TUPS glossary</h1>
           <p class="wiki-report">Canonical report: Appendix A</p>
         </header>
         <div class="wiki-body">
           <blockquote class="status-banner">Status: formalized hypothesis (TUPS). Does not constitute empirical validation.</blockquote>
 <h2 id="the-simple-idea">The simple idea</h2>
-<p>This glossary gathers the working vocabulary of TUPS in plain language. It is still a <strong>stub</strong>: the full list and the formal definitions live in Appendix A of the report; here is a first map so you do not get lost while reading the wiki.</p>
+<p>Working vocabulary of TUPS in plain language. Formal definitions live in Appendix A of the report; this page is the reading map for the wiki.</p>
 <h2 id="at-a-glance">At a glance</h2>
 <ul>
-<li>Project brand: <strong>TUPS</strong>; formalism: <strong>TUPS</strong>.</li>
-<li>Minimal brick: <strong>disphenoid</strong>; <strong>rigid</strong> mesh (fixed vertices).</li>
-<li>Change indexed by cycles τ; propagation bound \(c = \ell_P / \Delta\tau\).</li>
-<li>Stress field σᵢⱼ; tension 𝒯; Global Present.</li>
-<li>Fall criteria: F1–F6.</li>
-<li>Incomplete page: expand on the next pass.</li>
+<li>Formalism: <strong>TUPS</strong> (EN) / <strong>TUEP</strong> (ES) — independent research, no product brand.</li>
+<li>Minimal brick: <strong>disphenoid</strong>; <strong>rigid</strong> mesh (\(\dot{\mathbf{x}}_v=0\)).</li>
+<li>Change indexed by cycles \(\tau\); bound \(c=\ell_P/\Delta\tau\).</li>
+<li>Stress field \(\sigma_{ij}\); tension \(\mathcal{T}\); <strong>Global Present</strong>.</li>
+<li>Fall criteria: <strong>F1–F6</strong>.</li>
 </ul>
 <h2 id="development">Development</h2>
-<p>Key terms (draft):</p>
+<h3 id="ontology-and-geometry">Ontology and geometry</h3>
 <ul>
 <li><strong>Space:</strong> the sole postulated substance; no absolute vacuum.</li>
-<li><strong>Disphenoid:</strong> minimal cell of the mesh (a special tetrahedron) that tiles volume.</li>
+<li><strong>Disphenoid:</strong> minimal cell (a special tetrahedron) that tiles volume; public copy says <em>disphenoids</em> without hedging tags.</li>
 <li><strong>Rigid mesh:</strong> vertices do not move; only tension on faces and edges changes.</li>
-<li><strong>Global Present:</strong> the complete configuration of the lattice at one and the same step τ.</li>
-<li><strong>Cycle (τ):</strong> simultaneous update of the whole lattice.</li>
-<li><strong>c:</strong> maximum speed = one cell per cycle (\(\ell_P / \Delta\tau\)).</li>
-<li><strong>𝒯 (tension):</strong> magnitude of Space stress; enters \(E = \mathcal{T} \cdot c^{2}\).</li>
-<li><strong>σᵢⱼ:</strong> stress tensor; its regimes are read as forces.</li>
-<li><strong>F1–F6:</strong> falsifiability criteria of the report.</li>
+<li><strong>Face–face / edge–edge coupling:</strong> closed tessellation; dynamics propagate between neighbouring cells.</li>
+<li><strong>Global Present:</strong> the complete lattice configuration at one and the same step \(\tau\).</li>
+<li><strong>Cycle (\(\tau\)):</strong> simultaneous update of the whole lattice; time is not a physical dimension.</li>
 </ul>
-<p>For mathematical definitions and references, see the report (Appendix A) and the axiom pages.</p>
+<h3 id="dynamics-and-scales">Dynamics and scales</h3>
+<ul>
+<li><strong>\(c\):</strong> maximum speed = one cell per cycle (\(\ell_P/\Delta\tau\)).</li>
+<li><strong>\(\mathcal{T}\) (tension):</strong> magnitude of Space stress; enters \(E=\mathcal{T}\,c^{2}\).</li>
+<li><strong>\(P_0\):</strong> rest pressure of the lattice (background); waves are read on \(\psi=P-P_0\).</li>
+<li><strong>\(\sigma_{ij}\):</strong> stress tensor; regimes (pressure, \(h_+\), \(h_\times\), dipoles…) are <em>read as</em> the four forces — an operational reinterpretation, not a validated theory.</li>
+<li><strong>Wave train:</strong> a \(+/-\) pattern that advances; on the console, the <strong>elastic lattice</strong> (Eq. 6 leapfrog) is the EXACT face–face demo; continuous GPU trains are PARTIAL.</li>
+<li><strong>Lapse \(\alpha=\sqrt{P/P_0}\):</strong> didactic reading of dilation / analog horizon (Eq. 13–16).</li>
+</ul>
+<h3 id="contrast-and-method">Contrast and method</h3>
+<ul>
+<li><strong>F1–F6:</strong> falsifiability criteria (isotropy, dispersion, Holometer, GW polarization, BMV, Lorentz/SME frame).</li>
+<li><strong>Consensus bound:</strong> accepted experimental limit; <strong>not</strong> a vote for TUPS.</li>
+<li><strong>TUPS prediction:</strong> a number or scale the formalism proposes (hypothesis); must be checked against the bound. If the UI marks a <em>gap</em>, there is not yet a closed own prediction.</li>
+<li><strong>Effective Lorentz:</strong> SR as a long-wavelength limit (\(\lambda\gg\ell_P\)), not a fundamental lattice symmetry; partial lemmas (parity / no linear LIV); 3D emergence <strong>open</strong>.</li>
+<li><strong>SME dictionary:</strong> TUPS ↔ Standard-Model Extension operators; experimental contract (P6), not yet a theorem.</li>
+<li><strong>EXACT / PARTIAL / METAPHOR:</strong> simulation fidelity seals (formula vs drawing).</li>
+<li><strong>SpaXium / Mágnum Astron:</strong> cited sources or inspiration; not the formalism’s name nor a product brand.</li>
+</ul>
 <h2 id="formulas">Formulas</h2>
-<p>Frequent symbols (full typesetting still pending):</p>
 <div class="math-block">$$
-c\equiv\frac{l_P}{\Delta\tau},\qquad E=\mathcal{T}\,c^{2},\qquad \dot{\mathbf{x}}_v=0.
+c\equiv\frac{\ell_P}{\Delta\tau},\qquad E=\mathcal{T}\,c^{2},\qquad \dot{\mathbf{x}}_v=0,\qquad \alpha=\sqrt{P/P_0}.
 $$</div>
 <h2 id="contrast-with-accepted-physics">Contrast with accepted physics</h2>
 <div class="table-wrap"><table>
 <tr><th>Line</th><th>Honest relationship</th></tr>
-<tr><td>Experimental consensus</td><td>Respected as contrast; TUPS does not replace it.</td></tr>
-<tr><td>TUPS hypothesis</td><td>Always declared as such.</td></tr>
+<tr><td>Experimental consensus (SM+RG, bounds)</td><td>Respected as contrast; TUPS does not replace it.</td></tr>
+<tr><td>TUPS hypothesis</td><td>Always declared as such; F1–F6 mark how it can fall.</td></tr>
+<tr><td>Other unifications (LQG, strings, …)</td><td>Geometric/conceptual contrast; no claim of empirical superiority.</td></tr>
 </table></div>
 <h2 id="falsifiability-and-risks">Falsifiability and risks</h2>
 <ul>
-<li>Expand with F1–F6 once this entry leaves stub status.</li>
-<li>Reading risk: treating this draft as a closed catalogue or as validation.</li>
+<li>Read this glossary with <a href="apartados/11-falsabilidad-F1-F6.html">F1–F6</a> and <a href="apartados/12-limitaciones-contraste.html">limitations</a>.</li>
+<li>Reading risk: treating didactic definitions as a closed catalogue or as validation.</li>
 </ul>
 <h2 id="references">References</h2>
 <ul>

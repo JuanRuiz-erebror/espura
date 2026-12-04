@@ -117,6 +117,17 @@ $$
 
 ![Cristal rígido vs isotropía emergente](../../web/img/illustrations/eq-crystal-lorentz.svg)
 
+## Hueco de formalismo (post-P6)
+
+Esto **no** es un hueco de CSS ni de copy: falta trabajo teórico.
+
+1. **Emergencia 3D completa** de isotropía efectiva (Prop. 2 + campos) desde la red rígida.  
+2. **Diccionario TUEP ↔ operadores SME** con umbrales numéricos, no solo el contrato P6.  
+3. Coeficientes $A_*$, $\beta$, $A_L$ desde geometría real del disfenoides.  
+4. Estabilidad $\chi=0$ en vacío 3D (o contraejemplo).
+
+Hasta (1)–(4), Lorentz efectivo es **hipótesis de emergencia con lemas parciales**, no teorema. Ver nota `Ruta_Lorentz_efectivo_sigma_v1`.
+
 ## Falsabilidad y riesgos
 
 - Fallo si $\Delta c/c$ o SME direccional superan cota (F1/P6b).  

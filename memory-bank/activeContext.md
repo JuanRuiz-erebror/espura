@@ -1,11 +1,11 @@
 # Active Context — TUEP / TUPS
 
 ## Foco actual
-**Sin marca-producto:** la web se presenta como investigación independiente bajo el formalismo **TUEP** (ES) / **TUPS** (EN). Piel oscura académica. Fidelidad sims: trenes/átomo **no** son aún cascada σ cara–cara.
+**Sin marca-producto:** investigación independiente **TUEP**/ES · **TUPS**/EN. Cierre checklist wiki/web/teoría + push Vercel. Sims: trenes GPU = PARCIAL; **Red elástica** = EXACTO cara–cara.
 
 ## Decisiones activas
 - Carpeta en disco (histórica): `/home/erebror/Projects/Espura` — pendiente renombrar repo/carpeta si se desea
-- Identidad pública: **sin marca** · solo formalismo **TUEP** (ES) / **TUPS** (EN)
+- Identidad pública: **sin marca** · solo formalismo **TUEP** (ES) / **TUPS**/EN
 - Ladrillo = disfenoides tetragonal
 - SpaXium / Mágnum Astron = fuentes citadas, no marca
 - Informe canónico: **Informe Científico General** (`reports/scientific/Informe_Cientifico_General_Espura_TUEP.*`; PDF público `web/public/informe-espura-tuep.pdf`; rev. 03/12/2026)
@@ -18,6 +18,10 @@
 - **Honestidad ondas:** PARCIAL = Eq.7 exacta en params; dibujo = campo continuo, no σ por cara
 
 ## Reciente
+- **Checklist wiki/web/teoría (04/12/2026):** glosario complete ES+EN; PureSpace barrido one-pagers/firma; PDF `\ell`+𝒯 sanitizados; §07–12 contraste informe; Lorentz post-P6 explícito; uni.t5 sin superioridad; F1–F6 hueco en label; rebuild wiki HTML+PDF + one-pagers; push/redeploy.
+- **Sims UI quiet (04/12/2026):** sidebar sin «En pantalla»/leyenda/toast/tour permanente; una frase en Ahora + franja de colores; chips con miniatura; números plegados. Planck travel/radial/stand = leapfrog EXACTO.
+- **Sims fidelidad trenes EXACTO (04/12/2026):** travel/radial/stand usan leapfrog cara–cara (`injectWaveTrain` / Gaussian / `injectStandingWave`); sello EXACTO; coil = METÁFORA GPU. Átomo ψ multipunto; AH α en tick; Cascada Planck+bosque; título consola TUEP.
+- **Cierre huecos web/wiki/sims (04/12/2026):** PureSpace residual (search/sims title/uni.t5); glosario fuera de stub ES+EN; F1–F6 cota vs predicción; PDF banner TUEP/TUPS; wiki rebuild.
 - **Toque académico web (04/12/2026):** Source Serif 4 (display/brand) + Source Sans 3 (cuerpo); Outfit retirado del chrome; acento cian-slate primario / ámbar solo CTA·disfenoides; hero/header más quietos (onda atenuada, sin top-line-drift); CTAs menos pill; wiki rebuild + `?v=acad1` / hash CSS.
 - **Sin marca-producto (04/12/2026):** PureSpace retirado de hero/nav/i18n/wiki/outreach; lead = TUEP/TUPS + «investigación independiente». Repo/GitHub/carpeta pueden seguir `espura`.
 - **Ilustraciones wiki pase amplio (04/12/2026):** auditoría de densidad; huecos en filosofía/consenso/contraste/SpaXium cubiertos (nuevos: `eq-me-vs-tuep`, `eq-me-open`, `eq-ether-vs-substance`, `eq-determinism-layers`, `eq-lorentz-layers`, `eq-three-registers`, `eq-presente-film` + reuso). Rebuild 90 páginas. Índice/glosario siguen sin figs (no hace falta).
@@ -47,8 +51,6 @@
 - Cascada / Planck / Amazonia / filamento / export Blender: ver historial en progress.
 
 ## Siguiente
-1. Revisar borradores outbox + App Password Gmail si se aprueba envío
-2. Push/redeploy Vercel tras commit (copy anti-gurú)
-3. Legibilidad malla Planck en el buceo final
-4. Propagación de onda cara–cara (trenes → EXACTO)
-5. Commit cuando el usuario lo pida
+1. `git push` + redeploy Vercel (commit `9e4e178` local; sin credenciales GitHub aquí)
+2. Outbox outreach solo con OK humano
+3. Demostración fina χ=0 / A_L / diccionario SME (post-P6)

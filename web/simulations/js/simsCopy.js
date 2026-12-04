@@ -29,24 +29,32 @@ export function minWaves() {
     {
       id: "travel",
       label: S("Viajero", "Travelling"),
-      hint: S("Una onda recta avanza a la velocidad de la luz", "A straight wave advances at light speed"),
+      hint: S("Tren cara–cara", "Face–face train"),
       what: S(
-        "Onda plana sobre la red fija: las piezas no se mueven; solo cambia la tensión.",
-        "Plane wave on a fixed lattice: pieces stay put; only tension changes."
+        "Cada celda empuja a sus vecinas: el tren de ψ avanza en la malla rígida (ámbar/cian).",
+        "Each cell pushes its neighbours: the ψ train advances on the rigid mesh (amber/cyan)."
+      ),
+      more: S(
+        "Imagina una red de piezas fijas, como un enlosado que no se deforma. Lo único que cambia es la «tensión» de cada pieza: ámbar = más presión, cian = menos.\n\nAquí ves un tren de onda: un empujón que pasa de celda a celda. Cada disfenoide empuja a sus vecinos (cara a cara). Las piezas no se mueven; solo late la tensión.\n\nEs una demo numérica de la hipótesis TUEP (Eq. 6), no un experimento de laboratorio.",
+        "Picture a lattice of fixed pieces, like tiling that never warps. The only thing that changes is each piece’s «tension»: amber = more pressure, cyan = less.\n\nHere you see a wave train: a shove that passes from cell to cell. Each disphenoid pushes its neighbours (face to face). Pieces stay put; only tension pulses.\n\nThis is a numerical demo of the TUEP hypothesis (Eq. 6), not a lab experiment."
       ),
       keys: [
-        K("#9ad7ff", "Cresta = más tensión (+)", "Crest = more tension (+)"),
-        K("#e85a9a", "Valle = menos tensión (−)", "Trough = less tension (−)"),
-        K("#7a90a0", "Red fija (no se deforma)", "Fixed lattice (no deformation)"),
+        K("#e8a45a", "Ámbar = presión alta (+)", "Amber = high pressure (+)"),
+        K("#5ec4e0", "Cian = presión baja (−)", "Cyan = low pressure (−)"),
+        K("#7a90a0", "Red fija · leapfrog Eq.6", "Fixed lattice · Eq.6 leapfrog"),
       ],
     },
     {
       id: "radial",
       label: S("Radial", "Radial"),
-      hint: S("Una onda sale del centro en todas direcciones", "A wave spreads from the centre in all directions"),
+      hint: S("Desde el centro", "From the centre"),
       what: S(
         "Frente esférico: se aleja del centro y se debilita al crecer.",
         "Spherical front: leaves the centre and weakens as it grows."
+      ),
+      more: S(
+        "En el centro das un empujón de presión. Ese empujón se reparte a las celdas vecinas y se abre como un anillo que crece.\n\nCuanto más lejos llega, más se diluye: la misma «energía» del empujón se reparte en más superficie. Ámbar y cian marcan más o menos tensión; las piezas siguen fijas.\n\nSirve para ver cómo una perturbación local se convierte en una onda que sale hacia fuera — siempre dentro de la hipótesis, sin validación experimental.",
+        "At the centre you give a pressure shove. That shove spreads to neighbouring cells and opens like a growing ring.\n\nThe farther it goes, the thinner it gets: the same shove «energy» is shared over more area. Amber and cyan mark more or less tension; pieces stay fixed.\n\nThis shows how a local disturbance becomes an outgoing wave — still within the hypothesis, with no experimental validation."
       ),
       keys: [
         K("#9ad7ff", "Frente que sale", "Outgoing front"),
@@ -57,10 +65,14 @@ export function minWaves() {
     {
       id: "coil",
       label: S("Enrollado", "Coiled"),
-      hint: S("La onda se enrolla (idea de masa)", "The wave coils up (idea of mass)"),
+      hint: S("Metáfora de masa", "Mass metaphor"),
       what: S(
         "Metáfora: la onda se concentra como hacia un nudo (camino a la materia).",
         "Metaphor: the wave concentrates toward a knot (path to matter)."
+      ),
+      more: S(
+        "Esta vista es una metáfora a propósito: la onda parece enrollarse y concentrarse, como si se formara un «nudo» de tensión.\n\nEn el relato de TUEP, la materia no son bolitas en el vacío: serían patrones de tensión muy apretados en la misma red. Aquí solo ilustramos esa idea; no estamos resolviendo la masa real de una partícula.\n\nLéela como un dibujo orientativo (sello METÁFORA), no como una predicción cuantitativa.",
+        "This view is a metaphor on purpose: the wave seems to coil and concentrate, as if a tension «knot» were forming.\n\nIn the TUEP story, matter is not little balls in the void: it would be very tight tension patterns on the same lattice. Here we only illustrate that idea; we are not solving a particle’s real mass.\n\nRead it as an orienting picture (METAPHOR seal), not a quantitative prediction."
       ),
       keys: [
         K("#c4a0ff", "Espiral de la onda", "Wave spiral"),
@@ -71,10 +83,14 @@ export function minWaves() {
     {
       id: "stand",
       label: S("Estacionaria", "Standing"),
-      hint: S("La onda late en sitio (puente a orbitales)", "The wave pulses in place (bridge to orbitals)"),
+      hint: S("Late en sitio", "Pulses in place"),
       what: S(
         "Onda quieta: unos anillos se agitan y otros quedan quietos.",
         "Standing wave: some rings pulse and others stay still."
+      ),
+      more: S(
+        "Aquí la onda no viaja como un tren: late en el sitio. Unas zonas suben y bajan (ámbar/cian) y otras casi no se mueven — como los nodos de una cuerda de guitarra.\n\nEso acerca la intuición a un orbital: un patrón estable de tensión en la red, sin que las piezas se desplacen.\n\nEs el mismo motor cara–cara (Eq. 6) con una condición inicial estacionaria. Hipótesis didáctica, no un átomo real medido.",
+        "Here the wave does not travel like a train: it pulses in place. Some zones rise and fall (amber/cyan) and others barely move — like the nodes of a guitar string.\n\nThat nudges the intuition toward an orbital: a stable tension pattern on the lattice, with no pieces sliding around.\n\nIt is the same face–face engine (Eq. 6) with a standing initial condition. Didactic hypothesis, not a measured real atom."
       ),
       keys: [
         K("#8ec4d6", "Anillos que latean", "Rings that pulse"),
@@ -85,10 +101,14 @@ export function minWaves() {
     {
       id: "elastic",
       label: S("Red elástica", "Elastic lattice"),
-      hint: S("Cada celda empuja a sus vecinas → se forma una onda", "Each cell pushes its neighbours → a wave forms"),
+      hint: S("Zoom y CI a mano", "Zoom & IC by hand"),
       what: S(
         "Celdas con presión alta (ámbar) y baja (cian). Al ampliar, ves un tramo de onda avanzar.",
         "Cells at high (amber) and low (cyan) pressure. Zoom out to see a wave stretch advance."
+      ),
+      more: S(
+        "Este modo te deja controlar el zoom y la condición inicial a mano.\n\n· Cerca: pocas celdas — lees la tensión pieza a pieza.\n· Media: ya se adivina un cúmulo de crestas.\n· Amplia: un tramo largo de tren ámbar/cian.\n\nPuedes elegir «Tren» (un paquete que avanza) o «Impulso» (un solo empujón que se reparte). Las piezas no se mueven; solo cambia la presión. Demo del kernel TUEP, no laboratorio.",
+        "This mode lets you control zoom and the initial condition by hand.\n\n· Close: few cells — read tension piece by piece.\n· Mid: a crest cluster is already visible.\n· Wide: a long amber/cyan train stretch.\n\nYou can pick «Train» (a packet that advances) or «Pulse» (one shove that spreads). Pieces do not move; only pressure changes. TUEP kernel demo, not a lab."
       ),
       keys: [
         K("#e8a45a", "Ámbar = presión alta", "Amber = high pressure"),
@@ -137,21 +157,28 @@ export function minDoing(id, extra = {}) {
       `Wide: wave stretch with several crests advancing (${n ?? "—"} cells · ${flips ?? "—"} +/− flips).`
     );
   }
-  if (id === "travel")
+  if (id === "travel") {
+    const n = extra.n;
+    const flips = extra.nCrestFlips;
     return S(
-      "Onda recta viajando a la velocidad de la luz. Azul = más tensión; rosa = menos.",
-      "Straight wave travelling at light speed. Blue = more tension; pink = less."
+      `Tren cara–cara (Eq. 6): cada celda empuja a sus vecinas (${n ?? "—"} celdas · ${flips ?? "—"} +/−).`,
+      `Face–face train (Eq. 6): each cell pushes its neighbours (${n ?? "—"} cells · ${flips ?? "—"} +/−).`
     );
-  if (id === "radial")
+  }
+  if (id === "radial") {
+    const n = extra.n;
     return S(
-      "Onda esférica saliendo del centro; se debilita al alejarse.",
-      "Spherical wave leaving the centre; it weakens with distance."
+      `Pulso radial cara–cara: el empujón se reparte a las vecinas (${n ?? "—"} celdas).`,
+      `Radial face–face pulse: the shove spreads to neighbours (${n ?? "—"} cells).`
     );
-  if (id === "stand")
+  }
+  if (id === "stand") {
+    const n = extra.n;
     return S(
-      "Onda que late en sitio: anillos vivos y anillos quietos.",
-      "Wave pulsing in place: live rings and still rings."
+      `Estacionaria cara–cara: cos(kx)cos(ωτ) en la red (${n ?? "—"} celdas).`,
+      `Standing face–face: cos(kx)cos(ωτ) on the lattice (${n ?? "—"} cells).`
     );
+  }
   if (id === "coil")
     return S(
       "Metáfora: la onda se enrolla hacia la idea de masa.",
@@ -167,6 +194,8 @@ export function minScene(wave) {
   return {
     hudTitle: S("Planck · ", "Planck · ") + w.label,
     hudLine: w.hint,
+    doing: w.hint,
+    more: w.more,
     legend: { what: w.what, keys: w.keys },
   };
 }
@@ -308,20 +337,14 @@ export function macroModesCopy() {
 
 export function ui() {
   return {
-    optsDefault: S("Elegir modo", "Choose mode"),
-    optsMin: S("Qué quieres ver", "What to show"),
+    optsDefault: S("Modo", "Mode"),
+    optsMin: S("Modo", "Mode"),
     optsMinTrains: S("Ondas", "Waves"),
-    optsMinTrainsHint: S(
-      "Patrones de tensión dibujados sobre la red.",
-      "Tension patterns drawn on the lattice."
-    ),
+    optsMinTrainsHint: "",
     optsMinElastic: S("Red elástica", "Elastic lattice"),
-    optsMinElasticHint: S(
-      "Celdas reales con presión. Amplía la vista para ver la onda.",
-      "Real cells with pressure. Zoom out to see the wave."
-    ),
+    optsMinElasticHint: "",
     optsAtom: S("Orbital", "Orbital"),
-    optsMacro: S("Qué gravedad", "Which gravity"),
+    optsMacro: S("Modo", "Mode"),
     optsGlobal: S("Visión global", "Global view"),
     optsBridges: S("Idea a mostrar", "Idea to show"),
     reset: S("Reiniciar", "Reset"),
@@ -338,38 +361,22 @@ export function ui() {
     colorMore: S("más tensión", "more tension"),
     colorLess: S("menos", "less"),
     colorFixed: S("piezas fijas", "fixed pieces"),
-    liveShow: S("Ver detalle ▾", "Show detail ▾"),
+    liveShow: S("Detalle ▾", "Detail ▾"),
     liveHide: S("Ocultar ▴", "Hide ▴"),
-    livePreview: S("Pulsa el sello o «Ver detalle» para las cifras.", "Tap the seal or “Show detail” for the numbers."),
+    livePreview: S("Pulsa el sello para cifras.", "Tap the seal for numbers."),
+    learnMore: S("Saber más ▾", "Learn more ▾"),
+    learnLess: S("Mostrar menos ▴", "Show less ▴"),
     tourSkip: S("Omitir", "Skip"),
     tourNext: S("Siguiente", "Next"),
     tourDone: S("Listo", "Done"),
     tourRestart: S("Repetir tour", "Replay tour"),
     scaleHere: {
-      global: S(
-        "Aquí ves un zoom continuo: del universo a la red Planck.",
-        "Here you see a continuous zoom: from the universe to the Planck lattice."
-      ),
-      min: S(
-        "Aquí ves ondas de tensión en la red fija (las piezas no se mueven).",
-        "Here you see tension waves on a fixed lattice (pieces do not move)."
-      ),
-      atom: S(
-        "Aquí ves el átomo como figuras de onda, no como bolitas.",
-        "Here you see the atom as wave figures, not little balls."
-      ),
-      macro: S(
-        "Aquí ves la gravedad como empuje del espacio hacia la zona más floja.",
-        "Here you see gravity as space pushing into the softer zone."
-      ),
-      bridges: S(
-        "Aquí ves ideas clave de TUEP en demos cortas (c, relojes, fuerzas…).",
-        "Here you see key TUEP ideas in short demos (c, clocks, forces…)."
-      ),
-      falsify: S(
-        "Aquí ves contrastes con datos: cotas, huecos y riesgos F1–F6.",
-        "Here you see data contrasts: bounds, gaps and F1–F6 risks."
-      ),
+      global: S("Zoom continuo: del universo a la red Planck.", "Continuous zoom: universe → Planck lattice."),
+      min: S("Ondas de tensión en la red fija.", "Tension waves on a fixed lattice."),
+      atom: S("Átomo como figuras de onda, no bolitas.", "Atom as wave figures, not little balls."),
+      macro: S("Gravedad = empuje hacia la zona más floja.", "Gravity = push into the softer zone."),
+      bridges: S("Demos cortas: c, relojes, fuerzas…", "Short demos: c, clocks, forces…"),
+      falsify: S("Contraste con datos: F1–F6.", "Data contrast: F1–F6."),
     },
     tourSteps: [
       {
@@ -467,6 +474,10 @@ export function atomScene({ view, spectro, type }) {
         "Colisión didáctica: no son bolitas; se desarman figuras de onda.",
         "Didactic collision: not little balls; wave figures come apart."
       ),
+      more: S(
+        "En esta vista choca algo contra el átomo. En TUEP no hay bolitas rígidas: el núcleo y los electrones son figuras de onda de tensión.\n\nAl impactar, esas figuras se desarman y sueltan «armónicos» — restos de campo que se esparcen. Los colores marcan el golpe, lo que se libera y lo que queda de la nube.\n\nEs pedagogía: no es un LHC ni un catálogo real de partículas. Sirve para sentir que, si todo es onda en la red, un choque es reorganizar tensión, no romper esferas.",
+        "In this view something hits the atom. In TUEP there are no rigid little balls: nucleus and electrons are tension-wave figures.\n\nOn impact those figures come apart and release «harmonics» — field remnants that scatter. Colours mark the hit, what is released, and what remains of the cloud.\n\nThis is pedagogy: not an LHC and not a real particle catalogue. It helps you feel that, if everything is wave on the lattice, a collision reorganises tension rather than smashing spheres."
+      ),
       legend: {
         what: S(
           "Al chocar, el núcleo enrollado y los electrones se dispersan en armónicos de campo.",
@@ -490,6 +501,10 @@ export function atomScene({ view, spectro, type }) {
     doing: S(
       "No hay bolitas: el núcleo y el electrón son ondas de tensión en la red.",
       "No little balls: nucleus and electron are tension waves on the lattice."
+    ),
+    more: S(
+      `Estás viendo el orbital ${spectro}. En esta lectura no hay «bolitas» de materia: el núcleo es una onda de tensión más enrollada (más masa) y el electrón es una onda abierta en la cáscara.\n\nLa nube muestra dónde es más probable encontrar esa onda abierta. Los colores ayudan a separar núcleo, nivel y electrón. La «carga» aquí se lee como tensión del entorno, no como un sticker pegado a una partícula.\n\nEs hipótesis formalizada y didáctica: los radios y ángulos siguen fórmulas conocidas hasta n≤3; el dibujo de la nube sigue siendo estilo visual.`,
+      `You are looking at orbital ${spectro}. In this reading there are no matter «little balls»: the nucleus is a more coiled tension wave (more mass) and the electron is an open wave on the shell.\n\nThe cloud shows where that open wave is more likely. Colours help separate nucleus, level and electron. «Charge» here is read as surrounding tension, not a sticker on a particle.\n\nThis is a formalized didactic hypothesis: radii and angles follow known formulas up to n≤3; the cloud drawing is still a visual style.`
     ),
     legend: {
       what: S(
@@ -532,6 +547,10 @@ export function macroScene({ mode, polName = "h₊" }) {
         "Valle extremo de presión: cerca del centro la luz casi no avanza.",
         "Extreme pressure valley: near the centre light barely advances."
       ),
+      more: S(
+        "Piensa en un valle muy profundo de presión en el espacio. Izquierda (2D): ves la red y una barra — el horizonte. Las ondas que suben se frenan al acercarse: el «tiempo» local se ralenta (lapso α).\n\nDerecha (3D): un dibujo de cómo la luz se curva alrededor del valle. No es un agujero negro de película calibrado; es una lectura didáctica de las mismas ideas de presión/subpresión.\n\nHipótesis TUEP · no sustituye la relatividad general medida.",
+        "Think of a very deep pressure valley in space. Left (2D): you see the lattice and a bar — the horizon. Rising waves slow as they approach: local «time» crawls (lapse α).\n\nRight (3D): a sketch of how light bends around the valley. This is not a calibrated movie black hole; it is a didactic reading of the same pressure/under-pressure ideas.\n\nTUEP hypothesis · it does not replace measured general relativity."
+      ),
       legend: {
         what: S(
           "2D: las ondas se congelan en la barra (horizonte). 3D: la luz se curva alrededor.",
@@ -554,6 +573,10 @@ export function macroScene({ mode, polName = "h₊" }) {
         `Onda de gravedad (${pol}) saliendo de un par de masas.`,
         `Gravity wave (${pol}) leaving a mass pair.`
       ),
+      more: S(
+        `Estás viendo una onda de gravedad en polarización ${pol}. La idea es simple: el espacio no «tira» con un hilo; late. En un instante estira un eje y comprime el otro; un poco después, al revés.\n\nEso sale de un par de masas que «golpean» la red. Los frentes se alejan. Reiniciar cambia la forma del golpe.\n\nEs la misma lectura de presión/subpresión, ahora viajando. Didáctico: no es un detector LIGO real.`,
+        `You are seeing a gravity wave in ${pol} polarization. The idea is simple: space does not «pull» with a string; it pulses. For a moment it stretches one axis and compresses the other; a bit later, the reverse.\n\nThat comes from a mass pair «hitting» the lattice. Fronts move outward. Reset changes the shape of the hit.\n\nIt is the same pressure/under-pressure reading, now travelling. Didactic: not a real LIGO detector.`
+      ),
       legend: {
         what: S(
           "Misma idea de presión/subpresión, ahora en forma de onda que viaja. Reiniciar cambia la forma.",
@@ -570,10 +593,14 @@ export function macroScene({ mode, polName = "h₊" }) {
   }
   return {
     hudTitle: S("2 cuerpos", "2 bodies"),
-    hudLine: S("Se juntan solos: el espacio empuja hacia la zona más «floja»", "They meet on their own: space pushes toward the softer zone"),
+    hudLine: S("Se juntan solos: el espacio empuja hacia la zona más floja.", "They meet on their own: space pushes toward the softer zone."),
     doing: S(
-      "Gravedad como empuje: ámbar = presión alta, cian = baja. Las flechas muestran el empujón.",
-      "Gravity as a push: amber = high pressure, cyan = low. Arrows show the shove."
+      "Empuje del espacio: ámbar = alta, cian = baja.",
+      "Space push: amber = high, cyan = low."
+    ),
+    more: S(
+      "Dos masas en la red. Entre ellas (y a su alrededor) el espacio queda con menos presión — la zona «floja» en cian. El entorno, más tenso (ámbar), empuja hacia ese valle.\n\nNo hace falta un «tirón mágico» a distancia: los cuerpos se juntan porque el medio los empuja. Las flechas dibujan ese empujón.\n\nEs la lectura TUEP de la gravedad a escala humana/planetaria: didáctica e hipotética, alineada con las fórmulas de presión del informe, no un GPS calibrado.",
+      "Two masses on the lattice. Between them (and around them) space sits at lower pressure — the «soft» cyan zone. The surroundings, more tense (amber), push into that valley.\n\nYou do not need a magical pull at a distance: the bodies meet because the medium pushes them. Arrows draw that shove.\n\nThis is the TUEP reading of gravity at human/planetary scale: didactic and hypothetical, aligned with the report’s pressure formulas, not a calibrated GPS."
     ),
     legend: {
       what: S(
@@ -581,9 +608,9 @@ export function macroScene({ mode, polName = "h₊" }) {
         "No magical pull at a distance: the surroundings push the bodies into the under-pressure."
       ),
       keys: [
-        K("#e8a45a", "Ámbar = más presión", "Amber = more pressure"),
-        K("#5ec4e0", "Cian = menos presión", "Cyan = less pressure"),
-        K("#c9b08a", "Flechas = empujón", "Arrows = shove"),
+        K("#e8a45a", "más presión", "more pressure"),
+        K("#5ec4e0", "menos", "less"),
+        K("#c9b08a", "flechas", "arrows"),
       ],
     },
   };
@@ -607,6 +634,10 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
           "Nada supera la luz: como máximo una casilla por latido de la red.",
           "Nothing outruns light: at most one cell per lattice beat."
         ),
+        more: S(
+          "En TUEP la luz no es «infinitamente rápida»: como mucho avanza una celda de la red por cada latido (ciclo τ). Eso define c.\n\nEl frente ámbar respeta ese tope. El rosa intenta ir más deprisa y la red lo corta — visualmente se queda atrás.\n\nAsí se entiende por qué c es un límite geométrico de la malla, no un número mágico pegado a un fotón. Demo didáctica de la hipótesis.",
+          "In TUEP light is not «infinitely fast»: at most it advances one lattice cell per beat (cycle τ). That defines c.\n\nThe amber front respects that cap. Pink tries to go faster and the lattice clips it — visually it falls behind.\n\nThat is why c is a geometric lattice limit, not a magic number stuck on a photon. Didactic hypothesis demo."
+        ),
         legend: {
           what: S(
             "El frente ámbar va a c. El rosa quiere ir al doble y la red lo frena.",
@@ -626,6 +657,10 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
         doing: S(
           "Cerca de mucha masa el ritmo local va más despacio; el «ahora» es el mismo.",
           "Near lots of mass the local rhythm runs slower; the «now» is the same."
+        ),
+        more: S(
+          "Hay un único «ahora» global (Presente Global), pero el ritmo local no es igual en todas partes.\n\nEn la llanura (ámbar) el reloj da más vueltas. En el valle de presión (cian), cerca de mucha masa, late más despacio. Cuenta los ciclos: verás la diferencia.\n\nNo es que el tiempo sea una dimensión por la que viajamos: es que la tensión del espacio cambia cuántos latidos caben en el mismo ahora. Hipótesis didáctica.",
+          "There is one global «now» (Global Present), but the local rhythm is not the same everywhere.\n\nOn the plain (amber) the clock ticks more. In the pressure valley (cyan), near lots of mass, it ticks slower. Count the cycles: you will see the difference.\n\nIt is not that time is a dimension we travel through: space tension changes how many beats fit in the same now. Didactic hypothesis."
         ),
         legend: {
           what: S(
@@ -648,6 +683,10 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
           `${reg.title}: izquierda = una celda; derecha = efecto en la red.`,
           `${reg.title}: left = one cell; right = effect on the lattice.`
         ),
+        more: S(
+          `${reg.idea}\n\n${reg.what}\n\nEn TUEP las «cuatro fuerzas» no son cuatro ingredientes distintos: son modos de leer la misma tensión σ en la red. Izquierda = una celda; derecha = cómo se nota en el entorno. Hipótesis operativa, no el Modelo Estándar cerrado.`,
+          `${reg.idea}\n\n${reg.what}\n\nIn TUEP the «four forces» are not four separate ingredients: they are ways of reading the same lattice stress σ. Left = one cell; right = how it shows in the surroundings. Operational hypothesis, not the closed Standard Model.`
+        ),
         legend: {
           what: reg.what,
           keys: reg.keys,
@@ -662,6 +701,10 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
         doing: S(
           "Cada celda tiene presión. Al ampliar ves cómo se forma una onda ámbar/cian.",
           "Each cell has pressure. Zoom out to see an amber/cyan wave form."
+        ),
+        more: S(
+          "Misma idea que en Planck · Red elástica: cada celda tiene una presión que se calcula, y empuja a sus vecinas. Las piezas no se mueven.\n\nCon el zoom cerca lees cara a cara; al ampliar ves cómo un cúmulo se convierte en un tren de onda ámbar/cian.\n\nEs la demo EXACTA del leapfrog (Eq. 6) en la consola — números del kernel, dibujo didáctico.",
+          "Same idea as Planck · Elastic lattice: each cell has a computed pressure and pushes its neighbours. Pieces do not move.\n\nClose zoom reads face to face; zooming out shows how a cluster becomes an amber/cyan wave train.\n\nThis is the console’s EXACT leapfrog demo (Eq. 6) — kernel numbers, didactic drawing."
         ),
         legend: {
           what: S(
@@ -683,6 +726,10 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
           "Dos sitios lejanos cambian juntos sin enviarse una señal.",
           "Two distant sites change together without sending a signal."
         ),
+        more: S(
+          "Dos nudos lejanos latean a la vez. El tubo dorado no es un cable ni un mensaje más rápido que la luz: señala que comparten el mismo modo de la red.\n\nCuando uno «cambia», el otro ya estaba ligado al mismo patrón. No hay telegrama viajando entre ellos.\n\nAsí se traduce, en dibujo, la idea de correlaciones cuánticas sin señal FTL. Didáctico e hipotético.",
+          "Two distant knots pulse together. The golden tube is not a wire and not a faster-than-light message: it marks that they share the same lattice mode.\n\nWhen one «changes», the other was already tied to the same pattern. No telegram travels between them.\n\nThat is how quantum correlations without an FTL signal are drawn here. Didactic and hypothetical."
+        ),
         legend: {
           what: S(
             "El tubo dorado es sincronía compartida, no un cable ni un mensaje FTL.",
@@ -703,6 +750,10 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
           "Masa que curva el espacio sin emitir fotones.",
           "Mass that bends space without emitting photons."
         ),
+        more: S(
+          "El centro ámbar es materia que brilla (estrellas, gas). El anillo exterior empuja el espacio — curva trayectorias — pero casi no emite luz: por eso lo llamamos «oscuro».\n\nEn TUEP esa masa extra también sería tensión en la red, solo que en un régimen que no produce destellos visibles.\n\nLa demo es cualitativa: no es un mapa calibrado de una galaxia real.",
+          "The amber centre is matter that shines (stars, gas). The outer ring pushes space — bends paths — but barely emits light: that is why we call it «dark».\n\nIn TUEP that extra mass would also be lattice tension, just in a regime that does not make visible flashes.\n\nThe demo is qualitative: not a calibrated map of a real galaxy."
+        ),
         legend: {
           what: S(
             "Centro ámbar = materia luminosa. Anillo exterior = empuje sin destellos.",
@@ -722,6 +773,10 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
         doing: S(
           "La «masa» aquí es tensión acumulada: cuesta más acelerarla.",
           "«Mass» here is stored tension: it is harder to accelerate."
+        ),
+        more: S(
+          "Cuesta más poner en marcha algo «pesado». Aquí la masa se lee como tensión acumulada en la red: cuantas más celdas están tensas, más cuesta acelerar el patrón.\n\nAl frenar, esa tensión no desaparece: se reparte a las vecinas. Acelerar y frenar dejan huella en el entorno.\n\nPuente intuitivo hacia E = 𝒯·c². Hipótesis didáctica.",
+          "It is harder to get something «heavy» moving. Here mass is read as stored lattice tension: the more cells are tense, the harder it is to accelerate the pattern.\n\nWhen braking, that tension does not vanish: it spreads to neighbours. Speeding up and slowing down leave a mark on the surroundings.\n\nAn intuitive bridge toward E = 𝒯·c². Didactic hypothesis."
         ),
         legend: {
           what: S(
@@ -744,6 +799,10 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
           "Si ambos brazos vuelven a la vez, no hay «viento de éter».",
           "If both arms return together, there is no «ether wind»."
         ),
+        more: S(
+          "Dos caminos de ida y vuelta (horizontal y vertical). Si tardan lo mismo, no hay un «viento» que favorezca una dirección — el argumento clásico contra el éter arrastrado.\n\nÁmbar y cian marcan los dos brazos con la misma duración. Rosa es lo que predeciría el éter antiguo (tiempos distintos).\n\nEn TUEP la red es sustancia, pero no un viento detectable así: c es isótropa a primer orden en esta lectura. Demo de principio.",
+          "Two round-trip paths (horizontal and vertical). If they take the same time, there is no «wind» favouring one direction — the classic argument against a dragged ether.\n\nAmber and cyan mark the two arms with the same duration. Pink is what the old ether would predict (unequal times).\n\nIn TUEP the lattice is substance, but not a wind you detect this way: c is isotropic at leading order in this reading. Principle demo."
+        ),
         legend: {
           what: S(
             "Ámbar y cian: misma duración. Rosa: lo que predeciría el éter antiguo (≠).",
@@ -763,6 +822,10 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
         doing: S(
           "Un viaje continuo de escala: del cosmos a la red mínima.",
           "One continuous scale trip: from the cosmos to the minimal lattice."
+        ),
+        more: S(
+          "Un solo zoom continuo: del universo a la red de Planck. Play o la barra cambian la escala; no saltas entre mundos distintos, te acercas por el mismo modelo.\n\nEn Tierra–Luna verás el mismo tipo de empuje de presión que en Macro · 2 cuerpos. Más abajo aparecen bosque, hoja, átomo y, al final, la malla.\n\nEs un relato Powers of Ten didáctico: comprime distancias enormes para que quepan en pantalla. No es un mapa calibrado del cosmos.",
+          "One continuous zoom: from the universe to the Planck lattice. Play or the bar change the scale; you do not hop between separate worlds, you approach through the same model.\n\nAt Earth–Moon you will see the same kind of pressure push as Macro · 2 bodies. Lower down come forest, leaf, atom and, at the end, the mesh.\n\nThis is a didactic Powers of Ten story: it compresses huge distances to fit on screen. Not a calibrated map of the cosmos."
         ),
         legend: {
           what: S(
@@ -784,6 +847,10 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
         doing: S(
           "Una onda de gravedad estira un brazo y acorta el otro.",
           "A gravity wave lengthens one arm and shortens the other."
+        ),
+        more: S(
+          "Una onda de gravedad atraviesa un detector en L: un brazo se alarga un poco y el otro se acorta (o al revés, según el modo plus/cruz).\n\nAbajo se muestra |ΔL/L| — el tamaño relativo del estirón — y si ese residuo «cabe» en una cota de contraste (verde).\n\nEs una maqueta para entender polarización y cotas, no un LIGO calibrado ni una detección real.",
+          "A gravity wave crosses an L-shaped detector: one arm lengthens a little and the other shortens (or the reverse, depending on plus/cross mode).\n\nBelow you see |ΔL/L| — the relative size of the stretch — and whether that residual «fits» a contrast bound (green).\n\nThis is a model to understand polarization and bounds, not a calibrated LIGO and not a real detection."
         ),
         legend: {
           what: S(
@@ -813,6 +880,15 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
           : S(
               "Espacio quieto; las galaxias se alejan; la luz llega más roja.",
               "Still space; galaxies recede; light arrives redder."
+            ),
+        more: contrast
+          ? S(
+              "Dos dibujos a la vez. Gris: lectura TUEP — la red de espacio no se estira; las galaxias se alejan por ella.\n\nRosa: el dibujo habitual del consenso («el espacio crece»). No afirmamos que TUEP gane: solo contrastamos visualmente dos relatos.\n\nÚsalo para preguntar qué se mide de verdad (distancias, corrimiento al rojo) y qué es interpretación.",
+              "Two drawings at once. Grey: TUEP reading — the space lattice does not stretch; galaxies recede through it.\n\nPink: the usual consensus drawing («space grows»). We do not claim TUEP wins: we only contrast two stories visually.\n\nUse it to ask what is really measured (distances, redshift) and what is interpretation."
+            )
+          : S(
+              "En esta lectura el tablero (la red) no se hincha. Las galaxias se alejan por un espacio que sigue ahí; la luz de las que se van llega más roja.\n\nLas flechas marcan el alejamiento. El destello enrojecido es la señal de una fuente que se aleja.\n\nContrasta con la idea popular de «espacio que se estira». Hipótesis abierta, no cosmología cerrada.",
+              "In this reading the board (the lattice) does not inflate. Galaxies recede through space that stays there; light from receding sources arrives redder.\n\nArrows mark recession. The reddened flash is the signal from a source moving away.\n\nContrast that with the popular idea of «stretching space». Open hypothesis, not closed cosmology."
             ),
         legend: {
           what: contrast

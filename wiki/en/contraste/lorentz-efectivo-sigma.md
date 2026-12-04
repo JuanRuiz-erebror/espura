@@ -115,6 +115,17 @@ $$
 | LQG / CDT | Avoid a rigid crystal; TUPS owns the risk and requires emergence |
 | SM gauge | TUPS unification = organisation by $\sigma$; **not** a derived SM |
 
+## Formalism gap (post-P6)
+
+This is **not** a CSS or copy gap: theoretical work is missing.
+
+1. **Full 3D emergence** of effective isotropy (Prop. 2 + fields) from the rigid lattice.  
+2. **TUPS ↔ SME operator dictionary** with numerical thresholds, not only the P6 contract.  
+3. Coefficients $A_*$, $\beta$, $A_L$ from real disphenoid geometry.  
+4. Stability of $\chi=0$ in 3D vacuum (or a counterexample).
+
+Until (1)–(4), effective Lorentz is an **emergence hypothesis with partial lemmas**, not a global theorem. See note `Ruta_Lorentz_efectivo_sigma_v1`.
+
 ## Falsifiability and risks
 
 ![Rigid crystal vs emergent isotropy](../../../web/img/illustrations/eq-crystal-lorentz.en.svg)

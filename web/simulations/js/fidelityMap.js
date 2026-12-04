@@ -17,25 +17,25 @@
  */
 export const FIDELITY = {
   "min:travel": {
-    level: "partial",
+    level: "exact",
     title: "Onda plana",
-    drives3d: "uK, uOmega = Eq. 7",
-    formula: "Eq. 7 · ω(k), v_g=cos(k/2)",
-    limit: "ω y v_g siguen Eq. 7; la imagen aún no es la cascada de tensión cara a cara.",
+    drives3d: "ψ leapfrog cara–cara · tren ω(κ,λ)",
+    formula: "Eq.6 · injectWaveTrain · K_eff=2P₀",
+    limit: "Cascada σ cara–cara en disfenoides (demo numérica). No laboratorio.",
   },
   "min:radial": {
-    level: "partial",
+    level: "exact",
     title: "Onda radial",
-    drives3d: "uK, uOmega = Eq. 7",
-    formula: "Eq. 7 + fase kr−ωτ",
-    limit: "Dispersión según Eq. 7; la envolvente es ilustrativa.",
+    drives3d: "ψ leapfrog · impulso gaussiano",
+    formula: "Eq.6 · injectGaussian · vecinos cara–cara",
+    limit: "Pulso radial en la malla elástica; propagación por acoplamiento de celdas.",
   },
   "min:stand": {
-    level: "partial",
+    level: "exact",
     title: "Onda estacionaria",
-    drives3d: "uK, uOmega = Eq. 7",
-    formula: "Eq. 7",
-    limit: "ω según Eq. 7; el patrón visual no es aún dinámica de esfuerzos por cara.",
+    drives3d: "ψ leapfrog · cos(kx)cos(ωτ)",
+    formula: "Eq.6 · injectStandingWave",
+    limit: "Modo estacionario en la red rígida; CI compatibles con el leapfrog.",
   },
   "min:serpentine": {
     level: "metaphor",
@@ -61,9 +61,9 @@ export const FIDELITY = {
   "atom:default": {
     level: "partial",
     title: "Átomo",
-    drives3d: "r_mp, |Yℓm|²",
+    drives3d: "r_mp, |Yℓm|², ψ muestreada",
     formula: "Rₙℓ, Yℓm, r²R² (n≤3)",
-    limit: "Radios y ángulos orbitales sí; los «trenes» son lectura visual, no σ cara a cara.",
+    limit: "Radios, ángulos y muestras ψ en varios puntos sí; nube/trenes = lectura visual, no σ cara a cara.",
   },
   "macro:push": {
     level: "partial",

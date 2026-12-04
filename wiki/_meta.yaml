@@ -1,9 +1,9 @@
-# Catálogo de la Wiki Espura / TUEP
+# Catálogo de la Wiki TUEP / TUPS (carpeta histórica Espura)
 # status: complete | stub
 # demo: null | substance | present | disphenoid3d | wave | tension | quantize | knot | master | gravity | dilation
 
-banner: "Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica."
-brand: Espura
+banner: "Estatus: hipótesis formalizada (TUEP / TUPS). No constituye validación empírica."
+brand: TUEP
 formalism: TUEP
 
 entries:
@@ -399,7 +399,7 @@ entries:
     path: glosario.md
     title: Glosario TUEP
     group: meta
-    status: stub
+    status: complete
     report: "Apéndice A"
     demo: null
 

@@ -6,6 +6,7 @@ import {
   injectGaussian,
   injectUnderpressure,
   injectWaveTrain,
+  injectStandingWave,
   planeWaveGraphLambda,
   omegaLeapfrog,
   stepElasticDisphenoidN,
@@ -157,5 +158,27 @@ describe("elastic · tren de ondas Eq.6", () => {
     stepElasticDisphenoidN(field, 8);
     const x1 = xOf();
     assert.ok(x1 > x0, `esperado avance +x: ${x0} → ${x1}`);
+  });
+
+  it("estacionaria: kind standing y ω>0; centroide no huye en +x", () => {
+    const field = createElasticDisphenoidField({ layers: 5 });
+    injectStandingWave(field, { cycles: 2.2, amp: 1, width: 2.8 });
+    assert.equal(field.waveMeta?.kind, "standing");
+    assert.ok(field.waveMeta.omega > 0);
+    const xOf = () => {
+      let m = 0;
+      let w = 0;
+      for (let i = 0; i < field.n; i++) {
+        if (field.boundary[i]) continue;
+        const a = Math.abs(field.psi[i]);
+        m += field.centroids[i].x * a;
+        w += a;
+      }
+      return w > 0 ? m / w : 0;
+    };
+    const x0 = xOf();
+    stepElasticDisphenoidN(field, 10);
+    const x1 = xOf();
+    assert.ok(Math.abs(x1 - x0) < 0.35, `estacionaria no debe viajar: ${x0} → ${x1}`);
   });
 });

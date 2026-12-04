@@ -1,7 +1,7 @@
 ---
 id: glosario
 title: "Glosario TUEP"
-status: stub
+status: complete
 group: meta
 report: "Apéndice A"
 demo: null
@@ -13,53 +13,64 @@ demo: null
 
 ## La idea simple
 
-Este glosario recoge el vocabulario operativo de TUEP en lenguaje llano. Aún es un **stub**: la lista completa y las definiciones formales viven en el Apéndice A del informe; aquí hay un primer mapa para no perderse al leer la wiki.
+Vocabulario operativo de TUEP en lenguaje llano. Las definiciones formales y referencias viven en el Apéndice A del informe; esta página es el mapa de lectura de la wiki.
 
 ## En una mirada
 
-- Marca del proyecto: **TUEP**; formalismo: **TUEP**.
-- Pieza mínima: **disfenoides**; malla **rígida** (vértices fijos).
-- Cambio indexado por ciclos τ; tope de propagación c = ℓ_P / Δτ.
-- Campo de esfuerzos σᵢⱼ; tensión 𝒯; Presente Global.
-- Criterios de caída: F1–F6.
-- Página incompleta: ampliar en la siguiente pasada.
+- Formalismo: **TUEP** (ES) / **TUPS** (EN) — investigación independiente, sin marca-producto.
+- Pieza mínima: **disfenoides**; malla **rígida** (\(\dot{\mathbf{x}}_v=0\)).
+- Cambio indexado por ciclos \(\tau\); tope \(c=\ell_P/\Delta\tau\).
+- Campo de esfuerzos \(\sigma_{ij}\); tensión \(\mathcal{T}\); **Presente Global**.
+- Criterios de caída: **F1–F6**.
 
 ## Desarrollo
 
-Términos clave (borrador):
+### Ontología y geometría
 
 - **Espacio:** única sustancia postulada; sin vacío absoluto.
-- **Disfenoides:** celda mínima de la malla (tetraedro especial) que tesela el volumen.
+- **Disfenoides:** celda mínima (tetraedro especial) que tesela el volumen; en copy pública se dice *disfenoides*, sin coletillas.
 - **Malla rígida:** los vértices no se mueven; solo cambia la tensión en caras y aristas.
-- **Presente Global:** configuración completa de la red en un mismo paso τ.
-- **Ciclo (τ):** actualización simultánea de toda la red.
-- **c:** velocidad máxima = una celda por ciclo (ℓ_P / Δτ).
-- **𝒯 (tensión):** magnitud de esfuerzo del Espacio; entra en E = 𝒯 · c².
-- **σᵢⱼ:** tensor de esfuerzos; sus regímenes se leen como fuerzas.
-- **F1–F6:** criterios de falsabilidad del informe.
+- **Acoplamiento cara–cara / arista–arista:** teselación cerrada; la dinámica se propaga entre celdas vecinas.
+- **Presente Global:** configuración completa de la red en un mismo paso \(\tau\).
+- **Ciclo (\(\tau\)):** actualización simultánea de toda la red; el tiempo no es dimensión física.
 
-Para definiciones matemáticas y referencias, consultar el informe (Apéndice A) y las fichas de axiomas.
+### Dinámica y escalas
+
+- **\(c\):** velocidad máxima = una celda por ciclo (\(\ell_P/\Delta\tau\)).
+- **\(\mathcal{T}\) (tensión):** magnitud de esfuerzo del Espacio; entra en \(E=\mathcal{T}\,c^{2}\).
+- **\(P_0\):** presión de reposo de la red (fondo); las ondas se leen sobre \(\psi=P-P_0\).
+- **\(\sigma_{ij}\):** tensor de esfuerzos; regímenes (presión, \(h_+\), \(h_\times\), dipolos…) se leen como las cuatro fuerzas — reinterpretación operativa, no teoría validada.
+- **Tren de onda:** patrón \(+/-\) que avanza; en la consola, la **red elástica** (Eq. 6 leapfrog) es la demo EXACTA cara–cara; los trenes GPU continuos son PARCIALES.
+- **Lapso \(\alpha=\sqrt{P/P_0}\):** lectura didáctica de dilatación / horizonte análogo (Eq. 13–16).
+
+### Contraste y método
+
+- **F1–F6:** criterios de falsabilidad (isotropía, dispersión, Holometer, polarización GW, BMV, marco Lorentz/SME).
+- **Cota de consenso:** límite experimental aceptado; **no** es un «sí» a TUEP.
+- **Predicción TUEP:** número o escala que el formalismo propone (hipótesis); debe contrastarse con la cota. Si la UI marca *hueco*, aún no hay predicción propia cerrada.
+- **Lorentz efectivo:** SR como límite de onda larga (\(\lambda\gg\ell_P\)), no simetría fundamental de la red; lemas parciales (paridad / sin LIV lineal); emergencia 3D **abierta**.
+- **Diccionario SME:** mapa TUEP ↔ operadores del Standard-Model Extension; contrato experimental (P6), aún no teorema.
+- **EXACTO / PARCIAL / METÁFORA:** sellos de fidelidad de las sims (fórmula vs dibujo).
+- **SpaXium / Mágnum Astron:** fuentes o inspiración citadas; no son el nombre del formalismo ni marca del trabajo.
 
 ## Fórmulas
 
-Símbolos frecuentes (sin tipografía completa aún):
-
 $$
-c\equiv\frac{l_P}{\Delta\tau},\qquad E=\mathcal{T}\,c^{2},\qquad \dot{\mathbf{x}}_v=0.
+c\equiv\frac{\ell_P}{\Delta\tau},\qquad E=\mathcal{T}\,c^{2},\qquad \dot{\mathbf{x}}_v=0,\qquad \alpha=\sqrt{P/P_0}.
 $$
-
 
 ## Contraste con lo aceptado
 
 | Línea | Relación honesta |
 |-------|------------------|
-| Consenso experimental | Se respeta como contraste; TUEP no lo sustituye. |
-| Hipótesis TUEP | Se declara siempre como tal. |
+| Consenso experimental (SM+RG, cotas) | Se respeta como contraste; TUEP no lo sustituye. |
+| Hipótesis TUEP | Se declara siempre como tal; F1–F6 marcan cómo puede caer. |
+| Otras unificaciones (LQG, cuerdas, …) | Contraste geométrico/conceptual; no se afirma superioridad empírica. |
 
 ## Falsabilidad y riesgos
 
-- Ampliar con criterios F1–F6 cuando el texto deje de ser stub.
-- Riesgo de lectura: tomar este borrador como catálogo cerrado o como validación.
+- Usar este glosario junto a [F1–F6](apartados/11-falsabilidad-F1-F6.html) y [limitaciones](apartados/12-limitaciones-contraste.html).
+- Riesgo de lectura: tomar definiciones didácticas como catálogo cerrado o como validación.
 
 ## Referencias
 

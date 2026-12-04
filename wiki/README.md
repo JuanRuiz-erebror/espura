@@ -1,4 +1,4 @@
-# Wiki Espura / TUEP
+# Wiki TUEP / TUPS
 
 Fuente en Markdown (`wiki/`) → HTML estático (`web/wiki/`) + PDF por entrada + PDF completo (`web/wiki/pdf/`).
 

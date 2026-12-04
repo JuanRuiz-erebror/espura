@@ -13,6 +13,8 @@ La consola visual **debe** tomar ω, P_esp, strains, S, a(τ), etc. de este kern
 - Sello honesto: trenes/átomo = PARCIAL (ω/orbitales exactos; no cascada cara–cara)
 
 ## Siguiente (sin romper mallas)
-1. Átomo 3D: muestrear `hydrogenAmplitude` en más puntos del campo (hoy HUD exacto; nube aún estilo)
-2. AH: lapso α desde `lapseFromPressure` en el tick visual
-3. Propagación de onda como cadena de tensiones cara–cara (subir trenes hacia EXACTO)
+1. [hecho] Átomo 3D: ψ en 12 puntos + boost nube; más polos e⁻
+2. [hecho] AH: α=`lapseFromPressure` en tick (trenes + tinte celdas)
+3. [hecho] travel/radial/stand → leapfrog cara–cara (injectWaveTrain / Gaussian / Standing); coil = METÁFORA GPU
+4. [hecho] Cascada Planck + suelo bosque (pase 04/12/2026) — seguir afinando si hace falta
+5. Opcional: sincronizar vendor kernel en CI; más patrones (k_y, esférico 3D)

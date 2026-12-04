@@ -747,20 +747,21 @@ export function createCascadeWorld({ engine, world = null, atomField = null }) {
       const scDidactic = uPl > 0.008 ? 0.04 + (scFrame - 0.04) * Math.pow(uPl, 1.55) : 0;
       const sc = Math.min(scFrame * 1.05, Math.max(scPhys, scDidactic));
       out.planckScale = sc;
-      const planckOn = uPl > 0.008 && sc > 0.035;
+      const planckOn = uPl > 0.006 && sc > 0.028;
       if (planckOn) {
-        const fill = smooth(sc, 0.05, scFrame);
-        const op = 0.35 + 0.6 * fill;
+        const fill = smooth(sc, 0.04, scFrame);
+        // Más contraste temprano: la malla se lee antes de llenar el marco
+        const op = 0.48 + 0.5 * fill;
         world.setVisible(true);
         if (engine.world) engine.world.visible = true;
         if (Math.abs(op - lastOpacity) > 0.002) {
           world.setField({
             mode: FieldMode.WAVE_SERPENTINE,
-            amp: 1.6 + 3.8 * fill,
-            k: 0.95 + 1.15 * fill,
+            amp: 2.0 + 4.2 * fill,
+            k: 1.05 + 1.25 * fill,
             omega: 2.2 + 1.5 * fill,
             colorMode: 2,
-            opacity: Math.min(0.96, op),
+            opacity: Math.min(0.98, op),
             nuclear: 0,
           });
           lastOpacity = op;

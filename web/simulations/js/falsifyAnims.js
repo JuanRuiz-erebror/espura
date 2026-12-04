@@ -293,28 +293,35 @@ export function ficha(id, lang = "es") {
 export function fichaHtml(id, lang = "es") {
   const f = ficha(id, lang);
   const en = lang === "en";
+  const gapHint = /pending|Hueco|gap:|falt[ae]|A_\*.*3D|sin predicción|open gap/i.test(
+    f.pred
+  );
   const labels = en
     ? {
         efecto: "Effect sought",
         observable: "Observable",
-        cota: "Contrast bound",
-        pred: "TUEP prediction",
+        cota: "Consensus bound (not a TUPS yes)",
+        pred: gapHint
+          ? "TUPS prediction / open gap (hypothesis — not closed)"
+          : "TUPS prediction (hypothesis)",
         fallo: "Failure rule",
         como: "How to test",
       }
     : {
         efecto: "Efecto buscado",
         observable: "Observable",
-        cota: "Cota de contraste",
-        pred: "Predicción TUEP",
+        cota: "Cota de consenso (no es un sí a TUEP)",
+        pred: gapHint
+          ? "Predicción TUEP / hueco abierto (hipótesis — no cerrada)"
+          : "Predicción TUEP (hipótesis)",
         fallo: "Regla de fallo",
         como: "Cómo contrastar",
       };
   return `<dl class="falsify-ficha">
     <div><dt>${labels.efecto}</dt><dd>${f.efecto}</dd></div>
     <div><dt>${labels.observable}</dt><dd>${f.observable}</dd></div>
-    <div><dt>${labels.cota}</dt><dd>${f.cota}</dd></div>
-    <div><dt>${labels.pred}</dt><dd>${f.pred}</dd></div>
+    <div class="falsify-ficha__row--consensus"><dt>${labels.cota}</dt><dd>${f.cota}</dd></div>
+    <div class="falsify-ficha__row--pred"><dt>${labels.pred}</dt><dd>${f.pred}</dd></div>
     <div><dt>${labels.fallo}</dt><dd>${f.fallo}</dd></div>
     <div><dt>${labels.como}</dt><dd>${f.como}</dd></div>
   </dl>`;

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>PureSpace — Ondas en la red</title>
-  <meta name="description" content="Consola didáctica PureSpace / TUEP: malla esférica de disfenoides. Tres escalas de onda. Hipótesis formalizada, no validada." />
+  <title>TUEP — Ondas en la red</title>
+  <meta name="description" content="Consola didáctica TUEP/TUPS: malla esférica de disfenoides. Escalas de onda e hipótesis formalizada — no validación empírica." />
   <meta name="theme-color" content="#0a1016" />
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="../favicon.svg" />
@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../site-header.css?v=acad1" />
-  <link rel="stylesheet" href="panel.css?v=acad1" />
+  <link rel="stylesheet" href="panel.css?v=ui-more2" />
   <script>
     /* Modo embeber en la web pública (iframe): chrome mínimo + Visión Global */
     (function () {
@@ -170,7 +170,13 @@
         <p class="side-label" data-i18n="sims.side.now">Ahora</p>
         <h1 id="hud-title">Escala de Planck</h1>
         <p id="hud-here" class="hud-here">Aquí ves ondas de tensión en la red fija.</p>
-        <p id="hud-line" class="hud-line">Ondas de tensión · red fija</p>
+        <p id="hud-line" class="hud-line" hidden></p>
+        <button type="button" class="hud-more-btn" id="hud-more-btn" aria-expanded="false" aria-controls="hud-more" hidden>
+          Saber más
+        </button>
+        <div class="hud-more" id="hud-more" hidden>
+          <p class="hud-more__text" id="hud-more-text"></p>
+        </div>
       </header>
 
       <p class="color-strip" id="color-strip" aria-label="Colores">
@@ -179,8 +185,8 @@
         <span class="color-strip__item color-strip__item--mute">piezas fijas</span>
       </p>
 
-      <p class="tour-restart-row" id="tour-restart-row">
-        <button type="button" class="chip" id="tour-restart">Repetir tour</button>
+      <p class="tour-restart-row" id="tour-restart-row" hidden>
+        <button type="button" class="chip chip--quiet" id="tour-restart">Repetir tour</button>
       </p>
 
       <section class="side-section side-section--tour" id="sec-tour" hidden>
@@ -192,9 +198,9 @@
         </div>
       </section>
 
-      <section class="side-section side-section--doing" id="sec-doing">
-        <h2 class="side-label" data-i18n="sims.side.doing">En pantalla</h2>
-        <p class="sim-doing" id="sim-doing" aria-live="polite">—</p>
+      <!-- «En pantalla» absorbido en hud-here; bloque oculto a propósito -->
+      <section class="side-section side-section--doing" id="sec-doing" hidden>
+        <p class="sim-doing" id="sim-doing" aria-live="polite"></p>
       </section>
 
       <section class="side-section" id="sec-tools" hidden>
@@ -235,10 +241,10 @@
       <section class="side-section side-section--live" id="sec-live" hidden>
         <aside class="sim-live-eq" id="sim-live-eq" aria-label="Números en vivo" data-i18n-aria="sims.live.aria">
           <div class="sim-live-eq__head">
-            <p class="sim-live-eq__kicker" data-i18n="sims.live.kicker">Números en vivo</p>
-            <button type="button" class="live-fold-btn" id="live-fold-btn" aria-expanded="false" aria-controls="sim-live-eq-body">Ver detalle</button>
+            <p class="sim-live-eq__kicker" data-i18n="sims.live.kicker">Números</p>
+            <button type="button" class="live-fold-btn" id="live-fold-btn" aria-expanded="false" aria-controls="sim-live-eq-body">Detalle</button>
           </div>
-          <p class="sim-live-eq__hint" data-i18n="sims.live.hint">EXACTO = se calcula lo que ves. PARCIAL / METÁFORA = hay dibujo a propósito.</p>
+          <p class="sim-live-eq__hint" data-i18n="sims.live.hint" hidden>EXACTO = se calcula lo que ves. PARCIAL / METÁFORA = hay dibujo a propósito.</p>
           <div class="fidelity-seal" id="fidelity-seal" data-level="exact" role="button" tabindex="0" title="Mostrar u ocultar detalle">
             <span class="fidelity-seal__level" id="fidelity-level">EXACTO</span>
             <span class="fidelity-seal__title" id="fidelity-title">—</span>
@@ -250,12 +256,12 @@
         </aside>
       </section>
 
-      <section class="side-section side-section--legend" id="sec-legend">
-        <aside class="sim-legend" id="sim-legend" aria-label="Leyenda de la simulación" data-i18n-aria="sims.legend.aria">
-          <p class="sim-legend__kicker" data-i18n="sims.legend.kicker">Colores</p>
+      <!-- Leyenda larga retirada: colores van en #color-strip -->
+      <section class="side-section side-section--legend" id="sec-legend" hidden>
+        <aside class="sim-legend" id="sim-legend" hidden aria-label="Leyenda de la simulación" data-i18n-aria="sims.legend.aria">
           <p class="sim-legend__what" id="sim-legend-what"></p>
           <ul class="sim-legend__keys" id="sim-legend-keys"></ul>
-          <p class="sim-legend__note" id="sim-legend-note">Hipótesis TUEP · didáctico · no validado</p>
+          <p class="sim-legend__note" id="sim-legend-note"></p>
         </aside>
       </section>
     </aside>
@@ -273,6 +279,6 @@
 
   <script type="module" src="../site-header.js?v=gh-tab"></script>
   <script src="../i18n.js?v=guide3" defer></script>
-  <script type="module" src="js/main.js?v=vision-j1"></script>
+  <script type="module" src="js/main.js?v=ui-more2"></script>
 </body>
 </html>

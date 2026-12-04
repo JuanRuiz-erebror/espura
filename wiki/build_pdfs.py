@@ -41,7 +41,7 @@ FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
 FONT_ITAL = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Oblique.ttf"
 
-BANNER = "Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica."
+BANNER = "Estatus: hipótesis formalizada (TUEP / TUPS). No constituye validación empírica."
 
 COMBINED_NAME = "Espura_TUEP_Wiki_completa.pdf"
 
@@ -67,8 +67,15 @@ def _png_size(path: Path) -> tuple[int, int]:
 
 _GLYPH_FIX = str.maketrans(
     {
+        # Mathematical script / italic letters missing in DejaVu
         "\U0001d49e": "C",  # 𝒞
         "\U0001d4af": "T",  # 𝒯
+        "\U0001d4c1": "ℓ",  # 𝓁 → ℓ (presente en DejaVu)
+        "\U0001d4b3": "P",  # 𝒫
+        "\U0001d4ae": "S",  # 𝒮
+        "\U0001d4a2": "G",  # 𝒢
+        "\U0001d4a9": "N",  # 𝒩
+        "\U0001d4b0": "U",  # 𝒰
         "\u27c2": "⊥",  # ⟂ → ⊥ (DejaVu)
         "\u22a5": "⊥",
     }
@@ -204,7 +211,7 @@ class WikiPDF(FPDF):
         self.set_font("Body", "", 8)
         self.set_text_color(110, 120, 130)
         label = self.page_label or "wiki"
-        self.cell(0, 8, f"Espura / TUEP · wiki · {label} · {self.page_no()}", align="C")
+        self.cell(0, 8, f"TUEP / TUPS · wiki · {label} · {self.page_no()}", align="C")
 
     def header_banner(self):
         if not self.show_banner_every_page and not self._first_content:
@@ -422,7 +429,7 @@ def build_combined(lang: str, entries: list) -> Path:
     pdf.add_page()
     pdf.set_font("Body", "B", 22)
     pdf.ln(28)
-    pdf.multi_cell(0, 10, "Espura / TUEP", align="C")
+    pdf.multi_cell(0, 10, "TUEP / TUPS", align="C")
     pdf.ln(4)
     pdf.set_font("Body", "B", 14)
     title = "Wiki completa" if lang == "es" else "Complete wiki"

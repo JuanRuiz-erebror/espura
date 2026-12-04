@@ -11,6 +11,7 @@ import {
   injectGaussian,
   injectUnderpressure,
   injectWaveTrain,
+  injectStandingWave,
   stepElasticDisphenoid,
   pressureStats,
   pressureRadius,
@@ -25,6 +26,7 @@ const FRAMES_PER_STEP = 8;
 
 /** @typedef {"local" | "train"} ElasticDrive */
 /** @typedef {"over" | "under"} ElasticPulse */
+/** @typedef {"train" | "radial" | "standing"} ElasticPattern */
 
 /**
  * ① cerca · ② media · ③ amplia (~3000 celdas, tramo de tren largo)
@@ -63,6 +65,8 @@ export function createElasticDisphenoidSim(engine) {
   let drive = "train";
   /** @type {ElasticPulse} */
   let pulseMode = "over";
+  /** @type {ElasticPattern} */
+  let pattern = "train";
   let scaleKey = 4;
   let alive = false;
   let lastLive = null;
@@ -338,26 +342,26 @@ export function createElasticDisphenoidSim(engine) {
 
   function reseed() {
     if (!field) return;
-    if (drive === "train") {
+    const sign = pulseMode === "under" ? -1 : 1;
+    if (pattern === "standing") {
+      const width = scaleKey <= 2 ? 1.6 : scaleKey <= 4 ? 3.6 : 8.0;
+      const amp = scaleKey <= 2 ? 1.25 : scaleKey <= 4 ? 1.65 : 2.1;
+      const cycles = scaleKey <= 2 ? 1.4 : scaleKey <= 4 ? 2.4 : 4.2;
+      injectStandingWave(field, { cycles, amp, width, sign });
+      drive = "train"; // lectura HUD: hay ω/k
+    } else if (pattern === "radial" || drive === "local") {
+      const width = scaleKey <= 2 ? 1.1 : scaleKey <= 4 ? 1.8 : 2.8;
+      const amp = scaleKey >= 6 ? 1.7 : 1.25;
+      if (pulseMode === "under") injectUnderpressure(field, { width, amp });
+      else injectGaussian(field, { width, amp });
+      drive = "local";
+    } else {
+      // train / travel — cúmulo → tren cara–cara
       const width = scaleKey <= 2 ? 1.2 : scaleKey <= 4 ? 3.2 : 7.2;
       const amp = scaleKey <= 2 ? 1.35 : scaleKey <= 4 ? 1.75 : 2.35;
       const cycles = scaleKey <= 2 ? 1.2 : scaleKey <= 4 ? 2.6 : 6.0;
-      injectWaveTrain(field, {
-        cycles,
-        amp,
-        width,
-        sign: pulseMode === "under" ? -1 : 1,
-      });
-    } else if (pulseMode === "under") {
-      injectUnderpressure(field, {
-        width: scaleKey <= 2 ? 1.1 : scaleKey <= 4 ? 1.8 : 2.8,
-        amp: scaleKey >= 6 ? 1.7 : 1.25,
-      });
-    } else {
-      injectGaussian(field, {
-        width: scaleKey <= 2 ? 1.1 : scaleKey <= 4 ? 1.8 : 2.8,
-        amp: scaleKey >= 6 ? 1.7 : 1.25,
-      });
+      injectWaveTrain(field, { cycles, amp, width, sign });
+      drive = "train";
     }
     paintPeak = 1e-6;
     for (let i = 0; i < field.n; i++) {
@@ -403,6 +407,7 @@ export function createElasticDisphenoidSim(engine) {
       nBoundary: field.nBoundary,
       pulseMode,
       drive,
+      pattern,
       scaleKey,
       layers: (SCALE_PRESETS[scaleKey] || SCALE_PRESETS[4]).layers,
       nFlux: fluxArrows.length,
@@ -420,13 +425,23 @@ export function createElasticDisphenoidSim(engine) {
      *   layers?: number,
      *   pulse?: ElasticPulse,
      *   drive?: ElasticDrive,
+     *   pattern?: ElasticPattern,
      *   scale?: 2|4|6,
      *   camera?: boolean,
      * }} [opts]
      */
-    show({ layers, pulse = "over", drive: d = "train", scale = 4, camera = true } = {}) {
+    show({
+      layers,
+      pulse = "over",
+      drive: d = "train",
+      pattern: pat = "train",
+      scale = 4,
+      camera = true,
+    } = {}) {
       pulseMode = pulse === "under" ? "under" : "over";
-      drive = d === "local" ? "local" : "train";
+      pattern = pat === "radial" || pat === "standing" ? pat : "train";
+      drive =
+        pattern === "radial" ? "local" : pattern === "standing" ? "train" : d === "local" ? "local" : "train";
       scaleKey = scale === 2 || scale === 6 ? scale : 4;
       const L = layers ?? (SCALE_PRESETS[scaleKey] || SCALE_PRESETS[4]).layers;
       frameAcc = 0;
@@ -455,6 +470,14 @@ export function createElasticDisphenoidSim(engine) {
     },
     setDrive(mode) {
       drive = mode === "local" ? "local" : "train";
+      // El chip Red elástica controla train/local; alinea pattern
+      if (pattern !== "standing") pattern = drive === "local" ? "radial" : "train";
+      if (alive) reseed();
+      lastLive = getLive();
+    },
+    /** @param {ElasticPattern} p */
+    setPattern(p) {
+      pattern = p === "radial" || p === "standing" ? p : "train";
       if (alive) reseed();
       lastLive = getLive();
     },

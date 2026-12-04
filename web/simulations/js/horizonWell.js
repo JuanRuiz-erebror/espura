@@ -782,11 +782,12 @@ void main() {
         const warm = ten > 0.12;
         const cool = ten < -0.12;
         // Tensión de fondo: α→0 cerca de la barra → tinte más denso
+        // α del kernel en cada celda → tinte de congelación (tick visual acoplado)
         const aCell = lapseAt(triCenters[i].y);
         const stress = 1 - aCell;
-        let r = 0.18 + 0.1 * stress;
-        let g = 0.32 + 0.04 * stress;
-        let b = 0.38 - 0.08 * stress;
+        let r = 0.16 + 0.18 * stress;
+        let g = 0.3 + 0.06 * stress;
+        let b = 0.36 + 0.22 * stress;
         if (warm) {
           const u = Math.min(1, ten);
           r = 0.28 + 0.62 * u;
