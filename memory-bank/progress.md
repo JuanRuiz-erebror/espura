@@ -107,7 +107,7 @@
 - [x] Wiki EN: mismo pase de voz que ES (04/12/2026)
 - [x] Copy pública sin PureSpace (search/sims/uni.t5/F1–F6 cota≠pred); PDFs wiki banner TUEP/TUPS
 - [x] Glosario complete + PDF `\ell`/𝒯 + one-pagers/firma sin PureSpace + §07–12 contraste + Lorentz post-P6 UI (04/12/2026)
-- [ ] Push + redeploy Vercel — commit local `9e4e178` listo; falta auth GitHub/SSH en este entorno
+- [ ] Push + redeploy Vercel — commit local `f0c4ef2` listo; falta auth GitHub/SSH en este entorno
 - [ ] Propagar renombre de ficheros PDF legacy `Espura_*` / dominio si se pide (títulos ya TUEP/TUPS)
 - [ ] Envío manual del pack outreach (gmail; no automatizar spam)
 - [ ] Ampliar informe (BN, materia oscura) si se pide

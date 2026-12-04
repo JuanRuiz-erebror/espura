@@ -51,6 +51,6 @@
 - Cascada / Planck / Amazonia / filamento / export Blender: ver historial en progress.
 
 ## Siguiente
-1. `git push` + redeploy Vercel (commit `9e4e178` local; sin credenciales GitHub aquí)
+1. `git push` + redeploy Vercel (commit `f0c4ef2` local; sin credenciales GitHub aquí)
 2. Outbox outreach solo con OK humano
 3. Demostración fina χ=0 / A_L / diccionario SME (post-P6)
