@@ -10,7 +10,7 @@ function searchLabels(lang) {
   return lang === "en"
     ? {
         placeholder: "Search wiki, FAQ…",
-        aria: "Search Espura",
+        aria: "Search PureSpace",
         empty: "No matches",
         hint: "Type to search",
         wiki: "Wiki",
@@ -20,7 +20,7 @@ function searchLabels(lang) {
       }
     : {
         placeholder: "Buscar wiki, FAQ…",
-        aria: "Buscar en Espura",
+        aria: "Buscar en PureSpace",
         empty: "Sin resultados",
         hint: "Escribe para buscar",
         wiki: "Wiki",

@@ -38,10 +38,10 @@ from lib_md import load_meta_yaml, md_to_html, parse_frontmatter  # noqa: E402
 UI = {
     "es": {
         "html_lang": "es",
-        "meta_desc": "Wiki Espura / TUEP: {title}. Hipótesis formalizada; no validación empírica.",
-        "hub_desc": "Wiki didáctica de Espura / TUEP: axiomas, apartados y contraste con la física aceptada (Modelo Estándar, RG, experimentos).",
-        "hub_title": "Wiki Espura — TUEP",
-        "hub_h1": "Wiki Espura",
+        "meta_desc": "Wiki PureSpace / TUEP: {title}. Hipótesis formalizada; no validación empírica.",
+        "hub_desc": "Wiki didáctica de PureSpace / TUEP: axiomas, apartados y contraste con la física aceptada (Modelo Estándar, RG, experimentos).",
+        "hub_title": "Wiki PureSpace — TUEP",
+        "hub_h1": "Wiki PureSpace",
         "hub_kicker": "Teoría Unificada del Espacio Puro",
         "hub_lede": "Sigue el camino de la izquierda, de lo más básico a lo completo. Cada página empieza en lenguaje sencillo; el detalle técnico viene después. Hipótesis formalizada — no validación empírica.",
         "menu": "Abrir índice",
@@ -73,11 +73,11 @@ UI = {
     },
     "en": {
         "html_lang": "en",
-        "meta_desc": "Espura / TUEP wiki: {title}. Formalized hypothesis; not empirical validation.",
-        "hub_desc": "Didactic Espura / TUEP wiki: axioms, sections, and contrast with accepted physics (Standard Model, GR, experiments).",
-        "hub_title": "Espura Wiki — TUEP",
-        "hub_h1": "Espura Wiki",
-        "hub_kicker": "Unified Theory of Pure Space",
+        "meta_desc": "PureSpace / TUPS wiki: {title}. Formalized hypothesis; not empirical validation.",
+        "hub_desc": "Didactic PureSpace / TUPS wiki: axioms, sections, and contrast with accepted physics (Standard Model, GR, experiments).",
+        "hub_title": "PureSpace Wiki — TUPS",
+        "hub_h1": "PureSpace Wiki",
+        "hub_kicker": "Theory of Unified Pure Space",
         "hub_lede": "Follow the left path from the basics to the full picture. Every page starts in plain language; technical detail comes later. Formalized hypothesis — not empirical validation.",
         "menu": "Open index",
         "landing": "Home",
@@ -353,7 +353,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{title} — Wiki Espura</title>
+  <title>{title} — Wiki PureSpace</title>
   <meta name="description" content="{meta_desc}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

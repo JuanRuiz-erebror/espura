@@ -10,33 +10,32 @@ demo: wave
 
 # 04 · Ondas hertzianas
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
 
 ## La idea simple
 
-¿Qué es la luz si lo único que existe es el Espacio? La respuesta de Espura es sencilla de imaginar: **luz es el propio Espacio temblando de una forma muy concreta**. Piensa en una cuerda tensa: si la sacudes, un pulso corre por ella, pero la cuerda no se va con él. Con la luz, la «cuerda» es la red de celdas del Espacio, y lo que corre es un patrón rítmico de tensión (+) y distensión (−).
+¿Qué es la luz si lo único que existe es el Espacio? En PureSpace / TUEP la respuesta se imagina así: **luz es el propio Espacio temblando de una forma concreta**. En una cuerda tensa, el pulso corre y la cuerda se queda; aquí la «cuerda» es la red de celdas y lo que corre es un patrón rítmico de tensión y distensión.
 
-Ese temblor es **transversal**: oscila de lado respecto de la dirección en que avanza, igual que una cuerda sacudida arriba y abajo mientras el pulso va hacia delante. Eso encaja con que la luz real tenga dos polarizaciones. Y avanza siempre a la velocidad máxima de la red, $c$, la que ya apareció en el apartado anterior.
+Ese temblor es **transversal**: oscila de lado respecto de la dirección en que avanza, como una cuerda sacudida arriba y abajo mientras el pulso va hacia delante. Encaja con las dos polarizaciones de la luz real. Y avanza a la velocidad máxima de la red — la del apartado anterior.
 
-Un **fotón** no sería una bolita aparte, sino un **paquete de ciclos**, un «tren» finito de oscilaciones. Y cuando un átomo emite luz, libera tensión que tenía confinada y la convierte en ese tren libre. Todo esto es una **relectura** de lo que ya describen Maxwell y la electrodinámica cuántica; aún no se derivan sus ecuaciones desde la red.
+Un **fotón** no sería una bolita aparte, sino un **paquete de ciclos**, un tren finito de oscilaciones. Cuando un átomo emite, libera tensión que tenía confinada y la convierte en ese tren libre. Todo esto es una **relectura** de lo que ya describen Maxwell y la electrodinámica cuántica; aún no se derivan sus ecuaciones desde la red.
 
 ## En una mirada
 
-- **Qué es:** una onda hertziana (luz, radio…) es una excitación **transversal (dipolar, espín 1)** de $\sigma_{ij}$ que propaga tensión (+) / distensión (−) a velocidad $c$ por una cadena de caras.
-- **Qué no es:** «algo que viaja por el vacío»; es distensión–compresión rítmica del Espacio, con vértices inmóviles.
-- **Fotón:** paquete de $N$ ciclos (tren finito), $E_\gamma=h\nu=\mathcal T_\gamma c^2$, con $\nu=1/(N\Delta\tau)$ — no bolita de luz.
-- **Emisión atómica:** tensión confinada (batido entre orbitales) que se libera como tren libre; $\nu=(E_i-E_f)/h$, como en Bohr–Einstein.
-- **Vs orbital:** el tren **viaja**; el nudo/orbital **se queda** (mismo Espacio, otro régimen). FAQ landing q30–q32.
-- **Rejilla / doble rendija:** prueban **onda** (interferencia), no «solo onda y nada más»; con fotones sueltos hay impactos localizados (dualidad MQ). FAQ q34.
-- **Estatus:** reinterpretación ontológica; **no** se han derivado Maxwell, la carga ni el grupo $U(1)$.
+- Luz o radio serían un **temblor transversal** del Espacio que pasa de cara en cara a la velocidad máxima de la red.
+- No es «algo que viaja por el vacío»: es compresión y distensión rítmicas, con vértices quietos.
+- Un fotón sería un **tren finito** de esos ciclos, no una bolita de luz.
+- En la emisión atómica, tensión confinada (entre orbitales) se libera como tren libre; la frecuencia sigue la diferencia de energías, como en Bohr–Einstein.
+- El tren **viaja**; el nudo u orbital **se queda** — mismo Espacio, otro régimen. FAQ landing q30–q32.
+- Rejilla y doble rendija muestran **interferencia** (comportamiento de onda); con fotones sueltos siguen apareciendo impactos localizados (dualidad). FAQ q34.
+- Estatus: reinterpretación. Aún no se han derivado Maxwell, la carga ni el grupo gauge habitual.
 
 ## Dónde encaja en el camino
 
-El **03** dio la regla de evolución y mostró que las perturbaciones viajan como cascadas a velocidad máxima $c$. Este apartado toma el **modo transversal** de esa dinámica y le pone nombre: la luz. Es el primer fenómeno «reconocible» que sale del tablero en movimiento.
+El **03** dio la regla de evolución y mostró que las perturbaciones viajan en cascada a la velocidad máxima. Este apartado toma el **modo transversal** y le pone nombre: la luz. Es el primer fenómeno reconocible que sale del tablero en movimiento.
 
-Lo que prepara: el **05** estudia el caso opuesto de la misma regla: en vez de tensión que viaja, tensión que **se queda atrapada** en nudos (materia). Y el **06** reunirá ambas, la que viaja y la que se queda, bajo una sola ecuación.
+Lo que prepara: el **05** mira el caso opuesto — tensión que **queda atrapada** en nudos (materia). El **06** reunirá ambas bajo una sola ecuación.
 
-Hilo del camino: 01 geometría de celdas → 02 área/volumen cuantizados → 03 dinámica de tensión → **04 ondas de luz** → 05 nudos de materia → 06 ecuación maestra $E=\mathcal T c^2$.
 
 ## Desarrollo
 

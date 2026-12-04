@@ -9,27 +9,27 @@ demo: mesh
 
 # Axioma II · Disfenoides rígidos
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica. La realizabilidad **geométrica** de la teselación está demostrada; su viabilidad **física** no lo está.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica. La realizabilidad **geométrica** de la teselación está demostrada; su viabilidad **física** no lo está.
 
 ## La idea simple
 
-Si el Espacio es una única sustancia, ¿tiene «grano»? Piensa en un muro de ladrillos iguales: de lejos es una superficie lisa, de cerca ves las piezas. TUEP propone que, a una escala diminuta (la escala de Planck), el Espacio está formado por piezas **idénticas** llamadas **disfenoides**: pequeños bloques de cuatro caras triangulares que encajan cara con cara y arista con arista, llenando todo el espacio.
+Si el Espacio es una sola sustancia, ¿tiene grano? De lejos un muro parece liso; de cerca ves los ladrillos. TUEP propone que, a la escala de Planck, el Espacio está hecho de piezas idénticas —**disfenoides**—: bloques de cuatro caras triangulares que encajan cara con cara y arista con arista.
 
-Lo más importante es que **las piezas no se mueven ni se deforman**. La malla es como un muro cuyos ladrillos están soldados en su sitio. Lo que cambia es cuán «apretadas» o «relajadas» están las caras y las aristas. Es como la ola que hace el público en un estadio: nadie se levanta de su sitio para viajar, y aun así la ola recorre toda la grada.
+Lo decisivo: **las piezas no se mueven ni se deforman**. Quedan fijas. Lo que cambia es cuán apretadas o relajadas están las caras y las aristas — como la ola del público en un estadio: nadie abandona su asiento y, aun así, la ola recorre la grada.
 
-Así se separan dos cosas: el **soporte**, que es fijo, y el **contenido**, que es la tensión que va cambiando sobre él. Casi todo lo que vendrá después (luz, materia, gravedad) es una historia sobre cómo se reparte esa tensión.
+Así se separan el **soporte** (fijo) y el **contenido** (la tensión que cambia). Luz, materia y gravedad serán, más adelante, historias sobre esa tensión.
 
 ## En una mirada
 
-- El Espacio está hecho de **piezas iguales** (disfenoides) que encajan entre sí.
-- Las piezas están **fijas**: la malla no se estira ni se mueve.
-- Lo que cambia es la **tensión** (más apretado, más relajado) en caras y aristas.
-- Es la respuesta a «¿con qué ladrillos se construye el Espacio?».
-- Está demostrado que estas piezas **caben geométricamente**; que la naturaleza funcione así no está demostrado.
+- El Espacio estaría hecho de **piezas iguales** (disfenoides) que encajan entre sí.
+- Esas piezas están **fijas**: la malla no se estira ni se mueve.
+- Lo que cambia es la **tensión** en caras y aristas (más apretado / más relajado).
+- Responde a: ¿con qué ladrillos se construye el Espacio?
+- Está demostrado que estas piezas **caben en geometría euclídea**; que la naturaleza funcione así **no** está demostrado.
 
 ## Dónde encaja en el camino
 
-Ya sabes por el Axioma I que todo es Espacio. Este axioma añade la **estructura**: el Espacio se compone de celdas rígidas e iguales. Lo que sigue (Axiomas III y IV) explica cómo cambia esa malla sin necesitar un «tiempo» geométrico. Recuerda el hilo: **Espacio → celdas → solo tensión → luz, materia y gravedad**; aquí estamos en el paso «celdas».
+El Axioma I dijo que todo es Espacio. Aquí se añade la estructura: celdas rígidas e iguales. Los axiomas siguientes explican cómo cambia esa malla sin tratar el tiempo como una dimensión física más.
 
 ## Enunciado
 
@@ -47,24 +47,14 @@ $$
 
 ## Desarrollo
 
-### Primero en palabras claras
-
-Tres ideas para quedarte, antes de cualquier geometría:
-
-- **Piezas iguales que encajan:** un solo tipo de ladrillo, repetido, que rellena todo.
-- **Malla fija:** los vértices no se desplazan; es la regla de oro de las simulaciones del proyecto.
-- **Tensión sobre la malla:** lo que «pasa» en el universo es el cambio de tensión en las caras y aristas, no el movimiento de las piezas.
-
-La demo `mesh` de la consola de simulaciones muestra justo esto. Los ángulos y el vocabulario de panales aparecen más abajo; la primera vez puedes saltártelos.
-
-### El argumento, paso a paso
-
-El Axioma I dice que el Espacio es la única sustancia. Para hablar de tensiones, volúmenes y propagación a escala mínima hace falta una **estructura**: un conjunto de piezas elementales idénticas que se acoplan entre sí. TUEP elige el **disfenoides tetragonal**: un poliedro de 4 vértices, 6 aristas y 4 caras triangulares congruentes. Es el 3-símplex mínimo (menor número de vértices y caras que encierra un volumen).
+Para hablar de tensiones y propagación a escala mínima hace falta una estructura: piezas elementales idénticas acopladas entre sí. TUEP elige el **disfenoides tetragonal** (cuatro vértices, seis aristas, cuatro caras triangulares). Es la pieza más simple que encierra volumen en tres dimensiones.
 
 Dos ideas centrales:
 
-1. **Teselación cerrada.** Cada cara interior pertenece exactamente a dos celdas; la tensión pasa de una celda a otra a través de la cara compartida. Nunca atraviesa «nada».
-2. **Rigidez.** La malla no se estira ni se comprime. La dinámica es un **campo de tensión sobre una malla fija**: una onda es una cascada de activación (+)↔(−) de caras y aristas, no el desplazamiento de vértices. La «cizalladura» del Axioma VI es un patrón anisotrópico de tensión con geometría fija.
+1. **Teselación cerrada.** Cada cara interior pertenece a exactamente dos celdas; la tensión pasa de una a otra por esa cara compartida, nunca a través de «nada».
+2. **Rigidez.** La malla no se estira. Una onda es un relevo de tensión (+) / distensión (−) entre vecinos, no el desplazamiento de vértices. La demo `mesh` de la consola muestra esa malla fija.
+
+Los ángulos y el vocabulario de panales vienen a continuación; en la primera lectura puedes saltarlos.
 
 ### Por qué no un tetraedro regular
 
@@ -188,7 +178,7 @@ Rigidez: \(\dot{\mathbf{x}}_v=0\). La dinámica se describe con \(\psi_i(\tau)\)
 
 ## Referencias
 
-- Informe científico Espura / TUEP v3, §3 (Axioma II), §4 (demostración geométrica; Teoremas 1–2; Eq. 2), §5 (Eq. 3–4), §14.
+- Informe Científico General PureSpace / TUEP, §3 (Axioma II), §4 (demostración geométrica; Teoremas 1–2), §5, §14.
 - Memoria técnica: `studies/defense/axiomas/II-disfenoides/memoria.md`.
 - Literatura de panales: tetragonal disphenoid honeycomb (isohedral); Sommerville / Hill; tetraedros de Kuhn (ortosquemas).
 - LQG: operadores de área y volumen (referencias en Apéndice E del informe).

@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>01 · Geometría del disfenoides — Wiki Espura</title>
-  <meta name="description" content="Wiki Espura / TUEP: 01 · Geometría del disfenoides. Hipótesis formalizada; no validación empírica." />
+  <title>01 · Geometría del disfenoides — Wiki PureSpace</title>
+  <meta name="description" content="Wiki PureSpace / TUEP: 01 · Geometría del disfenoides. Hipótesis formalizada; no validación empírica." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <link rel="stylesheet" href="../../site-header.css" />
-  <link rel="stylesheet" href="../css/wiki.css?v=9e802ef16a" />
+  <link rel="stylesheet" href="../css/wiki.css?v=435075bc40" />
     <script type="importmap">
   {
     "imports": {
@@ -67,8 +67,8 @@
 <li><a href="eter-michelson-morley.html">Éter clásico y Michelson–Morley</a></li>
 <li><a href="velocidad-luz-relatividad.html">c y relatividad (lo medido vs TUEP)</a></li>
 <li><a href="masa-energia.html">E = mc² y la ecuación maestra</a></li>
-<li><a href="comparacion-espura-modelo-estandar.html">Comparación Espura ↔ Modelo Estándar</a></li>
-<li><a href="correlacion-newton-planck-maxwell-einstein.html">Correlación Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Comparación PureSpace ↔ Modelo Estándar</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Correlación PureSpace ↔ Newton · Planck · Maxwell · Einstein</a></li>
 <li><a href="constantes-h-G-ellP.html">Constantes h, G, ℓ_P en TUEP</a></li>
 <li><a href="modelo-estandar-gravedad.html">Modelo Estándar + gravedad (problema abierto)</a></li>
 <li><a href="bell-correlaciones.html">Bell y correlaciones</a></li>
@@ -106,24 +106,23 @@
           <p class="wiki-report">Informe canónico: §4</p>
         </header>
         <div class="wiki-body">
-          <blockquote class="status-banner">Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.</blockquote>
+          <blockquote class="status-banner">Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.</blockquote>
 <h2 id="la-idea-simple">La idea simple</h2>
-<p>Imagina que quieres embaldosar el suelo, pero en tres dimensiones: llenar una habitación entera con bloques idénticos, sin dejar rendijas y sin que dos bloques se pisen. La pregunta de este apartado es muy concreta: <strong>¿qué forma de bloque sirve?</strong> La respuesta intuitiva (la pirámide de cuatro caras perfectamente iguales) parece la candidata obvia, pero al apilarla alrededor de una arista siempre queda una pequeña rendija. Es como intentar cerrar un abanico de cinco gajos cuando necesitas un poco más.</p>
-<p>Existe, sin embargo, un bloque de cuatro caras que sí encaja exactamente: el <strong>disfenoides tetragonal</strong>. Sus caras son cuatro triángulos iguales entre sí (isósceles, algo «achatados»), y los ángulos entre caras valen justo lo necesario para sumar una vuelta completa alrededor de cada arista. Es la pieza con la que Espura propone pensar el Espacio: una malla de celdas todas iguales, pegadas cara con cara y arista con arista.</p>
-<p>Lo más importante para el resto del camino: esa malla es <strong>rígida</strong>. Los vértices no se mueven nunca. Lo que cambia con el tiempo no es la forma de la red, sino cuán «tensas» o «distendidas» están sus celdas, como una trama de cuerda fija sobre la que se propagan temblores. Aquí solo hacemos geometría elemental, que puedes comprobar con lápiz y papel. Que la naturaleza use de verdad esta red a escala de Planck es una <strong>hipótesis</strong>, sin respaldo empírico.</p>
+<p>Imagina embaldosar no un suelo, sino una habitación entera: bloques idénticos, sin rendijas y sin que dos se pisen. ¿Qué forma sirve? La pirámide de cuatro caras iguales parece la respuesta obvia, pero al apilar cinco alrededor de una arista siempre queda un hueco pequeño: como cerrar un abanico al que le falta un gajo.</p>
+<p>Hay otra pieza de cuatro caras que sí encaja: el <strong>disfenoides tetragonal</strong>. Sus caras son cuatro triángulos iguales (isósceles, un poco «achatados») y los ángulos entre caras suman justo una vuelta completa en cada arista. PureSpace / TUEP propone pensar el Espacio como una malla de esas celdas, pegadas cara con cara y arista con arista.</p>
+<p>Lo decisivo para lo que sigue: la malla es <strong>rígida</strong>. Los vértices no se mueven. Lo que cambia no es la forma de la red, sino cuán tensa o distendida está cada celda — como una trama de cuerda fija por la que pasan temblores. Aquí solo hay geometría elemental, comprobable con lápiz y papel. Que la naturaleza use esta red a escala de Planck es una <strong>hipótesis</strong>, sin respaldo empírico.</p>
 <h2 id="en-una-mirada">En una mirada</h2>
 <ul>
-<li>- <strong>Problema:</strong> hallar un único bloque que llene el espacio euclidiano sin rendijas ni solapes.</li>
-<li>- <strong>Lo que no sirve:</strong> el tetraedro regular. Cinco copias alrededor de una arista dejan un hueco de $\approx 7{,}356^\circ$ (diedro $\arccos(1/3)\approx 70{,}5288^\circ$); seis se solapan.</li>
-<li>- <strong>Lo que sí sirve:</strong> el disfenoides tetragonal, con 4 caras isósceles iguales y diedros de $90^\circ$ y $60^\circ$ que cierran $360^\circ$ en cada arista.</li>
-<li>- <strong>Consecuencia para TUEP:</strong> el Axioma II (un solo ladrillo, acoplado cara–cara y arista–arista) es <strong>geométricamente realizable</strong>.</li>
-<li>- <strong>Malla rígida</strong> ($\dot{\mathbf x}_v=0$): toda la dinámica posterior (03–10) es tensión (+) / distensión (−) sobre esta red fija.</li>
-<li>- <strong>Estatus:</strong> resultado de geometría comprobable; que la naturaleza lo use es hipótesis.</li>
+<li>Buscamos <strong>un solo tipo de bloque</strong> que llene el espacio sin huecos ni solapes.</li>
+<li>El tetraedro regular <strong>no sirve</strong>: cinco alrededor de una arista dejan rendija; seis se pisan.</li>
+<li>El <strong>disfenoides tetragonal</strong> sí cierra: cuatro caras iguales y ángulos entre caras que suman una vuelta completa.</li>
+<li>Eso hace <strong>posible</strong> el Axioma II (un ladrillo, acoplado cara–cara y arista–arista).</li>
+<li>La malla queda <strong>rígida</strong>: lo que cambia después es tensión y distensión, no la forma de la red.</li>
+<li>La geometría se puede comprobar; que la naturaleza la use sigue siendo hipótesis.</li>
 </ul>
 <h2 id="dónde-encaja-en-el-camino">Dónde encaja en el camino</h2>
-<p>Es el <strong>primer escalón</strong> tras los axiomas. Los Axiomas <a href="../axiomas/I-sustancialidad.md">I</a> y <a href="../axiomas/II-disfenoides.md">II</a> dicen <em>qué</em> hay (una sola sustancia, el Espacio, partida en celdas idénticas); este apartado responde <em>cómo puede ser esa celda</em> de forma consistente. Todavía no hay fuerzas, partículas ni luz: solo el tablero. Sobre tetraedros en LQG/Regge/CDT frente al disfenoides rígido de TUEP: <a href="tetraedros-gravedad-cuantica.html">Tetraedros en gravedad cuántica</a>.</p>
-<p>Lo que prepara: el <strong>02</strong> pondrá números discretos al tamaño de las caras y de las celdas, y el <strong>03</strong> hará «jugar» a esas celdas con reglas de tensión. Sin esta geometría, los apartados siguientes no tendrían dónde ocurrir.</p>
-<p>Hilo del camino: <strong>01 geometría de celdas</strong> → 02 área/volumen cuantizados → 03 dinámica de tensión → 04 ondas de luz → 05 nudos de materia → 06 ecuación maestra $E=\mathcal T c^2$.</p>
+<p>Es el <strong>primer escalón</strong> tras los axiomas. Los Axiomas <a href="../axiomas/I-sustancialidad.md">I</a> y <a href="../axiomas/II-disfenoides.md">II</a> dicen <em>qué</em> hay (una sola sustancia, el Espacio, en celdas idénticas); este apartado responde <em>cómo puede ser esa celda</em> sin contradicción. Todavía no hay fuerzas, partículas ni luz: solo el tablero. Sobre tetraedros en LQG/Regge/CDT frente al disfenoides rígido de TUEP: <a href="tetraedros-gravedad-cuantica.html">Tetraedros en gravedad cuántica</a>.</p>
+<p>Lo que prepara: el <strong>02</strong> pone números discretos al tamaño de caras y celdas; el <strong>03</strong> hace jugar a esas celdas con reglas de tensión. Sin esta geometría, lo que sigue no tendría dónde ocurrir.</p>
 <h2 id="desarrollo">Desarrollo</h2>
 <h3 id="1-el-problema-ontológico-y-su-traducción-geométrica">1. El problema ontológico y su traducción geométrica</h3>
 <p>El Axioma I (sustancialidad única) exige que el Espacio sea la única sustancia, sin vacío absoluto; el Axioma II pide que, a escala $\ell_P$, esté partido en <strong>celdas idénticas</strong> acopladas sin huecos ni solapes. Esa aspiración ontológica («un solo ladrillo») se traduce en una pregunta geométrica precisa:</p>
@@ -147,8 +146,8 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 <p>No hay valor entero $n$ con $n\theta=360^\circ$ (porque $\theta/\pi$ es irracional, resultado clásico; el informe se apoya solo en la inspección de $n=5,6$). No existe deformación continua que cierre el hueco <strong>conservando la regularidad</strong>. De ahí el <strong>Teorema 1</strong> del informe: el tetraedro regular no admite un panal euclidiano monohedral.</p>
 <p>Dos notas de contexto histórico y geométrico, que no son parte del formalismo TUEP pero ayudan a situar el resultado:</p>
 <ul>
-<li>- Aristóteles creyó que el tetraedro regular llenaba el espacio; es un error clásico, hoy bien conocido.</li>
-<li>- Los 5 tetraedros alrededor de una arista <strong>sí cierran</strong> en curvatura positiva: son el caso del politopo $\{3,3,5\}$ (600-celdas) sobre la 3-esfera $S^3$. En $\mathbb{R}^3$ plano ese cierre es imposible. Esto es coherente con que la malla de TUEP sea <strong>plana</strong> y no necesite curvatura geométrica para existir: la «curvatura» efectiva aparece como gradiente de presión (apartado 08), no como deformación de la red.</li>
+<li>Aristóteles creyó que el tetraedro regular llenaba el espacio; es un error clásico, hoy bien conocido.</li>
+<li>Los 5 tetraedros alrededor de una arista <strong>sí cierran</strong> en curvatura positiva: son el caso del politopo $\{3,3,5\}$ (600-celdas) sobre la 3-esfera $S^3$. En $\mathbb{R}^3$ plano ese cierre es imposible. Esto es coherente con que la malla de TUEP sea <strong>plana</strong> y no necesite curvatura geométrica para existir: la «curvatura» efectiva aparece como gradiente de presión (apartado 08), no como deformación de la red.</li>
 </ul>
 <p>La única forma de llenar $\mathbb{R}^3$ con tetraedros regulares es intercalar <strong>octaedros regulares</strong> (panal tetraédrico–octaédrico, proporción 2:1). Eso son <strong>dos</strong> tipos de celda, y viola el desiderátum de ladrillo único.</p>
 <h3 id="3-el-disfenoides-tetragonal-como-ladrillo">3. El disfenoides tetragonal como ladrillo</h3>
@@ -182,16 +181,16 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 <p><strong>Teorema 2 (informe).</strong> Existen panales euclidianos formados exclusivamente por tetraedros congruentes (disfenoides); el panal de disfenoides tetragonales es el isohedral conocido. Por tanto, el Axioma II es geométricamente realizable. (La unicidad isohedral la toma el informe de la literatura de panales; aquí no la demostramos.)</p>
 <p>Dos aclaraciones para no sobreafirmar:</p>
 <ul>
-<li>- El <strong>panal de disfenoides tetragonales</strong> no es lo mismo que la partición de Kuhn de un cubo en 6 ortoesquemas (§4.3 del informe). La partición de Kuhn es un <strong>andamio auxiliar</strong> de cómputo: sus 6 piezas son congruentes entre sí, pero no son disfenoides con caras congruentes.</li>
-<li>- Cada cara es isósceles, no equilátera, así que dos celdas vecinas se acoplan por una cara con <strong>una orientación concreta</strong> (no cualquier cara con cualquier cara en cualquier orientación). Lo que sí es cierto es que las 4 caras de una celda son congruentes.</li>
+<li>El <strong>panal de disfenoides tetragonales</strong> no es lo mismo que la partición de Kuhn de un cubo en 6 ortoesquemas (§4.3 del informe). La partición de Kuhn es un <strong>andamio auxiliar</strong> de cómputo: sus 6 piezas son congruentes entre sí, pero no son disfenoides con caras congruentes.</li>
+<li>Cada cara es isósceles, no equilátera, así que dos celdas vecinas se acoplan por una cara con <strong>una orientación concreta</strong> (no cualquier cara con cualquier cara en cualquier orientación). Lo que sí es cierto es que las 4 caras de una celda son congruentes.</li>
 </ul>
 <h3 id="5-qué-implica-para-la-física-de-tuep">5. Qué implica para la física de TUEP</h3>
 <ul>
-<li>- <strong>Minimalidad.</strong> Es un 3-símplex: el mínimo para un volumen 3D.</li>
-<li>- <strong>Monohedralidad / isohedralidad.</strong> Un solo tipo de celda; caras congruentes.</li>
-<li>- <strong>Rigidez.</strong> La geometría es fija: $\dot{\mathbf{x}}_v=0$ para todo vértice $v$. No hay estiramiento ni contracción de la malla.</li>
-<li>- <strong>Canal de tensión sin vacío.</strong> Cada cara interior es una interfaz compartida por dos celdas: la tensión pasa de celda a celda sin atravesar vacío. Los «campos» no están sobre la malla como cosas ajenas: son <strong>patrones de tensión (+) / distensión (−)</strong> de la propia sustancia.</li>
-<li>- <strong>Seis aristas, cuatro caras por celda.</strong> Ofrecen el esquema de variables (flujos $\mathcal{T}_{ij}$ por cara; modos de arista) que usa la dinámica.</li>
+<li><strong>Minimalidad.</strong> Es un 3-símplex: el mínimo para un volumen 3D.</li>
+<li><strong>Monohedralidad / isohedralidad.</strong> Un solo tipo de celda; caras congruentes.</li>
+<li><strong>Rigidez.</strong> La geometría es fija: $\dot{\mathbf{x}}_v=0$ para todo vértice $v$. No hay estiramiento ni contracción de la malla.</li>
+<li><strong>Canal de tensión sin vacío.</strong> Cada cara interior es una interfaz compartida por dos celdas: la tensión pasa de celda a celda sin atravesar vacío. Los «campos» no están sobre la malla como cosas ajenas: son <strong>patrones de tensión (+) / distensión (−)</strong> de la propia sustancia.</li>
+<li><strong>Seis aristas, cuatro caras por celda.</strong> Ofrecen el esquema de variables (flujos $\mathcal{T}_{ij}$ por cara; modos de arista) que usa la dinámica.</li>
 </ul>
 <h3 id="6-visualización-conceptual">6. Visualización conceptual</h3>
 <pre><code>Tetraedro regular            Disfenoides tetragonal
@@ -235,18 +234,18 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 </table></div>
 <h2 id="falsabilidad-y-riesgos">Falsabilidad y riesgos</h2>
 <ul>
-<li>- <strong>Consistencia geométrica interna.</strong> El apartado cae si se halla un error en el cierre diedral o en la congruencia de caras (comprobación elemental, abierta a revisión).</li>
-<li>- <strong>Riesgo físico principal — isotropía.</strong> Una red fija tiene <strong>direcciones privilegiadas</strong>. Eso presiona F1 (Michelson–Morley moderno), F2 (dispersión en GRB) y F6 (unidireccionalidad de $c$) del informe §14. TUEP debe explicar cómo la red oculta su anisotropía a baja energía; es objetivo diferencial pendiente, no un hecho.</li>
-<li>- <strong>F3 (Holometer / ruido holográfico).</strong> Una pixelación 3D simple a escala de Planck está restringida por experimentos; los modelos simples ya están excluidos según el informe §14.</li>
-<li>- <strong>Trabajo abierto.</strong> Fijar la métrica interna canónica del disfenoides para la numérica; reconciliar las parametrizaciones de §4.2; justificar o refinar la unicidad isohedral.</li>
-<li>- <strong>No afirmamos</strong> que la naturaleza esté efectivamente teselada así; afirmamos que la hipótesis es <strong>geométricamente posible</strong>.</li>
+<li><strong>Consistencia geométrica interna.</strong> El apartado cae si se halla un error en el cierre diedral o en la congruencia de caras (comprobación elemental, abierta a revisión).</li>
+<li><strong>Riesgo físico principal — isotropía.</strong> Una red fija tiene <strong>direcciones privilegiadas</strong>. Eso presiona F1 (Michelson–Morley moderno), F2 (dispersión en GRB) y F6 (unidireccionalidad de $c$) del informe §14. TUEP debe explicar cómo la red oculta su anisotropía a baja energía; es objetivo diferencial pendiente, no un hecho.</li>
+<li><strong>F3 (Holometer / ruido holográfico).</strong> Una pixelación 3D simple a escala de Planck está restringida por experimentos; los modelos simples ya están excluidos según el informe §14.</li>
+<li><strong>Trabajo abierto.</strong> Fijar la métrica interna canónica del disfenoides para la numérica; reconciliar las parametrizaciones de §4.2; justificar o refinar la unicidad isohedral.</li>
+<li><strong>No afirmamos</strong> que la naturaleza esté efectivamente teselada así; afirmamos que la hipótesis es <strong>geométricamente posible</strong>.</li>
 </ul>
 <h2 id="referencias">Referencias</h2>
 <ul>
-<li>- Informe científico v3, §3 (Axioma II) y §4 (Teoremas 1–2, Definición 1, Eq. 2, Figura 1): <code>reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md</code>.</li>
-<li>- Memoria de defensa: <a href="../../studies/defense/apartados/01-geometria-disfenoides/memoria.md"><code>studies/defense/apartados/01-geometria-disfenoides/memoria.md</code></a>.</li>
-<li>- Entradas relacionadas: <a href="../axiomas/II-disfenoides.md">Axioma II · Disfenoides rígidos</a>; <a href="02-cuantizacion-area-volumen.md">02 · Cuantización de área y volumen</a>; <a href="03-dinamica-tension.md">03 · Dinámica de tensión</a>.</li>
-<li>- Literatura de panales (contraste, no fuente primaria de TUEP): H. S. M. Coxeter, <em>Regular Polytopes</em>; tablas de teselaciones uniformes y de sus duales (el panal de disfenoides tetragonales es el dual del panal cúbico bitruncado).</li>
+<li>Informe científico v3, §3 (Axioma II) y §4 (Teoremas 1–2, Definición 1, Eq. 2, Figura 1): <code>reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md</code>.</li>
+<li>Memoria de defensa: <a href="../../studies/defense/apartados/01-geometria-disfenoides/memoria.md"><code>studies/defense/apartados/01-geometria-disfenoides/memoria.md</code></a>.</li>
+<li>Entradas relacionadas: <a href="../axiomas/II-disfenoides.md">Axioma II · Disfenoides rígidos</a>; <a href="02-cuantizacion-area-volumen.md">02 · Cuantización de área y volumen</a>; <a href="03-dinamica-tension.md">03 · Dinámica de tensión</a>.</li>
+<li>Literatura de panales (contraste, no fuente primaria de TUEP): H. S. M. Coxeter, <em>Regular Polytopes</em>; tablas de teselaciones uniformes y de sus duales (el panal de disfenoides tetragonales es el dual del panal cúbico bitruncado).</li>
 </ul>
         </div>
         

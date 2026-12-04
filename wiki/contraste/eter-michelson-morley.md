@@ -9,14 +9,18 @@ demo: null
 
 # Éter clásico y Michelson–Morley
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+
+## La idea simple
+
+Michelson–Morley y sus herederos descartaron un éter mecánico que la Tierra pudiera «arrastrar» o atravesar con efectos visibles. Eso no demuestra que no pueda existir un medio de otro tipo: solo descarta un fluido con velocidad relativa a la Tierra. TUEP propone una red rígida de disfenoides —no un viento de éter— y debe demostrar isotropía de $c$ a baja energía, o caer.
 
 ## En una mirada
 
-- Michelson–Morley (1887) y sus herederos (resonadores ópticos) **acotan o excluyen un éter mecánico arrastrable** con velocidad relativa a la Tierra.
-- Eso **no demuestra** que no pueda existir un medio ontológico de otro tipo: solo descarta un medio con efectos cinemáticos observables a baja energía.
-- TUEP propone una **red rígida de disfenoides** con $c\equiv\ell_P/\Delta\tau$ como ritmo máximo de la red, **no** un fluido con velocidad de arrastre.
-- La coherencia con el experimento exige **isotropía emergente** de $c$ (criterio **F1**): anisotropía residual nula o bajo las cotas actuales ($\sim10^{-17}$ en $\Delta c/c$).
+- El experimento (y las cotas modernas) acotan o excluyen un éter mecánico arrastrable.
+- Eso no prueba que no pueda haber un medio ontológico distinto: solo descarta efectos cinemáticos a baja energía.
+- TUEP habla de red rígida y de $c$ como ritmo máximo de actualización, no de un fluido con arrastre.
+- La coherencia exige isotropía emergente de $c$ (criterio F1): anisotropía residual nula o bajo las cotas actuales.
 
 ## Desarrollo
 
@@ -44,9 +48,9 @@ La relatividad especial interpreta ese resultado como **invariancia de $c$** e i
 | $c$ | $c\equiv\ell_P/\Delta\tau$: un salto de celda por ciclo (Axioma V) |
 | Arrastre | **No** hay velocidad del medio respecto a la Tierra; la red no es un fluido |
 
-### 3. Cómo Espura cierra el vacío conceptual
+### 3. Lectura PureSpace del resultado nulo
 
-El vacío histórico era: «si hay medio, ¿por qué no se ve?». TUEP responde:
+La pregunta histórica era: «si hay medio, ¿por qué no se ve?». TUEP responde así:
 
 1. El medio **no se mueve** con la Tierra ni contra ella: los vértices están fijos; solo cambia el estado de tensión $\sigma_{ij}$.
 2. La luz es un **tren de tensión–distensión** sobre esa red, no una onda en un fluido con velocidad relativa.

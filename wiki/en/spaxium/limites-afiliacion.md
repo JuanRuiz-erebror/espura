@@ -9,17 +9,19 @@ demo: null
 
 # Source · Affiliation limits
 
-> Status: Espura project attribution hygiene. Not empirical validation.
+> Status: PureSpace project attribution hygiene. Not empirical validation.
 
 ## The simple idea
 
-The public name is **Espura**; the formalism is **TUEP**. Works cited in this group are **inspiration**, not co-authorship or endorsement. For committee or public web: always **hypothetical** status and contrast with accepted physics.
+The public name of the project is **PureSpace**; the formalism is **TUPS**. Works cited in this group — including SpaXium / Mágnum Astron — are **inspiration**, not co-authorship or endorsement. For committee or public web: always **hypothetical** status and contrast with accepted physics.
+
+![Three registers · do not confuse affiliation](../../../web/img/illustrations/eq-three-registers.en.svg)
 
 ## At a glance
 
-- Brand: **Espura**. Formalism: **TUEP**.
+- Brand: **PureSpace**. Formalism: **TUPS**.
 - Citing a source ≠ endorsing its numerology, thermodynamics or cosmology.
-- H-hexa is an Espura working hypothesis, not a “fact of nature”.
+- H-hexa is a PureSpace working hypothesis, not a “fact of nature”.
 - F1–F6 are failure criteria, not medals already won.
 
 ## Where it sits
@@ -32,9 +34,9 @@ Closes the sources block. Before: [ontology](ontologia-espacio-sustancia.md), [h
 
 | Say | Don’t say |
 |---|---|
-| “Espura formalizes hypotheses inspired by…” | “Espura is that work” / “that work endorses the formalism” |
+| “PureSpace formalizes hypotheses inspired by…” | “PureSpace is that work” / “that work endorses the formalism” |
 | “H-hexa is a working hypothesis” | “Nature is in base 6 (fact)” |
-| “F1–F6 are failure criteria” | “TUEP already passed F1–F6” |
+| “F1–F6 are failure criteria” | “TUPS already passed F1–F6” |
 
 ### Reference files in the repo
 

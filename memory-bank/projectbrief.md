@@ -1,7 +1,12 @@
-# Project Brief — Espura
+# Project Brief — PureSpace
 
 ## Qué es
-**Espura** es un proyecto de investigación y divulgación alrededor de la ontología del Espacio como sustancia única y su formalización matemática **TUEP** (Teoría Unificada del Espacio Puro): red de disfenoides tetragonales a escala de Planck, sin dimensión temporal física, unificación de fuerzas por presión/subpresión espacial.
+**PureSpace** es la marca pública de un proyecto de investigación y divulgación alrededor de la ontología del Espacio como sustancia única. El formalismo se nombra según idioma:
+
+- **ES:** **TUEP** (Teoría Unificada del Espacio Puro)
+- **EN:** **TUPS** (Theory of Unified Pure Space)
+
+Red de disfenoides tetragonales a escala de Planck, sin dimensión temporal física, unificación de fuerzas por presión/subpresión espacial.
 
 Inspiración conceptual citada (sin afiliación ni uso como marca): SpaXium / Mágnum Astron y herramientas académicas (LQG, Shape Dynamics, gravedad análoga, etc.).
 
@@ -19,11 +24,11 @@ Gestionar en un solo repositorio:
 ## Alcance
 - Formalización hipotética y material educativo/visual.
 - Criterios de falsabilidad explícitos.
-- **No** presentar TUEP como teoría empíricamente cerrada.
-- Proyecto y carpeta: **Espura**; SpaXium solo como fuente citada.
+- **No** presentar TUEP/TUPS como teoría empíricamente cerrada.
+- Marca: **PureSpace**; carpeta histórica aún `Espura`; SpaXium solo como fuente citada.
 
 ## Éxito medible
 - Estructura de proyecto usable por el agente y por el autor.
-- Informe científico v3.1 versionado en `reports/`.
+- Informe científico general versionado en `reports/`.
 - Al menos una simulación reproducible y una web mínima desplegable.
 - Memory bank y `.cursorrules` al día.

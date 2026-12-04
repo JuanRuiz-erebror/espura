@@ -9,35 +9,33 @@ demo: null
 
 # Axioma I · Sustancialidad única
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica. Este axioma es un postulado ontológico de partida, no un resultado demostrado ni contrastado experimentalmente.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica. Este axioma es un postulado de partida, no un resultado demostrado ni contrastado experimentalmente.
 
 ## La idea simple
 
-Piensa en el mar. Hay olas grandes y pequeñas, espuma, remolinos, corrientes… pero todo es **agua**. Una ola no es un objeto distinto del agua: es el agua moviéndose de cierta manera. El Axioma I propone algo parecido para todo el universo: lo único que existe es el **Espacio**, y la luz, la materia y la gravedad serían formas en que ese Espacio está más tensado o más relajado.
+Piensa en el mar: hay olas, espuma y corrientes, pero todo es agua. Una ola no es otra sustancia; es el agua moviéndose de cierta manera.
 
-En la física de todos los días el espacio es como un escenario vacío donde después se colocan los actores (partículas, campos). Aquí no hay escenario aparte: el escenario y los actores son lo mismo. Por eso tampoco hay un «vacío absoluto», un sitio donde no haya nada.
+El Axioma I dice algo parecido del universo: lo único que hay es el **Espacio**. La luz, la materia y la gravedad no serían «cosas metidas dentro» de un escenario vacío, sino formas en que ese Espacio está más tensado o más relajado. Tampoco habría un vacío absoluto — un sitio donde no hay nada.
 
-Visto de lejos, el Espacio parece liso y continuo, igual que una pantalla parece lisa hasta que te acercas lo bastante para ver los píxeles. De qué piezas está hecho cuando miramos muy de cerca lo cuenta el Axioma II.
-
-Es un **punto de partida** (un postulado), no algo demostrado.
+De lejos el Espacio parece continuo, como una pantalla lisa. De cerca puede tener grano (eso lo cuenta el Axioma II). Esto es un **punto de partida**, no una prueba.
 
 ## En una mirada
 
-- Todo lo que existe es **una sola cosa**: el Espacio. No hay vacío absoluto.
-- La luz, la materia y la gravedad no son «otras cosas» metidas en el Espacio: son **maneras de estar tensado el propio Espacio**.
-- De lejos el Espacio parece continuo; de muy cerca tiene estructura (Axioma II). Es lo mismo visto a distinta escala.
-- Es el axioma de partida: los otros cinco se apoyan en él. Falta aún mostrar, uno a uno, que los campos conocidos encajan en esta idea.
-- Cae como ontología si se demuestra que hace falta alguna sustancia que no sea espacial.
+- Solo hay **Espacio**. No hay vacío absoluto.
+- Luz, materia y gravedad serían **maneras de tensar** ese Espacio, no ingredientes aparte.
+- A gran escala se ve continuo; a escala mínima tendría estructura (Axioma II).
+- Es el axioma del que cuelgan los otros cinco. Aún falta mostrar, con detalle, cómo encajan los campos conocidos.
+- Si hiciera falta alguna sustancia que no sea espacial, esta idea cae.
 
 ## Dónde encaja en el camino
 
-Este es el primer paso, así que no necesitas saber nada antes. Aquí se fija **de qué está hecho todo**: solo de Espacio. El siguiente paso (Axioma II) dice con qué piezas se construye ese Espacio. El hilo completo del proyecto es: **Espacio → celdas → solo tensión → luz, materia y gravedad**.
+Es el primer paso: fija de qué está hecho el mundo según TUEP. El Axioma II dice con qué piezas se arma ese Espacio. Después vendrán el ritmo del cambio, la velocidad de la luz y las fuerzas como modos de la misma tensión.
 
 ## Enunciado
 
 El universo físico coincide con un sustrato espacial tridimensional compacto, continuo a escala macroscópica y sin vacío intersticial. No existen partículas ni campos ontológicamente externos a ese sustrato: toda entidad es una configuración suya.
 
-**Formulación** (informe v3, §3).
+**Formulación** (informe, §3).
 
 $$
 \text{Universo físico} \;\equiv\; \mathcal{E}^{3},\qquad \forall\,\text{entidad } X:\; X \equiv \mathcal{C}_X \in \mathfrak{C}(\mathcal{E}^{3}).
@@ -47,66 +45,34 @@ $$
 
 *Sin vacío intersticial; todo es configuración del sustrato.*
 
-Aquí \(\mathfrak{C}(\mathcal{E}^3)\) denota el conjunto de configuraciones admisibles de tensión del sustrato.
+Aquí \(\mathfrak{C}(\mathcal{E}^3)\) es el conjunto de configuraciones admisibles de tensión del sustrato. El símbolo \(\mathcal{E}^3\) es simplemente el nombre corto del Espacio tridimensional.
 
 ## Desarrollo
 
-### Primero en palabras claras
+La física habitual describe el mundo con muchas piezas: un espacio-tiempo, un vacío cuántico, un catálogo de campos y partículas que viven *dentro* de ese escenario. Cada pieza añadida es una hipótesis más sobre «de qué está hecho» el universo.
 
-Tres preguntas, tres respuestas cortas:
+TUEP apuesta por reducir esa lista. Solo existe el Espacio; lo demás serían *estados* suyos. Lo que llamamos campo o partícula se lee aquí como un patrón de tensión (+) y distensión (−) sobre ese sustrato.
 
-- **¿De qué está hecho todo?** Del Espacio, y de nada más.
-- **¿Qué es la materia?** Una zona del Espacio con tensión atrapada, como un nudo en una cuerda.
-- **¿Qué es la luz?** Una perturbación de tensión que viaja de un punto del Espacio al siguiente, como una ola.
+Quedan fuera, de entrada:
 
-El símbolo \(\mathcal{E}^3\) que aparece más abajo es simplemente el nombre corto del Espacio tridimensional. Las fórmulas están al final, en «Fórmulas», y puedes leer todo lo anterior sin ellas.
+- el vacío absoluto;
+- las partículas puntuales como sustancia primaria;
+- campos «de otra pasta» que no sean estados del Espacio;
+- huecos de «nada» entre celdas: si el Espacio está estructurado, las piezas se acoplan (Axioma II) y no dejan zonas vacías entre ellas.
 
-### El argumento, paso a paso
+La idea de un medio espacial tiene antecedentes (éter del XIX, lecturas modernas del vacío). PureSpace / TUEP la formula como axioma dentro de un sistema de seis, con consecuencias matemáticas. No es una prueba experimental: su contraste con la naturaleza pasa por los criterios F1–F6.
 
-La física actual describe el mundo con un «zoo» de objetos: espacio-tiempo geométrico, un vacío cuántico que fluctúa, y un catálogo de campos y partículas que viven *dentro* de ese escenario. Cada objeto añadido es una hipótesis ontológica más.
+A longitudes mucho mayores que la escala de Planck el Espacio se comporta como un medio continuo; a esa escala mínima aparece la estructura de disfenoides (Axioma II). Son el mismo sustrato visto a distinta resolución.
 
-TUEP apuesta por lo contrario: **reducir la ontología**. Solo existe el Espacio, y todo lo demás (luz, masa, átomos, gravedad) son *estados* de él, igual que una ola no es una sustancia distinta del agua. Lo que normalmente llamamos «campo» o «partícula» es un patrón de tensión (+) y distensión (−) sobre ese sustrato.
+Para que el Espacio pueda ser lo único que hay, tiene que poder portar lo observable. Eso lo completan los axiomas siguientes: la tensión local (II), el orden del cambio (III–IV), el tope de propagación (V) y las fuerzas como regímenes de un mismo campo de esfuerzos (VI). La masa deja de ser una sustancia propia y pasa a leerse como tensión confinada; la relación con la energía se escribe en la sección de fórmulas.
 
-Se descartan explícitamente:
+Si la tensión viaja de celda en celda, es radiación; si queda atrapada, es materia; si deforma la presión vecina, es gravedad (informe §9).
 
-- el **vacío absoluto** (un lugar donde no hay nada);
-- las **partículas puntuales** como sustancia primaria;
-- los campos «de otra pasta» que no sean estados del Espacio;
-- el **hueco ontológico entre celdas** (el «vacío intersticial»): si el Espacio está estructurado, las piezas se acoplan entre sí (Axioma II) y no dejan zonas de nada entre ellas.
-
-### De la intuición al axioma
-
-La idea de un medio espacial sustancial tiene antecedentes históricos (éter luminífero del siglo XIX) y ecos en lecturas modernas del vacío. **Espura / TUEP** la formula como axioma cerrado dentro de un sistema de seis, con consecuencias matemáticas explícitas. No se presenta como prueba experimental: es un postulado cuya correspondencia con la naturaleza queda sujeta a F1–F6.
-
-### Escalas y límite continuo
-
-A longitudes \(\lambda \gg l_P\) el Espacio se comporta como un medio continuo: el límite de ondas largas de la dinámica en red (Axioma IV, Eq. 6 del informe, y su límite continuo en el Apéndice C.1) reproduce ecuaciones de onda ordinarias. A escala \(l_P\simeq 1{,}616\times10^{-35}\,\mathrm{m}\) aparece la estructura discreta de disfenoides (Axioma II). Ambos descriptores son el **mismo** sustrato visto a distinta resolución.
-
-### Qué hace de «sustancia» a este sustrato
-
-Para que \(\mathcal{E}^3\) pueda ser el único sustrato debe poder **portar todo lo observable**. Esa tarea la cubren los axiomas siguientes: el estado local del Espacio es su tensión (II), el orden de cambio lo da el Presente global (III–IV), la propagación está acotada (V) y los distintos «tipos de fuerza» son regímenes de un mismo campo de esfuerzos \(\sigma_{ij}\) (VI). La **masa** deja de ser sustancia propia y pasa a ser tensión confinada:
-
-$$
-m \;\longleftrightarrow\; \mathcal{T}_{\text{nudo}},\qquad E=\mathcal{T}\,c^{2}.
-$$
-
-![Masa como tensión confinada](../../../web/img/illustrations/eq-mass-T.svg)
-
-*El solitón no es una partícula puntual sobre el vacío.*
-
-Si la tensión se propaga de celda en celda, es radiación; si queda atrapada en un ciclo cerrado, es materia; si deforma la presión basal vecina, es gravedad (informe §9).
-
-### Estatus lógico
-
-Los seis axiomas son **postulados**. El informe demuestra coherencia interna y realizabilidad geométrica (Axioma II), no verdad física. Sobre este axioma en particular, lo que queda abierto es:
-
-1. La **correspondencia precisa con el Modelo Estándar** (¿qué modo de \(\sigma_{ij}\) es cada campo?).
-2. Una **predicción diferencial** que distinga la hipótesis «solo Espacio» de la lectura convencional.
-3. Evitar la confusión pública «éter = TUEP»: aquí el medio no es un fluido en reposo sobre el que se mueve la materia; la materia es la propia tensión del medio.
+Los seis axiomas son **postulados**. El informe argumenta coherencia interna y realizabilidad geométrica (sobre todo en el II); no demuestra verdad física. En este axioma quedan abiertos, entre otras cosas: la correspondencia precisa con el Modelo Estándar, predicciones que distingan «solo Espacio» de la lectura convencional, y no confundir TUEP con el éter clásico (aquí el medio no es un fluido en reposo sobre el que flota la materia: la materia sería tensión del propio medio).
 
 ## Fórmulas
 
-Identificación del universo con el sustrato (las celdas \(\Delta_i\) del Axioma II cubren \(\mathcal{E}^3\) sin intersticios de «nada»):
+Identificación del universo con el sustrato (las celdas del Axioma II cubren el Espacio sin intersticios de «nada»):
 
 $$
 \mathcal{U}\equiv\mathcal{E}^{3}=\bigcup_{i}\Delta_i,\qquad \mathrm{int}(\Delta_i)\cap\mathrm{int}(\Delta_j)=\varnothing\ (i\neq j).
@@ -124,8 +90,7 @@ $$
 
 ![E = 𝒯 · (ℓ_P/Δτ)² sobre la red](../../../web/img/illustrations/eq-master-network.svg)
 
-*Si \(\mathcal{T}\) viaja → radiación; si queda atrapada → materia; si deforma la presión vecina → gravedad.*
-
+*Si la tensión viaja → radiación; si queda atrapada → materia; si deforma la presión vecina → gravedad.*
 
 ## Contraste con lo aceptado
 
@@ -134,20 +99,20 @@ $$
 | Éter clásico (Maxwell, Kelvin, Lorentz) | Analogía histórica. Michelson–Morley (1887) no halló «viento de éter»; en TUEP el medio no es un marco absoluto observable *a priori* y debe reproducir la isotropía de \(c\) (F1) o predecir una anisotropía residual falsable. |
 | Vacío de la teoría cuántica de campos | Afinidad parcial («no hay nada realmente vacío»), pero no es la misma teoría: QFT mantiene campos distintos sobre un espacio-tiempo dado. |
 | Relatividad General | La RG trata la geometría como entidad dinámica continua; TUEP intenta recuperar una métrica efectiva desde el medio (§11.3), todavía en esquema. |
-| Gravedad de bucles (LQG), Shape Dynamics, gravedad emergente/análoga | Préstamos de herramientas o afinidades conceptuales; **no** constituyen aval a Espura. |
+| Gravedad de bucles (LQG), Shape Dynamics, gravedad emergente/análoga | Préstamos de herramientas o afinidades conceptuales; **no** constituyen aval a PureSpace. |
 | Modelo Estándar | Consenso experimental de altísima precisión. TUEP **no** ha derivado aún sus campos ni su espectro de partículas. |
 
 ## Falsabilidad y riesgos
 
-- **Criterios implicados:** F1 (isotropía de \(c\), Michelson–Morley moderno) y F6 (unidireccionalidad de \(c\) y posible marco de reposo de la red). Un medio espacial con estructura fija es la hipótesis más expuesta a ambos.
-- **Criterio de caída ontológica:** si se demuestra que hace falta alguna sustancia no espacial para describir lo observado, el axioma cae. También si se prueba que ninguna dinámica de la red puede ocultar un marco de reposo sin reproducir exactamente RG + QFT, la propuesta se reduce a analogía pedagógica (informe §14).
-- **Riesgo de metáfora:** sin predicción diferencial, «todo es Espacio» es una reinterpretación, no física nueva. El comité debería exigir cotas numéricas diferenciales antes de cualquier aval.
-- **Riesgo comunicativo:** confundir TUEP con el éter clásico o con una teoría validada.
-- **Trabajo abierto:** correspondencia con el Modelo Estándar; espectro de partículas; constantes de acoplamiento.
+- **Criterios implicados:** F1 (isotropía de \(c\)) y F6 (posible marco de reposo de la red). Un medio espacial con estructura fija es la hipótesis más expuesta a ambos.
+- **Caída ontológica:** si hace falta alguna sustancia no espacial, el axioma cae. También si ninguna dinámica de red puede ocultar un marco de reposo sin reproducir exactamente RG + QFT, la propuesta se reduce a analogía pedagógica.
+- **Riesgo de metáfora:** sin predicción diferencial, «todo es Espacio» es reinterpretación, no física nueva.
+- **Riesgo comunicativo:** confundir TUEP con el éter clásico o con una teoría ya validada.
+- **Trabajo abierto:** correspondencia con el Modelo Estándar; espectro; constantes de acoplamiento.
 
 ## Referencias
 
-- Informe científico Espura / TUEP v3 (`reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md`), §1 (problema e hipótesis H0), §2 (antecedentes), §3 (Axioma I), §9, §14–15.
+- Informe Científico General PureSpace / TUEP, §1–3, §9, §14–15.
 - Memoria técnica: `studies/defense/axiomas/I-sustancialidad/memoria.md`.
-- Antecedentes citados en el informe: Maxwell, Kelvin, Lorentz; Michelson–Morley (1887); Einstein (1905); LQG; Shape Dynamics (Barbour et al.); gravedad emergente/análoga (Unruh, Volovik, Verlinde).
+- Antecedentes citados en el informe: Maxwell, Kelvin, Lorentz; Michelson–Morley (1887); Einstein (1905); LQG; Shape Dynamics; gravedad emergente/análoga.
 - Capa filosófica: [Sustancia única](../filosofia/sustancia-unica.md), [Éter vs sustancia](../filosofia/eter-vs-sustancia.md), [Estatus hipotético](../filosofia/estatus-hipotetico.md).

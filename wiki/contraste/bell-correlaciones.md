@@ -9,14 +9,18 @@ demo: null
 
 # Bell y correlaciones
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+
+## La idea simple
+
+Los experimentos tipo Bell (Nobel 2022) excluyen el realismo local clásico con independencia de medida. La mecánica cuántica aceptada reproduce las estadísticas observadas. TUEP esboza tres lecturas posibles —onda única, superdeterminismo de red, Presente Global— pero **no cierra Bell**: aún no hay modelo en la red con estadística CHSH ni regla de Born. El hueco se declara; no se vende como solución.
 
 ## En una mirada
 
-- Los experimentos tipo Bell (Nobel 2022) **excluyen** realismo local clásico con independencia de medida.
-- El Modelo Estándar / MQ aceptada reproduce $E(a,b)=-\cos(a-b)$ y $|S|\le 2\sqrt2$.
-- TUEP esboza tres lecturas (onda única, superdeterminismo de red, Presente Global) **sin** cerrar Bell: no hay aún modelo en la red con estadística CHSH ni regla de Born.
-- Coherencia: se declara el **hueco** (muro multipartícula); no se vende como solución.
+- Hecho experimental: las desigualdades de Bell se violan.
+- La MQ aceptada encaja con los datos (correlaciones del singlete, cota de Tsirelson).
+- TUEP ofrece tres lecturas especulativas; ninguna basta todavía.
+- Coherencia: se declara el muro multipartícula; no se presenta como resultado.
 
 ## Desarrollo
 
@@ -45,9 +49,9 @@ $$
 | Superdeterminismo de red | Independencia de medida | Especulativo |
 | Presente simultáneo $\tau$ | Localidad dinámica (estado global) | Especulativo |
 
-### 3. Cómo Espura se sitúa ante el vacío
+### 3. Dónde se sitúa PureSpace
 
-El vacío es: «una red local 3D no puede llevar entrelazamiento». Espura **no lo niega como teorema**; propone líneas de reinterpretación y exige, para cerrarlas:
+La objeción habitual es: «una red local 3D no puede llevar entrelazamiento». PureSpace **no lo niega como teorema**; propone líneas de reinterpretación y exige, para cerrarlas:
 
 1. Modelo explícito con $E(a,b)=-\cos(a-b)$.
 2. Regla de Born.
@@ -96,7 +100,7 @@ $$
 ## Falsabilidad y riesgos
 
 - Criterio de caída práctico: si se exige un modelo local-realista ingenuo sobre la red **sin** abandonar ninguna premisa de Bell ⇒ incompatible con experimento.
-- Riesgo de comunicación: nunca presentar este tema como «Espura explica el entrelazamiento».
+- Riesgo de comunicación: nunca presentar este tema como «PureSpace explica el entrelazamiento».
 
 ## Referencias
 

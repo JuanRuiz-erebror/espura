@@ -9,28 +9,27 @@ demo: null
 
 # Título de la entrada
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
 
 ## La idea simple
 
-2–4 frases claras. Expón la idea **directamente** (qué es, qué implica). Sin «X dice que…». Analogías cotidianas sí; jerga no. Debe bastar para la primera lectura.
+2–5 frases claras, como se lo contarías a alguien culto pero no especialista. Di qué es y qué implica. Una analogía cotidiana como mucho; sin jerga innecesaria. Debe bastar para la primera lectura.
 
 ## En una mirada
 
-- Bullet claro 1
-- Bullet claro 2
+Lista corta (4–7 viñetas) en **lenguaje llano**. Preferir palabras a símbolos. Si hace falta un símbolo, uno por viñeta y explicado. Nada de ecuaciones numeradas ni tablas densas aquí. El lector debe poder leer solo esta sección y enterarse.
 
 ## Dónde encaja en el camino
 
-Viene después de … Prepara … En el hilo de la teoría: …
+Una o dos frases: de dónde vienes, hacia dónde vas. Sin listas de flechas ni cadenas de códigos.
 
 ## Desarrollo
 
-Detalle progresivo: intuición → definición → consecuencia. Tono académico y sobrio, pero legible. Las atribuciones históricas o de fuentes van en **Referencias**, no en el hilo principal.
+Progresión natural: intuición → idea precisa → consecuencia. Tono académico sobrio, frases cortas, párrafos cortos. Evitar plantillas («tres preguntas, tres respuestas», «cabe destacar», «en este apartado se…»). Las fórmulas van cuando aclaran; no como decoración. El detalle simbólico puede ir en **Fórmulas**.
 
 ## Fórmulas
 
-Cada fórmula va seguida, cuando sea posible, de su figura geométrica (el build las empareja en bloque fórmula + gráfico):
+Solo las necesarias. Cada una, si cabe, con figura y pie breve:
 
 $$
 E = \mathcal{T}\cdot c^{2}
@@ -52,5 +51,5 @@ $$
 
 ## Referencias
 
-- Informe científico v3, …
+- Informe Científico General, …
 - Fuentes de inspiración (si aplica), con estatus no peer-reviewed cuando corresponda.

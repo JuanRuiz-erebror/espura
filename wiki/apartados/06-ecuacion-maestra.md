@@ -11,31 +11,30 @@ fig: ../img/illustrations/eq-master.svg
 
 # 06 · Ecuación maestra $E=\mathcal T\cdot c^{2}$
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
 
 ## La idea simple
 
-Después de cinco apartados, la imagen es la siguiente: hay una sola sustancia, el Espacio, hecha de celdas rígidas, y lo único que cambia es su tensión. A veces esa tensión **viaja** (luz); a veces **se queda atrapada** en nudos (materia); a veces **empuja suavemente** a las celdas vecinas (gravedad). Este apartado dice que las tres son la misma cosa vista de tres maneras, y le pone una etiqueta común: la **energía** es la tensión del Espacio medida con el ritmo máximo de la red.
+Tras cinco apartados la imagen es esta: una sola sustancia, el Espacio, hecha de celdas rígidas; lo único que cambia es su tensión. A veces **viaja** (luz); a veces **queda atrapada** en nudos (materia); a veces **empuja** suavemente a las vecinas (gravedad). Las tres serían la misma cosa vista de tres maneras. La etiqueta común: la **energía** es esa tensión medida con el ritmo máximo de la red.
 
-Esa etiqueta es la ecuación $E=\mathcal T\cdot c^2$. Se parece mucho a la célebre $E=mc^2$, y a propósito: si identificamos la tensión confinada con la masa, los números coinciden. Pero el matiz es importante: Espura **no demuestra** $E=mc^2$; ofrece una **lectura distinta** de qué es esa «masa». Es como leer una frase conocida en otro idioma: el sentido físico medido es el mismo, lo que cambia es la historia que se cuenta.
+Esa etiqueta se escribe como tensión por el cuadrado de la velocidad máxima — y se parece a propósito a la célebre equivalencia masa–energía. Si la tensión confinada se identifica con la masa, los números coinciden. El matiz importa: PureSpace / TUEP **no demuestra** esa equivalencia; ofrece otra **lectura** de qué es la masa. Misma frase medida, otra historia detrás.
 
-Conviene ser honestos: esta ecuación es una **síntesis ontológica**, un resumen conceptual. Por sí sola no se puede contrastar contra un experimento; las pruebas llegan con los apartados dinámicos y con los criterios de falsabilidad F1–F6.
+Hay que ser claros: es una **síntesis conceptual**. Por sí sola no se contrasta en el laboratorio; las pruebas llegan con los apartados dinámicos y con los criterios F1–F6.
 
 ## En una mirada
 
-- **Ecuación:** $E=\mathcal T\cdot c^2=\mathcal T\cdot(\ell_P/\Delta\tau)^2$; la energía es tensión del Espacio por $c^2$.
-- **Qué es $c$:** $c\equiv\ell_P/\Delta\tau$, el salto máximo de una celda por ciclo (Axioma V); no un parámetro de una métrica espacio-temporal.
-- **Relación con $E=mc^2$:** con $\mathcal T\equiv m$ coincide en forma; es **reinterpretación, no prueba**.
-- **Tres regímenes de una misma $\mathcal T$:** viaja → radiación; queda atrapada → materia; deforma la presión vecina → gravedad.
-- **Estatus:** síntesis ontológica, no contrastable por sí sola; el banco de pruebas son F1–F6 y los apartados 03–05 y 07–10.
+- La energía sería la **tensión del Espacio** medida con el ritmo máximo de la red.
+- Esa velocidad máxima es el salto de **una celda por ciclo**, no un parámetro suelto de un espacio-tiempo abstracto.
+- Si se identifica tensión confinada con masa, se recupera la forma habitual de la equivalencia masa–energía: **reinterpretación, no prueba**.
+- La misma tensión, en tres modos: viaja → radiación; queda atrapada → materia; deforma la presión vecina → gravedad.
+- Estatus: síntesis ontológica. El banco de pruebas son F1–F6 y los apartados 03–05 y 07–10.
 
 ## Dónde encaja en el camino
 
-Es el **cierre del primer bloque**. Reúne el hilo entero: la geometría (**01**), la escala discreta (**02**), la regla de evolución (**03**), la tensión que viaja como luz (**04**) y la que se queda como materia (**05**). Con ello, los axiomas que partían de «el Espacio es la única sustancia» desembocan en una fórmula que dice qué es la energía en ese marco.
+Es el **cierre del primer bloque**. Reúne el hilo: geometría (**01**), escala (**02**), dinámica (**03**), luz (**04**) y materia (**05**). Los axiomas que partían de «el Espacio es la única sustancia» desembocan aquí en una fórmula sobre qué es la energía en ese marco.
 
-Lo que prepara: a partir de aquí se abren los apartados 07–10, que toman cada régimen con más detalle: la unificación de fuerzas, la gravedad por subpresión, la dilatación mecánica y las correlaciones cuánticas, y luego los de falsabilidad y límites (11–12), que son los que ponen la teoría a prueba.
+Lo que prepara: los apartados 07–10 detallan cada régimen (fuerzas, gravedad, dilatación, correlaciones); 11–12 ponen la propuesta a prueba.
 
-Hilo del camino: 01 geometría de celdas → 02 área/volumen cuantizados → 03 dinámica de tensión → 04 ondas de luz → 05 nudos de materia → **06 ecuación maestra $E=\mathcal T c^2$**.
 
 ## Desarrollo
 
@@ -62,7 +61,7 @@ El Axioma V establece que ninguna perturbación salta más de una celda por cicl
 
 ### 3. Correspondencias conceptuales
 
-| Cantidad | En Einstein / RG–QFT (aceptado) | En TUEP–Espura (hipótesis) |
+| Cantidad | En Einstein / RG–QFT (aceptado) | En TUEP–PureSpace (hipótesis) |
 |---|---|---|
 | Masa $m$ | Carga inercial y gravitatoria | $\mathcal T$: tensión confinada en una configuración (nudo) |
 | $c$ | Invariante del espacio-tiempo | $\ell_P/\Delta\tau$: salto máximo por ciclo |

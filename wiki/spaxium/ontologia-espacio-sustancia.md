@@ -9,18 +9,18 @@ demo: null
 
 # Fuente · Ontología del Espacio-sustancia
 
-> Estatus: formalización hipotética (Espura / TUEP). No constituye validación empírica.
+> Estatus: formalización hipotética (PureSpace / TUEP). No constituye validación empírica.
 
 ## La idea simple
 
-**El Espacio no está vacío; es la sustancia.** Luz, materia y gravedad no flotarían en la nada: serían estados o tensiones de un único medio. Esa idea se convierte, en Espura, en el [Axioma I](../axiomas/I-sustancialidad.md), con consecuencias geométricas y dinámicas propias.
+**El Espacio no está vacío; es la sustancia.** Luz, materia y gravedad no flotarían en la nada: serían estados o tensiones de un único medio. Esa idea se convierte, en PureSpace, en el [Axioma I](../axiomas/I-sustancialidad.md), con consecuencias geométricas y dinámicas propias. SpaXium aporta la intuición citada; el formalismo que la opera es TUEP.
 
 ## En una mirada
 
 - Una sola sustancia: el Espacio tridimensional.
 - Sin vacío absoluto ni «huecos» ontológicos entre celdas.
 - Las ondas se propagan **en** el medio; las diferencias de presión empujan (no hay acción a distancia).
-- Lo que viaja son **patrones** de tensión; la malla de vértices permanece fija (\(\dot x_v=0\)).
+- Lo que viaja son **patrones** de tensión; la malla de vértices permanece fija.
 - El contraste científico útil es con ME, RG y experimentos — no un duelo de marcas.
 
 ## Dónde encaja

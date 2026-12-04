@@ -1,7 +1,7 @@
-# Product Context — Espura
+# Product Context — PureSpace
 
 ## Por qué existe
-Para dar cuerpo operativo a una línea de trabajo que produjo la formalización **TUEP** (Teoría Unificada del Espacio Puro): axiomas, disfenoides, ecuación maestra \(E=\mathcal{T}c^2\), tensor \(\sigma_{ij}\), y correspondencia con la mecánica cuántica aceptada. Marca pública: **Espura**. Fuentes como SpaXium / Mágnum Astron se citan como inspiración, no como nombre del proyecto.
+Para dar cuerpo operativo a una línea de trabajo que produjo el formalismo **TUEP** / **TUPS** (Teoría Unificada del Espacio Puro / Theory of Unified Pure Space): axiomas, disfenoides, ecuación maestra \(E=\mathcal{T}c^2\), tensor \(\sigma_{ij}\), y correspondencia con la mecánica cuántica aceptada. Marca pública: **PureSpace**. Fuentes como SpaXium / Mágnum Astron se citan como inspiración, no como nombre del proyecto.
 
 ## Problemas que resuelve
 - Dispersión de PDFs, chats y simulaciones sueltas.
@@ -12,7 +12,7 @@ Para dar cuerpo operativo a una línea de trabajo que produjo la formalización 
 - `reports/` = documentos formales versionados.
 - `simulations/` = demos y motores; consola Three.js en `web/simulations/`; kernel auditable en `simulations/tuep-kernel/`.
 - `studies/` = notas, contrastes bibliográficos, cálculos parciales.
-- `web/` = sitio de divulgación bilingüe ES/EN (toggle), marca **Espura** (no se traduce).
+- `web/` = sitio de divulgación bilingüe ES/EN (toggle), marca **PureSpace**; acrónimo del formalismo **TUEP** (ES) / **TUPS** (EN).
 - Todo informe debe declarar estatus hipotético y falsabilidad.
 
 ## Experiencia de usuario

@@ -10,34 +10,33 @@ demo: tension
 
 # 03 · Dinámica de tensión / distensión
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
 
 ## La idea simple
 
-Hasta ahora teníamos un tablero fijo y una escala. Falta lo que lo hace vivo: **que algo ocurra**. En Espura, el «movimiento» no es que las piezas se desplacen; es como una gran pantalla de píxeles donde cada celda cambia su nivel de tensión en cada «fotograma». En cada ciclo, todas las celdas miran a sus cuatro vecinas por cara y actualizan su estado a la vez, siguiendo una misma regla.
+Hasta ahora había un tablero fijo y una escala. Falta lo que lo hace vivo: **que algo ocurra**. En PureSpace / TUEP el «movimiento» no desplaza piezas: es como una pantalla de píxeles en la que cada celda cambia su nivel de tensión en cada fotograma. En cada ciclo, todas miran a sus cuatro vecinas por cara y se actualizan a la vez, con la misma regla.
 
-Una **onda**, por tanto, no es nada que viaje por un espacio vacío: es el **relevo** de un patrón de tensión (+) y distensión (−) que pasa de celda en celda, como la ola de un estadio, donde nadie corre por las gradas pero la ola da la vuelta. La red nunca se deforma ni sus vértices se mueven.
+Una **onda** no viaja por un vacío: es el **relevo** de un patrón de tensión y distensión de celda en celda — la ola del estadio: nadie corre por las gradas y la ola da la vuelta. La red no se deforma; los vértices no se mueven.
 
-Dos cosas salen de esta regla. Primero, un **límite de velocidad natural**: como una perturbación solo puede avanzar una celda por ciclo, existe una velocidad máxima $c$. Segundo, la regla tiene un «resorte» no lineal que permite **nudos estables** de tensión: serán la semilla de la materia (apartado 05). Este apartado es un **modelo propuesto**: los parámetros no están calibrados y falta completar una derivación.
+De esa regla salen dos cosas. Primera: un **tope de velocidad** natural, porque una perturbación solo puede avanzar una celda por ciclo. Segunda: un «resorte» no lineal que permite **nudos estables** de tensión — la semilla de la materia (apartado 05). Esto es un **modelo propuesto**: los parámetros no están calibrados y aún falta cerrar una derivación.
 
 ## En una mirada
 
-- **Tiempo:** actualización discreta y simultánea $\mathcal{C}(\tau)\to\mathcal{C}(\tau+1)$ de todas las celdas, con $\tau\in\mathbb N$ (Presente Global); el tiempo no es dimensión física.
-- **Qué cambia:** no los vértices ($\dot{\mathbf x}_v=0$), sino el estado de cada celda: fase $U_i$, flujos por cara $\mathcal T_{ij}$, desviación de presión $\psi_i$.
-- **Onda:** cascada de activación (+) ↔ (−) de caras y aristas, no desplazamiento de la malla.
-- **Acoplo:** cada celda con sus 4 vecinas por cara (apartado 01); el potencial periódico $\beta\sin\Theta_i$ admite **solitones** (base del 05).
-- **Velocidad:** linealizando aparece una ecuación de onda discreta con máximo $c=\ell_P/\Delta\tau$ (Axioma V); para $\lambda\gg\ell_P$, $\omega\approx ck$.
-- **Estatus:** modelo propuesto; $\alpha,\beta,\omega_0$ sin calibrar y derivación de Eq. 6 desde Eq. 5 incompleta.
-- **Tensión → onda:** la malla no se deforma; la onda es el relevo de $\psi$ (o de caras ±) entre vecinos — ola del estadio. Ver §7a.
-- **Simulación mecánica (v1.1):** panal acotado con $\psi=P-P_0$, $K_{\mathrm{eff}}=2P_0$ y leapfrog Eq. 6 (`elasticMesh`); CI «cúmulo → tren» con $\omega$ exacta del esquema; vistas ①②③ (hasta ~$3\cdot10^3$ celdas, render cristal); reposo = $P_0$ uniforme. Nota: `Mecanica_red_disfenoides_v1`.
+- El tiempo aquí es un **contador de ciclos** compartido: todas las celdas avanzan a la vez. No es una dimensión física.
+- Los vértices **no se mueven**. Solo cambia el estado de cada celda: cómo de tensa o distendida está, y cómo empuja a sus vecinas.
+- Una onda es ese patrón que **pasa de vecina en vecina**, no un objeto que cruza el vacío ni una malla que se ondula.
+- Cada celda habla con **cuatro vecinas** (las de cara). La regla admite nudos que no se deshacen: base de la materia del apartado 05.
+- Como solo se salta una celda por ciclo, hay una **velocidad máxima** (la de la luz en este marco). A longitudes mucho mayores que una celda, el comportamiento se parece al de una onda continua habitual.
+- La onda es el relevo de la tensión — otra vez la ola del estadio. Detalle en §7a.
+- Hay una **simulación mecánica** que muestra cómo un cúmulo de presión se convierte en tren de onda sobre la red rígida; el reposo es presión basal uniforme, no «vacío».
+- Estatus: modelo propuesto. Faltan calibrar parámetros y cerrar del todo la derivación entre las ecuaciones del informe.
 
 ## Dónde encaja en el camino
 
-Aquí termina el «tablero» y empieza el «juego». El **01** dio la red rígida y el **02** su escala discreta; este apartado añade la **regla de evolución**, apoyándose en los Axiomas [IV](../axiomas/IV-ciclos.md) (ciclos discretos), [V](../axiomas/V-velocidad-c.md) (salto máximo, $c$) y [VI](../axiomas/VI-tensor-sigma.md) (un solo campo de esfuerzos). La demo numérica de presión/ondas está enlazada desde [Lorentz efectivo + $\sigma$](lorentz-efectivo-sigma.html).
+Aquí termina el «tablero» y empieza el «juego». El **01** dio la red rígida y el **02** su escala; este apartado añade la **regla de evolución**, con los Axiomas [IV](../axiomas/IV-ciclos.md) (ciclos), [V](../axiomas/V-velocidad-c.md) (salto máximo) y [VI](../axiomas/VI-tensor-sigma.md) (un solo campo de esfuerzos). La demo de presión y ondas está en [Lorentz efectivo + σ](lorentz-efectivo-sigma.html).
 
-Lo que prepara, justo lo que sigue: el **04** estudia las ondas de tipo transversal (la luz) como un modo de esta dinámica, y el **05** los nudos estables como materia. Ambos son casos de la misma regla.
+Justo después: el **04** toma el modo transversal (luz) y el **05** los nudos estables (materia). Ambos son la misma regla, en regímenes distintos.
 
-Hilo del camino: 01 geometría de celdas → 02 área/volumen cuantizados → **03 dinámica de tensión** → 04 ondas de luz → 05 nudos de materia → 06 ecuación maestra $E=\mathcal T c^2$.
 
 ## Desarrollo
 

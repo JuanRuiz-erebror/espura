@@ -9,13 +9,15 @@ demo: null
 
 # Filosofía · Determinismo y azar
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
 
 ## La idea simple
 
 ¿El mundo es un reloj o un dado? La cuántica aceptada habla el lenguaje del dado: probabilidades, reglas de frecuencia, «no sabemos el resultado hasta medir». TUEP, en su núcleo, se parece más al reloj: si conocieras por completo el estado del Espacio y la regla de cambio, el siguiente latido estaría fijado.
 
 La salida filosófica que el modelo *intenta* (aún sin lograrla) es esta: el azar cuántico podría ser **efectivo** — como el de una moneda cuya física es determinista, pero cuya descripción práctica es probabilística —, no un indetermismo escrito en la sustancia del mundo. Eso no está demostrado. Decir «TUEP explica el azar» sería hoy una exageración.
+
+![Determinismo de red vs lectura probabilística](../../web/img/illustrations/eq-determinism-layers.svg)
 
 ## En una mirada
 
@@ -48,7 +50,9 @@ Pasar del primero al segundo exige un puente que TUEP aún no ha construido. La 
 
 Un relato mínimo — casi un cuento preciso — en el que la red produzca las frecuencias observadas (o una desviación que se pueda medir). Sin introducir la probabilidad a mano. Hasta entonces, el determinismo de TUEP es una **postura**, no un resultado.
 
-## Contraste (en palabras)
+![Actualización global por ciclo](../../web/img/illustrations/ax-4.svg)
+
+## Contraste
 
 La física aceptada trata la regla de Born como herramienta que funciona. TUEP *espera* que el azar sea apariencia de una dinámica más profunda. El indetermismo ontológico no es la lectura por defecto del modelo — pero tampoco está refutado por él.
 

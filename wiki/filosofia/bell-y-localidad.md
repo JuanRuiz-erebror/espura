@@ -9,7 +9,7 @@ demo: null
 
 # Filosofía · Bell y localidad
 
-> Estatus: hipótesis formalizada (Espura / TUEP). Zona de **máximo riesgo**. No es una explicación del entrelazamiento.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). Zona de **máximo riesgo**. No es una explicación del entrelazamiento.
 
 ## La idea simple
 
@@ -17,12 +17,14 @@ Dos cosas lejanas pueden comportarse como si compartieran un secreto. La física
 
 Aquí la pregunta filosófica duele: si TUEP imagina una red de piezas locales y un Presente Global, **¿qué quiere decir «local»?** ¿Cerca en el espacio? ¿Independiente en la causa? ¿Sin influencia en el mismo latido? Son nociones distintas. Confundirlas es el atajo que convierte una hipótesis en pseudociencia.
 
-TUEP no «vence a Bell». Explora tres maneras de *releer* las premisas. Ninguna cierra el asunto.
+TUEP no «vence a Bell». Explora maneras de *releer* las premisas. Ninguna cierra el asunto.
+
+![Desigualdad CHSH](../../web/img/illustrations/eq-bell-CHSH.svg)
 
 ## En una mirada
 
 - Hecho experimental: las desigualdades de Bell se violan.
-- Tres lecturas especulativas en el [apartado 10](../apartados/10-correlaciones-cuanticas.md); ninguna suficiente.
+- Hay lecturas especulativas en el [apartado 10](../apartados/10-correlaciones-cuanticas.md); ninguna suficiente.
 - «Local en la red» no es automáticamente «local en el sentido de Bell».
 - Un presente compartido no es un canal para telegrafiar más rápido que la luz.
 - En público: nunca presentar esto como solución ya lograda.
@@ -33,7 +35,7 @@ Tras [Determinismo y azar](determinismo-y-azar.md). Detalle técnico: [Bell y co
 
 ## Desarrollo
 
-### 1. Tres ideas que se juegan a la vez
+### 1. Ideas que se juegan a la vez
 
 1. **Realismo:** ¿las propiedades estaban ya decididas antes de mirar?
 2. **Localidad:** ¿lo que ocurre aquí no depende al instante de una elección allá?
@@ -41,7 +43,7 @@ Tras [Determinismo y azar](determinismo-y-azar.md). Detalle técnico: [Bell y co
 
 Si aflojas una, el puzzle cambia. La honestidad filosófica exige decir *cuál* aflojas y qué precio pagas.
 
-### 2. Tres esbozos (especulativos)
+### 2. Esbozos especulativos
 
 1. El par entrelazado no son dos objetos: es **una sola figura** extendida del Espacio.
 2. Fuente y detectores comparten historia en la misma red (superdeterminismo): las «elecciones» no son independientes.
@@ -51,9 +53,11 @@ Son direcciones de pensamiento, no demostraciones.
 
 ### 3. La higiene que no se negocia
 
-Correlación extraña ≠ teléfono instantáneo. Quien diga lo segundo en nombre de Espura traiciona el proyecto. Ver también el [estatus hipotético](estatus-hipotetico.md).
+![Configuración multipartícula vs campo](../../web/img/illustrations/eq-bell-config.svg)
 
-## Contraste (en palabras)
+Correlación extraña ≠ teléfono instantáneo. Quien diga lo segundo en nombre de PureSpace traiciona el proyecto. Ver también el [estatus hipotético](estatus-hipotetico.md).
+
+## Contraste
 
 La mecánica cuántica estándar describe el entrelazamiento y encaja con los experimentos. Bohm ofrece un realismo explícitamente no local. TUEP ofrece reinterpretaciones abiertas, sin un protocolo propio que reproduzca aún las estadísticas de Bell. El consenso experimental manda; la filosofía solo aclara el vocabulario del riesgo.
 

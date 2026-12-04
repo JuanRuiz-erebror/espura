@@ -10,40 +10,39 @@ demo: tension
 
 # 03 · Tension / distension dynamics
 
-> Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation.
+> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation.
 
 ## The simple idea
 
-So far we had a fixed board and a scale. What is missing is what makes it alive: **something has to happen**. In Espura, "motion" does not mean pieces move around; it is like a huge screen of pixels where each cell changes its tension level at every "frame". At each cycle, all cells look at their four face neighbors and update their state at the same time, following one and the same rule.
+So far there was a fixed board and a scale. What is missing is what makes it alive: **something has to happen**. In PureSpace / TUPS, “motion” does not move pieces around: it is like a screen of pixels where each cell changes its tension level every frame. At each cycle, all cells look at their four face neighbors and update at once, with the same rule.
 
-A **wave**, then, is not something travelling through empty space: it is the **relay** of a pattern of tension (+) and distension (−) passed from cell to cell, like a stadium wave, where nobody runs along the stands but the wave goes all the way around. The lattice never deforms and its vertices never move.
+A **wave** does not travel through a vacuum: it is the **relay** of a pattern of tension and distension from cell to cell — the stadium wave: nobody runs along the stands, yet the wave goes all the way around. The lattice does not deform; the vertices do not move.
 
-Two things come out of this rule. First, a **natural speed limit**: since a disturbance can only advance one cell per cycle, there is a maximum speed $c$. Second, the rule has a nonlinear "spring" that allows **stable knots** of tension: they will be the seed of matter (section 05). This section is a **proposed model**: the parameters are not calibrated and one derivation remains to be completed.
+Two things come out of that rule. First: a natural **speed limit**, because a disturbance can advance only one cell per cycle. Second: a nonlinear “spring” that allows **stable knots** of tension — the seed of matter (section 05). This is a **proposed model**: the parameters are not calibrated and one derivation still needs closing.
 
 ## At a glance
 
-- **Time:** discrete, simultaneous update $\mathcal{C}(\tau)\to\mathcal{C}(\tau+1)$ of all cells, with $\tau\in\mathbb N$ (Global Present); time is not a physical dimension.
-- **What changes:** not the vertices ($\dot{\mathbf x}_v=0$), but the state of each cell: phase $U_i$, face fluxes $\mathcal T_{ij}$, pressure deviation $\psi_i$.
-- **Wave:** a cascade of activation (+) ↔ (−) of faces and edges, not a displacement of the mesh.
-- **Coupling:** each cell with its 4 face neighbors (section 01); the periodic potential $\beta\sin\Theta_i$ admits **solitons** (the basis of 05).
-- **Speed:** linearizing gives a discrete wave equation with maximum $c=\ell_P/\Delta\tau$ (Axiom V); for $\lambda\gg\ell_P$, $\omega\approx ck$.
-- **Status:** proposed model; $\alpha,\beta,\omega_0$ uncalibrated and the derivation of Eq. 6 from Eq. 5 incomplete.
-- **Tension → wave:** the mesh does not deform; the wave is the relay of $\psi$ (or ± faces) among neighbours — stadium wave. See §7a.
-- **Mechanical simulation (v1.1):** bounded honeycomb with $\psi=P-P_0$, $K_{\mathrm{eff}}=2P_0$ and Eq. 6 leapfrog (`elasticMesh`); “cluster → train” IC with scheme-exact $\omega$; views ①②③ (up to ~$3\cdot10^3$ cells, glass render); rest = uniform $P_0$. Note: `Mecanica_red_disfenoides_v1`.
+- Time here is a shared **cycle counter**: all cells advance together. It is not a physical dimension.
+- The vertices **do not move**. Only each cell’s state changes: how tense or relaxed it is, and how it pushes its neighbors.
+- A wave is that pattern **passed from neighbor to neighbor**, not an object crossing empty space and not a mesh that undulates.
+- Each cell talks to **four neighbors** (the face ones). The rule admits knots that do not come undone: the basis of matter in section 05.
+- Because only one cell is jumped per cycle, there is a **maximum speed** (the speed of light in this framework). At lengths much larger than a cell, the behavior looks like an ordinary continuous wave.
+- The wave is the relay of tension — again the stadium wave. Detail in §7a.
+- There is a **mechanical simulation** showing how a pressure cluster becomes a wave train on the rigid lattice; rest is uniform baseline pressure, not “vacuum”.
+- Status: proposed model. Parameters still need calibrating, and the derivation between the report’s equations is not fully closed.
 
 ## Where it sits on the path
 
-Here the "board" ends and the "game" begins. **01** gave the rigid lattice and **02** its discrete scale; this section adds the **evolution rule**, relying on Axioms [IV](../axiomas/IV-ciclos.md) (discrete cycles), [V](../axiomas/V-velocidad-c.md) (maximum jump, $c$) and [VI](../axiomas/VI-tensor-sigma.md) (a single stress field).
+Here the “board” ends and the “game” begins. **01** gave the rigid lattice and **02** its scale; this section adds the **evolution rule**, with Axioms [IV](../axiomas/IV-ciclos.md) (cycles), [V](../axiomas/V-velocidad-c.md) (maximum jump) and [VI](../axiomas/VI-tensor-sigma.md) (a single stress field). The pressure-and-waves demo is in [Effective Lorentz + σ](lorentz-efectivo-sigma.html).
 
-What it prepares, exactly what follows: **04** studies transverse-type waves (light) as one mode of this dynamics, and **05** studies stable knots as matter. Both are cases of the same rule.
+Right after: **04** takes the transverse mode (light) and **05** the stable knots (matter). Both are the same rule, in different regimes.
 
-Thread of the path: 01 geometry of cells → 02 quantized area/volume → **03 tension dynamics** → 04 light waves → 05 matter knots → 06 master equation $E=\mathcal T c^2$.
 
 ## Development
 
 ### 1. What the axioms do here
 
-This section "sets in motion" the lattice of section 01 using three axioms: **IV** (discrete sequential evolution, global conservation of tension), **V** (at most one cell jump per cycle; $c\equiv\ell_P/\Delta\tau$) and **VI** (all interactions are regimes of a single stress field $\sigma_{ij}$). Only the **scalar** (pressure) and **phase** sectors are worked here; the full tensor is treated in section 07.
+This section “sets in motion” the lattice of section 01 using three axioms: **IV** (discrete sequential evolution, global conservation of tension), **V** (at most one cell jump per cycle; $c\equiv\ell_P/\Delta\tau$) and **VI** (all interactions are regimes of a single stress field $\sigma_{ij}$). Only the **scalar** (pressure) and **phase** sectors are worked here; the full tensor is treated in section 07.
 
 ### 2. State variables (per cell $i$ at present $\tau$)
 
@@ -85,7 +84,7 @@ $$
 
 *Geometry does not move; the pressure pattern ψ travels.*
 
-The first term on the right-hand side is a **discrete Laplacian** over the lattice of cells; the second is a local nonlinear term (sine-Gordon type), with $\omega_0$ an "anchoring" frequency. For the electromagnetic mode and free light, the analysis of section 04 uses $\omega_0\to0$ (no frequency gap).
+The first term on the right-hand side is a **discrete Laplacian** over the lattice of cells; the second is a local nonlinear term (sine-Gordon type), with $\omega_0$ an “anchoring” frequency. For the electromagnetic mode and free light, the analysis of section 04 uses $\omega_0\to0$ (no frequency gap).
 
 **What is and is not proven.** The report presents Eq. 6 as the result of linearizing the dynamics, but it **does not show the derivation** leading from Eq. 5 ($SU(2)$ phase) to Eq. 6 (scalar pressure). Here it is treated as a **model equation**, with the derivation pending. This is an honest point to declare before a committee.
 
@@ -130,7 +129,7 @@ The site's `tension` demo (based on `web/simulations/js/fieldMesh.js`) visualize
 
 **The disphenoid geometry does not undulate.** Vertices stay fixed ($\dot x_v=0$). What travels is only each cell’s **state**.
 
-Didactic chain (TUEP hypothesis):
+Didactic chain (TUPS hypothesis):
 
 1. Each disphenoid carries a pressure deviation $\psi=P-P_0$ (or a pattern on its faces).
 2. Each cell has **4 face neighbours**; at every beat $\tau$ it updates $\psi$ from those neighbours (Eq. 6).
@@ -216,15 +215,15 @@ $$
 | Line | Honest relation |
 |---|---|
 | Wave equation / elasticity | Continuum limit: the same form as a wave with speed $c$; this is **consistency**, not validation. |
-| Sine-Gordon / Skyrme model | Analogy of **confinement** and topological solitons; TUEP takes their mathematical structure (section 05). |
+| Sine-Gordon / Skyrme model | Analogy of **confinement** and topological solitons; TUPS takes their mathematical structure (section 05). |
 | Cellular automata / oscillator networks | Structural affinity (local, simultaneous update). |
 | Lattice field theories (lattice QFT) | Kinship of method (lattice + continuum limit); there the lattice is a **computational tool**, here it is an ontological hypothesis. |
-| Special relativity | Lorentz invariance is an **emergent symmetry** at low energy in TUEP; it has not been shown that the lattice reproduces it (see F1, F6). |
-| Observed dispersion (GRB, Fermi-LAT) | Current limits on dispersion are strict; TUEP must show that Eq. 7 or its discrete variant is compatible (F2). |
+| Special relativity | Lorentz invariance is an **emergent symmetry** at low energy in TUPS; it has not been shown that the lattice reproduces it (see F1, F6). |
+| Observed dispersion (GRB, Fermi-LAT) | Current limits on dispersion are strict; TUPS must show that Eq. 7 or its discrete variant is compatible (F2). |
 
 ## Falsifiability and risks
 
-- **F2 (dispersion of $\gamma$ in GRB, Fermi-LAT).** TUEP requires $\omega(k)\approx ck$ up to extreme energies or, if there is a correction, that it be compatible with the limits. The correction in Eq. 7 is quadratic in $k\ell_P$ (heavily suppressed), but remark 1 of section 6 shows that the form depends on the treatment of $\tau$.
+- **F2 (dispersion of $\gamma$ in GRB, Fermi-LAT).** TUPS requires $\omega(k)\approx ck$ up to extreme energies or, if there is a correction, that it be compatible with the limits. The correction in Eq. 7 is quadratic in $k\ell_P$ (heavily suppressed), but remark 1 of section 6 shows that the form depends on the treatment of $\tau$.
 - **F1 (isotropy of $c$).** The lattice has privileged directions; it must be shown that the anisotropy at order $k^4$ is below the bounds.
 - **Conservation.** The conservation of total tension (Axiom IV) must be proven for the discrete rule.
 - **Risks.** Uncalibrated parameters; pending derivation of Eq. 6 from Eq. 5; $\mathfrak{su}(2)$ notation to be made precise; numerical stability of the intermediate-scale simulations.
@@ -238,4 +237,4 @@ $$
 - Report §6.5 · Appendix C.1 · [Effective Lorentz + σ](../contraste/lorentz-efectivo-sigma.md) · [Global Present](../filosofia/presente-global.md).
 - Defense memo: [`studies/defense/apartados/03-dinamica-tension/memoria.md`](../../../studies/defense/apartados/03-dinamica-tension/memoria.md).
 - Related entries: [01 · Geometry](01-geometria-disfenoides.md); [04 · Hertzian waves](04-ondas-hertzianas.md); [05 · Matter, atoms and spin ½](05-materia-atomos-espin.md); [Axioms IV–V](../axiomas/IV-ciclos.md), [V](../axiomas/V-velocidad-c.md).
-- Context (contrast, not a TUEP source): sine-Gordon model and solitons; T. H. R. Skyrme (1961); lattice field theories (K. Wilson, 1974).
+- Context (contrast, not a TUPS source): sine-Gordon model and solitons; T. H. R. Skyrme (1961); lattice field theories (K. Wilson, 1974).

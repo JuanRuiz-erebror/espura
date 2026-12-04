@@ -8,15 +8,15 @@
   <text x="270" y="92" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="12">k →</text>
   <!-- wave oscillations as +/- faces -->
   <g>
-    <rect x="55" y="70" width="22" height="60" rx="3" fill="rgba(212,163,90,0.35)" stroke="#d4a35a"/>
+    <rect x="55" y="70" width="22" height="60" rx="3" fill="rgba(138,164,181,0.35)" stroke="#d4a35a"/>
     <text x="66" y="105" text-anchor="middle" fill="#d4a35a" font-family="system-ui,sans-serif" font-size="14">+</text>
     <rect x="90" y="70" width="22" height="60" rx="3" fill="rgba(126,182,201,0.25)" stroke="#7eb6c9"/>
     <text x="101" y="105" text-anchor="middle" fill="#7eb6c9" font-family="system-ui,sans-serif" font-size="14">−</text>
-    <rect x="125" y="70" width="22" height="60" rx="3" fill="rgba(212,163,90,0.35)" stroke="#d4a35a"/>
+    <rect x="125" y="70" width="22" height="60" rx="3" fill="rgba(138,164,181,0.35)" stroke="#d4a35a"/>
     <text x="136" y="105" text-anchor="middle" fill="#d4a35a" font-family="system-ui,sans-serif" font-size="14">+</text>
     <rect x="160" y="70" width="22" height="60" rx="3" fill="rgba(126,182,201,0.25)" stroke="#7eb6c9"/>
     <text x="171" y="105" text-anchor="middle" fill="#7eb6c9" font-family="system-ui,sans-serif" font-size="14">−</text>
-    <rect x="195" y="70" width="22" height="60" rx="3" fill="rgba(212,163,90,0.35)" stroke="#d4a35a"/>
+    <rect x="195" y="70" width="22" height="60" rx="3" fill="rgba(138,164,181,0.35)" stroke="#d4a35a"/>
     <text x="206" y="105" text-anchor="middle" fill="#d4a35a" font-family="system-ui,sans-serif" font-size="14">+</text>
   </g>
   <!-- e arrow -->

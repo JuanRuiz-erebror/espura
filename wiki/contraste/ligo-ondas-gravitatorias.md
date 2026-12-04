@@ -9,14 +9,18 @@ demo: gravity
 
 # LIGO y ondas gravitatorias
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+
+## La idea simple
+
+LIGO, Virgo y KAGRA detectan ondas gravitatorias compatibles con la relatividad general: polarizaciones tensoriales, velocidad ≈ $c$. TUEP las lee como modos cuadrupolares de tensión sobre una malla fija —cizalladura, no vértices que oscilan—. Es una imagen ontológica compatible por construcción del tensor, no un sustituto calibrado de las plantillas de RG.
 
 ## En una mirada
 
-- LIGO/Virgo/KAGRA detectan ondas gravitatorias compatibles con **RG**: polarizaciones tensoriales $h_+,h_\times$, velocidad $\approx c$.
-- TUEP las lee como **modos cuadrupolares** de $\sigma_{ij}$ sobre malla **fija** (Axioma VI; apartado 08): cizalladura de tensión, no vértices que oscilan.
-- Coherencia: F4 exige dominancia de espín 2; el modo escalar $P$ (respiración) debe estar **suprimido** o no observado.
-- No es un sustituto calibrado de las plantillas de RG: es una **imagen ontológica** compatible por construcción del tensor.
+- Los detectores ven ondas compatibles con RG (espín 2, velocidad ≈ $c$).
+- TUEP las interpreta como cizalladura de tensión en la red fija (Axioma VI; apartado 08).
+- F4 exige que domine el espín 2; el modo escalar de presión debe estar suprimido o no observado.
+- Compatibilidad cualitativa ≠ confirmación de TUEP.
 
 ## Desarrollo
 
@@ -37,13 +41,13 @@ demo: gravity
 | Propagación | Actualización de tensión a $\le c=\ell_P/\Delta\tau$ |
 | Geometría | $\dot x_v=0$: la «onda» no es desplazamiento de nodos |
 
-### 3. Cómo se cierra el vacío
+### 3. Cómo se lee la onda en red fija
 
-El vacío entre «gravedad curva el espacio-tiempo» y «red rígida» se aborda así:
+Entre «la gravedad curva el espacio-tiempo» y «la red es rígida» TUEP propone:
 
 1. Lo que viaja es el **patrón de esfuerzos**, no la malla.
 2. El carácter cuadrupolar entra en $\sigma_{ij}$ (Eq. 12).
-3. La subpresión $\nabla P$ alrededor de $\mathcal T$ da la atracción efectiva (apartado 08).
+3. La subpresión alrededor de una tensión confinada da la atracción efectiva (apartado 08).
 
 Queda abierto: recuperar la métrica efectiva $g_{\mu\nu}$ y las amplitudes de RG desde $\sigma_{ij}$.
 

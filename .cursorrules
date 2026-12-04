@@ -1,8 +1,11 @@
-# Espura — Project Intelligence
+# PureSpace — Project Intelligence
 
 ## Marca pública
-- Proyecto, carpeta y web: **Espura** (`/home/erebror/Projects/Espura`).
-- Formalismo: **TUEP** (Teoría Unificada del Espacio Puro).
+- Marca pública / web: **PureSpace**.
+- Carpeta en disco (por ahora): `/home/erebror/Projects/Espura` (repo histórico; renombrar cuando se decida).
+- Formalismo (ES): **TUEP** — Teoría Unificada del Espacio Puro.
+- Formalismo (EN): **TUPS** — Theory of Unified Pure Space.
+- En UI i18n el acrónimo **cambia con el idioma** (ES→TUEP, EN→TUPS); la marca **PureSpace** no.
 - **SpaXium / Mágnum Astron** y otras líneas se citan como fuentes o inspiración, nunca como nombre propio del proyecto.
 
 ## Ontología canónica
@@ -17,7 +20,7 @@
 
 ## Comunicación científica
 - Siempre declarar estatus **hipotético** frente a comité o web pública.
-- Distinguir: intuición de fuentes (p. ej. SpaXium) vs formalismo TUEP (Espura) vs consenso experimental.
+- Distinguir: intuición de fuentes (p. ej. SpaXium) vs formalismo TUEP/TUPS (PureSpace) vs consenso experimental.
 - No afirmar validación empírica inexistente.
 - Criterios de falsabilidad (F1–F6) al hablar de viabilidad.
 

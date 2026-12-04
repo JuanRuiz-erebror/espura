@@ -9,29 +9,27 @@ demo: wave
 
 # Axioma V · Origen de c
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica. Recuperar la invariancia de \(c\) y la isotropía observada sobre una red fija es un reto abierto (F1, F2, F6).
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica. Recuperar la invariancia de \(c\) y la isotropía observada sobre una red fija es un reto abierto (F1, F2, F6).
 
 ## La idea simple
 
-Si en cada ciclo la información solo puede saltar de una celda a su vecina, entonces hay un **límite de velocidad inevitable**: una celda por ciclo, ni una más. Es lo que pasa en una cadena de personas que se pasan un mensaje de boca en boca: la rapidez máxima la fijan el tamaño del paso y el ritmo con que se pasa el mensaje.
+Si en cada ciclo la información solo puede saltar de una celda a su vecina, hay un **límite de velocidad inevitable**: una celda por ciclo, ni una más. Es lo que ocurre cuando un mensaje se pasa de persona a persona: la rapidez máxima la fijan el tamaño del paso y el ritmo del relevo.
 
-TUEP propone que ese límite es lo que llamamos **velocidad de la luz**, \(c\). En vez de ser un número puesto a mano, sería una consecuencia de cómo está construido el Espacio: tamaño de celda dividido por duración del ciclo.
+TUEP propone que ese límite es lo que llamamos **velocidad de la luz**, c. En vez de ser un número puesto a mano, sería una consecuencia de cómo está construido el Espacio: tamaño de celda dividido por duración del ciclo.
 
-La luz sería entonces un paquete de ondas de tensión que viaja celda a celda. Las ondas largas (luz visible, radio) se mueven con suavidad y sin sorpresas. Solo a escalas ínfimas, cercanas al tamaño de la celda, el «grano» de la malla se notaría.
-
-Y hay un reto honesto: las medidas dicen que la luz va igual de rápido en todas las direcciones, mientras que una malla fija podría favorecer algunas. Resolver o cuantificar esto es una de las pruebas más duras de la teoría.
+La luz sería entonces un paquete de ondas de tensión que viaja celda a celda. Las ondas largas (luz visible, radio) se propagan con suavidad; solo a escalas cercanas al tamaño de la celda el grano de la malla se notaría. Y hay un reto honesto: las medidas dicen que la luz va igual de rápido en todas las direcciones, mientras que una malla fija podría favorecer algunas. Resolver o cuantificar eso es una de las pruebas más duras de la teoría.
 
 ## En una mirada
 
 - La información avanza **como mucho una celda por ciclo**: de ahí sale el límite de velocidad.
-- Ese límite es \(c\), y viene de la **estructura**, no de una constante añadida a mano.
-- Las ondas largas se propagan limpias; a escala de celda aparecen efectos de «grano».
+- Ese límite es c, y viene de la **estructura**, no de una constante añadida a mano.
+- Las ondas largas se propagan limpias; a escala de celda aparecen efectos de grano.
 - Un fotón es un **paquete de ondas** de tensión que viaja.
-- Una malla fija debe ser compatible con que \(c\) sea igual en todas direcciones: es un riesgo abierto.
+- Una malla fija debe ser compatible con que c sea igual en todas direcciones: es un riesgo abierto.
 
 ## Dónde encaja en el camino
 
-Ya conoces el Espacio único (I), la malla de celdas (II), el contador común (III) y la regla local de actualización (IV). Este axioma extrae la consecuencia directa: **hay una velocidad máxima**. Lo siguiente (Axioma VI) pregunta qué clases de patrones de tensión pueden viajar o quedarse quietos y cómo dan luz, materia y gravedad. Hilo general: **Espacio → celdas → solo tensión → luz, materia y gravedad**.
+Tras el Espacio (I), la malla (II), el contador (III) y la regla local (IV), este axioma extrae la consecuencia directa: **hay una velocidad máxima**. El Axioma VI preguntará qué clases de patrones de tensión pueden viajar o quedarse quietos.
 
 ## Enunciado
 
@@ -49,21 +47,9 @@ $$
 
 ## Desarrollo
 
-### Primero en palabras claras
+En la física convencional, \(c\) es un postulado (relatividad especial) o una propiedad del espacio-tiempo. En TUEP es una **consecuencia de la estructura**: si la información solo pasa de una celda a una vecina por cada ciclo, hay una velocidad máxima inevitable — una celda por ciclo.
 
-En una frase: **\(c\) = tamaño de una celda ÷ duración de un ciclo.**
-
-- Si una perturbación solo puede avanzar una celda por ciclo, ninguna señal puede ir más rápido.
-- Dentro de un mismo ciclo no hay «acción a distancia»: todo es entre vecinas.
-- Cuando la tensión se acumula mucho en un sitio, la rapidez efectiva local baja; esa es la lectura que TUEP propone para la gravedad y para un horizonte.
-
-Las ecuaciones de dispersión y el fotón como paquete vienen después; son para quien quiera el detalle.
-
-### El argumento, paso a paso
-
-En la física convencional, \(c\) es un postulado (relatividad especial) o una propiedad del espacio-tiempo. En TUEP es una **consecuencia de la estructura**: si la información solo pasa de una celda a una vecina por cada ciclo, hay una velocidad máxima inevitable: una celda por ciclo.
-
-Es el mismo principio que limita la velocidad en cualquier red: en un autómata, la «velocidad de la luz» del autómata es una celda por paso. Aquí el autómata es el Espacio mismo, con \(l_P\) como longitud de celda y \(\Delta\tau\) como duración del ciclo.
+Es el mismo principio que limita la velocidad en cualquier red: en un autómata, la «velocidad de la luz» del autómata es una celda por paso. Aquí el autómata es el Espacio mismo, con \(l_P\) como longitud de celda y \(\Delta\tau\) como duración del ciclo. En resumen: **c = tamaño de celda ÷ duración de ciclo**.
 
 ### Cota causal
 
@@ -218,6 +204,6 @@ Emisión atómica (batido de orbitales como fuente): \(\nu=(E_i-E_f)/h\).
 
 ## Referencias
 
-- Informe científico Espura / TUEP v3, §3 (Axioma V), §6.4 (Eq. 7), §7 (Eq. 8–9), §9, §11.3 (Eq. 16), §14.
+- Informe Científico General PureSpace / TUEP, §3 (Axioma V), §6.4 (Eq. 7), §7 (Eq. 8–9), §9, §11.3 (Eq. 16), §14.
 - Memoria técnica: `studies/defense/axiomas/V-velocidad-c/memoria.md`.
 - Michelson–Morley (1887); Einstein (1905); Fermi-LAT (GRB); Holometer; ver Apéndice E del informe.

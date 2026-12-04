@@ -10,14 +10,18 @@ fig: ../img/illustrations/eq-master.svg
 
 # $E=mc^{2}$ y la ecuación maestra
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+
+## La idea simple
+
+La relación $E=mc^{2}$ es física contrastada: fisión, fusión, aniquilación, aceleradores. PureSpace no pretende «descubrirla otra vez». Propone otra lectura de *qué* es la masa: no una sustancia aparte, sino tensión topológica confinada en la red. La misma fórmula numérica; otra ontología.
 
 ## En una mirada
 
-- $E=mc^{2}$ es **consenso experimental** (aniquilación, fisión/fusión, aceleradores).
-- TUEP escribe la **ecuación maestra** $E=\mathcal T\cdot c^{2}=\mathcal T\cdot(\ell_P/\Delta\tau)^{2}$ e identifica $\mathcal T$ con la masa como **tensión topológica confinada**.
-- Es la **misma relación numérica**, otra ontología: no es una prueba nueva de Einstein; es una reinterpretación de qué es $m$.
-- Coherencia con el Modelo Estándar: se respeta el espectro de masas observado; lo abierto es calcular $\mathcal T$ desde la red **sin** poner $m$ a mano.
+- $E=mc^{2}$ es consenso experimental.
+- TUEP escribe la misma relación como ecuación maestra: energía = tensión × $c^{2}$, con $c$ fijada por el ritmo de la red.
+- No es una prueba nueva de Einstein; es una reinterpretación de qué es la masa.
+- Se respeta el espectro de masas observado. Lo abierto es calcular esa tensión desde la red sin poner la masa a mano.
 
 ## Desarrollo
 
@@ -30,11 +34,11 @@ fig: ../img/illustrations/eq-master.svg
 | $c$ | Invariante | $\ell_P/\Delta\tau$ |
 | Fotón | $m=0$, $E=pc=h\nu$ | Tren viajero; masa equivalente $h\nu/c^{2}$, sin masa en reposo |
 
-### 2. Qué resuelve Espura (y qué no)
+### 2. Qué aporta PureSpace (y qué no)
 
-**Resuelve (conceptual):** unifica en un solo lenguaje masa, luz y red: si $\mathcal T$ viaja → radiación; si queda atrapada → materia; si deforma $P$ vecina → gravedad (apartados 04–08).
+**Aporta (conceptual).** Un solo lenguaje para masa, luz y red: si la tensión viaja, es radiación; si queda atrapada, es materia; si deforma la presión vecina, es gravedad (apartados 04–08).
 
-**No resuelve aún:** derivar $E^{2}=(pc)^{2}+m^{2}c^{4}$ desde la red; calcular $m_e$, $m_p$ desde $\alpha,\beta$ de la dinámica; demostrar que $\mathcal T$ no es tautológica ($\mathcal T\equiv m$ por definición hasta cálculo independiente).
+**No resuelve aún.** Derivar $E^{2}=(pc)^{2}+m^{2}c^{4}$ desde la red; calcular $m_e$ o $m_p$ desde la dinámica; demostrar que $\mathcal T$ no es tautológica ($\mathcal T\equiv m$ por definición hasta que haya cálculo independiente).
 
 ## Fórmulas
 

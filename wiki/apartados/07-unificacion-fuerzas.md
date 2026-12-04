@@ -10,91 +10,97 @@ demo: tension
 
 # 07 · Unificación de fuerzas
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
 
 ## La idea simple
 
-Imagina una misma sábana tensada de la que cuelgan cuatro tipos de arrugas: unas largas y suaves, otras cortas y muy duras, otras que se deshacen y se rehacen, otras que solo se notan en el entorno. Las arrugas parecen cosas distintas, pero todas son la sábana. En TUEP, las cuatro fuerzas conocidas serían **cuatro maneras de repartirse la tensión** sobre la misma red de disfenoides: no cuatro «sustancias», sino cuatro regímenes del mismo mapa de esfuerzos $\sigma_{ij}$. La malla no se mueve; lo que cambia es **cómo se reparte la tensión (+) y la distensión (−)** entre caras y aristas. Es una hipótesis de organización conceptual, no un cálculo que ya reproduzca el Modelo Estándar.
+Imagina una misma sábana tensada. En ella aparecen cuatro tipos de arrugas: unas largas y suaves, otras cortas y muy duras, otras que se deshacen y se rehacen, otras que solo se notan en el entorno. Parecen cosas distintas, pero todas son la sábana.
+
+En TUEP ocurre algo parecido con las cuatro fuerzas conocidas. No serían cuatro «sustancias» metidas en el Espacio, sino **cuatro maneras de repartirse la tensión** sobre la misma red de disfenoides. La malla no se mueve; lo que cambia es cómo se reparte la tensión (+) y la distensión (−) entre caras y aristas.
+
+Es una hipótesis de organización conceptual. Todavía no reproduce el Modelo Estándar: ni sus constantes de acoplo, ni sus simetrías gauge, ni sus amplitudes.
 
 ## En una mirada
 
-- **Idea:** las cuatro interacciones conocidas no serían cuatro «sustancias» distintas, sino **cuatro regímenes del mismo mapa de esfuerzos** $\sigma_{ij}$ sobre la red de disfenoides.
-- **Qué cambia entre fuerzas:** el patrón del campo (escalar, dipolar, cuadrupolar, topológico), su alcance y su polarización. No cambia el medio.
-- **Mecanismo geométrico:** la malla es **rígida** ($\dot{x}_v=0$); todo ocurre como tensión (+) y distensión (−) repartida en caras y aristas compartidas.
-- **Aclaración clave:** «cizalladura» = **anisotropía de tensión** en una geometría fija, no vértices que se desplazan.
-- **Estatus honesto:** es la Proposición 1 del informe, una *reorganización conceptual* coherente con los Axiomas I–VI. **No** reproduce todavía constantes de acoplo, simetrías gauge ni amplitudes del Modelo Estándar.
-- **Coherencia con Lorentz:** los cuatro regímenes son **locales** (defectos / ondas); el **vacío** homogéneo debe permanecer isótropo a $\lambda\gg\ell_P$ ([ruta Lorentz + $\sigma$](lorentz-efectivo-sigma.html)).
-- **Demo asociada:** `tension` (visualización didáctica de tensión/distensión sobre la malla; no es un motor físico completo).
+- Las cuatro interacciones serían **regímenes del mismo mapa de esfuerzos** sobre la red, no ingredientes aparte.
+- Lo que distingue a cada fuerza es el **patrón** (escalar, dipolar, cuadrupolar, topológico), el alcance y la polarización. El medio es el mismo.
+- La malla es **rígida**: todo ocurre como tensión y distensión en caras y aristas compartidas.
+- «Cizalladura» aquí significa **anisotropía de tensión** en geometría fija, no vértices que se desplazan.
+- Es la Proposición 1 del informe: una *reorganización conceptual* coherente con los Axiomas I–VI. **No** deriva aún el Modelo Estándar.
+- Los cuatro regímenes son **locales** (defectos u ondas); el vacío homogéneo debe seguir siendo isótropo a escalas grandes ([ruta Lorentz + σ](lorentz-efectivo-sigma.html)).
+- Demo asociada: `tension` (visualización didáctica; no es un motor físico completo).
 
 ## Dónde encaja en el camino
 
-Viene justo después de la [ecuación maestra (06)](06-ecuacion-maestra.md): allí se dijo que toda la física es tensión de una sola sustancia, que puede viajar, quedar atrapada o deformar su entorno. Aquí se pregunta **qué patrón de tensión corresponde a cada fuerza**. Prepara el [08 · Gravedad](08-gravedad-subpresion.md), que desarrolla el cuarto sector (la presión alrededor de la tensión confinada), y deja en el aire dos tareas que se retoman en el [11](11-falsabilidad-F1-F6.md) (F4, F5) y en el [12](12-limitaciones-contraste.md) (constantes de acoplo, espín 1, quiralidad).
+Viene justo después de la [ecuación maestra (06)](06-ecuacion-maestra.md): allí se dijo que toda la física es tensión de una sola sustancia —que puede viajar, quedar atrapada o deformar su entorno—. Aquí se pregunta **qué patrón de tensión corresponde a cada fuerza**.
+
+Prepara el [08 · Gravedad](08-gravedad-subpresion.md), que desarrolla el cuarto sector (la presión alrededor de la tensión confinada). Deja abiertas dos tareas que se retoman en el [11](11-falsabilidad-F1-F6.md) (F4, F5) y en el [12](12-limitaciones-contraste.md) (constantes de acoplo, espín 1, quiralidad).
 
 ## Desarrollo
 
 ### 1. De qué parte el apartado
 
-El [Axioma VI](../axiomas/VI-tensor-sigma.md) afirma que todas las interacciones fundamentales son regímenes de un único campo de esfuerzos. Este apartado lo desarrolla de forma operativa: dónde vive cada fuerza dentro de $\sigma_{ij}$ y qué mecanismo de red se le asocia.
+El [Axioma VI](../axiomas/VI-tensor-sigma.md) afirma que todas las interacciones fundamentales son regímenes de un único campo de esfuerzos. Este apartado lo desarrolla de forma operativa: dónde vive cada fuerza dentro de ese mapa y qué mecanismo de red se le asocia.
 
 Con presión escalar sola (espín 0) no se podría describir lo que sí se observa: las ondas gravitatorias medidas por LIGO/Virgo tienen carácter **cuadrupolar** (espín 2). Por eso el informe introduce un tensor simétrico de 3×3 con parte hidrostática y parte de cizalladura.
 
-### 2. El tensor $\sigma_{ij}$ y sus sectores
+### 2. El mapa de esfuerzos y sus sectores
 
-El informe (§10.1, Eq. 12) escribe, para una dirección de propagación fija:
+El informe (§10.1) descompone el campo, para una dirección de propagación fija, en tres piezas:
 
-- **$P=\tfrac13\mathrm{Tr}\,\sigma$** — presión hidrostática: compresión o distensión isótropa (espín 0).
-- **$h_+,\,h_\times$** — polarizaciones de cizalladura a volumen casi constante (espín 2).
-- **Modos dipolares (espín 1)** — el informe los sitúa en la «parte antisimétrica / vectorial del flujo de caras» (electromagnetismo).
+- una **presión hidrostática** — compresión o distensión isótropa (espín 0);
+- dos **polarizaciones de cizalladura** a volumen casi constante (espín 2), las mismas que detectan los interferómetros;
+- **modos dipolares** (espín 1), situados en la «parte antisimétrica / vectorial del flujo de caras» y asociados al electromagnetismo.
 
-> **Nota de rigor (ver Falsabilidad y riesgos):** un tensor *simétrico* no contiene parte antisimétrica. El sector de espín 1 requiere por tanto una variable adicional (flujo por caras / campo vectorial sobre la red) que el informe menciona pero no formaliza aún con una ecuación propia. Es una laguna de formalización, no un resultado.
+> **Nota de rigor.** Un tensor *simétrico* no contiene parte antisimétrica. El sector de espín 1 requiere por tanto una variable adicional (flujo por caras / campo vectorial sobre la red) que el informe menciona pero no formaliza aún con una ecuación propia. Es una laguna de formalización, no un resultado.
 
-### 3. Las cuatro fuerzas como regímenes (tabla del informe, §10.2)
+### 3. Las cuatro fuerzas como regímenes
 
-| Fuerza | Régimen de $\sigma_{ij}$ | Mecanismo en la red de disfenoides | Alcance |
-|--------|---------------------------|-------------------------------------|---------|
-| Nuclear fuerte | Enclavamiento topológico no lineal ($\beta\sin\Theta$ saturado) | Nudo cerrado con número bariónico $B\ge1$ entre celdas adyacentes; máxima rigidez de fase | $\sim10^{-15}$ m |
-| Electromagnetismo | Modo dipolar transversal (espín 1) | Trenes de tensión/distensión polarizada propagándose a $c$ | Largo; $\propto 1/r^{2}$ |
-| Nuclear débil | Reconfiguración topológica / cambio de clase de nudo | Desenredo parcial inestable con emisión de paquetes (análogo cualitativo a $W/Z$) | Subnuclear |
-| Gravedad | $\nabla P$ (subpresión) + $(h_+,h_\times)$ (espín 2) | Déficit de presión basal alrededor de la tensión confinada $\mathcal{T}$; ondas cuadrupolares | Universal |
+| Fuerza | Régimen | Mecanismo en la red | Alcance |
+|--------|---------|---------------------|---------|
+| Nuclear fuerte | Enclavamiento topológico no lineal | Nudo cerrado con número bariónico entero entre celdas adyacentes; máxima rigidez de fase | ∼10⁻¹⁵ m |
+| Electromagnetismo | Modo dipolar transversal (espín 1) | Trenes de tensión/distensión polarizada propagándose a \(c\) | Largo; ∝ 1/r² |
+| Nuclear débil | Reconfiguración topológica / cambio de clase de nudo | Desenredo parcial inestable con emisión de paquetes (análogo cualitativo a \(W/Z\)) | Subnuclear |
+| Gravedad | Gradiente de presión (subpresión) + modos de espín 2 | Déficit de presión basal alrededor de la tensión confinada; ondas cuadrupolares | Universal |
 
-**Lectura:**
+**Lectura en una frase cada una:**
 
 - *Fuerte*: la tensión queda atrapada en un nudo muy rígido; es el sector «más material».
 - *Electromagnética*: la tensión viaja como onda transversal; es el sector «de la luz».
 - *Débil*: un nudo cambia de tipo y suelta paquetes; es el sector «de la transformación».
 - *Gravitatoria*: la tensión confinada resta capacidad elástica a su entorno; es el sector «de la presión alrededor».
 
-### 4. Proposición 1 (Unificación operativa)
+### 4. Proposición 1 (unificación operativa)
 
-> Bajo los Axiomas I–VI no existen cuatro interacciones ontológicamente distintas: existen cuatro **sectores espectrales** del mismo campo $\sigma_{ij}$ sobre la red de disfenoides, discriminados por alcance, polarización y topología.
+> Bajo los Axiomas I–VI no existen cuatro interacciones ontológicamente distintas: existen cuatro **sectores** del mismo campo de esfuerzos sobre la red de disfenoides, discriminados por alcance, polarización y topología.
 
-Observación metodológica: «sector espectral» aquí es un lenguaje de organización. La proposición es **consistente con los axiomas por construcción**; que describa la naturaleza depende de cálculos que todavía no están hechos (ver abajo).
+«Sector» aquí es un lenguaje de organización. La proposición es **consistente con los axiomas por construcción**; que describa la naturaleza depende de cálculos que todavía no están hechos.
 
-### 5. Vacío isótropo frente a regímenes locales (congruencia con Lorentz)
+### 5. Vacío isótropo frente a regímenes locales
 
-Unificación por $\sigma_{ij}$ **no** exige un vacío anisótropo. La separación correcta es:
+Unificar las fuerzas en un solo mapa **no** exige un vacío anisótropo. La separación correcta es:
 
 | Sector | Qué es | Relación con isotropía |
 |--------|--------|------------------------|
-| Vacío / $P_0$ | Red equilibrada, $\chi=0$, sin dipolo medio | Debe ser isótropo a baja energía (F1/P6) |
+| Vacío / presión basal | Red equilibrada, sin dipolo medio | Debe ser isótropo a baja energía (F1) |
 | Fuerte / débil | Nudos y reconfiguraciones | Defectos **locales** |
-| EM | Trenes dipolares | Excitaciones propagantes |
-| Gravedad | $\nabla P$ + $h_{+}/h_{\times}$ | Perturbaciones; no propiedad del vacío basal |
+| EM | Trenes dipolares | Excitaciones que se propagan |
+| Gravedad | Gradiente de presión + cizalladura | Perturbaciones; no propiedad del vacío basal |
 
-Justificación mínima: un tensor simétrico sobre red centrosimétrica admite traza ($P$), cizalladura ($h_{+},h_{\times}$) y, con flujo de caras, sector vectorial — descomposición de representaciones, no todavía el grupo gauge del ME. Detalle del programa: [Lorentz efectivo + $\sigma$](lorentz-efectivo-sigma.html).
+Un tensor simétrico sobre una red centrosimétrica admite traza (presión), cizalladura y —con flujo de caras— un sector vectorial. Eso es una descomposición de representaciones, **no** todavía el grupo gauge del Modelo Estándar. Detalle del programa: [Lorentz efectivo + σ](lorentz-efectivo-sigma.html).
 
-### 6. Por qué la rigidez de la malla importa en este apartado
+### 6. Por qué importa la rigidez de la malla
 
 Los cuatro tipos de modo se distinguen **sin mover un solo vértice**:
 
-| Modo | Patrón de tensión en caras/aristas |
-|------|-------------------------------------|
-| Hidrostático ($P$) | Todas las caras del entorno en sobrepresión o subpresión a la vez |
-| Dipolar | Tensión (+) y distensión (−) alternadas a lo largo de la cadena de caras, polarizadas ⟂ a la propagación |
-| Cuadrupolar ($h_+,h_\times$) | Eje $x$ en (+) y eje $y$ en (−), invirtiéndose cada semiciclo |
+| Modo | Patrón de tensión en caras y aristas |
+|------|--------------------------------------|
+| Hidrostático | Todas las caras del entorno en sobrepresión o subpresión a la vez |
+| Dipolar | Tensión (+) y distensión (−) alternadas a lo largo de la cadena, polarizadas ⟂ a la propagación |
+| Cuadrupolar | Un eje en (+) y el perpendicular en (−), invirtiéndose cada semiciclo |
 | Topológico | Ciclo cerrado de tensión que no puede deshacerse localmente (nudo) |
 
-Esto respeta la preferencia de proyecto: disfenoides acoplados cara–cara y arista–arista (teselación cerrada), dinámica únicamente por tensión/distensión.
+Esto respeta la regla del proyecto: disfenoides acoplados cara–cara y arista–arista; dinámica únicamente por tensión y distensión.
 
 ## Fórmulas
 
@@ -158,31 +164,30 @@ $$
 
 *Energía = tensión del Espacio × (ℓ_P/Δτ)².*
 
-Glosario mínimo: $\sigma_{ij}$ mapa de esfuerzos; $P$ presión; $h_+,h_\times$ polarizaciones LIGO; $U_i\in SU(2)$ torsión interna de la celda $i$; $\mathcal{T}$ tensión topológica confinada.
+Glosario mínimo: \(\sigma_{ij}\) mapa de esfuerzos; \(P\) presión; \(h_+,h_\times\) polarizaciones LIGO; \(U_i\in SU(2)\) torsión interna de la celda \(i\); \(\mathcal{T}\) tensión topológica confinada.
 
 ## Contraste con lo aceptado
 
 | Línea | Relación honesta |
 |-------|------------------|
-| **Modelo Estándar** (gauge $SU(3)\times SU(2)\times U(1)$) | Es la descripción aceptada y contrastada con altísima precisión de las tres fuerzas no gravitatorias. TUEP **no deriva** ese grupo gauge, ni los tres colores, ni las constantes de acoplo ($\alpha_{\mathrm{em}},\alpha_s,\ldots$), ni su «corrimiento» con la energía. Hoy es una *reclasificación cualitativa*, no una teoría competidora con capacidad predictiva equivalente. |
-| **Unificación electrodébil** | Ya existe en el SM (Higgs, $W^\pm,Z$). TUEP la sustituye por «reconfiguración de nudo» sin calcular masas de $W/Z$, mezcla de Weinberg ni la **violación de paridad** del sector débil (quiralidad). Es un déficit explícito. |
+| **Modelo Estándar** (gauge \(SU(3)\times SU(2)\times U(1)\)) | Es la descripción aceptada y contrastada con altísima precisión de las tres fuerzas no gravitatorias. TUEP **no deriva** ese grupo gauge, ni los tres colores, ni las constantes de acoplo, ni su «corrimiento» con la energía. Hoy es una *reclasificación cualitativa*, no una teoría competidora con capacidad predictiva equivalente. |
+| **Unificación electrodébil** | Ya existe en el SM (Higgs, \(W^\pm,Z\)). TUEP la sustituye por «reconfiguración de nudo» sin calcular masas de \(W/Z\), mezcla de Weinberg ni la **violación de paridad** del sector débil (quiralidad). Es un déficit explícito. |
 | **QCD y confinamiento** | El sector fuerte aquí se apoya en solitones tipo **Skyrme**, que son un modelo *efectivo* de nucleones a baja energía, no la teoría fundamental (cromodinámica). Libertad asintótica y estructura de quarks no están reproducidas. |
 | **GUTs / supersimetría / cuerdas** | Son programas de unificación con predicciones propias (algunas ya excluidas, p. ej. decaimiento protónico en ciertos modelos mínimos). TUEP no los sustituye: comparte con ellos el estatus de programa no validado. |
-| **Fotón y gravitón emergentes** | Que partículas sin masa emerjan de una red es una idea con antecedentes académicos (p. ej. redes de «cuerdas» tipo Levin–Wen para fotones; gravedad análoga). Esos trabajos son *modelos de materia condensada*, no avales de TUEP. |
-| **Gravedad como curvatura** (RG) | El sector gravitatorio se desarrolla en el [apartado 08](08-gravedad-subpresion.md); aquí solo se indica su lugar dentro de $\sigma_{ij}$. |
-
+| **Fotón y gravitón emergentes** | Que partículas sin masa emerjan de una red es una idea con antecedentes académicos (p. ej. redes tipo Levin–Wen para fotones; gravedad análoga). Esos trabajos son *modelos de materia condensada*, no avales de TUEP. |
+| **Gravedad como curvatura** (RG) | El sector gravitatorio se desarrolla en el [apartado 08](08-gravedad-subpresion.md); aquí solo se indica su lugar dentro del mapa de esfuerzos. |
 
 ## Falsabilidad y riesgos
 
 **Pruebas del plan F1–F6 que tocan este apartado** (detalle en el [apartado 11](11-falsabilidad-F1-F6.md)):
 
-- **F4 (polarizaciones LIGO/Virgo):** el informe lo marca como «compatible si $\sigma_{ij}$ incluye cizalladura». Esa compatibilidad está **incorporada por diseño** (se añadió $h_+,h_\times$ *porque* se observan modos de espín 2); no es una predicción independiente. Además, la traza $P$ admite ondas escalares (modo «de respiración»): TUEP debe explicar por qué su acoplo es despreciable, pues las observaciones multi-detector favorecen polarizaciones tensoriales puras.
-- **F5 (entrelazamiento gravitatorio):** depende del sector gravitatorio y de la mediación por $P_{\mathrm{esp}}$.
+- **F4 (polarizaciones LIGO/Virgo):** el informe lo marca como «compatible si el mapa incluye cizalladura». Esa compatibilidad está **incorporada por diseño** (se añadieron \(h_+,h_\times\) *porque* se observan modos de espín 2); no es una predicción independiente. Además, la traza de presión admite ondas escalares (modo «de respiración»): TUEP debe explicar por qué su acoplo es despreciable, pues las observaciones multi-detector favorecen polarizaciones tensoriales puras.
+- **F5 (entrelazamiento gravitatorio):** depende del sector gravitatorio y de la mediación por la presión espacial.
 
 **Riesgos y trabajo abierto:**
 
-1. **Constantes de acoplo:** no se derivan $\alpha_{\mathrm{em}}\approx1/137$, $\alpha_s$, $G$ ni su jerarquía (la gravedad es $\sim10^{36}$ veces más débil que el electromagnetismo entre protones; el informe lo atribuye a «cancelaciones», sin cálculo).
-2. **Espín 1 en un tensor simétrico:** falta una ecuación de campo para el sector vectorial (Maxwell sobre la red: cargas, signo, conservación, $1/r^2$ derivado).
+1. **Constantes de acoplo:** no se derivan \(\alpha_{\mathrm{em}}\approx1/137\), \(\alpha_s\), \(G\) ni su jerarquía (la gravedad es ∼10³⁶ veces más débil que el electromagnetismo entre protones; el informe lo atribuye a «cancelaciones», sin cálculo).
+2. **Espín 1 en un tensor simétrico:** falta una ecuación de campo para el sector vectorial (Maxwell sobre la red: cargas, signo, conservación, \(1/r^2\) derivado).
 3. **Amplitudes:** sin amplitudes de dispersión comparables al Modelo Estándar (ver [apartado 12](12-limitaciones-contraste.md)).
 4. **Quiralidad y violación de paridad** del sector débil: sin mecanismo.
 5. **Cargas discretas:** cuantización y signo de la carga eléctrica sin construcción.

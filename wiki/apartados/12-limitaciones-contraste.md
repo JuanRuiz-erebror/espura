@@ -10,20 +10,22 @@ demo: null
 
 # 12 · Limitaciones y contraste
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
 
 ## La idea simple
 
-Aquí se pone todo sobre la mesa. TUEP tiene un **éxito interno** (axiomas coherentes y un conjunto de ecuaciones esquemáticas que encajan) y **ninguno externo todavía**: no hay evidencia experimental a su favor. No es una teoría validada ni sustituye al Modelo Estándar ni a la Relatividad General. Los dos obstáculos más altos son la **mecánica cuántica multipartícula con Bell** y la **invariancia de Lorentz**. Leer esto no debilita el proyecto: es lo que permite usarlo como laboratorio conceptual sin confundir elegancia con evidencia.
+Aquí se pone todo sobre la mesa. TUEP tiene un **éxito interno** —axiomas coherentes y un conjunto de ecuaciones esquemáticas que encajan— y **ninguno externo todavía**: no hay evidencia experimental a su favor. No es una teoría validada ni sustituye al Modelo Estándar ni a la Relatividad General.
+
+Los dos obstáculos más altos son la **mecánica cuántica multipartícula con Bell** y la **invariancia de Lorentz**. Leer esto no debilita el proyecto: es lo que permite usarlo como laboratorio conceptual sin confundir elegancia con evidencia.
 
 ## En una mirada
 
-- **Apartado de higiene científica obligatoria:** debe estar visible en cualquier exposición seria del proyecto.
-- **Balance en una frase:** TUEP tiene **éxito interno** (cierre axiomático y coherencia de un conjunto de ecuaciones esquemáticas) y **ningún éxito externo** todavía (F1–F6 sin resolver a su favor).
-- **Lo que TUEP es hoy:** una propuesta hipotética formalizada, útil como laboratorio conceptual y computacional. **No** es una teoría validada, **no** sustituye al Modelo Estándar ni a la Relatividad General, y **no** hay evidencia experimental a su favor.
-- **Cuatro riesgos internos declarados en el informe:** (1) Lorentz efectivo sin ajuste fino; (2) no localidad/contextualidad cuántica en $\mathbb{R}^3$; (3) amplitudes de dispersión comparables al Modelo Estándar; (4) espectro de partículas (masas, mezclas CKM/PMNS).
-- **Los dos muros más altos:** **MQ multipartícula + Bell** y **Lorentz (F6 y F1)**. Si cualquiera cae del lado adverso, el modelo se reduce a analogía pedagógica.
-- **Recomendación al comité:** pedir predicciones numéricas diferenciales; simulaciones de red a escala intermedia; contrastar F1–F6; **no confundir elegancia ontológica con evidencia empírica**.
+- Apartado de higiene científica obligatoria: debe estar visible en cualquier exposición seria del proyecto.
+- Balance en una frase: éxito **interno** (cierre axiomático) y ningún éxito **externo** todavía (F1–F6 sin resolver a su favor).
+- Hoy es una propuesta hipotética formalizada, útil como laboratorio conceptual y computacional. **No** es teoría validada, **no** sustituye SM ni RG, y **no** hay evidencia experimental a su favor.
+- Cuatro riesgos internos declarados: Lorentz efectivo sin ajuste fino; no localidad/contextualidad en \(\mathbb{R}^3\); amplitudes comparables al Modelo Estándar; espectro de partículas.
+- Los dos muros más altos: **MQ multipartícula + Bell** y **Lorentz (F6 y F1)**. Si cualquiera cae del lado adverso, el modelo se reduce a analogía pedagógica.
+- Recomendación al comité: pedir predicciones numéricas diferenciales; simulaciones de red a escala intermedia; contrastar F1–F6; **no confundir elegancia ontológica con evidencia empírica**.
 
 ## Dónde encaja en el camino
 
@@ -33,12 +35,12 @@ Es el cierre del recorrido 07–12: la unificación ([07](07-unificacion-fuerzas
 
 ### 1. Contraste con el consenso (informe §15)
 
-| Aspecto | TUEP / Espura | Consenso actual |
-|---------|---------------|-----------------|
+| Aspecto | TUEP / PureSpace | Consenso actual |
+|---------|------------------|-----------------|
 | Espacio | Sustancia / red rígida de disfenoides tetragonales | Geometría dinámica + vacío de la teoría cuántica de campos |
-| Tiempo | No dimensional; contador $\tau$ del Presente Global | Parte de $x^\mu$ (espacio-tiempo) |
-| Partículas | Solitones y modos de $\sigma_{ij}$ | Excitaciones de campos cuánticos distintos |
-| Gravedad | Subpresión + espín 2 sobre la red | Curvatura $g_{\mu\nu}$ |
+| Tiempo | No dimensional; contador del Presente Global | Parte de \(x^\mu\) (espacio-tiempo) |
+| Partículas | Solitones y modos del mapa de esfuerzos | Excitaciones de campos cuánticos distintos |
+| Gravedad | Subpresión + espín 2 sobre la red | Curvatura \(g_{\mu\nu}\) |
 | Validación | **Hipótesis formalizada** | **Contrastada a alta precisión** (SM + RG) |
 
 Es la última fila la que manda: las demás describen *diferencias de lenguaje ontológico*, no de resultado empírico.
@@ -46,44 +48,44 @@ Es la última fila la que manda: las demás describen *diferencias de lenguaje o
 ### 2. Riesgos internos declarados (informe §15)
 
 1. **Lorentz efectivo sin ajuste fino.** La red define un marco; hay que explicar por qué ninguna señal física lo delata.
-2. **No localidad / contextualidad cuántica en $\mathbb{R}^3$.**
+2. **No localidad / contextualidad cuántica en \(\mathbb{R}^3\).**
 3. **Amplitudes de dispersión** con la precisión de los cálculos del Modelo Estándar.
-4. **Espectro exacto de partículas** (masas, mezclas CKM/PMNS) desde $\alpha,\beta,l_P$.
+4. **Espectro exacto de partículas** (masas, mezclas CKM/PMNS) desde los parámetros de la red.
 
 ### 3. Problemas abiertos, con sinceridad
 
 **3.1 Mecánica cuántica multipartícula (el muro más alto).**
-Un estado de $N$ partículas es una función en un espacio de configuración de $3N$ dimensiones. TUEP representa $\Psi$ como amplitud mecánica «real» en $\mathbb{R}^3$ (§8.3) y la completa con antisimetrización (§8.4). Eso basta para **un electrón en un potencial** (átomo de un electrón, forma de orbitales); **no** está demostrado para estados entrelazados ni para átomos multielectrónicos con correlación. Las salidas conocidas son dos: estados por celda con estructura genuinamente cuántica (entonces la red no es un autómata clásico) o variables ocultas no locales/superdeterministas. Ninguna está desarrollada. Véase [10 · Correlaciones cuánticas](10-correlaciones-cuanticas.html).
+Un estado de \(N\) partículas es una función en un espacio de configuración de \(3N\) dimensiones. TUEP representa la amplitud como campo mecánico «real» en \(\mathbb{R}^3\) y la completa con antisimetrización. Eso basta para **un electrón en un potencial**; **no** está demostrado para estados entrelazados ni para átomos multielectrónicos con correlación. Las salidas conocidas son dos: estados por celda con estructura genuinamente cuántica (entonces la red no es un autómata clásico) o variables ocultas no locales/superdeterministas. Ninguna está desarrollada. Véase [10 · Correlaciones cuánticas](10-correlaciones-cuanticas.html).
 
 **3.2 Bell y contextualidad.**
 El informe lo reconoce: las tres lecturas del §13 (onda única, superdeterminismo, presente simultáneo) **no resuelven Bell por sí solas**. Faltan un modelo explícito con estadística CHSH, la regla de Born y el problema de la medida. Sin esto, la red local y determinista es incompatible con los experimentos.
 
 **3.3 Lorentz efectivo (F1, F2, F6).**
-La red de disfenoides tetragonales no es isótropa por sí misma, ni invariante de Lorentz. Homogeneidad del panal ≠ isotropía continua: los tetraedros «arriba/abajo» no cancelan los ejes del cristal. Se necesita que la **invariancia emerja**. Justificaciones parciales ya formalizadas: (i) lema de paridad bajo centrosimetría → sin LIV lineal; (ii) límite 1D Eq. 6 → sine-Gordon covariante; (iii) contrato P6/P6b/P6c ($\varepsilon_L\lesssim A_L(\ell_P/\lambda)^{2}$, SME, $\chi=0$). Faltan: $A_L$ desde geometría 3D del disfenoides; contracción de longitudes; transformación de campos; composición de velocidades. La $c$ de ida no basta como test (sincronización). Programa unificado con la unificación por $\sigma$: [Lorentz efectivo + $\sigma$](lorentz-efectivo-sigma.html).
+La red de disfenoides tetragonales no es isótropa por sí misma, ni invariante de Lorentz. Homogeneidad del panal ≠ isotropía continua. Se necesita que la **invariancia emerja**. Justificaciones parciales ya formalizadas: lema de paridad bajo centrosimetría; límite 1D covariante; contratos de residuales pequeños. Faltan el coeficiente desde la geometría 3D, contracción de longitudes, transformación de campos y composición de velocidades. La \(c\) de ida no basta como test. Programa unificado: [Lorentz efectivo + σ](lorentz-efectivo-sigma.html).
 
 **3.4 Amplitudes y renormalización.**
-No hay cálculo de secciones eficaces, de $g-2$ del electrón, de anomalías ni de corrimiento de constantes con la energía. El Modelo Estándar predice con precisión de partes por mil millones en algunos observables (momento magnético del electrón); TUEP no puede hoy comparar ni un solo observable de ese tipo.
+No hay cálculo de secciones eficaces, de \(g-2\) del electrón, de anomalías ni de corrimiento de constantes con la energía. El Modelo Estándar predice con precisión de partes por mil millones en algunos observables; TUEP no puede hoy comparar ni un solo observable de ese tipo.
 
 **3.5 Espectro de partículas y simetrías internas.**
-Masas, tres generaciones, mezclas CKM/PMNS, carga eléctrica cuantizada, quiralidad del sector débil (violación de paridad), color de la QCD: **no derivados** de $\alpha,\beta,l_P$. El solitón tipo Skyrme (§8.1) es un modelo efectivo de nucleones, no la teoría de quarks y gluones.
+Masas, tres generaciones, mezclas CKM/PMNS, carga eléctrica cuantizada, quiralidad del sector débil, color de la QCD: **no derivados**. El solitón tipo Skyrme es un modelo efectivo de nucleones, no la teoría de quarks y gluones.
 
 **3.6 Gravedad más allá del campo débil.**
-Lo expuesto en el [apartado 08](08-gravedad-subpresion.html): posible factor 2 pendiente entre Eq. 16 y Eq. 17 (impacta en la deflexión de la luz y en PPN $\gamma$); falta segundo orden (precesión del perihelio), arrastre de marcos, ecuaciones de campo para $h_{+,\times}$, dinámica de horizontes y termodinámica de agujeros negros. La Eq. 15 es una identidad algebraica con $m_P$, no una derivación de $G$.
+Lo expuesto en el [apartado 08](08-gravedad-subpresion.html): posible factor 2 pendiente entre Eqs. 16 y 17 (impacta en la deflexión de la luz y en PPN \(\gamma\)); falta segundo orden, arrastre de marcos, ecuaciones de campo para la cizalladura, dinámica de horizontes y termodinámica de agujeros negros. La forma newtoniana a escala de Planck es una identidad algebraica con la masa de Planck, no una derivación de \(G\).
 
-**3.7 El tensor $\sigma_{ij}$ y el sector vectorial.**
-$\sigma_{ij}$ es simétrico; el informe sitúa el espín 1 en una parte «antisimétrica / vectorial del flujo de caras» sin ecuación de campo propia. No hay Maxwell derivado de la red ni cuantización de la carga. Véase [07 · Unificación](07-unificacion-fuerzas.html).
+**3.7 El mapa de esfuerzos y el sector vectorial.**
+El tensor es simétrico; el informe sitúa el espín 1 en una parte «antisimétrica / vectorial del flujo de caras» sin ecuación de campo propia. No hay Maxwell derivado de la red ni cuantización de la carga. Véase [07 · Unificación](07-unificacion-fuerzas.html).
 
 **3.8 Cosmología.**
-El informe v3 no desarrolla expansión cosmológica, energía oscura, CMB, nucleosíntesis ni formación de estructura. Una red de **vértices rígidos y fijos** plantea de forma directa la pregunta de cómo se acomoda un universo en expansión (¿crece el número de celdas? ¿se reinterpreta la expansión como patrón de tensión?). Tampoco desarrolla materia oscura ni agujeros negros más allá de lo esquemático (aunque existan visualizaciones didácticas en las simulaciones, que **no** son resultados físicos). Es un frente sin trabajar.
+El informe v3 no desarrolla expansión cosmológica, energía oscura, CMB, nucleosíntesis ni formación de estructura. Una red de **vértices rígidos y fijos** plantea de forma directa la pregunta de cómo se acomoda un universo en expansión. Tampoco desarrolla materia oscura ni agujeros negros más allá de lo esquemático (aunque existan visualizaciones didácticas en las simulaciones, que **no** son resultados físicos). Es un frente sin trabajar.
 
-**3.9 Naturaleza de $\tau$ y de la actualización global.**
-El Presente Global exige una foliación privilegiada y una regla de actualización simultánea; hay que formalizar la regla de evolución completa $\mathcal{C}(\tau)\to\mathcal{C}(\tau+1)$ y mostrar que respeta la conservación declarada y no permite señal superlumínica.
+**3.9 Naturaleza del Presente Global y de la actualización.**
+El Presente Global exige una foliación privilegiada y una regla de actualización simultánea; hay que formalizar la regla de evolución completa y mostrar que respeta la conservación declarada y no permite señal superlumínica.
 
 **3.10 Cálculo ejecutado vs descrito.**
-Varias ecuaciones del informe están etiquetadas como *esquemáticas* (p. ej. Eq. 4, Eq. 8) o son relaciones impuestas (p. ej. $2P_0/\rho_0=c^2$). El «sistema cerrado» del §16 es coherencia **axiomática y cualitativa**, no cierre de un cálculo cuantitativo contrastado.
+Varias ecuaciones del informe están etiquetadas como *esquemáticas* o son relaciones impuestas. El «sistema cerrado» del §16 es coherencia **axiomática y cualitativa**, no cierre de un cálculo cuantitativo contrastado.
 
 **3.11 Simulaciones.**
-Las simulaciones del proyecto (átomo, ondas, gravedad, etc.) son **didácticas**: visualizan las ideas sobre la misma malla rígida, pero no son un motor físico completo ni evidencia.
+Las simulaciones del proyecto son **didácticas**: visualizan las ideas sobre la misma malla rígida, pero no son un motor físico completo ni evidencia.
 
 ### 4. Matriz resumen de limitaciones
 
@@ -91,7 +93,7 @@ Las simulaciones del proyecto (átomo, ondas, gravedad, etc.) son **didácticas*
 |--------|----------------------|--------|
 | MQ multipartícula | **Crítica** | Sin solución |
 | Bell / medida / Born | **Crítica** | Lecturas especulativas |
-| Lorentz efectivo (F1, F6) | **Crítica** | Lemas parciales + P6; emergencia 3D por demostrar |
+| Lorentz efectivo (F1, F6) | **Crítica** | Lemas parciales; emergencia 3D por demostrar |
 | Amplitudes / renormalización | Alta | Sin cálculo |
 | Espectro y simetrías internas | Alta | Sin derivación |
 | Gravedad no lineal / PPN | Alta | Campo débil esquemático |
@@ -105,7 +107,7 @@ Las simulaciones del proyecto (átomo, ondas, gravedad, etc.) son **didácticas*
 |------------------------|------------------|
 | Coherencia interna bajo los Axiomas I–VI | Cierto como sistema axiomático; limitado a lo desarrollado |
 | Tetraedro regular no puede ser ladrillo único; el disfenoides tetragonal sí | Resultado geométrico clásico (apartado 01) |
-| Cuatro fuerzas como sectores de $\sigma_{ij}$ | Reorganización conceptual; sin constantes ni amplitudes |
+| Cuatro fuerzas como sectores del mapa de esfuerzos | Reorganización conceptual; sin constantes ni amplitudes |
 | Estatus: hipótesis formalizada, laboratorio conceptual | Sin cambios; es la declaración que debe acompañar cualquier uso |
 | Recomendaciones (a)–(d) | Ver siguiente sección |
 
@@ -123,7 +125,7 @@ Las simulaciones del proyecto (átomo, ondas, gravedad, etc.) son **didácticas*
 | «Hipótesis formalizada, abierta a crítica» | «Teoría validada» / «demostrada experimentalmente» |
 | «Propone reinterpretar X; no resuelve aún Y» | «Resuelve Bell / unifica las fuerzas» |
 | «Reproduce a nivel de esquema el límite de campo débil» | «Reproduce la RG» |
-| «SpaXium es una fuente de intuición citada» | «Espura es SpaXium» / «SpaXium avala el formalismo» |
+| «SpaXium es una fuente de intuición citada» | «PureSpace es SpaXium» / «SpaXium avala el formalismo» |
 | «F1–F6 son criterios de falsación» | «TUEP ha superado F1–F6» |
 
 ## Fórmulas
@@ -188,9 +190,8 @@ Glosario: **Estatus** = hipótesis formalizada; **éxito interno** = cierre axio
 | **Mecánica cuántica estándar** | Marco de referencia de la física atómica/molecular. TUEP reinterpreta ondas atómicas; el caso multipartícula está sin resolver. |
 | **Programas de unificación (LQG, CDT, cuerdas, gravedad emergente, Shape Dynamics)** | Madurez relativa: son programas con décadas de desarrollo y literatura revisada por pares, también sin confirmación experimental de gravedad cuántica. TUEP está en una fase mucho más temprana y no revisada por pares. |
 | **Teoría de Lorentz–Poincaré** | Antecedente histórico de marco privilegiado empíricamente equivalente a SR. Las objeciones de parsimonia que enfrenta se aplican a TUEP. |
-| **Éter clásico y Michelson–Morley** | Un medio con efectos observables en $c$ está descartado; TUEP sobrevive solo si su red es inobservable en cinemática (F1). |
+| **Éter clásico y Michelson–Morley** | Un medio con efectos observables en \(c\) está descartado; TUEP sobrevive solo si su red es inobservable en cinemática (F1). |
 | **Obra SpaXium (Mágnum Astron / H. Vélez)** | Referencia conceptual **no revisada por pares**; no aporta aval empírico. |
-
 
 ## Falsabilidad y riesgos
 
@@ -206,7 +207,7 @@ Glosario: **Estatus** = hipótesis formalizada; **éxito interno** = cierre axio
 2. Priorizar los muros **F6 / Lorentz** y **Bell / multipartícula**.
 3. Cotas numéricas diferenciales F1–F6.
 4. Formular modelo mínimo (par entrelazado en red; dos electrones en un átomo de helio) como prueba de concepto.
-5. Revisar los puntos de consistencia señalados (Eq. 16 vs 17; sector vectorial de $\sigma_{ij}$; Eq. 7 y F2).
+5. Revisar los puntos de consistencia señalados (Eq. 16 vs 17; sector vectorial; Eq. 7 y F2).
 6. Cosmología y expansión con red rígida.
 
 ## Referencias

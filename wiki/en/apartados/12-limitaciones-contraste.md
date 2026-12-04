@@ -10,20 +10,22 @@ demo: null
 
 # 12 · Limitations and contrast
 
-> Status: formalized hypothesis (Espura / TUEP). It does not constitute empirical validation.
+> Status: formalized hypothesis (PureSpace / TUPS). It does not constitute empirical validation.
 
 ## The simple idea
 
-Here everything is put on the table. TUEP has an **internal success** (coherent axioms and a set of schematic equations that fit together) and **no external one yet**: there is no experimental evidence in its favor. It is not a validated theory, nor does it replace the Standard Model or General Relativity. The two highest obstacles are **multiparticle quantum mechanics with Bell** and **Lorentz invariance**. Reading this does not weaken the project: it is what lets it be used as a conceptual laboratory without mistaking elegance for evidence.
+Here everything is put on the table. TUPS has an **internal success**—coherent axioms and a set of schematic equations that fit together—and **no external one yet**: there is no experimental evidence in its favor. It is not a validated theory, nor does it replace the Standard Model or General Relativity.
+
+The two highest obstacles are **multiparticle quantum mechanics with Bell** and **Lorentz invariance**. Reading this does not weaken the project: it is what lets it be used as a conceptual laboratory without mistaking elegance for evidence.
 
 ## At a glance
 
-- **Mandatory scientific-hygiene entry:** it must be visible in any serious presentation of the project.
-- **Balance in one sentence:** TUEP has **internal success** (axiomatic closure and coherence of a set of schematic equations) and **no external success** yet (F1–F6 unresolved in its favor).
-- **What TUEP is today:** a formalized hypothetical proposal, useful as a conceptual and computational laboratory. It is **not** a validated theory, it does **not** replace the Standard Model or General Relativity, and there is **no** experimental evidence in its favor.
-- **Four internal risks declared in the report:** (1) effective Lorentz invariance without fine-tuning; (2) quantum nonlocality/contextuality in $\mathbb{R}^3$; (3) scattering amplitudes comparable to the Standard Model; (4) particle spectrum (masses, CKM/PMNS mixings).
-- **The two highest walls:** **multiparticle QM + Bell** and **Lorentz (F6 and F1)**. If either falls on the adverse side, the model is reduced to a pedagogical analogy.
-- **Recommendation to the committee:** ask for differential numerical predictions; intermediate-scale lattice simulations; test F1–F6; **do not confuse ontological elegance with empirical evidence**.
+- Mandatory scientific-hygiene entry: it must be visible in any serious presentation of the project.
+- Balance in one sentence: **internal** success (axiomatic closure) and no **external** success yet (F1–F6 unresolved in its favor).
+- Today it is a formalized hypothetical proposal, useful as a conceptual and computational laboratory. It is **not** a validated theory, it does **not** replace SM or GR, and there is **no** experimental evidence in its favor.
+- Four declared internal risks: effective Lorentz without fine-tuning; nonlocality/contextuality in \(\mathbb{R}^3\); amplitudes comparable to the Standard Model; particle spectrum.
+- The two highest walls: **multiparticle QM + Bell** and **Lorentz (F6 and F1)**. If either falls on the adverse side, the model is reduced to a pedagogical analogy.
+- Recommendation to the committee: ask for differential numerical predictions; intermediate-scale lattice simulations; test F1–F6; **do not confuse ontological elegance with empirical evidence**.
 
 ## Where it sits on the path
 
@@ -33,12 +35,12 @@ It closes the 07–12 stretch: unification ([07](07-unificacion-fuerzas.html)), 
 
 ### 1. Contrast with the consensus (report §15)
 
-| Aspect | TUEP / Espura | Current consensus |
-|--------|---------------|-------------------|
+| Aspect | TUPS / PureSpace | Current consensus |
+|--------|------------------|-------------------|
 | Space | Substance / rigid lattice of tetragonal disphenoids | Dynamical geometry + quantum-field-theory vacuum |
-| Time | Non-dimensional; counter $\tau$ of the Global Present | Part of $x^\mu$ (spacetime) |
-| Particles | Solitons and modes of $\sigma_{ij}$ | Excitations of distinct quantum fields |
-| Gravity | Underpressure + spin 2 on the lattice | Curvature $g_{\mu\nu}$ |
+| Time | Non-dimensional; Global Present counter | Part of \(x^\mu\) (spacetime) |
+| Particles | Solitons and modes of the stress map | Excitations of distinct quantum fields |
+| Gravity | Underpressure + spin 2 on the lattice | Curvature \(g_{\mu\nu}\) |
 | Validation | **Formalized hypothesis** | **Tested at high precision** (SM + GR) |
 
 The last row is the one that rules: the others describe *differences of ontological language*, not of empirical outcome.
@@ -46,44 +48,44 @@ The last row is the one that rules: the others describe *differences of ontologi
 ### 2. Declared internal risks (report §15)
 
 1. **Effective Lorentz invariance without fine-tuning.** The lattice defines a frame; one must explain why no physical signal reveals it.
-2. **Quantum nonlocality / contextuality in $\mathbb{R}^3$.**
+2. **Quantum nonlocality / contextuality in \(\mathbb{R}^3\).**
 3. **Scattering amplitudes** with the precision of Standard Model calculations.
-4. **Exact particle spectrum** (masses, CKM/PMNS mixings) from $\alpha,\beta,l_P$.
+4. **Exact particle spectrum** (masses, CKM/PMNS mixings) from the lattice parameters.
 
 ### 3. Open problems, candidly
 
 **3.1 Multiparticle quantum mechanics (the highest wall).**
-An $N$-particle state is a function on a configuration space of $3N$ dimensions. TUEP represents $\Psi$ as a "real" mechanical amplitude in $\mathbb{R}^3$ (§8.3) and completes it with antisymmetrization (§8.4). That suffices for **one electron in a potential** (one-electron atom, orbital shape); it is **not** demonstrated for entangled states or for multi-electron atoms with correlation. The known ways out are two: states per cell with genuinely quantum structure (then the lattice is not a classical automaton) or nonlocal/superdeterministic hidden variables. Neither is developed. See [10 · Quantum correlations](10-correlaciones-cuanticas.html).
+An \(N\)-particle state is a function on a configuration space of \(3N\) dimensions. TUPS represents the amplitude as a “real” mechanical field in \(\mathbb{R}^3\) and completes it with antisymmetrization. That suffices for **one electron in a potential**; it is **not** demonstrated for entangled states or for multi-electron atoms with correlation. The known ways out are two: states per cell with genuinely quantum structure (then the lattice is not a classical automaton) or nonlocal/superdeterministic hidden variables. Neither is developed. See [10 · Quantum correlations](10-correlaciones-cuanticas.html).
 
 **3.2 Bell and contextuality.**
 The report acknowledges it: the three readings of §13 (single wave, superdeterminism, simultaneous present) **do not resolve Bell on their own**. An explicit model with CHSH statistics, the Born rule and the measurement problem are missing. Without these, the local deterministic lattice is incompatible with the experiments.
 
 **3.3 Effective Lorentz invariance (F1, F2, F6).**
-The lattice of tetragonal disphenoids is neither isotropic nor Lorentz-invariant by itself. Honeycomb homogeneity ≠ continuous isotropy: “up/down” tetrahedra do not cancel crystal axes. Invariance must **emerge**. Partial justifications already formalized: (i) parity lemma under centrosymmetry → no linear LIV; (ii) 1D Eq. 6 → covariant sine-Gordon; (iii) P6/P6b/P6c contract ($\varepsilon_L\lesssim A_L(\ell_P/\lambda)^{2}$, SME, $\chi=0$). Missing: geometric $A_L$ from the 3D disphenoid; length contraction; field transformation; velocity composition. One-way $c$ is not enough as a test (synchronization). Unified program with $\sigma$-unification: [effective Lorentz + $\sigma$](lorentz-efectivo-sigma.html).
+The lattice of tetragonal disphenoids is neither isotropic nor Lorentz-invariant by itself. Honeycomb homogeneity ≠ continuous isotropy. Invariance must **emerge**. Partial justifications already formalized: parity lemma under centrosymmetry; covariant 1D limit; contracts of small residuals. Missing: the coefficient from 3D geometry, length contraction, field transformation and velocity composition. One-way \(c\) is not enough as a test. Unified program: [effective Lorentz + σ](lorentz-efectivo-sigma.html).
 
 **3.4 Amplitudes and renormalization.**
-There is no calculation of cross sections, of the electron $g-2$, of anomalies or of the running of constants with energy. The Standard Model predicts with precision of parts per billion for some observables (the electron magnetic moment); TUEP cannot today compare even a single observable of that kind.
+There is no calculation of cross sections, of the electron \(g-2\), of anomalies or of the running of constants with energy. The Standard Model predicts with precision of parts per billion for some observables; TUPS cannot today compare even a single observable of that kind.
 
 **3.5 Particle spectrum and internal symmetries.**
-Masses, three generations, CKM/PMNS mixings, quantized electric charge, chirality of the weak sector (parity violation), QCD color: **not derived** from $\alpha,\beta,l_P$. The Skyrme-type soliton (§8.1) is an effective model of nucleons, not the theory of quarks and gluons.
+Masses, three generations, CKM/PMNS mixings, quantized electric charge, chirality of the weak sector, QCD color: **not derived**. The Skyrme-type soliton is an effective model of nucleons, not the theory of quarks and gluons.
 
 **3.6 Gravity beyond the weak field.**
-What is set out in [entry 08](08-gravedad-subpresion.html): a possible pending factor 2 between Eq. 16 and Eq. 17 (affecting light deflection and PPN $\gamma$); second order is missing (perihelion precession), as are frame dragging, field equations for $h_{+,\times}$, horizon dynamics and black-hole thermodynamics. Eq. 15 is an algebraic identity with $m_P$, not a derivation of $G$.
+What is set out in [entry 08](08-gravedad-subpresion.html): a possible pending factor 2 between Eqs. 16 and 17 (affecting light deflection and PPN \(\gamma\)); second order is missing, as are frame dragging, field equations for shear, horizon dynamics and black-hole thermodynamics. The Newtonian form at the Planck scale is an algebraic identity with the Planck mass, not a derivation of \(G\).
 
-**3.7 The tensor $\sigma_{ij}$ and the vector sector.**
-$\sigma_{ij}$ is symmetric; the report places spin 1 in an "antisymmetric / vector part of the face flux" without a field equation of its own. There is no Maxwell derived from the lattice nor charge quantization. See [07 · Unification](07-unificacion-fuerzas.html).
+**3.7 The stress map and the vector sector.**
+The tensor is symmetric; the report places spin 1 in an “antisymmetric / vector part of the face flux” without a field equation of its own. There is no Maxwell derived from the lattice nor charge quantization. See [07 · Unification](07-unificacion-fuerzas.html).
 
 **3.8 Cosmology.**
-Report v3 does not develop cosmological expansion, dark energy, the CMB, nucleosynthesis or structure formation. A lattice of **rigid, fixed vertices** directly raises the question of how an expanding universe is accommodated (does the number of cells grow? is expansion reinterpreted as a tension pattern?). Nor does it develop dark matter or black holes beyond the schematic (although there are didactic visualizations in the simulations, which are **not** physical results). It is an unworked front.
+Report v3 does not develop cosmological expansion, dark energy, the CMB, nucleosynthesis or structure formation. A lattice of **rigid, fixed vertices** directly raises the question of how an expanding universe is accommodated. Nor does it develop dark matter or black holes beyond the schematic (although there are didactic visualizations in the simulations, which are **not** physical results). It is an unworked front.
 
-**3.9 Nature of $\tau$ and of the global update.**
-The Global Present requires a privileged foliation and a simultaneous update rule; the full evolution rule $\mathcal{C}(\tau)\to\mathcal{C}(\tau+1)$ must be formalized and shown to respect the declared conservation and to allow no superluminal signal.
+**3.9 Nature of the Global Present and of the update.**
+The Global Present requires a privileged foliation and a simultaneous update rule; the full evolution rule must be formalized and shown to respect the declared conservation and to allow no superluminal signal.
 
 **3.10 Calculation executed vs described.**
-Several equations in the report are labeled *schematic* (e.g. Eq. 4, Eq. 8) or are imposed relations (e.g. $2P_0/\rho_0=c^2$). The "closed system" of §16 is **axiomatic and qualitative** coherence, not the closure of a tested quantitative calculation.
+Several equations in the report are labeled *schematic* or are imposed relations. The “closed system” of §16 is **axiomatic and qualitative** coherence, not the closure of a tested quantitative calculation.
 
 **3.11 Simulations.**
-The project's simulations (atom, waves, gravity, etc.) are **didactic**: they visualize the ideas on the same rigid mesh, but they are not a complete physics engine and not evidence.
+The project’s simulations are **didactic**: they visualize the ideas on the same rigid mesh, but they are not a complete physics engine and not evidence.
 
 ### 4. Summary matrix of limitations
 
@@ -91,7 +93,7 @@ The project's simulations (atom, waves, gravity, etc.) are **didactic**: they vi
 |-------|-------------------------|--------|
 | Multiparticle QM | **Critical** | No solution |
 | Bell / measurement / Born | **Critical** | Speculative readings |
-| Effective Lorentz invariance (F1, F6) | **Critical** | Partial lemmas + P6; 3D emergence to be demonstrated |
+| Effective Lorentz invariance (F1, F6) | **Critical** | Partial lemmas; 3D emergence to be demonstrated |
 | Amplitudes / renormalization | High | No calculation |
 | Spectrum and internal symmetries | High | No derivation |
 | Nonlinear gravity / PPN | High | Schematic weak field |
@@ -105,7 +107,7 @@ The project's simulations (atom, waves, gravity, etc.) are **didactic**: they vi
 |--------------------------|------------------|
 | Internal coherence under Axioms I–VI | True as an axiomatic system; limited to what has been developed |
 | The regular tetrahedron cannot be the sole brick; the tetragonal disphenoid can | Classical geometric result (entry 01) |
-| Four forces as sectors of $\sigma_{ij}$ | Conceptual reorganization; without constants or amplitudes |
+| Four forces as sectors of the stress map | Conceptual reorganization; without constants or amplitudes |
 | Status: formalized hypothesis, conceptual laboratory | Unchanged; it is the declaration that must accompany any use |
 | Recommendations (a)–(d) | See next section |
 
@@ -113,18 +115,18 @@ The project's simulations (atom, waves, gravity, etc.) are **didactic**: they vi
 
 1. **Request differential quantitative predictions** relative to SM+GR.
 2. **Commission intermediate-scale lattice simulations** (beyond the didactic) to check emergence of isotropy and the 3D dispersion relation.
-3. **Test F1–F6** with TUEP-specific bounds (see [entry 11](11-falsabilidad-F1-F6.html)).
+3. **Test F1–F6** with TUPS-specific bounds (see [entry 11](11-falsabilidad-F1-F6.html)).
 4. **Do not confuse ontological elegance with empirical evidence.**
 
 ### 7. Communication guide
 
 | Can be said | Cannot be said |
 |-------------|----------------|
-| "Formalized hypothesis, open to criticism" | "Validated theory" / "experimentally demonstrated" |
-| "Proposes to reinterpret X; does not yet resolve Y" | "Resolves Bell / unifies the forces" |
-| "Reproduces the weak-field limit at the level of a sketch" | "Reproduces GR" |
-| "SpaXium is a cited source of intuition" | "Espura is SpaXium" / "SpaXium endorses the formalism" |
-| "F1–F6 are falsification criteria" | "TUEP has passed F1–F6" |
+| “Formalized hypothesis, open to criticism” | “Validated theory” / “experimentally demonstrated” |
+| “Proposes to reinterpret X; does not yet resolve Y” | “Resolves Bell / unifies the forces” |
+| “Reproduces the weak-field limit at the level of a sketch” | “Reproduces GR” |
+| “SpaXium is a cited source of intuition” | “PureSpace is SpaXium” / “SpaXium endorses the formalism” |
+| “F1–F6 are falsification criteria” | “TUPS has passed F1–F6” |
 
 ## Formulas
 
@@ -184,13 +186,12 @@ Glossary: **Status** = formalized hypothesis; **internal success** = axiomatic c
 
 | Line | Honest relationship |
 |------|---------------------|
-| **Standard Model + General Relativity (SM+GR)** | Consensus tested at high precision. TUEP does not contradict it on purpose, but neither does it reproduce it beyond qualitative sketches; there is no validated prediction of its own. |
-| **Standard quantum mechanics** | Reference framework of atomic/molecular physics. TUEP reinterprets atomic waves; the multiparticle case is unresolved. |
-| **Unification programs (LQG, CDT, strings, emergent gravity, Shape Dynamics)** | Relative maturity: these are programs with decades of development and peer-reviewed literature, also without experimental confirmation of quantum gravity. TUEP is at a much earlier stage and is not peer reviewed. |
-| **Lorentz–Poincaré theory** | Historical precedent of a privileged frame empirically equivalent to SR. The parsimony objections it faces apply to TUEP. |
-| **Classical ether and Michelson–Morley** | A medium with observable effects on $c$ is ruled out; TUEP survives only if its lattice is unobservable in kinematics (F1). |
+| **Standard Model + General Relativity (SM+GR)** | Consensus tested at high precision. TUPS does not contradict it on purpose, but neither does it reproduce it beyond qualitative sketches; there is no validated prediction of its own. |
+| **Standard quantum mechanics** | Reference framework of atomic/molecular physics. TUPS reinterprets atomic waves; the multiparticle case is unresolved. |
+| **Unification programs (LQG, CDT, strings, emergent gravity, Shape Dynamics)** | Relative maturity: these are programs with decades of development and peer-reviewed literature, also without experimental confirmation of quantum gravity. TUPS is at a much earlier stage and is not peer reviewed. |
+| **Lorentz–Poincaré theory** | Historical precedent of a privileged frame empirically equivalent to SR. The parsimony objections it faces apply to TUPS. |
+| **Classical ether and Michelson–Morley** | A medium with observable effects on \(c\) is ruled out; TUPS survives only if its lattice is unobservable in kinematics (F1). |
 | **SpaXium work (Mágnum Astron / H. Vélez)** | Conceptual reference **not peer reviewed**; it provides no empirical endorsement. |
-
 
 ## Falsifiability and risks
 
@@ -198,7 +199,7 @@ Glossary: **Status** = formalized hypothesis; **internal success** = axiomatic c
 
 - The **rejection criterion of §14** (see [entry 11](11-falsabilidad-F1-F6.html)): the impossibility of hiding the lattice frame without reproducing GR+QFT exactly ⇒ pedagogical analogy.
 - **Methodological abandonment** if the limitations of this entry are denied or the model is communicated as validated.
-- TUEP predictions that contradict accepted observations without a free parameter that repairs them.
+- TUPS predictions that contradict accepted observations without a free parameter that repairs them.
 
 **Priority open work:**
 
@@ -206,7 +207,7 @@ Glossary: **Status** = formalized hypothesis; **internal success** = axiomatic c
 2. Prioritize the **F6 / Lorentz** and **Bell / multiparticle** walls.
 3. Differential numerical bounds F1–F6.
 4. Formulate a minimal model (entangled pair on the lattice; two electrons in a helium atom) as a proof of concept.
-5. Review the flagged consistency points (Eq. 16 vs 17; vector sector of $\sigma_{ij}$; Eq. 7 and F2).
+5. Review the flagged consistency points (Eq. 16 vs 17; vector sector; Eq. 7 and F2).
 6. Cosmology and expansion with a rigid lattice.
 
 ## References
@@ -214,8 +215,8 @@ Glossary: **Status** = formalized hypothesis; **internal success** = axiomatic c
 - Scientific report v3 (file `reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md`): §15 (contrast and risks), §16 (conclusions and recommendations), §14 (rejection criterion), §2.2 (background), Appendix D.
 - Defense memo: [`studies/defense/apartados/12-limitaciones-contraste/memoria.md`](../../../studies/defense/apartados/12-limitaciones-contraste/memoria.md).
 - Bell, J. S. (1964). *On the Einstein–Podolsky–Rosen paradox.*
-- 't Hooft, G. — *Cellular automaton interpretation of quantum mechanics* (various).
+- ’t Hooft, G. — *Cellular automaton interpretation of quantum mechanics* (various).
 - Rovelli, C. (2004). *Quantum Gravity.* Cambridge University Press.
 - Ambjørn, J., Jurkiewicz, J. & Loll, R. — Causal Dynamical Triangulations.
 - Mágnum Astron / Vélez, H. — *SpaXium: Teoría Global del Universo* (conceptual reference work, not peer reviewed).
-- Related entries: [Espura ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html), [07](07-unificacion-fuerzas.html), [08](08-gravedad-subpresion.html), [09](09-dilatacion-mecanica.html), [10](10-correlaciones-cuanticas.html), [11](11-falsabilidad-F1-F6.html).
+- Related entries: [PureSpace ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html), [07](07-unificacion-fuerzas.html), [08](08-gravedad-subpresion.html), [09](09-dilatacion-mecanica.html), [10](10-correlaciones-cuanticas.html), [11](11-falsabilidad-F1-F6.html).

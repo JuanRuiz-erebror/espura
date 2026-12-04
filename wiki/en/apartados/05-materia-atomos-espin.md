@@ -10,40 +10,39 @@ demo: knot
 
 # 05 · Matter, atoms and spin ½
 
-> Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation.
+> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation.
 
 ## The simple idea
 
-If light is tension that **travels**, matter would be tension that **stays**. Imagine tying a knot in a rope: it does not need to be glued to anything, and undoing it takes effort. With the evolution rule of section 03, the lattice admits "knots" of tension that do not dissipate and remain confined. A proton or a neutron would be one of those knots, and what makes it stable is an **integer number**, a kind of "winding number" that cannot change smoothly.
+If light is tension that **travels**, matter would be tension that **stays**. Tie a knot in a rope: you need not glue it to anything, and undoing it takes effort. With the rule of section 03, the lattice admits knots of tension that do not dissipate. A proton or a neutron would be one of them; what stabilizes it is an **integer** — a kind of “winding number” that does not change by a smooth jump.
 
-The electron and atoms enter as **standing waves**, like the notes of a guitar string: only certain patterns fit around the nucleus. The shapes of the orbitals ($s$ spherical, $p$ dumbbell-like…) would be those patterns.
+The electron and atoms enter as **standing waves**, like the notes of a guitar: only certain patterns fit around the nucleus. The shapes of the orbitals (spherical, dumbbell-like…) would be those patterns.
 
-For the famous **spin ½**, this page uses an image: something connected to its surroundings by threads does not return to the same state after one full turn, but after **two** (the belt trick). The **Pauli exclusion** here is *adopted*, not derived. This is the **most speculative** part of sections 01–06: masses, magnetic moments and atoms with several electrons remain open. At the atomic scale the lattice of cells may be hidden in the drawing, but the field still lives in it, rigid.
+For **spin ½** we use an image: something anchored to its surroundings by threads does not look the same after one full turn, but after **two** (the belt trick). Pauli exclusion is *adopted* here, not derived. This is the **most speculative** part of the 01–06 block: masses, magnetic moments and multi-electron atoms remain open. At the atomic scale the cells may be hidden in the drawing; the field still lives in the rigid lattice.
 
 ## At a glance
 
-- **Nucleons:** topological knots (skyrmion-type solitons) of the tension; their identity is fixed by the baryon number $B\in\mathbb Z$. Mass is confined tension $\mathcal T_{\text{knot}}$ (section 06).
-- **Spin ½:** by an anchoring analogy (Dirac belt), the knot recovers its state after $720^\circ$, not $360^\circ$; hence $\Psi(\phi+2\pi)=-\Psi(\phi)$.
-- **Orbitals:** 3D standing modes $\Psi_{n\ell m}=R_{n\ell}(r)\,Y_\ell^m$ of the peripheral excitations: $s$ (spherical pulsation), $p$ (dipole), $d$, $f$.
-- **Vs free train:** orbital/knot localised (mass); free train = light that propagates. FAQ q32.
-- **± charge (reading):** tension state of Space around the figure — not a derived U(1). FAQ q31.
-- **Pauli:** the usual antisymmetrization; in TUEP it is **adopted**, not derived.
-- **Atomic scale:** Planck cells may be hidden in the representation; the field lives in the fixed lattice.
-- **Status:** the most speculative part of the 01–06 block.
+- Proton and neutron would be **knots** of tension that do not come undone; a topological integer fixes their identity. Mass is that confined tension (section 06).
+- Spin ½ is read by analogy: it takes **two full turns** to recover the state, not one.
+- Orbitals would be **stationary modes** around the nucleus (spherical shapes, dumbbells, and so on).
+- Knot or orbital **localised** (mass); free train = light that propagates.
+- Charge is read as a tension state around the figure — without a full derivation of electromagnetism yet.
+- Pauli exclusion is **adopted** here, not derived.
+- At the atomic scale the minimal cells may be hidden in the drawing; the field still lives in the fixed lattice.
+- Status: the most speculative part of the 01–06 block.
 
 ## Where it sits on the path
 
-**03** left two possibilities for tension: that it travels or that it stays trapped. **04** explored the first (light); this section explores the **second**: knots and standing waves that make up matter and atoms. It is the same evolution rule, in a different regime.
+**03** left two paths for tension: travel or stay trapped. **04** took the first (light); this section takes the **second**: knots and standing waves — matter and atoms. Same rule, different regime.
 
-What it prepares: **06** will bring the whole thread together. Here mass appears as "confined tension"; there it will be seen that this tension, measured with the maximum rhythm of the lattice, gives energy, and that light and matter are two ways of being of the same thing.
+What it prepares: **06** closes the thread. Here mass is confined tension; there that tension, measured with the maximum rhythm of the lattice, is read as energy: light and matter as two ways of being the same thing.
 
-Thread of the path: 01 geometry of cells → 02 quantized area/volume → 03 tension dynamics → 04 light waves → **05 matter knots** → 06 master equation $E=\mathcal T c^2$.
 
 ## Development
 
 ### 1. Material sector of the stress map
 
-If everything is Space-substance (Axiom I), **matter** must be a regime of the tension field: that configuration which **does not dissipate** but remains confined in a closed cycle (section 06: "if $\mathcal T$ is trapped in a closed cycle → matter"). The nonlinear dynamics of section 03 — with the periodic potential $\beta\sin\Theta$ — allows **localized, stable solutions**.
+If everything is Space-substance (Axiom I), **matter** must be a regime of the tension field: that configuration which **does not dissipate** but remains confined in a closed cycle (section 06: “if $\mathcal T$ is trapped in a closed cycle → matter”). The nonlinear dynamics of section 03 — with the periodic potential $\beta\sin\Theta$ — allows **localized, stable solutions**.
 
 ### 2. Nucleons as topological solitons (Eq. 10)
 
@@ -62,7 +61,7 @@ is a topological invariant (the degree of the map, $\pi_3(S^3)=\mathbb Z$). It *
 **Mass** is confined deformation energy:
 
 $$
-m=\frac{1}{c^{2}}\sum_{i\in\text{solitón}}\mathcal H_i=\mathcal T_{\text{nudo}} .
+m=\frac{1}{c^{2}}\sum_{i\in\text{soliton}}\mathcal H_i=\mathcal T_{\text{knot}} .
 $$
 
 ![Mass as confined tension](../../../web/img/illustrations/eq-mass-T.en.svg)
@@ -72,7 +71,7 @@ $$
 **Caveats.**
 
 - On the **discrete** lattice, derivatives are replaced by differences between neighboring cells; defining an integer $B$ **on the lattice** (and not only in the continuum) requires a discrete version of the degree, which has not been developed.
-- The reading "the mass of the nucleon is, for the most part, the energy of a confined field" is **qualitatively akin** to what QCD already says (the mass of the valence quarks is only ~1% of that of the proton). This is **context**, not validation of TUEP.
+- The reading “the mass of the nucleon is, for the most part, the energy of a confined field” is **qualitatively akin** to what QCD already says (the mass of the valence quarks is only ~1% of that of the proton). This is **context**, not validation of TUPS.
 - No mass has been calculated. A serious differential test would require reproducing, for example, $m_p\approx938{,}27$ MeV$/c^2$, the ratio $m_n/m_p\approx1{,}00138$ and the difference $m_n-m_p\approx1{,}293$ MeV; today this is a pending goal.
 
 ### 3. Spin ½ through $720^\circ$ torsion
@@ -87,7 +86,7 @@ $$
 
 *A 2π turn flips the sign; 4π restores the identity.*
 
-**What it shows and what it does not.** The analogy illustrates that the **topological structure** $\pi_1(SO(3))=\mathbb Z_2$ is compatible with a system anchored to an environment. But it does **not** by itself deduce that the wave function acquires the sign $-1$, nor the spin–statistics relation. In the standard Skyrme model, the fermionic character of skyrmions is obtained by **quantizing** the collective modes with Finkelstein–Rubinstein-type constraints, not from a geometric picture; in TUEP that specific quantization **has not been done**.
+**What it shows and what it does not.** The analogy illustrates that the **topological structure** $\pi_1(SO(3))=\mathbb Z_2$ is compatible with a system anchored to an environment. But it does **not** by itself deduce that the wave function acquires the sign $-1$, nor the spin–statistics relation. In the standard Skyrme model, the fermionic character of skyrmions is obtained by **quantizing** the collective modes with Finkelstein–Rubinstein-type constraints, not from a geometric picture; in TUPS that specific quantization **has not been done**.
 
 ### 4. Orbitals as stationary modes (Eq. 11)
 
@@ -110,7 +109,7 @@ $$
 
 With spin ½ (two states), each level $n$ has $2n^2$ states, as in the usual periodic table.
 
-In TUEP, $\Psi$ is interpreted as a **real mechanical amplitude** of tension–distension of the medium and not only as a probability amplitude. This is a **labeled working hypothesis**, with a hard consequence that must be stated clearly: the multi-electron wave function lives, in standard theory, in a $3N$-dimensional configuration space; a physical 3D medium with a single field $\Psi(\mathbf x)$ does not directly reproduce those states (in particular the **entangled** ones). This is a central open problem (see section 10).
+In TUPS, $\Psi$ is interpreted as a **real mechanical amplitude** of tension–distension of the medium and not only as a probability amplitude. This is a **labeled working hypothesis**, with a hard consequence that must be stated clearly: the multi-electron wave function lives, in standard theory, in a $3N$-dimensional configuration space; a physical 3D medium with a single field $\Psi(\mathbf x)$ does not directly reproduce those states (in particular the **entangled** ones). This is a central open problem (see section 10).
 
 ### 5. Pauli and hybridization
 
@@ -124,7 +123,7 @@ $$
 
 *Argument swap → sign change.*
 
-Only **opposite internal torsion** ($\uparrow\downarrow$) allows double occupation of a spatial orbital. This is the standard statement; TUEP **adopts** it (the antisymmetry is **not** deduced from the lattice). **Hybridization** is a linear superposition $\sum_kc_k\Psi_k$ ($\sigma$, $\pi$ bonds): it is mode algebra, compatible with any wave description.
+Only **opposite internal torsion** ($\uparrow\downarrow$) allows double occupation of a spatial orbital. This is the standard statement; TUPS **adopts** it (the antisymmetry is **not** deduced from the lattice). **Hybridization** is a linear superposition $\sum_kc_k\Psi_k$ ($\sigma$, $\pi$ bonds): it is mode algebra, compatible with any wave description.
 
 ### 6. Atomic scale and representation
 
@@ -149,7 +148,7 @@ $$
 Mass as confined tension:
 
 $$
-m=\frac{1}{c^{2}}\sum_{i\in\text{solitón}}\mathcal H_i=\mathcal T_{\text{nudo}}
+m=\frac{1}{c^{2}}\sum_{i\in\text{soliton}}\mathcal H_i=\mathcal T_{\text{knot}}
 $$
 
 ![Mass as confined tension](../../../web/img/illustrations/eq-mass-T.en.svg)
@@ -195,11 +194,11 @@ Figures are paired with each formula block above; the `knot` demo shows the live
 
 | Line | Honest relation |
 |---|---|
-| Quantum mechanics / QFT | **Solidly tested** phenomenology that TUEP must recover; here it is only reinterpreted qualitatively. |
-| Skyrme model (1961; large-$N_c$ limit of QCD, Witten 1983) | **Direct mathematical analogy**: baryons as topological solitons; a known effective model, **not** an equivalence with TUEP. |
+| Quantum mechanics / QFT | **Solidly tested** phenomenology that TUPS must recover; here it is only reinterpreted qualitatively. |
+| Skyrme model (1961; large-$N_c$ limit of QCD, Witten 1983) | **Direct mathematical analogy**: baryons as topological solitons; a known effective model, **not** an equivalence with TUPS. |
 | Dirac belt / Balinese plate | **Analogy** for spin ½ ($\pi_1(SO(3))=\mathbb Z_2$); not a deduction of the spin–statistics relation. |
-| Standard Model (quarks, gluons, particle spin) | TUEP does not reproduce its structure (colors, flavors). Any replacement requires matching its precision. |
-| Knot field theory / "particles as knots" ideas (Kelvin) | Historical context of affinity. |
+| Standard Model (quarks, gluons, particle spin) | TUPS does not reproduce its structure (colors, flavors). Any replacement requires matching its precision. |
+| Knot field theory / “particles as knots” ideas (Kelvin) | Historical context of affinity. |
 
 ## Falsifiability and risks
 
@@ -215,4 +214,4 @@ Figures are paired with each formula block above; the `knot` demo shows the live
 - Scientific report v3, §8 (Eq. 10–11, §8.1–8.4) and §13 (correlations): `reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md`.
 - Defense memo: [`studies/defense/apartados/05-materia-atomos-espin/memoria.md`](../../../studies/defense/apartados/05-materia-atomos-espin/memoria.md).
 - Related entries: [03 · Tension dynamics](03-dinamica-tension.md); [04 · Hertzian waves](04-ondas-hertzianas.md); [06 · Master equation](06-ecuacion-maestra.md); [10 · Quantum correlations](10-correlaciones-cuanticas.md); [Axiom VI](../axiomas/VI-tensor-sigma.md).
-- Context (contrast, not a TUEP source): T. H. R. Skyrme (1961); E. Witten (1983); G. S. Adkins, C. R. Nappi and E. Witten (1983); D. Finkelstein and J. Rubinstein (1968).
+- Context (contrast, not a TUPS source): T. H. R. Skyrme (1961); E. Witten (1983); G. S. Adkins, C. R. Nappi and E. Witten (1983); D. Finkelstein and J. Rubinstein (1968).

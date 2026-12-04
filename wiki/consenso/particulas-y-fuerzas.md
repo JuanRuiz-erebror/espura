@@ -9,19 +9,21 @@ demo: null
 
 # Modelo Estándar · partículas y fuerzas
 
-> Estatus: resumen del **consenso experimental**. No es hipótesis Espura/TUEP.
+> Estatus: resumen del **consenso experimental**. No es hipótesis PureSpace/TUEP.
 
 ## La idea simple
 
 En el ME la materia viene en **tres familias** (generaciones) casi iguales, cada vez más pesadas. Los **quarks** sienten la fuerza fuerte y forman protones, neutrones y hadrones. Los **leptones** (electrón, muon, tau y sus neutrinos) no sienten el color. Las fuerzas las medián **bosones**: gluones, \(W/Z\), fotón. El **Higgs** no es un «pegamento» entre partículas: es el campo cuyo vacío rompe la simetría electrodébil y permite masas gauge y de Yukawa.
 
+![Modelo Estándar vs hipótesis TUEP](../../web/img/illustrations/eq-me-vs-tuep.svg)
+
 ## En una mirada
 
-- **12 fermiones de materia** por generación contando colores/antipartículas de otra forma: 6 quarks + 6 leptones (3 cargados + 3 neutrinos) × 3 generaciones.
-- **Bosones gauge:** 8 gluones + \(W^+,W^-,Z\) + \(\gamma\).
-- **Higgs:** 1 bosón escalar observado \(\approx 125\,\mathrm{GeV}\).
-- **Cargas:** color, isospín débil, hipercarga \(Y\) → carga eléctrica \(Q=T_3+Y/2\).
-- Detalle Espura (otra ontología): [05 · Materia](../apartados/05-materia-atomos-espin.md); cara a cara: [Comparación](../contraste/comparacion-espura-modelo-estandar.md).
+- Doce fermiones de materia por generación (contando sabores; con colores el conteo sube): seis quarks y seis leptones, en tres generaciones.
+- Bosones gauge: ocho gluones, W±, Z y el fotón.
+- Un Higgs escalar observado (~125 GeV).
+- Cargas: color, isospín débil, hipercarga → carga eléctrica.
+- Otra ontología (PureSpace): [05 · Materia](../apartados/05-materia-atomos-espin.md); cara a cara: [Comparación](../contraste/comparacion-espura-modelo-estandar.md).
 
 ## Dónde encaja
 
@@ -92,9 +94,9 @@ $$
 
 Masa de los \(W\) (esquema): \(m_W=\tfrac12 g\,v\), con \(v\simeq 246\,\mathrm{GeV}\) el vev del Higgs.
 
-## Contraste breve con Espura
+## Contraste breve con PureSpace
 
-| ME (consenso) | Espura (hipótesis) |
+| ME (consenso) | PureSpace (hipótesis) |
 |---------------|-------------------|
 | Campos de color / sabor | Nudos / modos de \(\sigma_{ij}\); espectro **no** derivado |
 | Higgs con vev | Sin análogo formalizado |

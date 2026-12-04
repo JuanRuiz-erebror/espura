@@ -10,14 +10,18 @@ fig: ../img/illustrations/q-discrete.svg
 
 # Óptica continua vs red discreta
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+
+## La idea simple
+
+La óptica y la QED tratan el vacío como continuo a las escalas que medimos: la luz viaja sin dispersión anómala detectable. TUEP afirma una red con paso de Planck. A longitudes de onda mucho mayores que ese paso, la red debe *parecer* continua; cerca del paso aparece el corte de Bragg. El criterio F2 (GRB / Fermi-LAT) acota con fuerza cualquier dispersión lineal; bajo la Eq. 7 del informe la corrección es cuadrática y, a GeV, minúscula.
 
 ## En una mirada
 
-- La óptica y la QED aceptadas tratan el vacío como **continuo** a escalas accesibles: $\omega\approx ck$ sin dispersión anómala detectable.
-- TUEP afirma una red con paso $\ell_P$: a $\lambda\gg\ell_P$ debe **parecer** continua; cerca de $\lambda\sim\ell_P$ aparece corte de Bragg / dispersión de red.
-- Coherencia con el Modelo Estándar / QED: recuperar Maxwell efectivo y fotones sin masa en el límite largo.
-- Criterio **F2** (GRB / Fermi-LAT): cualquier dispersión lineal en $E/E_P$ está fuertemente acotada; bajo la Eq. 7 del informe la corrección es **cuadrática** y minúscula a GeV.
+- Consenso: en vacío, $\omega\approx ck$ sin dispersión anómala a escalas accesibles.
+- TUEP: red discreta que debe parecer continua lejos de la escala de Planck.
+- Hay que recuperar Maxwell efectivo y fotones sin masa en el límite largo.
+- F2 acota dispersión lineal; con la Eq. 7 el efecto a GeV es indetectable hoy.
 
 ## Desarrollo
 
@@ -38,9 +42,9 @@ fig: ../img/illustrations/q-discrete.svg
 | Límite continuo | $\lambda\gg\ell_P$ |
 | Corte | $\lambda\sim 2\ell_P$ (Bragg de red) |
 
-### 3. Cómo se cierra el vacío
+### 3. Por qué la red no se ve a GeV
 
-El vacío sería: «si hay red, la luz se dispersa y se ve». Espura responde:
+Si hay red, ¿por qué la luz no se dispersa de forma visible? PureSpace responde:
 
 1. La relación $\omega(k)=\frac{2c}{\ell_P}|\sin(k\ell_P/2)|$ da $v_g\approx c[1-(k\ell_P)^2/8]$.
 2. Para $E\sim\mathrm{GeV}$, $E/E_P\sim10^{-19}$ ⇒ corrección $\sim10^{-37}$: **indetectable** con F2 actual.

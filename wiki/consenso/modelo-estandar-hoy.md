@@ -9,8 +9,8 @@ demo: null
 
 # Modelo Estándar · qué dice hoy
 
-> Estatus de **esta** página: resumen del **consenso experimental** (física aceptada). No es una hipótesis Espura/TUEP.  
-> Espura se confronta con este mapa en [Comparación Espura ↔ ME](../contraste/comparacion-espura-modelo-estandar.md); no lo sustituye.
+> Estatus de **esta** página: resumen del **consenso experimental** (física aceptada). No es una hipótesis PureSpace/TUEP.  
+> PureSpace se confronta con este mapa en [Comparación PureSpace ↔ ME](../contraste/comparacion-espura-modelo-estandar.md); no lo sustituye.
 
 ## La idea simple
 
@@ -18,18 +18,20 @@ El **Modelo Estándar (ME)** es el mejor mapa que tenemos de la materia y de tre
 
 No incluye la gravedad. No pretende ser «la teoría de todo». Es la teoría que los aceleradores, la física atómica y buena parte de la cosmología de partículas usan cada día porque **acierta** con precisiones enormes.
 
+![Modelo Estándar vs hipótesis TUEP](../../web/img/illustrations/eq-me-vs-tuep.svg)
+
 ## En una mirada
 
-- **Marco:** teoría cuántica de campos (QFT) relativista.
-- **Grupo gauge:** \(SU(3)_c\times SU(2)_L\times U(1)_Y\), roto a \(SU(3)_c\times U(1)_{\mathrm{EM}}\) por el Higgs.
-- **Materia:** 3 generaciones de quarks y leptones (fermiones).
-- **Fuerzas (bosones):** gluones, \(W^\pm\), \(Z\), fotón; más el Higgs (escalar).
-- **Éxitos:** espectro, secciones eficaces, \(g-2\) del electrón, descubrimiento del Higgs (2012), etc.
-- **Fuera del ME:** gravedad (RG), materia oscura, energía oscura, bariogénesis completa, jerarquía, etc. → [Límites abiertos](limites-abiertos-del-me.md).
+- Marco: teoría cuántica de campos relativista.
+- Tres fuerzas gauge más el Higgs; la gravedad queda fuera.
+- Materia: tres generaciones de quarks y leptones.
+- Mediadores: gluones, W, Z, fotón; más el bosón de Higgs.
+- Éxitos: espectro, secciones eficaces, precisión de QED, descubrimiento del Higgs (2012).
+- Fuera del mapa: gravedad, materia oscura, energía oscura, bariogénesis completa… → [Límites abiertos](limites-abiertos-del-me.md).
 
-## Dónde encaja en el camino
+## Dónde encaja
 
-Sección **Modelo Estándar (consenso)**. Léela **antes** del contraste Espura↔ME si quieres el mapa aceptado sin mezclar hipótesis. Después: [Partículas y fuerzas](particulas-y-fuerzas.md) → [Límites abiertos](limites-abiertos-del-me.md) → [Comparación Espura ↔ ME](../contraste/comparacion-espura-modelo-estandar.md).
+Sección **Modelo Estándar (consenso)**. Léela **antes** del contraste PureSpace↔ME si quieres el mapa aceptado sin mezclar hipótesis. Después: [Partículas y fuerzas](particulas-y-fuerzas.md) → [Límites abiertos](limites-abiertos-del-me.md) → [Comparación PureSpace ↔ ME](../contraste/comparacion-espura-modelo-estandar.md).
 
 ## Desarrollo
 
@@ -91,24 +93,24 @@ $$
 
 *Polarización e perpendicular a la propagación k; malla fija.*
 
-## Contraste con Espura (solo orientación)
+## Contraste con PureSpace (solo orientación)
 
-| | Modelo Estándar | Espura / TUEP |
+| | Modelo Estándar | PureSpace / TUEP |
 |--|-----------------|---------------|
 | Estatus | Consenso contrastado | Hipótesis formalizada |
 | Ontología | Campos sobre espacio-tiempo | Espacio-sustancia en red |
 | Gravedad | Fuera | 4.º régimen de \(\sigma_{ij}\) (propuesta) |
 
-Tabla cara a cara: [Comparación Espura ↔ ME](../contraste/comparacion-espura-modelo-estandar.md).
+Tabla cara a cara: [Comparación PureSpace ↔ ME](../contraste/comparacion-espura-modelo-estandar.md).
 
 ## Falsabilidad y riesgos (de comunicación)
 
-- Esta sección describe el **consenso**, no lo «aprueba» Espura ni lo «derrota».
-- No presentar el ME como «obsoleto» porque Espura exista: Espura aún no reproduce amplitudes ni el grupo gauge.
+- Esta sección describe el **consenso**, no lo «aprueba» PureSpace ni lo «derrota».
+- No presentar el ME como «obsoleto» porque PureSpace exista: PureSpace aún no reproduce amplitudes ni el grupo gauge.
 - No presentar GUT, supersimetría o cuerdas como si fueran el ME.
 
 ## Referencias
 
 - PDG (*Review of Particle Physics*); libros estándar (Peskin–Schroeder; Schwartz).
-- Informe Espura v3 §1–2 (problema abierto ME+gravedad).
+- Informe PureSpace v3 §1–2 (problema abierto ME+gravedad).
 - Siguiente: [Partículas y fuerzas](particulas-y-fuerzas.md).

@@ -151,7 +151,7 @@ function plotLogLog(canvas, series, opts = {}) {
   }
 
   for (const s of series) {
-    ctx.strokeStyle = s.color || "#d4a35a";
+    ctx.strokeStyle = s.color || "#8aa4b5";
     ctx.lineWidth = s.width || 1.8;
     ctx.beginPath();
     let started = false;
@@ -217,7 +217,7 @@ function plotLinear(canvas, series, opts = {}) {
     ctx.setLineDash([]);
   }
   for (const s of series) {
-    ctx.strokeStyle = s.color || "#d4a35a";
+    ctx.strokeStyle = s.color || "#8aa4b5";
     ctx.lineWidth = 1.8;
     ctx.beginPath();
     s.pts.forEach((p, i) => {
@@ -387,7 +387,7 @@ export function createFalsifyPanel(root) {
       plotLogLog(
         el.querySelector("#f1-canvas"),
         [
-          { pts: curve.map((p) => ({ x: p.E, y: p.dc })), color: "#d4a35a" },
+          { pts: curve.map((p) => ({ x: p.E, y: p.dc })), color: "#8aa4b5" },
           { pts: curve.map((p) => ({ x: p.E, y: p.bound })), color: "rgba(232,90,154,0.55)", width: 1.2 },
         ],
         {
@@ -422,7 +422,7 @@ export function createFalsifyPanel(root) {
       plotLogLog(
         el.querySelector("#f2-canvas"),
         [
-          { pts: curve.map((p) => ({ x: p.E, y: Math.max(1 - p.vg, 1e-45) })), color: "#d4a35a" },
+          { pts: curve.map((p) => ({ x: p.E, y: Math.max(1 - p.vg, 1e-45) })), color: "#8aa4b5" },
           { pts: curve.map((p) => ({ x: p.E, y: Math.max(p.E / E_P_GEV, 1e-45) })), color: "#7eb6c9", width: 1.3 },
         ],
         {
@@ -460,7 +460,7 @@ export function createFalsifyPanel(root) {
       plotLinear(
         el.querySelector("#f4-canvas"),
         [
-          { pts: ptsT, color: "#d4a35a" },
+          { pts: ptsT, color: "#8aa4b5" },
           { pts: ptsS, color: "#7eb6c9" },
         ],
         {

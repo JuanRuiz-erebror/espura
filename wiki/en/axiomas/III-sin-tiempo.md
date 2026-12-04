@@ -9,36 +9,36 @@ demo: null
 
 # Axiom III · No Dimensional Time
 
-> Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation. Recovery of the relativistic formulas is, today, a **working outline**, not a closed derivation.
+> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation. Recovery of the relativistic formulas is, today, a **working outline**, not a closed derivation.
 
 ## The simple idea
 
-We usually picture time as a river we travel along, or as a fourth dimension similar to the three of space. TUEP proposes another picture: the universe is more like a film projected **frame by frame**. In each frame, all of Space has a defined state, **all at once**. What we call "time" would simply be **counting frames**, not travelling along a dimension.
+We usually picture time as a river, or as a fourth dimension like the three of space. TUPS proposes another reading: the universe advances **frame by frame**. In each frame, all of Space has a definite state at once. What we call “time” would be counting those frames, not travelling along a dimension.
 
-A clock, in fact, does not measure any river: it counts oscillations. If we move fast and our clock ticks less, TUEP seeks to explain it as a mechanical matter: part of the clock's "effort" is spent carrying its pattern through Space, leaving less for its own ticking. The data of relativity (muons, GPS…) are not disputed: the aim is to reproduce them with a different interpretation.
+A clock does not measure any river: it counts oscillations. If we move fast and the clock ticks less, TUPS seeks a mechanical account: part of the update budget is spent shifting the pattern through the lattice, leaving less for the internal ticks. Relativity’s data (muons, GPS…) are not disputed: the aim is to reproduce them with a different interpretation.
 
-That there is no time as a dimension **does not mean there is no change**. There is change, and it is ordered by a common counter. This is the most delicate part to compare with relativity, and today it is a **working outline**, not a closed derivation.
+That there is no time as a dimension **does not mean there is no change**. There is change, ordered by a common counter. This is the most delicate part against relativity, and today it is a working outline, not a closed derivation.
 
 ## At a glance
 
 - Time **is not a dimension** that mixes with space.
-- What exists is the **Global Present**: the complete "snapshot" of Space at this instant.
-- Change is counted with a whole number of "frames" (in the formulas, \(\tau\)).
-- Clocks that run slower are explained as a **mechanical** effect (fewer ticks per frame), not as the geometry of time.
+- There is a **Global Present**: the complete state of Space at this instant.
+- Change is counted with a whole number of steps (in the formulas, τ).
+- Slower clocks are read as a **mechanical** effect (fewer internal cycles per step), not as the geometry of time.
 - It is the axiom most exposed to comparison with relativity.
 
 ## Where it sits on the path
 
-You already know the single Space (I) and its rigid mesh (II). This axiom adds that the mesh shares **one common counter of change**, with no geometric time. What comes next (Axiom IV) gives the concrete rule that passes from one frame to the next. Overall thread: **Space → cells → tension only → light, matter and gravity**; here the "common clock" appears that makes dynamics possible.
+After single Space (I) and the rigid mesh (II), this axiom adds a **shared counter of change**, with no geometric time. Axiom IV will give the rule that passes from one frame to the next.
 
 ## Statement
 
 The parameter \(t\) of relativity is not a real geometric coordinate that can be mixed with the spatial coordinates. Only the simultaneous Global Present exists: the configuration of tensions of all the cells.
 
-**Formulation** (report v3, §3).
+**Formulation** (report, §3).
 
 $$
-ds^{2}=-c^{2}dt^{2}+d\mathbf{x}^{2}\quad\text{(no fundamental en TUEP)},\qquad \text{existe } \mathcal{C}(\tau),\ \tau\in\mathbb{N}.
+ds^{2}=-c^{2}dt^{2}+d\mathbf{x}^{2}\quad\text{(not fundamental in TUPS)},\qquad \text{there exists } \mathcal{C}(\tau),\ \tau\in\mathbb{N}.
 $$
 
 ![Global Present vs Minkowski](../../../web/img/illustrations/eq-presente.en.svg)
@@ -47,28 +47,22 @@ $$
 
 ## Development
 
-### First, in plain words
+If Space is the only substance (Axiom I), adding a temporal dimension that mixes with the spatial ones dilutes that substance into a four-dimensional “spacetime”. To keep the ontology clean, TUPS forbids that mixing as a fundamental entity.
 
-A small vocabulary, with no formulas:
+In its place it postulates a **Global Present**: at each step \(\tau\), the whole lattice has a definite, shared state, \(\mathcal{C}(\tau)\). There are no physical “past” or “future” existing as regions of the universe; only the current state exists, together with the rule that updates it (Axiom IV). Change is **counted**, not “travelled through”.
 
-- **Global Present:** the complete photograph of all cells at one and the same instant.
-- **Frame number τ:** the order number of that photograph (1, 2, 3…). It is just a counter.
-- **Clock time \(t\):** a convenient way of measuring that counter in seconds; it is not a dimension.
-- **Slow clock:** a clock that, because it moves or sits under gravity, completes fewer internal cycles between two frames.
+Working vocabulary:
 
-The equations appear further down and are an outline; understanding the idea does not need them.
-
-### The argument, step by step
-
-If Space is the only substance (Axiom I), adding a temporal dimension that mixes with the spatial ones **dilutes** that substance into a four-dimensional "spacetime". To keep the ontology clean, TUEP forbids that mixing as a fundamental entity.
-
-In its place it postulates a **Global Present**: at each step \(\tau\), the whole lattice has a definite, shared state, \(\mathcal{C}(\tau)\). There are no physical "past" or "future" existing as regions of the universe; only the current state exists, together with the rule that updates it (Axiom IV). Change is **counted**, not "travelled through".
+- **Global Present:** the complete configuration of all cells at one and the same step.
+- **Counter τ:** the order number of that configuration (1, 2, 3…). It only indexes.
+- **Clock time \(t\):** an approximate continuous measure of that count; it is not a dimension.
+- **Slow clock:** one that, through motion or gravity, completes fewer internal cycles between two global steps.
 
 ### What is forbidden and what is kept
 
-- **Ontological prohibition.** The Minkowski metric is rejected as "what there is". Using it as an **effective tool** is not forbidden, if it turns out to be recoverable.
-- **Operational conservation.** Clocks, measurements and relativistic experimental results are facts to be reproduced. TUEP does not dispute the data (muon dilation, GPS, etc.); it disputes their ontological interpretation.
-- **Effective parameter.** \(t\) remains as an approximate continuous measure of the count \(\tau\,\Delta\tau\); in the emergent metric of the report (Eq. 17) \(t\) is "only an effective continuous counting parameter", not a dimension.
+- **Ontological prohibition.** The Minkowski metric is rejected as “what there is”. Using it as an effective tool is not forbidden, if it turns out to be recoverable.
+- **Operational conservation.** Clocks, measurements and relativistic experimental results are facts to be reproduced. TUPS does not dispute the data (muon dilation, GPS, etc.); it disputes their ontological interpretation.
+- **Effective parameter.** \(t\) remains as an approximate continuous measure of the count \(\tau\,\Delta\tau\); in the emergent metric of the report (Eq. 17) \(t\) is “only an effective continuous counting parameter”, not a dimension.
 
 ### Dilation without a temporal dimension (outline in report §12)
 
@@ -96,12 +90,12 @@ $$
 
 ### Synchronization: lattice Present versus operational synchronization
 
-There is a delicate distinction. Relativity defines simultaneity operationally (light signals, Einstein's convention). TUEP postulates a simultaneity **of the lattice** (the same \(\tau\) for all cells), potentially inaccessible to an internal observer. If that simultaneity were observable, it would amount to a **rest frame of the lattice** (threat F6). If it is not, one must show *why* it remains hidden without fine-tuning.
+There is a delicate distinction. Relativity defines simultaneity operationally (light signals, Einstein’s convention). TUPS postulates a simultaneity **of the lattice** (the same \(\tau\) for all cells), potentially inaccessible to an internal observer. If that simultaneity were observable, it would amount to a **rest frame of the lattice** (threat F6). If it is not, one must show *why* it remains hidden without fine-tuning.
 
 ### Fit within the system
 
 | Rests on | Serves for |
-|-------------|------------|
+|----------|------------|
 | Axioms I–II | Cycles (IV), \(c\) (V), mechanical dilation (§12), correlations (§13) |
 | Shape Dynamics (inspiration) | Conceptual support for a possible global simultaneity |
 
@@ -154,8 +148,8 @@ $$
 ## Contrast with accepted physics
 
 | Line | Honest relationship |
-|-------|------------------|
-| Special and General Relativity | Operational consensus tested with high precision; its predictions (dilation, gravitational redshift, lensing) must be **reproduced**. TUEP reinterprets them, it does not deny them. |
+|------|---------------------|
+| Special and General Relativity | Operational consensus tested with high precision; its predictions (dilation, gravitational redshift, lensing) must be **reproduced**. TUPS reinterprets them; it does not deny them. |
 | Minkowski spacetime | Here it is not fundamental; it could be an effective descriptor if it were derived. |
 | Shape Dynamics, emergent time | Affinity: a possible global simultaneity without contradicting local observations. |
 | Philosophical presentism | Ontological affinity; not a physical argument. |
@@ -164,15 +158,15 @@ $$
 ## Falsifiability and risks
 
 - **Criteria involved:** mainly F1 and F6. F6 (one-way speed of \(c\)): if a rest frame were detected, the lattice Present would have an observable signature; if not, the theory must explain its concealment without fine-tuning.
-- **Criterion of practical failure:** failure of the dilations (motion and gravity) ⇒ practical failure of the axiom.
+- **Practical failure:** failure of the dilations (motion and gravity) ⇒ practical failure of the axiom.
 - **Open work:**
   - Derive effective Lorentz **without** smuggling in a geometric \(t\).
   - Clarify operational synchronization versus the lattice Present.
   - Reproduce general relativity beyond the weak field.
-- **Risk of misreading:** "no time" does not mean "no change": it means change indexed by a discrete counter, with no geometric temporal dimension.
+- **Risk of misreading:** “no time” does not mean “no change”: it means change indexed by a discrete counter, with no geometric temporal dimension.
 
 ## References
 
-- Espura / TUEP scientific report v3, §3 (Axiom III), §11.3 (Eq. 16–17), §12 (mechanical dilation; Proposition 2), §13, §14.
+- PureSpace / TUPS Scientific General Report, §3 (Axiom III), §11.3 (Eq. 16–17), §12 (mechanical dilation; Proposition 2), §13, §14.
 - Technical memorandum: `studies/defense/axiomas/III-sin-tiempo/memoria.md`.
 - Shape Dynamics (Barbour et al.); Einstein (1905); see Appendix E of the report.

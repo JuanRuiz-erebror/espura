@@ -5,13 +5,13 @@
   <text x="170" y="22" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="13" font-weight="600">budget of one cycle Δτ</text>
   <g transform="translate(28,40)">
     <text x="60" y="14" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="11">at rest (v=0)</text>
-    <rect x="10" y="28" width="100" height="28" rx="4" fill="rgba(212,163,90,0.25)" stroke="#d4a35a" stroke-width="1.4"/>
+    <rect x="10" y="28" width="100" height="28" rx="4" fill="rgba(138,164,181,0.25)" stroke="#d4a35a" stroke-width="1.4"/>
     <text x="60" y="47" text-anchor="middle" fill="#d4a35a" font-family="system-ui,sans-serif" font-size="12">internal ticks</text>
     <text x="60" y="78" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="11">nu = nu_0</text>
   </g>
   <g transform="translate(190,40)">
     <text x="70" y="14" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="11">moving (v&gt;0)</text>
-    <rect x="10" y="28" width="55" height="28" rx="4" fill="rgba(212,163,90,0.25)" stroke="#d4a35a" stroke-width="1.4"/>
+    <rect x="10" y="28" width="55" height="28" rx="4" fill="rgba(138,164,181,0.25)" stroke="#d4a35a" stroke-width="1.4"/>
     <text x="37" y="47" text-anchor="middle" fill="#d4a35a" font-family="system-ui,sans-serif" font-size="11">ticks</text>
     <rect x="70" y="28" width="55" height="28" rx="4" fill="rgba(126,182,201,0.2)" stroke="#7eb6c9" stroke-width="1.4"/>
     <text x="97" y="47" text-anchor="middle" fill="#7eb6c9" font-family="system-ui,sans-serif" font-size="11">hops</text>

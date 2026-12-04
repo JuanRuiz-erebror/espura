@@ -1,12 +1,12 @@
-# Active Context — Espura
+# Active Context — PureSpace
 
 ## Foco actual
-UX consola guide1: tour 3 pasos, franja de color fija, toast de modo, números en vivo plegados, 6 FAQ nuevas (reposo/semilla/malla/sim/sellos/Lorentz). Fidelidad: trenes/átomo **no** son aún cascada σ cara–cara.
+Piel web **oscura académica / sobria** (menos oro y glow; Outfit; malla 2D conservada). Marca **PureSpace**; formalismo **TUEP** (ES) / **TUPS** (EN). Fidelidad sims: trenes/átomo **no** son aún cascada σ cara–cara.
 
 ## Decisiones activas
-- Carpeta en disco: `/home/erebror/Projects/Espura`
-- Marca / proyecto: **Espura**
-- Formalismo: **TUEP** (Teoría Unificada del Espacio Puro); ladrillo = disfenoides tetragonal
+- Carpeta en disco (histórica): `/home/erebror/Projects/Espura` — pendiente renombrar repo/carpeta si se desea
+- Marca pública: **PureSpace** (igual en ES/EN)
+- Formalismo: **TUEP** (ES) / **TUPS** (EN — *Theory of Unified Pure Space*); ladrillo = disfenoides tetragonal
 - SpaXium / Mágnum Astron = fuentes citadas, no marca
 - Informe canónico: **Informe Científico General** (`reports/scientific/Informe_Cientifico_General_Espura_TUEP.*`; PDF público `web/public/informe-espura-tuep.pdf`; rev. 03/12/2026)
 - **Dos capas de sim:** (1) `web/simulations/` + Three.js / `fieldMesh.js` = didáctica; (2) `simulations/tuep-kernel/` = fórmulas + tests Node (no validación empírica)
@@ -18,6 +18,15 @@ UX consola guide1: tour 3 pasos, franja de color fija, toast de modo, números e
 - **Honestidad ondas:** PARCIAL = Eq.7 exacta en params; dibujo = campo continuo, no σ por cara
 
 ## Reciente
+- **Ilustraciones wiki pase amplio (04/12/2026):** auditoría de densidad; huecos en filosofía/consenso/contraste/SpaXium cubiertos (nuevos: `eq-me-vs-tuep`, `eq-me-open`, `eq-ether-vs-substance`, `eq-determinism-layers`, `eq-lorentz-layers`, `eq-three-registers`, `eq-presente-film` + reuso). Rebuild 90 páginas. Índice/glosario siguen sin figs (no hace falta).
+- **Ilustraciones contraste LQG/CDT (04/12/2026):** ficha `tetraedros-gravedad-cuantica` ES+EN con 4 esquemas nuevos (`eq-tetra-compare`, `eq-lqg-spinnet`, `eq-regge-cdt`, `eq-crystal-lorentz`) + espectro área; wiki rebuild; figs más anchas (`max-width: 36rem`).
+- **Pase anti-gurú copy (04/12/2026):** hero/meta/candidato/estatus ES+EN → hipótesis de trabajo + examen crítico (sin «mejor candidato» ni «teoría de unificación» en lead); one-pagers PureSpace/TUEP·TUPS; firma+emails PureSpace; borradores outbox regenerados. Física intacta. **No enviar** hasta OK humano.
+- **Ilustraciones ámbar (04/12/2026):** en `web/img/illustrations/` + `web/wiki/img/` restaurado acento `#d4a35a` (antes slate `#8aa4b5` del pase sobrio); cian estructural `#7eb6c9` conservado. CSS `--accent` sigue `#c4a06a`.
+- **Wiki voz ES+EN completa (04/12/2026):** 90 MD (45 ES + 45 EN) reescritos — prosa más natural, mirada llana, menos fórmulas tempranas; PureSpace + TUEP (ES) / TUPS (EN); sin Espura en cuerpo EN; HTML regenerado (90 páginas).
+- **Wiki voz EN lotes:** axiomas+índice+glosario; apartados 01–12; consenso/contraste/filosofía/SpaXium.
+- **Wiki voz ES:** misma barra (`I-sustancialidad`); fix listas HTML en `lib_md.py`.
+- **Look sobrio (04/12/2026):** tokens slate-cyan (`#8aa4b5` / `#6f93a6`); sin Turret/ámbar litúrgico; tet estático; onda título fría; wiki+panel alineados; SVGs de acento actualizados.
+- **Rebrand PureSpace (04/12/2026):** web hero/header/i18n/FAQ; ES=TUEP, EN=TUPS; PDFs/wiki legacy aún pueden decir Espura.
 - **Informe Científico General** (sin v3.1): §6.5 mecánica, §7.5 dualidad/rejilla, §8.5 orbital/carga, §12.1 Lorentz, §16 P₀≠QFT; PDF regenerado.
 - **Buscador global:** header (`site-search.js` + `search-index.json`) en web/wiki/sims; dropdown → wiki, FAQ, secciones, sims.
 - **FAQ q34:** rejilla/doble rendija = onda, no «solo onda»; dualidad MQ; TUEP relee tren (wiki 04).
@@ -36,6 +45,8 @@ UX consola guide1: tour 3 pasos, franja de color fija, toast de modo, números e
 - Cascada / Planck / Amazonia / filamento / export Blender: ver historial en progress.
 
 ## Siguiente
-1. Legibilidad malla Planck en el buceo final
-2. Propagación de onda cara–cara (trenes → EXACTO)
-3. Commit cuando el usuario lo pida
+1. Revisar borradores outbox + App Password Gmail si se aprueba envío
+2. Push/redeploy Vercel tras commit (copy anti-gurú)
+3. Legibilidad malla Planck en el buceo final
+4. Propagación de onda cara–cara (trenes → EXACTO)
+5. Commit cuando el usuario lo pida

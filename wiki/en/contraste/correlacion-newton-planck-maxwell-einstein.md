@@ -1,40 +1,40 @@
 ---
 id: ct-npme
-title: "Espura ↔ Newton · Planck · Maxwell · Einstein"
+title: "PureSpace ↔ Newton · Planck · Maxwell · Einstein"
 status: complete
 group: contraste
 report: "§3, §6–7, §9–12"
 demo: tension
 ---
 
-# Espura ↔ Newton · Planck · Maxwell · Einstein
+# PureSpace ↔ Newton · Planck · Maxwell · Einstein
 
-> Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation.  
-> The equations of Newton, Planck, Maxwell and Einstein are **tested physics** (or the canonical frame). Espura offers an **ontological reading** and a recovery program; it does not replace them today.
+> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation.  
+> The equations of Newton, Planck, Maxwell and Einstein are **tested physics** (or the canonical frame). PureSpace offers an **ontological reading** and a recovery programme; it does not replace them today.
 
 ## The simple idea
 
-Modern physics did not arrive in one stroke: Newton unified sky and Earth; Maxwell united electricity, magnetism and light; Planck opened the door to the discrete; Einstein united mass and energy and curved spacetime. Espura sits **after** that thread: it does not invent those facts; it asks *what the medium is made of* in which those equations live.
+Modern physics did not arrive in one stroke: Newton unified sky and Earth; Maxwell united electricity, magnetism and light; Planck opened the door to the discrete; Einstein united mass and energy and curved spacetime. PureSpace sits **after** that thread: it does not invent those facts; it asks *what the medium is made of* in which those equations live.
 
-This page is a **correlation map**. For each author we ask: what is **adopted** (consensus), what **inspires**, what the program aims to **clarify** in the foundations, where it **evolves** or aspires to unify, and what remains **open**. Same honesty as everywhere: hypothesis versus fact.
+This page is a **correlation map**. For each author we look at: what is **adopted** (consensus), what **inspires**, what the programme aims to **clarify** in the foundations, where it **evolves** or aspires to unify, and what remains **open**. Same honesty as everywhere: hypothesis versus fact.
 
 ## At a glance
 
-- **Newton:** recovers $F\propto 1/r^{2}$ in the weak field via underpressure; clarifies “action at a distance” as a push from the surroundings ($P_0$), not a magical pull.
-- **Planck:** adopts the scale $\ell_P$ (and $E=h\nu$); inspires the discrete lattice and $c\equiv\ell_P/\Delta\tau$; clarifies why there is a propagation cap.
-- **Maxwell:** rereads light as a dipolar mode of $\sigma_{ij}$ on Space-as-substance; the full Maxwell system and $U(1)$ charge are **not** derived yet.
-- **Einstein:** $E=mc^{2}$ is rewritten as $E=\mathcal T\,c^{2}$; weak-field GR is sought via $P_{\mathrm{esp}}$ + $(h_+,h_\times)$; time is not a physical dimension (Global Present $\tau$).
-- **Honest relation:** Espura **evolves the ontological story** and the unification program; it does **not yet improve** the numerical predictions of those frames.
+- Newton: the weak-field $1/r^{2}$ form is recovered via underpressure; “action at a distance” is read as a push from the surroundings, not a magical pull.
+- Planck: the minimal scale and $E=h\nu$ are adopted; the discrete lattice and propagation cap take inspiration there.
+- Maxwell: light is reread as a dipolar tension mode on Space-as-substance; the full system and charge are not derived yet.
+- Einstein: $E=mc^{2}$ is rewritten as tension × $c^{2}$; weak-field GR is sought via pressure and polarizations; time ceases to be a physical dimension.
+- PureSpace evolves the ontological story and the unification programme; it does **not yet improve** the numerical predictions of those frames.
 
 ## Where it sits on the path
 
-After the core (axioms + sections) and next to the [Espura ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html). Complements [mass–energy](masa-energia.html), [$c$ and relativity](velocidad-luz-relatividad.html), [Hertzian waves](04-ondas-hertzianas.html) and [gravity from underpressure](08-gravedad-subpresion.html). On the landing page, the same thread appears in the unification section (Newton → Maxwell → Planck → Einstein).
+After the core (axioms + sections) and next to the [PureSpace ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html). Complements [mass–energy](masa-energia.html), [$c$ and relativity](velocidad-luz-relatividad.html), [Hertzian waves](04-ondas-hertzianas.html) and [gravity from underpressure](08-gravedad-subpresion.html). On the landing page, the same thread appears in the unification section (Newton → Maxwell → Planck → Einstein).
 
 ## Development
 
 ### 1. Quick map
 
-| Author | Canonical piece (consensus) | Espura / TUEP reading (hypothesis) | Relation |
+| Author | Canonical piece (consensus) | PureSpace / TUPS reading (hypothesis) | Relation |
 |--------|-----------------------------|--------------------------------------|----------|
 | Newton | $F=ma$; $F_G=Gm_1m_2/r^{2}$ | $\mathbf g=-\nabla\Phi$ with $\Phi$ from a $P_{\mathrm{esp}}$ well | Adopts weak form; clarifies mechanism |
 | Planck | $E=h\nu$; $\ell_P=\sqrt{\hbar G/c^{3}}$ | Cell network $\sim\ell_P$; $c\equiv\ell_P/\Delta\tau$; trains $E_\gamma=h\nu$ | Inspires discreteness; adopts quanta |
@@ -62,9 +62,9 @@ F_G = G\,\frac{m_1 m_2}{r^{2}},\qquad
 $$
 
 ![Newton laws (contrast)](../../../web/img/illustrations/eq-newton-laws.svg)
-**What Espura adopts.** In the weak field, gravity from underpressure linearizes to the same $\Phi$ and the same $1/r^{2}$ (section 08; report Appendix C.3). The mass that enters $\mathbf g$ is the same $\mathcal T$ that builds the well: inertial–gravitational equivalence *by identification*.
+**What PureSpace adopts.** In the weak field, gravity from underpressure linearizes to the same $\Phi$ and the same $1/r^{2}$ (section 08; report Appendix C.3). The mass that enters $\mathbf g$ is the same $\mathcal T$ that builds the well: inertial–gravitational equivalence *by identification*.
 
-**What it clarifies.** Newton left gravitation as action at a distance (or later as a field $\Phi$ without a medium). TUEP proposes: there is no empty “pull”; there is a background at basal pressure $P_0$ that **pushes** toward the lower-pressure region $P_{\mathrm{esp}}<P_0$.
+**What it clarifies.** Newton left gravitation as action at a distance (or later as a field $\Phi$ without a medium). TUPS proposes: there is no empty “pull”; there is a background at basal pressure $P_0$ that **pushes** toward the lower-pressure region $P_{\mathrm{esp}}<P_0$.
 
 $$
 P_{\mathrm{esp}}(\mathbf x)=P_0\left(1-\frac{2G\mathcal T}{r\,c^{2}}\right)
@@ -98,9 +98,9 @@ E = h\nu = \hbar\omega,\qquad
 $$
 
 ![Planck quantum E = hν](../../../web/img/illustrations/eq-planck-quantum.svg)
-Planck did not “invent” Espura’s lattice; he introduced that radiation energy is not an arbitrary continuum. That **opens** the possibility of a minimal scale and a maximal update pace.
+Planck did not “invent” PureSpace’s lattice; he introduced that radiation energy is not an arbitrary continuum. That **opens** the possibility of a minimal scale and a maximal update pace.
 
-**What Espura adopts / is inspired by.**
+**What PureSpace adopts / is inspired by.**
 
 - $E=h\nu$ for photons ($N$-cycle trains): $\nu=1/(N\Delta\tau)$.
 - $\ell_P$ as cell size (disphenoid) and geometric quantum (LQG-like area spectrum as *analogy*, section 02).
@@ -119,7 +119,7 @@ $$
 
 **What it clarifies.** If Space were indefinitely divisible, there would be no maximum “step” per cycle. Fixing $\ell_P$ makes $c$ a **hop bound**, not a mysterious attribute of the vacuum.
 
-**What it does not improve yet.** It does not predict $h$ or $\ell_P$ from independent first principles; it uses them. The $A(j)$ spectrum is an LQG loan, not an identity with Espura.
+**What it does not improve yet.** It does not predict $h$ or $\ell_P$ from independent first principles; it uses them. The $A(j)$ spectrum is an LQG loan, not an identity with PureSpace.
 
 | | |
 |--|--|
@@ -148,7 +148,7 @@ $$
 ![Maxwell equations (contrast)](../../../web/img/illustrations/eq-maxwell-set.svg)
 Maxwell unified electricity, magnetism and optics: light is an electromagnetic wave at $c$.
 
-**What Espura reinterprets.** In TUEP, $\mathbf E$ and $\mathbf B$ would not be two fluids filling the “vacuum”, but effective readings of the **dipolar (spin-1) sector** of the same tensor $\sigma_{ij}$: a transverse tension (+) / distension (−) pattern that travels along faces at $\le c$. The medium is **Space-as-substance** (Axiom I), not the classical mechanical ether ruled out by Michelson–Morley.
+**What PureSpace reinterprets.** In TUPS, $\mathbf E$ and $\mathbf B$ would not be two fluids filling the “vacuum”, but effective readings of the **dipolar (spin-1) sector** of the same tensor $\sigma_{ij}$: a transverse tension (+) / distension (−) pattern that travels along faces at $\le c$. The medium is **Space-as-substance** (Axiom I), not the classical mechanical ether ruled out by Michelson–Morley.
 
 $$
 \sigma_{ij}^{(\mathrm{EM})}(\mathbf x,\tau)=e_i\,k_j\,\mathcal A\cos(\mathbf k\cdot\mathbf x-\omega\tau)+\text{sim.},
@@ -159,7 +159,7 @@ $$
 
 *Polarization e ⊥ k; fixed vertices — the “wave” is tension, not mesh displacement.*
 
-**What it clarifies.** Why there is a $c$ (lattice cap) and why the “vacuum” is not empty (it is Space). Distinguishes Espura from nineteenth-century ether: no mechanical drag of a fluid; the mesh is rigid ($\dot x_v=0$).
+**What it clarifies.** Why there is a $c$ (lattice cap) and why the “vacuum” is not empty (it is Space). Distinguishes PureSpace from nineteenth-century ether: no mechanical drag of a fluid; the mesh is rigid ($\dot x_v=0$).
 
 **What it does not improve yet.** Recovering the full Maxwell system, quantized charge, $U(1)$ and QED amplitudes from symmetric $\sigma$ remains **open**. The report places spin 1 in a face-flow still without its own field equation.
 
@@ -185,7 +185,7 @@ $$
 ![Mass-energy and Einstein field](../../../web/img/illustrations/eq-einstein-field.svg)
 Plus special relativity (Lorentz, invariance of $c$) and GR phenomenology (dilation, lensing, $h_+,h_\times$ waves).
 
-**What Espura adopts.**
+**What PureSpace adopts.**
 
 - The numerical relation $E=mc^{2}$ via the **master equation** $E=\mathcal T\,c^{2}=\mathcal T\,(\ell_P/\Delta\tau)^{2}$, with $\mathcal T\equiv m$ at rest (reinterpretation, not a new proof).
 - In the weak field: effective metric / index $n(P)$ aligned with isotropic Schwarzschild (schematic; section 08).
@@ -193,11 +193,11 @@ Plus special relativity (Lorentz, invariance of $c$) and GR phenomenology (dilat
 
 ![E = 𝒯 · (ℓ_P/Δτ)² on the lattice](../../../web/img/illustrations/eq-master-network.en.svg)
 
-*Einstein united mass and energy; TUEP reads mass as confined tension of Space.*
+*Einstein united mass and energy; TUPS reads mass as confined tension of Space.*
 
 **What it clarifies.**
 
-| Einstein / GR concept | TUEP reading |
+| Einstein / GR concept | TUPS reading |
 |-----------------------|--------------|
 | Mass $m$ | Confined topological tension $\mathcal T$ |
 | Invariant $c$ | Hop bound $\ell_P/\Delta\tau$ |
@@ -221,7 +221,7 @@ Detail: [06 · Master equation](06-ecuacion-maestra.html), [mass–energy](masa-
 
 ### 6. Correlation table (operational summary)
 
-| Equation / idea | Consensus | Espura: what it does | Status |
+| Equation / idea | Consensus | PureSpace: what it does | Status |
 |-----------------|-----------|----------------------|--------|
 | $F=ma$ | Classical mechanics | Effective limit of tension dynamics | consensus / hypothesis |
 | $F_G=Gm_1m_2/r^{2}$ | Newton / weak field | Recovers via $P_{\mathrm{esp}}$ | consensus / hypothesis |
@@ -236,7 +236,7 @@ Detail: [06 · Master equation](06-ecuacion-maestra.html), [mass–energy](masa-
 
 ## Contrast with accepted physics
 
-- Espura does **not** claim to “improve” Newton, Maxwell or Einstein predictions in the lab today.
+- PureSpace does **not** claim to “improve” Newton, Maxwell or Einstein predictions in the lab today.
 - It **does** claim a program: the same facts, another substance (Space), one dynamics (tension/distension), criteria F1–F6.
 - Where the text says “clarifies” or “evolves”, read **proposed foundation**, not a tested result.
 - The historical thread on the landing (Newton → Maxwell → Planck → Einstein → open problem) is the same one this card details at the equation level.
@@ -251,5 +251,5 @@ Detail: [06 · Master equation](06-ecuacion-maestra.html), [mass–energy](masa-
 ## References
 
 - Scientific report v3 / PDF v3.1 (§3, §6–7, §9–12).  
-- [Espura ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html); [07 · Unification](07-unificacion-fuerzas.html); [12 · Limitations](12-limitaciones-contraste.html).  
-- Espura landing · “A possible unification theory” section (Newton–Maxwell–Planck–Einstein timeline).
+- [PureSpace ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html); [07 · Unification](07-unificacion-fuerzas.html); [12 · Limitations](12-limitaciones-contraste.html).  
+- PureSpace landing · “A possible unification theory” section (Newton–Maxwell–Planck–Einstein timeline).

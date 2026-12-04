@@ -9,29 +9,27 @@ demo: tension
 
 # Axioma VI · Tensor σᵢⱼ
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica. La unificación es **operativa** (por sectores del mismo campo), no una derivación de los grupos gauge ni de las constantes de acoplamiento.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica. La unificación es **operativa** (por sectores del mismo campo), no una derivación de los grupos gauge ni de las constantes de acoplamiento.
 
 ## La idea simple
 
-Si todo es tensión sobre una malla fija, ¿por qué existen cosas tan distintas como la luz, la gravedad o las fuerzas nucleares? Por las **formas** que puede adoptar esa tensión. Piensa en una tela tensada. Puedes tirar de ella en todas direcciones a la vez (presión); hacer que una vibración la cruce (una onda que pasa); estirarla en un sentido y relajarla en el perpendicular, alternando (una ondulación de «apretar y soltar»); o atarle un nudo que no se deshace.
+Si todo es tensión sobre una malla fija, ¿por qué existen cosas tan distintas como la luz, la gravedad o las fuerzas nucleares? Por las **formas** que puede adoptar esa tensión. Piensa en una tela tensada: puedes comprimirla por igual en todas direcciones, hacer que la cruce una vibración, alternar apretar y soltar en ejes perpendiculares, o atarle un nudo que no se deshace.
 
-TUEP propone que cada forma corresponde a una de las fuerzas que conocemos: una vibración transversal sería la luz; el apretar y soltar alternado, las ondas gravitatorias; el nudo, la materia y la fuerza nuclear; la presión que se reparte alrededor de la masa, la gravedad. **Un solo «material», varias maneras de tensarlo.**
+TUEP propone que cada forma corresponde a un fenómeno conocido: vibración transversal → luz; apretar y soltar alternado → ondas gravitatorias; nudo → materia y fuerza nuclear; presión que se reparte alrededor de la masa → gravedad. Un solo material, varias maneras de tensarlo.
 
-Para describir cómo está tensado un punto en cada dirección se usa una pequeña tabla de números llamada **tensor \(\sigma_{ij}\)**. No hace falta saber manejarla para seguir la idea. Y, como siempre, la malla no se mueve: «estirar» aquí significa más tensión en un eje y menos en otro.
-
-Esta unificación es **operativa**: reinterpreta el reparto de las fuerzas, pero aún no deriva sus intensidades ni las partículas del Modelo Estándar.
+Para describir cómo está tensado un punto en cada dirección se usa una tabla de números llamada **tensor σᵢⱼ**. No hace falta saber manejarla para seguir la idea. La malla no se mueve: «estirar» aquí significa más tensión en un eje y menos en otro. Esta unificación es **operativa**: reinterpreta el reparto de las fuerzas, pero aún no deriva sus intensidades ni las partículas del Modelo Estándar.
 
 ## En una mirada
 
 - Las cuatro fuerzas serían **cuatro maneras de estar tensado** un mismo campo del Espacio.
-- Presión, vibración transversal, «apretar y soltar» y nudos: cada patrón corresponde a un fenómeno conocido.
+- Presión, vibración transversal, apretar-y-soltar y nudos: cada patrón corresponde a un fenómeno conocido.
 - No hay fuerzas hechas de materiales distintos: cambian la forma, el alcance y la topología.
 - La malla sigue **rígida**: «estirar» es reparto de tensión, no movimiento de vértices.
 - Falta derivar las constantes y las partículas concretas; la idea es una reinterpretación, no una teoría de todo.
 
 ## Dónde encaja en el camino
 
-Con el Axioma I tienes un único Espacio, con II una malla de celdas rígidas, con III–IV un contador y una regla local, y con V una velocidad máxima. Este último axioma **reúne todo** en un solo campo de tensiones y lo lee de cuatro maneras. Es el cierre del hilo: **Espacio → celdas → solo tensión → luz, materia y gravedad**. Lo que viene después es aplicar este marco a los temas del informe (átomo, gravedad, agujeros negros, entrelazamiento…) y someterlo a los criterios de falsabilidad.
+Con I–V tienes sustancia, malla, contador, regla local y velocidad máxima. Este axioma **reúne todo** en un solo campo de tensiones y lo lee de cuatro maneras. Lo que viene después es aplicar el marco a los temas del informe y someterlo a los criterios de falsabilidad.
 
 ## Enunciado
 
@@ -41,9 +39,7 @@ Todas las interacciones fundamentales son regímenes del mismo campo de esfuerzo
 
 ## Desarrollo
 
-### Primero en palabras claras
-
-Una tabla de equivalencias, sin fórmulas:
+Si el Espacio es lo único que existe (Axioma I) y se estructura en una malla rígida (Axioma II), solo puede cambiar su **estado de tensión**. Ese estado, en cada punto, queda descrito por un tensor simétrico de esfuerzos \(\sigma_{ij}\). Todo lo que llamamos «fuerza» sería un régimen distinto de ese mismo tensor:
 
 | Si la tensión… | …entonces es |
 |----------------|--------------|
@@ -53,11 +49,9 @@ Una tabla de equivalencias, sin fórmulas:
 | queda atada en un nudo cerrado | materia y fuerza nuclear |
 | rebaja la presión alrededor de una masa | gravedad |
 
-La tabla detallada y las ecuaciones vienen más abajo. Estas correspondencias son una lectura propuesta por TUEP, no resultados verificados.
+Estas correspondencias son una lectura propuesta por TUEP, no resultados verificados.
 
-### El argumento, paso a paso
-
-Si el Espacio es lo único que existe (Axioma I) y se estructura en una malla rígida (Axioma II), solo puede cambiar su **estado de tensión**. Ese estado, en cada punto, queda descrito por un tensor simétrico de esfuerzos \(\sigma_{ij}\). Todo lo que llamamos «fuerza» sería un régimen distinto de ese mismo tensor:
+En términos de espín:
 
 - **Presión (traza, espín 0):** compresión o distensión isótropa.
 - **Dipolos (espín 1):** patrones transversales que viajan a \(c\): luz y electromagnetismo.
@@ -206,6 +200,6 @@ Ecuación maestra: \(E=\mathcal{T}c^{2}\).
 
 ## Referencias
 
-- Informe científico Espura / TUEP v3, §3 (Axioma VI), §10 (Eq. 12; tabla de unificación; Proposición 1), §8.1 (Eq. 10), §9, §11 (Eq. 13–17), §14–16.
+- Informe Científico General PureSpace / TUEP, §3 (Axioma VI), §10 (Eq. 12; tabla de unificación; Proposición 1), §8.1 (Eq. 10), §9, §11 (Eq. 13–17), §14–16.
 - Memoria técnica: `studies/defense/axiomas/VI-tensor-sigma/memoria.md`.
 - LIGO / Virgo (polarizaciones); Skyrme; Unruh, Volovik, Verlinde; ver Apéndice E del informe.

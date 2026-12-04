@@ -1,4 +1,4 @@
-# Tech Context — Espura
+# Tech Context — PureSpace (ruta histórica Espura)
 
 ## Stack previsto
 | Área | Tecnología |

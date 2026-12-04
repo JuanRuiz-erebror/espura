@@ -274,7 +274,7 @@ def md_to_html(md: str) -> str:
             if not in_ul:
                 out.append("<ul>")
                 in_ul = True
-            out.append(f"<li>{inline(re.sub(r'^[-*]\\s+', '', line))}</li>")
+            out.append(f"<li>{inline(re.sub(r'^[-*]\s+', '', line))}</li>")
             i += 1
             continue
 
@@ -286,7 +286,7 @@ def md_to_html(md: str) -> str:
             if not in_ol:
                 out.append("<ol>")
                 in_ol = True
-            out.append(f"<li>{inline(re.sub(r'^\\d+\\.\\s+', '', line))}</li>")
+            out.append(f"<li>{inline(re.sub(r'^\d+\.\s+', '', line))}</li>")
             i += 1
             continue
 

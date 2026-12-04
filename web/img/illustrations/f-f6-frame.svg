@@ -12,7 +12,7 @@
   </g>
   <g>
     <animateTransform attributeName="transform" type="translate" values="0 0; 18 0; 0 0" dur="3.5s" repeatCount="indefinite"/>
-    <circle cx="90" cy="105" r="10" fill="rgba(212,163,90,0.25)" stroke="#d4a35a" stroke-width="1.6"/>
+    <circle cx="90" cy="105" r="10" fill="rgba(138,164,181,0.25)" stroke="#d4a35a" stroke-width="1.6"/>
     <text x="90" y="109" text-anchor="middle" fill="#d4a35a" font-size="10" font-family="system-ui,sans-serif">lab</text>
   </g>
   <defs><marker id="f6arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#e85a9a"/></marker></defs>

@@ -9,20 +9,26 @@ demo: null
 
 # Bell and correlations
 
-> Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation.
+> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation.
+
+## The simple idea
+
+Bell-type experiments (Nobel 2022) rule out classical local realism with measurement independence. Accepted quantum mechanics reproduces the observed statistics. TUPS sketches three possible readings — single wave, network superdeterminism, Global Present — but **does not close Bell**: there is not yet a network model with CHSH statistics or the Born rule. The gap is declared; it is not sold as a solution.
 
 ## At a glance
 
-- Bell-type experiments (Nobel 2022) **rule out** classical local realism with measurement independence.
-- The Standard Model / accepted QM reproduces $E(a,b)=-\cos(a-b)$ and $|S|\le 2\sqrt2$.
-- TUEP sketches three readings (single wave, network superdeterminism, Global Present) **without** closing Bell: there is not yet a network model with CHSH statistics or the Born rule.
-- Consistency: the **gap** (multiparticle wall) is declared; it is not sold as a solution.
+- Experimental fact: Bell inequalities are violated.
+- Accepted QM matches the data (singlet correlations, Tsirelson bound).
+- TUPS offers three speculative readings; none yet sufficient.
+- Consistency: the multiparticle wall is declared; it is not presented as a result.
 
 ## Development
 
 ### 1. Definitions (consensus)
 
 **Bell premises:** (i) locality, (ii) realism (predefined values), (iii) measurement independence.
+
+**CHSH inequality:**
 
 $$
 |S|=|E(a,b)-E(a,b')+E(a',b)+E(a',b')|\le 2
@@ -35,7 +41,7 @@ $$
 
 **QM:** $|S|_{\max}=2\sqrt2$, $E(a,b)=-\cos(a-b)$ (singlet).
 
-### 2. Definitions (TUEP)
+### 2. Definitions (TUPS)
 
 | Reading | Premise loosened | Status |
 |---------|------------------|--------|
@@ -43,9 +49,9 @@ $$
 | Network superdeterminism | Measurement independence | Speculative |
 | Simultaneous present $\tau$ | Dynamical locality (global state) | Speculative |
 
-### 3. How Espura sits before the gap
+### 3. Where PureSpace sits
 
-The gap is: “a local 3D network cannot carry entanglement”. Espura does **not** deny that as a theorem; it proposes reinterpretation lines and requires, to close them:
+The usual objection is: “a local 3D network cannot carry entanglement”. PureSpace does **not** deny that as a theorem; it proposes reinterpretation lines and requires, to close them:
 
 1. Explicit model with $E(a,b)=-\cos(a-b)$.
 2. Born rule.
@@ -82,19 +88,19 @@ $$
 
 *At most 1 cell per cycle Δτ.*
 
-## Contrast with the accepted
+## Contrast with accepted physics
 
 | Line | Honest relation |
 |------|-----------------|
 | QM / Bell experiments | Consensus: violation of local-realist inequalities |
 | Local hidden variables | Ruled out (loopholes closed in essentials) |
-| TUEP | Does not yet reproduce CHSH; three open readings |
-| Standard Model | Uses QM; does not “explain” the interpretation; neither does TUEP |
+| TUPS | Does not yet reproduce CHSH; three open readings |
+| Standard Model | Uses QM; does not “explain” the interpretation; neither does TUPS |
 
 ## Falsifiability and risks
 
 - Practical failure criterion: requiring a naive local-realist network model **without** dropping any Bell premise ⇒ incompatible with experiment.
-- Communication risk: never present this topic as “Espura explains entanglement”.
+- Communication risk: never present this topic as “PureSpace explains entanglement”.
 
 ## References
 

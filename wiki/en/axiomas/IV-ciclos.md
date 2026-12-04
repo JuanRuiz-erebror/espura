@@ -9,36 +9,34 @@ demo: null
 
 # Axiom IV · Discrete Cycles
 
-> Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation. The update equations are a proposed model; their numerical stability and their measure of "total tension" remain to be fixed.
+> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation. The update equations are a proposed model; their numerical stability and their measure of “total tension” remain to be fixed.
 
 ## The simple idea
 
-If the universe advances frame by frame (Axiom III), we need a **rule** that turns one frame into the next. Imagine an enormous grid of light bulbs where, at each beat of a universal metronome, every bulb decides its new state by looking **only at its closest neighbours**. All decide at once. That beat of the metronome is a **cycle**.
+If the universe advances frame by frame (Axiom III), a **rule** is needed that turns one state into the next. At each beat of a universal metronome, every cell decides its new state by looking only at its nearest neighbours. All decide at once. That beat is a **cycle**.
 
-Since each cell only learns what happens right beside it, a push at one point is passed on from neighbour to neighbour, just as a wave makes its way across a pond. That is how waves arise. The rule also allows "knots": patterns that stay trapped and do not come undone, and that will later be matter.
-
-There is one accounting detail: the total tension is neither created nor destroyed from one cycle to the next, it is only redistributed, like money moving from one account to another. The mesh, remember, stays rigid: what is updated is the tension, not the geometry.
+Because each cell only learns what happens beside it, a push is passed from neighbour to neighbour. That is how waves arise. The rule also admits “knots”: patterns that stay trapped and do not come undone — candidates for matter. Total tension is neither created nor destroyed from one cycle to the next; it is only redistributed. The mesh stays rigid: what is updated is the tension, not the geometry.
 
 ## At a glance
 
-- All of Space updates **at once**, in steps or **cycles**.
-- Each cell only looks at its **neighbours** (those that share a face with it).
+- All of Space updates **at once**, in steps or cycles.
+- Each cell only looks at its **neighbours** (those that share a face).
 - From this rule **waves** emerge that travel from cell to cell.
 - The rule allows **stable knots**: candidates for matter.
-- The total tension is **conserved**; the mesh stays **fixed**.
+- Total tension is **conserved**; the mesh stays **fixed**.
 
 ## Where it sits on the path
 
-You already know that everything is Space (I), made of rigid cells (II) and ordered by a common counter (III). This axiom sets the **rules of the game**: what changes from one cycle to the next, always with local information. The next one (Axiom V) shows an immediate consequence: if information only jumps from cell to cell, there is a top speed, that of light. Overall thread: **Space → cells → tension only → light, matter and gravity**.
+After Space (I), rigid cells (II) and the common counter (III), this axiom sets the **rules of the game**: what changes from one cycle to the next, always with local information. Axiom V draws the immediate consequence: if information only jumps from cell to cell, there is a maximum speed.
 
 ## Statement
 
 Change is indexed by \(\tau\in\mathbb{N}\). The transition from Present \(\tau\) to \(\tau+1\) is a simultaneous update of the whole lattice, subject to global conservation of the total elastic tension (apart from bounded topological source terms).
 
-**Formulation** (report v3, §3).
+**Formulation** (report, §3).
 
 $$
-\mathcal{C}(\tau)\longmapsto\mathcal{C}(\tau+1)\ \text{(simultánea)},\qquad \sum_i\mathcal{H}_i(\tau+1)=\sum_i\mathcal{H}_i(\tau)+S_{\mathrm{top}}.
+\mathcal{C}(\tau)\longmapsto\mathcal{C}(\tau+1)\ \text{(simultaneous)},\qquad \sum_i\mathcal{H}_i(\tau+1)=\sum_i\mathcal{H}_i(\tau)+S_{\mathrm{top}}.
 $$
 
 ![Global Present vs Minkowski](../../../web/img/illustrations/eq-presente.en.svg)
@@ -49,21 +47,11 @@ Here \(\mathcal{H}_i\) is the local elastic tension of cell \(i\) and \(S_{\math
 
 ## Development
 
-### First, in plain words
-
-The rule of each cycle, in three steps:
-
-1. **Look:** each cell reads what reaches it from its four face neighbours.
-2. **Combine:** it adds up those contributions and applies a "restoring" effect that, when strong enough, allows stable knots to form.
-3. **Update:** all cells write their new state at the same time.
-
-The equations below are the precise version of these three steps. There is still open work with them (for example, numerical stability), and it is worth saying so now: this is a proposed model, not one fitted to data.
-
-### The argument, step by step
-
-Axiom III removes time as a dimension. But a universe without geometric time needs **some generator of change**. That generator is the counter \(\tau\): each global "tick" updates all cells at once. There is no arrow travelling along a dimension; there is a rule that transforms one state into the next.
+Axiom III removes time as a dimension. A universe without geometric time needs some generator of change. That generator is the counter \(\tau\): each global “tick” updates all cells at once. There is no arrow travelling along a dimension; there is a rule that transforms one state into the next.
 
 The rule is **local**: each cell is updated using only information from its immediate neighbours (the 4 that share a face). The **simultaneity** belongs to the lattice (all cells are updated with the same \(\tau\)); the **locality** belongs to the information (nothing reaches farther than one cell per cycle; Axiom V).
+
+In practice, each cycle does three things: every cell reads what arrives from its neighbours; combines those contributions with a restoring effect that, when strong enough, allows stable knots; and all write the new state at the same time. The equations below are the precise version of that scheme. It is worth saying now: this is a proposed model, not one fitted to data; numerical stability remains open.
 
 ### State variables
 
@@ -84,9 +72,9 @@ $$
 
 ![Local update of the internal phase](../../../web/img/illustrations/eq-cycle-U.en.svg)
 
-*Neighbor face fluxes rotate U_i each cycle.*
+*Neighbour face fluxes rotate U_i each cycle.*
 
-The first term sums the flux received through the faces of the cell; the second is a nonlinear periodic potential that allows **soliton confinement** (knots, which then are matter: Axiom I, \(m\leftrightarrow\mathcal{T}_{\text{nudo}}\)). \(\alpha\) and \(\beta\) are the coupling and nonlinearity constants.
+The first term sums the flux received through the faces of the cell; the second is a nonlinear periodic potential that allows **soliton confinement** (knots, which then are matter: Axiom I, \(m\leftrightarrow\mathcal{T}_{\text{knot}}\)). \(\alpha\) and \(\beta\) are the coupling and nonlinearity constants.
 
 ### Waves
 
@@ -113,8 +101,8 @@ $$
 Remarks:
 
 - The equation is second order in \(\tau\): the state \(\mathcal{C}(\tau)\) must include \(\psi_i(\tau-1)\) (or a conjugate variable) for the transition to be first order.
-- The mesh does not move: the "wave" is the activation cascade of faces and edges.
-- *Note from this wiki (to be verified):* with unit coupling coefficient and degree 4 per cell, an explicit scheme of this type may sit at or beyond the edge of the CFL-type stability limit. For that reason the exact normalization (disphenoid geometry versus \(c=l_P/\Delta\tau\)) and the numerical stability are listed as open risks.
+- The mesh does not move: the “wave” is the activation cascade of faces and edges.
+- *Note from this wiki (to be verified):* with unit coupling coefficient and degree 4 per cell, an explicit scheme of this type may sit at or beyond the edge of the CFL-type stability limit. For that reason the exact normalization (disphenoid geometry versus \(c=l_P/\Delta\tau\)) and numerical stability are listed as open risks.
 
 ### Conservation
 
@@ -123,7 +111,7 @@ Without topological sources the total tension is maintained from cycle to cycle.
 ### Fit within the system
 
 | Rests on | Serves for |
-|-------------|------------|
+|----------|------------|
 | Axioms I–III | Speed \(c\) (V), tension dynamics (§6), Hertzian waves (§7), master equation \(E=\mathcal{T}c^2\) |
 | Face adjacency (II) | Bounded propagation |
 
@@ -137,7 +125,7 @@ $$
 
 ![Local update of the internal phase](../../../web/img/illustrations/eq-cycle-U.en.svg)
 
-*Neighbor face fluxes rotate U_i each cycle.*
+*Neighbour face fluxes rotate U_i each cycle.*
 
 Discrete wave equation (Eq. 6) and linear dispersion relation (Eq. 7):
 
@@ -165,7 +153,7 @@ $$
 
 ## Figure
 
-![Ciclos τ: actualización simultánea de toda la red](../../../web/img/illustrations/ax-4.svg)
+![Cycles τ: simultaneous update of the whole lattice](../../../web/img/illustrations/ax-4.en.svg)
 
 *Didactic sketch of the cycle-by-cycle update. It is neither a measurement nor a simulation.*
 
@@ -173,10 +161,10 @@ $$
 ## Contrast with accepted physics
 
 | Line | Honest relationship |
-|-------|------------------|
+|------|---------------------|
 | Cellular automata / superdeterminism ('t Hooft) | Deterministic affinity: universe as a discrete local rule. Sharing structure does not imply sharing validity. |
 | Continuous field theory (QFT, GR) | Contrast: the consensus uses continuous equations; here the **long-wave limit** of the lattice is sought to reproduce them. |
-| Spin networks, CDT | Related discretizations; in TUEP time is not a dimension of the lattice. |
+| Spin networks, CDT | Related discretizations; in TUPS time is not a dimension of the lattice. |
 | Skyrme / baryonic solitons | Tool: the potential \(\sin\Theta\) admits kinks and skyrmions. |
 | Sine-Gordon | Reference model for the nonlinear term. |
 
@@ -186,12 +174,12 @@ $$
 - **Relation to F1/F3:** any fixed discrete lattice may leave traces (anisotropy, pixelation) that must be compatible with current bounds.
 - **Open work:**
   - Numerical stability of the update and fixing of \(\alpha\), \(\beta\), \(\omega_0\) and \(\Delta\tau\).
-  - Define properly the measure of "total tension" \(\mathcal{H}\).
+  - Define properly the measure of “total tension” \(\mathcal{H}\).
   - Show that the continuum limit is the expected one (Appendix C.1 of the report).
 - **Bug criterion:** a conservation violation without topology is an implementation error.
 
 ## References
 
-- Espura / TUEP scientific report v3, §3 (Axiom IV), §6 (Eq. 5–7), §8.1 (solitons), Appendix C.1 (continuum limit), §14.
+- PureSpace / TUPS Scientific General Report, §3 (Axiom IV), §6 (Eq. 5–7), §8.1 (solitons), Appendix C.1 (continuum limit), §14.
 - Technical memorandum: `studies/defense/axiomas/IV-ciclos/memoria.md`.
 - 't Hooft (superdeterminism, cellular automata); Skyrme; see Appendix E of the report.

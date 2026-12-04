@@ -1,5 +1,5 @@
 —
-Espura / TUEP
+PureSpace / TUEP
 Investigación independiente · hipótesis formalizada (no teoría validada)
 espura.tuep@gmail.com
 https://espura.vercel.app/

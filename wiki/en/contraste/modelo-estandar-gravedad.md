@@ -9,15 +9,19 @@ demo: tension
 
 # Standard Model + gravity (open problem)
 
-> Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation.
+> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation.
+
+## The simple idea
+
+The Standard Model describes three quantum forces and fermionic matter with great success; gravity remains outside. That gap motivates unification programmes, but it **validates none** of them. TUPS proposes that the four forces are four regimes of the same tension tensor on the disphenoid lattice. Today that is a conceptual reorganization: it does not reproduce coupling constants, gauge symmetries or amplitudes.
 
 ## At a glance
 
-- The **Standard Model (SM)** successfully describes three quantum forces (strong, weak, electromagnetic) and fermionic matter; **gravity** remains outside (classical GR + attempts at quantization).
-- SM map without Espura hypotheses: [what it says today](modelo-estandar-hoy.html) · [particles and forces](particulas-y-fuerzas.html) · [what it does not cover](limites-abiertos-del-me.html).
-- That **open problem** motivates unification programs; it **validates none** of them.
-- TUEP proposes: the four forces = **four regimes of the same** $\sigma_{ij}$ on the disphenoid network (Axiom VI; section 07).
-- Honest consistency: today this is a **conceptual reorganization**; it does not yet reproduce coupling constants, gauge symmetries or SM amplitudes.
+- The SM covers three quantum forces; gravity lives in classical GR.
+- SM map without PureSpace hypotheses: [what it says today](modelo-estandar-hoy.html) · [particles and forces](particulas-y-fuerzas.html) · [what it does not cover](limites-abiertos-del-me.html).
+- The open problem motivates candidates; it crowns none of them.
+- TUPS: four forces = four regimes of the same tensor (Axiom VI; section 07).
+- Honesty: still no couplings, gauge group or amplitudes.
 
 ## Development
 
@@ -31,7 +35,7 @@ demo: tension
 | GR | Gravity as curvature; gravitational waves |
 | Gap | No single contrasted SM+quantum-gravity framework |
 
-### 2. Definitions (TUEP)
+### 2. Definitions (TUPS)
 
 | Regime of $\sigma_{ij}$ | Associated force (hypothesis) |
 |-------------------------|-------------------------------|
@@ -39,6 +43,8 @@ demo: tension
 | Dipolar mode (spin 1) | Electromagnetism |
 | Knot reconfiguration | Weak |
 | $\nabla P$ + $(h_+,h_\times)$ | Gravity |
+
+**Hydrostatic pressure:**
 
 $$
 P=\tfrac13\mathrm{Tr}\,\sigma
@@ -48,9 +54,9 @@ $$
 
 *Isotropic sector of the same tensor.*
 
-### 3. Which gap Espura closes (and which remains)
+### 3. What PureSpace contributes (and what remains)
 
-**Closes (ontological):** no need for “another substance” for gravity nor fields foreign to Space: one medium, one tensor.
+**Contributes (ontologically).** No need for “another substance” for gravity nor fields foreign to Space: one medium, one tensor.
 
 **Still open (quantitative):**
 
@@ -61,6 +67,8 @@ $$
 
 ## Formulas
 
+**Stress tensor (Eq. 12, $z$ direction):**
+
 $$
 \sigma_{ij}=\begin{pmatrix}P+h_{+} & h_{\times} & 0\\ h_{\times} & P-h_{+} & 0\\ 0&0&P\end{pmatrix}
 $$
@@ -69,14 +77,18 @@ $$
 
 *Pressure, shear and dipole modes in one field.*
 
+**Schematic EM mode (Eq. 8):**
+
 $$
 \sigma^{(\mathrm{EM})}_{ij}(\mathbf{x},\tau)=e_i\,k_j\,\mathcal{A}\cos(\mathbf{k}\cdot\mathbf{x}-\omega\tau)+\mathrm{sym.},
 \qquad \mathbf{e}\perp\hat{\mathbf{k}}
 $$
 
-![CHSH inequality](../../../web/img/illustrations/eq-bell-CHSH.en.svg)
+![Transverse EM mode](../../../web/img/illustrations/eq-em-dipole.en.svg)
 
 *Polarization e perpendicular to propagation k; fixed lattice.*
+
+**Master equation (mass–energy bridge):**
 
 $$
 E=\mathcal T\,c^{2}=\mathcal T\left(\frac{\ell_P}{\Delta\tau}\right)^{2}
@@ -86,21 +98,21 @@ $$
 
 *Energy = Space tension × (ℓ_P/Δτ)².*
 
-## Contrast with the accepted
+## Contrast with accepted physics
 
 | Line | Honest relation |
 |------|-----------------|
-| SM (three forces + matter) | Contrasted phenomenology; TUEP must recover it |
-| GR | Contrasted at classical scales; TUEP offers a under-pressure picture (section 08) |
-| SM+gravity unification | Open consensus problem; TUEP is a **hypothetical candidate** |
+| SM (three forces + matter) | Contrasted phenomenology; TUPS must recover it |
+| GR | Contrasted at classical scales; TUPS offers an under-pressure picture (section 08) |
+| SM+gravity unification | Open consensus problem; TUPS is a **hypothetical candidate** |
 | Differential prediction | Not yet; see F1–F6 and pending numerical bounds |
 
 ## Falsifiability and risks
 
-- If no effective gauge sector emerges, TUEP does not replace the SM.
+- If no effective gauge sector emerges, TUPS does not replace the SM.
 - F4: LIGO polarizations compatible by design; the scalar mode $P$ must be suppressed.
 - Do not claim “demonstrated unification”.
 
 ## References
 
-- Report v3 §1–2, §10–11; [Espura ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html); [07 · Unification](07-unificacion-fuerzas.html); [08 · Gravity](08-gravedad-subpresion.html); [Axiom VI](VI-tensor-sigma.html).
+- Report v3 §1–2, §10–11; [PureSpace ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html); [07 · Unification](07-unificacion-fuerzas.html); [08 · Gravity](08-gravedad-subpresion.html); [Axiom VI](VI-tensor-sigma.html).

@@ -10,34 +10,33 @@ demo: knot
 
 # 05 · Materia, átomos y espín ½
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
 
 ## La idea simple
 
-Si la luz es tensión que **viaja**, la materia sería tensión que **se queda**. Imagina atar un nudo en una cuerda: no hace falta pegarlo a nada, y deshacerlo exige un esfuerzo. Con la regla de evolución del apartado 03, la red admite «nudos» de tensión que no se disipan y quedan confinados. Un protón o un neutrón sería uno de esos nudos, y lo que lo hace estable es un **número entero**, una especie de «número de vueltas» que no puede cambiar de forma suave.
+Si la luz es tensión que **viaja**, la materia sería tensión que **se queda**. Atas un nudo en una cuerda: no hace falta pegarlo a nada, y deshacerlo cuesta. Con la regla del apartado 03, la red admite nudos de tensión que no se disipan. Un protón o un neutrón sería uno de ellos; lo que lo estabiliza es un **número entero** — una especie de «número de vueltas» que no cambia de golpe suave.
 
-El electrón y los átomos entran como **ondas estacionarias**, igual que las notas de una cuerda de guitarra: solo ciertos patrones encajan alrededor del núcleo. Las formas de los orbitales ($s$ esférico, $p$ en forma de mancuerna…) serían esos patrones.
+El electrón y los átomos entran como **ondas estacionarias**, como las notas de una guitarra: solo ciertos patrones encajan alrededor del núcleo. Las formas de los orbitales (esférico, en mancuerna…) serían esos patrones.
 
-Para el famoso **espín ½**, esta página usa una imagen: algo conectado a su entorno por hilos no queda igual tras una vuelta completa, sino tras **dos** (el truco del cinturón). La **exclusión de Pauli** aquí se *adopta*, no se deduce. Es la parte **más especulativa** de los apartados 01–06: masas, momentos magnéticos y átomos con varios electrones siguen abiertos. A escala atómica la red de celdas puede ocultarse en el dibujo, pero el campo sigue viviendo en ella, rígida.
+Para el **espín ½** usamos una imagen: algo anclado a su entorno por hilos no queda igual tras una vuelta completa, sino tras **dos** (el truco del cinturón). La exclusión de Pauli aquí se *adopta*, no se deduce. Es la parte **más especulativa** del bloque 01–06: masas, momentos magnéticos y átomos con varios electrones siguen abiertos. A escala atómica las celdas pueden ocultarse en el dibujo; el campo sigue viviendo en la red rígida.
 
 ## En una mirada
 
-- **Nucleones:** nudos topológicos (solitones tipo skyrmión) de la tensión; su identidad la fija el número bariónico $B\in\mathbb Z$. La masa es tensión confinada $\mathcal T_{\text{nudo}}$ (apartado 06).
-- **Espín ½:** por analogía de anclaje (cinturón de Dirac), el nudo recupera su estado tras $720^\circ$, no $360^\circ$; así $\Psi(\phi+2\pi)=-\Psi(\phi)$.
-- **Orbitales:** modos estacionarios 3D $\Psi_{n\ell m}=R_{n\ell}(r)\,Y_\ell^m$ de las excitaciones periféricas: $s$ (pulsación esférica), $p$ (dipolo), $d$, $f$.
-- **Vs tren libre:** orbital/nudo localizado (masa); tren libre = luz que se propaga. FAQ q32.
-- **Carga ± (lectura):** estado de tensión del Espacio alrededor de la figura — no U(1) derivado. FAQ q31.
-- **Pauli:** antisimetrización habitual; en TUEP **se adopta**, no se deduce.
-- **Escala atómica:** las celdas de Planck pueden ocultarse en la representación; el campo vive en la red fija.
-- **Estatus:** parte más especulativa del bloque 01–06.
+- Protón y neutrón serían **nudos** de tensión que no se deshacen; un entero topológico fija su identidad. La masa es esa tensión confinada (apartado 06).
+- El espín ½ se lee por analogía: hace falta **dar dos vueltas** para recuperar el estado, no una.
+- Los orbitales serían **modos estacionarios** alrededor del núcleo (formas esféricas, de mancuerna, etc.).
+- Nudo u orbital **localizado** (masa); tren libre = luz que se propaga.
+- La carga se lee como estado de tensión alrededor de la figura — aún sin derivar el electromagnetismo completo.
+- La exclusión de Pauli aquí se **adopta**, no se deduce.
+- A escala atómica las celdas mínimas pueden ocultarse en el dibujo; el campo sigue en la red fija.
+- Estatus: la parte más especulativa del bloque 01–06.
 
 ## Dónde encaja en el camino
 
-El **03** dejó dos posibilidades para la tensión: que viaje o que quede atrapada. El **04** exploró la primera (la luz); este apartado explora la **segunda**: nudos y ondas estacionarias que forman la materia y los átomos. Es la misma regla de evolución, en otro régimen.
+El **03** dejó dos caminos para la tensión: viajar o quedar atrapada. El **04** tomó el primero (luz); este apartado toma el **segundo**: nudos y ondas estacionarias — materia y átomos. Misma regla, otro régimen.
 
-Lo que prepara: el **06** juntará todo el hilo. Aquí la masa aparece como «tensión confinada»; allí se verá que esa tensión, medida con el ritmo máximo de la red, da la energía, y que luz y materia son dos maneras de ser de la misma cosa.
+Lo que prepara: el **06** cierra el hilo. Aquí la masa es tensión confinada; allí esa tensión, medida con el ritmo máximo de la red, se lee como energía: luz y materia como dos maneras de lo mismo.
 
-Hilo del camino: 01 geometría de celdas → 02 área/volumen cuantizados → 03 dinámica de tensión → 04 ondas de luz → **05 nudos de materia** → 06 ecuación maestra $E=\mathcal T c^2$.
 
 ## Desarrollo
 

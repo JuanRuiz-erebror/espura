@@ -11,7 +11,7 @@
   </g>
 
   <!-- Overpressure face (+) -->
-  <path d="M55 28 L95 28 L75 55 Z" fill="rgba(212,163,90,0.38)" stroke="#d4a35a" stroke-width="1.4"/>
+  <path d="M55 28 L95 28 L75 55 Z" fill="rgba(138,164,181,0.38)" stroke="#d4a35a" stroke-width="1.4"/>
   <text class="fig-label" x="75" y="42" text-anchor="middle" fill="#d4a35a" font-family="system-ui,sans-serif" font-size="12" font-weight="600">+</text>
 
   <!-- Underpressure face (−) -->

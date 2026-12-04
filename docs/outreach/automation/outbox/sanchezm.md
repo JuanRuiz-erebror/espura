@@ -10,15 +10,15 @@ source: https://gigda.ugr.es/sanchezm/
 approved: false
 status: draft
 attachment: /home/erebror/Projects/Espura/web/public/outreach/Espura_TUEP_one_pager_es.pdf
-generated_at: 2026-12-02T14:39:43Z
-subject: Solicitud de revisión crítica: hipótesis Espura/TUEP (falsabilidad)
+generated_at: 2026-12-03T23:49:46Z
+subject: Solicitud de revisión crítica: hipótesis PureSpace/TUEP (falsabilidad)
 ---
 
 Hola Miguel Sánchez Caja,
 
 Tu trabajo en geometría lorentziana y estructura global del espaciotiempo es el tipo de mirada que necesito para contrastar si nuestra hipótesis de Presente Global + malla rígida es coherente o se cae en el primer paso geométrico.
 
-Te escribo como investigación independiente sobre Espura / TUEP: una hipótesis formalizada según la cual el Espacio físico es una red rígida de disfenoides tetragonales cuya única dinámica es tensión / distensión (vértices fijos). Estatus: hipótesis — no teoría empíricamente validada. SpaXium se cita como inspiración, no como afiliación ni marca.
+Te escribo como investigación independiente sobre PureSpace / TUEP: una hipótesis formalizada según la cual el Espacio físico es una red rígida de disfenoides tetragonales cuya única dinámica es tensión / distensión (vértices fijos). Estatus: hipótesis de trabajo — no teoría validada ni programa cerrado. SpaXium se cita como inspiración, no como afiliación ni marca.
 
 No pido aval. Pido lectura de coherencia interna y de si el paquete F1–F6 / P1–P3 es una vía mínima razonable para rechazar o continuar la idea.
 
@@ -37,7 +37,7 @@ Gracias por el tiempo.
 
 Un saludo,
 —
-Espura / TUEP
+PureSpace / TUEP
 Investigación independiente · hipótesis formalizada (no teoría validada)
 espura.tuep@gmail.com
 https://espura.vercel.app/

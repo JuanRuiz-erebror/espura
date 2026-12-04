@@ -11,19 +11,19 @@ fig: ../img/illustrations/eq-constants-status.svg
 
 # Constantes $h$, $G$, $\ell_P$ en TUEP
 
-> Estatus: hipótesis formalizada (Espura / TUEP). **No** explica hoy el valor numérico de $h$ ni de $G$. No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). **No** explica hoy el valor numérico de $h$ ni de $G$. No constituye validación empírica.
 
 ## La idea simple
 
-En física aceptada, $h$ (o $\hbar$) fija el tamaño de los cuantos de acción y $G$ la intensidad de la gravedad; juntas con $c$ definen la longitud de Planck $\ell_P=\sqrt{\hbar G/c^{3}}$. TUEP **usa** esas constantes: $\ell_P$ es el tamaño de celda, $c\equiv\ell_P/\Delta\tau$, $E=h\nu$ se relee como tensión viajera, y $G$ aparece en la forma newtoniana de la subpresión. Lo que **no** hace todavía es **calcular** por qué $h$ y $G$ valen lo que valen a partir solo de la red de disfenoides.
+En física aceptada, la constante de Planck fija el tamaño de los cuantos de acción y $G$ la intensidad de la gravedad; juntas con $c$ definen la longitud de Planck. TUEP **usa** esas constantes: la longitud de Planck es el tamaño de celda, $c$ es el ritmo máximo de la red, $E=h\nu$ se relee como tensión viajera, y $G$ aparece en la forma newtoniana de la subpresión. Lo que **no** hace todavía es **calcular** por qué $h$ y $G$ valen lo que valen a partir solo de la red de disfenoides.
 
 ## En una mirada
 
-- **$\ell_P$:** adoptada como ladrillo; fórmula del consenso, no medida directa ni derivada TUEP.
-- **$h/\hbar$:** usada en $E=h\nu$, espectro de área (inspiración LQG) y acoples tipo Schrödinger–Newton; **no** derivada.
-- **$G$:** entra en $F_G=G\,\mathcal{T}_1\mathcal{T}_2/r^{2}$ por **empalme dimensional** con $m_P^{2}=\hbar c/G$ (apartado 08); **no** predice el valor.
-- **Meta abierta:** $\sigma_{ij},\,P_0 \to G_{\mathrm{eff}} \to \hbar_{\mathrm{eff}} \to \ell_P$ sin meter $G$ ni $h$ a mano.
-- **Criterio de éxito:** un número comparable a la medida, sin ajustar a $G$ o $h$ de entrada, y compatible con F1–F6.
+- La longitud de Planck se **adopta** como tamaño de celda: viene del consenso, no la calcula TUEP.
+- La constante de Planck se **usa** (energía de la luz, espectros de área…), pero **no se deduce** desde la red.
+- La constante de Newton entra por **empalme** con la forma newtoniana de la gravedad (apartado 08); tampoco se predice su valor.
+- La meta abierta es obtener esas constantes desde la tensión de la red, sin meterlas a mano.
+- Criterio de éxito: un número comparable a la medida, sin ajustar de entrada, y compatible con F1–F6.
 
 ## Dónde encaja
 

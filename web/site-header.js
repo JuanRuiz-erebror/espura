@@ -94,10 +94,10 @@ export function mountSiteHeader(el, opts = {}) {
           <path class="brand-tet-face c" d="M60 8 L60 55 L108 92 Z" />
           <path class="brand-tet-edge" d="M60 8 L108 92 L12 92 Z M60 8 L60 55 M60 55 L12 92 M60 55 L108 92" />
         </svg>
-        <span class="brand-name">Espura</span>
+        <span class="brand-name">PureSpace</span>
       </a>
     </div>
-    <nav class="top-nav" id="site-top-nav" aria-label="Espura">
+    <nav class="top-nav" id="site-top-nav" aria-label="PureSpace">
       <a href="${link("", "camino")}" data-i18n="nav.start">${labels.start}</a>
       <a href="${link("", "idea")}" data-i18n="nav.foundations">${labels.idea}</a>
       <a href="${link("", "emerge")}" data-i18n="nav.physics">${labels.physics}</a>

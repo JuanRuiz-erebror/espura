@@ -9,14 +9,18 @@ demo: wave
 
 # $c$ y relatividad (lo medido vs TUEP)
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
+
+## La idea simple
+
+En física aceptada, $c$ es invariante: define el metro, limita la señalización y aparece en relatividad especial y en las ondas gravitatorias. TUEP **define** $c$ como el ritmo máximo de la red —como máximo una celda por ciclo—. Si se toma el $c$ medido, se obtiene el intervalo de ciclo a partir de la longitud de Planck: eso es definición, no predicción independiente. La disputa no es el número; es la ontología.
 
 ## En una mirada
 
-- En física aceptada, $c=299\,792\,458$ m/s es **definitorio** del metro y aparece como invariante de la relatividad especial (RE) y como velocidad de las ondas gravitatorias en RG (dentro de cotas).
-- TUEP **define** $c\equiv\ell_P/\Delta\tau$: el ritmo máximo de la red (Axioma V). Si se toma el $c$ medido, se obtiene $\Delta\tau=\ell_P/c$ (tiempo de Planck): es **definición**, no predicción independiente.
-- La relatividad observada (dilatación, isotropía, no señalización >$c$) debe recuperarse como **límite efectivo** de la dinámica de red (apartado 09; F1/F6).
-- Coherencia: TUEP no compite con el valor numérico de $c$; compite con la **ontología** (¿invariante de métrica o cota de salto de celda?).
+- En el consenso, $c$ es invariante y definitorio del metro.
+- En TUEP, $c$ es el tope de salto de la red (Axioma V).
+- Dilatación, isotropía y no señalización >$c$ deben emerger de la dinámica (apartado 09; F1/F6).
+- PureSpace no compite con el valor numérico de $c$; compite con la lectura de qué es.
 
 ## Desarrollo
 
@@ -30,19 +34,19 @@ demo: wave
 
 ### 2. Definiciones (TUEP)
 
-| Símbolo | Hipótesis Espura / TUEP |
+| Símbolo | Hipótesis PureSpace / TUEP |
 |---------|-------------------------|
 | $\ell_P$ | Escala de celda (longitud de Planck como tamaño de disfenoides) |
 | $\Delta\tau$ | Duración de un ciclo de actualización global |
 | $c$ | $c\equiv\ell_P/\Delta\tau$: como máximo **una celda por ciclo** |
 | $\tau$ | Contador entero del Presente Global (Axioma III–IV); no es dimensión $t$ |
 
-### 3. Cómo se cierra el vacío
+### 3. Relatividad observada y red fija
 
-El vacío sería: «una red fija rompe Lorentz». Espura responde en dos capas:
+La objeción natural es: «una red fija rompe Lorentz». PureSpace responde en dos capas:
 
-1. **Cinemática efectiva:** a $\lambda\gg\ell_P$, la red debe parecer isótropa y con $c$ única (F1); la dilatación se lee como dinámica de tensión (apartado 09), no como «tiempo propio» fundamental.
-2. **No señalización:** Axioma V impide saltos >1 celda/ciclo ⇒ cota dura $c$ para perturbaciones de $\sigma_{ij}$.
+1. **Cinemática efectiva.** A longitudes mucho mayores que la celda, la red debe parecer isótropa y con una sola $c$ (F1); la dilatación se lee como dinámica de tensión (apartado 09), no como «tiempo propio» fundamental.
+2. **No señalización.** El Axioma V impide saltos de más de una celda por ciclo: cota dura de $c$ para perturbaciones de $\sigma_{ij}$.
 
 **Justificaciones parciales (2026-12):** lema de paridad bajo centrosimetría (sin LIV lineal); contrato P6 $\varepsilon_L\lesssim A_L(\ell_P/\lambda)^{2}$; Prop. 2 como síntoma de continuo tipo sine-Gordon. Homogeneidad del panal **no** implica isotropía continua. Programa completo: [Lorentz efectivo + $\sigma$](lorentz-efectivo-sigma.html).
 

@@ -56,15 +56,15 @@ function svgF1(en) {
     </g>
     <g transform-origin="130 110">
       <animateTransform attributeName="transform" type="rotate" from="0 130 110" to="360 130 110" dur="14s" repeatCount="indefinite"/>
-      <line x1="50" y1="110" x2="210" y2="110" stroke="#d4a35a" stroke-width="2.2" stroke-linecap="round"/>
-      <circle cx="50" cy="110" r="4" fill="#d4a35a"/>
+      <line x1="50" y1="110" x2="210" y2="110" stroke="#8aa4b5" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="50" cy="110" r="4" fill="#8aa4b5"/>
       <circle cx="210" cy="110" r="4" fill="#7eb6c9"/>
     </g>
     <line x1="50" y1="50" x2="210" y2="170" stroke="#e85a9a" stroke-width="1.6" stroke-dasharray="5 4" opacity="0.85">
       <animate attributeName="stroke-dashoffset" from="0" to="36" dur="1.2s" repeatCount="indefinite"/>
     </line>
   </g>
-  <text x="280" y="95" fill="#d4a35a" font-size="11" font-family="system-ui,sans-serif">c(n̂₁)</text>
+  <text x="280" y="95" fill="#8aa4b5" font-size="11" font-family="system-ui,sans-serif">c(n̂₁)</text>
   <text x="280" y="130" fill="#e85a9a" font-size="11" font-family="system-ui,sans-serif">c(n̂₂)</text>
   <text x="180" y="188" text-anchor="middle" fill="#8aa0b4" font-size="10.5" font-family="system-ui,sans-serif">${en ? "Δc/c → 0 at low E?" : "¿Δc/c → 0 a baja E?"}</text>
 `
@@ -79,10 +79,10 @@ function svgF2(en) {
   <circle cx="48" cy="100" r="16" fill="none" stroke="#7eb6c9" stroke-width="1.5"/>
   <text x="48" y="104" text-anchor="middle" fill="#7eb6c9" font-size="10" font-family="system-ui,sans-serif">GRB</text>
   <line x1="70" y1="100" x2="300" y2="100" stroke="#2a3a48" stroke-width="1"/>
-  <circle r="5" fill="#d4a35a">
+  <circle r="5" fill="#8aa4b5">
     <animateMotion dur="3.2s" repeatCount="indefinite" path="M70,88 L300,88"/>
   </circle>
-  <text x="310" y="92" fill="#d4a35a" font-size="10" font-family="system-ui,sans-serif">E↓</text>
+  <text x="310" y="92" fill="#8aa4b5" font-size="10" font-family="system-ui,sans-serif">E↓</text>
   <circle r="5" fill="#e85a9a">
     <animateMotion dur="3.35s" repeatCount="indefinite" path="M70,112 L300,112"/>
   </circle>
@@ -99,7 +99,7 @@ function svgF3(en) {
     title,
     `
   <path d="M80 140 L180 60 L280 140" fill="none" stroke="#7eb6c9" stroke-width="2"/>
-  <circle cx="180" cy="60" r="6" fill="#d4a35a"/>
+  <circle cx="180" cy="60" r="6" fill="#8aa4b5"/>
   <rect x="70" y="138" width="20" height="14" rx="2" fill="#2a3a48" stroke="#8aa0b4"/>
   <rect x="270" y="138" width="20" height="14" rx="2" fill="#2a3a48" stroke="#8aa0b4"/>
   <path d="M100 100 Q140 85 180 100 T260 100" fill="none" stroke="#e85a9a" stroke-width="1.4" stroke-dasharray="4 3" opacity="0.7">
@@ -116,11 +116,11 @@ function svgF4(en) {
   return wrap(
     title,
     `
-  <ellipse cx="110" cy="110" rx="48" ry="22" fill="none" stroke="#d4a35a" stroke-width="2">
+  <ellipse cx="110" cy="110" rx="48" ry="22" fill="none" stroke="#8aa4b5" stroke-width="2">
     <animate attributeName="rx" values="48;28;48" dur="2.4s" repeatCount="indefinite"/>
     <animate attributeName="ry" values="22;38;22" dur="2.4s" repeatCount="indefinite"/>
   </ellipse>
-  <text x="110" y="170" text-anchor="middle" fill="#d4a35a" font-size="11" font-family="system-ui,sans-serif">h₊</text>
+  <text x="110" y="170" text-anchor="middle" fill="#8aa4b5" font-size="11" font-family="system-ui,sans-serif">h₊</text>
   <ellipse cx="250" cy="110" rx="36" ry="36" fill="none" stroke="#7eb6c9" stroke-width="1.6" stroke-dasharray="5 4">
     <animate attributeName="rx" values="36;44;36" dur="2.4s" repeatCount="indefinite"/>
     <animate attributeName="ry" values="36;28;36" dur="2.4s" repeatCount="indefinite"/>
@@ -136,9 +136,9 @@ function svgF5(en) {
   return wrap(
     title,
     `
-  <circle cx="100" cy="110" r="22" fill="rgba(212,163,90,0.2)" stroke="#d4a35a" stroke-width="1.8"/>
+  <circle cx="100" cy="110" r="22" fill="rgba(138,164,181,0.2)" stroke="#8aa4b5" stroke-width="1.8"/>
   <circle cx="260" cy="110" r="22" fill="rgba(126,182,201,0.2)" stroke="#7eb6c9" stroke-width="1.8"/>
-  <text x="100" y="114" text-anchor="middle" fill="#d4a35a" font-size="12" font-family="system-ui,sans-serif">m₁</text>
+  <text x="100" y="114" text-anchor="middle" fill="#8aa4b5" font-size="12" font-family="system-ui,sans-serif">m₁</text>
   <text x="260" y="114" text-anchor="middle" fill="#7eb6c9" font-size="12" font-family="system-ui,sans-serif">m₂</text>
   <path d="M122 100 C160 40, 200 40, 238 100" fill="none" stroke="#e85a9a" stroke-width="1.6" stroke-dasharray="5 4">
     <animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
@@ -163,8 +163,8 @@ function svgF6(en) {
   </g>
   <g>
     <animateTransform attributeName="transform" type="translate" values="0 0; 18 0; 0 0" dur="3.5s" repeatCount="indefinite"/>
-    <circle cx="90" cy="105" r="10" fill="rgba(212,163,90,0.25)" stroke="#d4a35a" stroke-width="1.6"/>
-    <text x="90" y="109" text-anchor="middle" fill="#d4a35a" font-size="10" font-family="system-ui,sans-serif">lab</text>
+    <circle cx="90" cy="105" r="10" fill="rgba(138,164,181,0.25)" stroke="#8aa4b5" stroke-width="1.6"/>
+    <text x="90" y="109" text-anchor="middle" fill="#8aa4b5" font-size="10" font-family="system-ui,sans-serif">lab</text>
   </g>
   <path d="M280 105 L320 105" stroke="#e85a9a" stroke-width="2" marker-end="url(#f6a)"/>
   <defs><marker id="f6a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#e85a9a"/></marker></defs>

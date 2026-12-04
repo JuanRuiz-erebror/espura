@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 220" role="img" aria-hidden="true">
+  <title>Capas Lorentz sobre la red</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
+  <text x="260" y="26" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="14" font-weight="600">Lorentz efectivo · tres capas</text>
+
+  <rect x="40" y="48" width="440" height="42" rx="7" fill="rgba(232,90,154,0.08)" stroke="#e85a9a"/>
+  <text x="260" y="74" text-anchor="middle" fill="#e85a9a" font-family="system-ui,sans-serif" font-size="13" font-weight="600">1 · red cruda · anisotropía a priori</text>
+
+  <rect x="40" y="102" width="440" height="42" rx="7" fill="rgba(212,163,90,0.1)" stroke="#d4a35a"/>
+  <text x="260" y="128" text-anchor="middle" fill="#d4a35a" font-family="system-ui,sans-serif" font-size="13" font-weight="600">2 · lemas parciales · centrosimetría / P6</text>
+
+  <rect x="40" y="156" width="440" height="42" rx="7" fill="rgba(126,182,201,0.1)" stroke="#7eb6c9"/>
+  <text x="260" y="182" text-anchor="middle" fill="#7eb6c9" font-family="system-ui,sans-serif" font-size="13" font-weight="600">3 · isotropía emergente · F1 · F2 · F6 (abierto)</text>
+</svg>

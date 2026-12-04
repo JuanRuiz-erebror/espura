@@ -45,15 +45,15 @@
   background: linear-gradient(
     90deg,
     transparent 0%,
-    rgba(126, 182, 201, 0.35) 18%,
-    rgba(212, 163, 90, 0.55) 50%,
-    rgba(126, 182, 201, 0.35) 82%,
+    rgba(138, 164, 181, 0.28) 20%,
+    rgba(196, 160, 106, 0.42) 50%,
+    rgba(138, 164, 181, 0.28) 80%,
     transparent 100%
   );
   background-size: 200% 100%;
-  animation: top-line-drift 14s linear infinite;
+  animation: top-line-drift 22s linear infinite;
   pointer-events: none;
-  opacity: 0.85;
+  opacity: 0.55;
 }
 
 @keyframes top-in {
@@ -249,8 +249,8 @@
   align-self: center;
   padding: 0.18rem 0.4rem;
   border-radius: 4px;
-  background: rgba(212, 163, 90, 0.12);
-  color: var(--accent, #d4a35a);
+  background: rgba(138, 164, 181, 0.12);
+  color: var(--accent, #c4a06a);
   font-family: var(--font-display, Outfit, "Segoe UI", sans-serif);
   font-size: 10.5px;
   font-weight: 650;
@@ -269,7 +269,7 @@
 }
 
 .site-search__title mark {
-  background: rgba(212, 163, 90, 0.28);
+  background: rgba(138, 164, 181, 0.28);
   color: inherit;
   border-radius: 2px;
   padding: 0 1px;
@@ -304,18 +304,17 @@
   flex-shrink: 0;
   display: block;
   transform-origin: 50% 58%;
-  animation: brand-tet-breathe 6.5s var(--ease, cubic-bezier(0.22, 1, 0.36, 1)) infinite;
 }
 
 .top .brand-tet-face {
   stroke: none;
 }
-.top .brand-tet-face.a { fill: rgba(126, 182, 201, 0.22); }
-.top .brand-tet-face.b { fill: rgba(212, 163, 90, 0.28); }
-.top .brand-tet-face.c { fill: rgba(232, 238, 244, 0.08); }
+.top .brand-tet-face.a { fill: rgba(138, 164, 181, 0.16); }
+.top .brand-tet-face.b { fill: rgba(196, 160, 106, 0.2); }
+.top .brand-tet-face.c { fill: rgba(232, 238, 244, 0.06); }
 .top .brand-tet-edge {
   fill: none;
-  stroke: rgba(232, 238, 244, 0.72);
+  stroke: rgba(210, 224, 234, 0.62);
   stroke-width: 3.2;
   stroke-linejoin: round;
   transition: stroke 0.25s ease;
@@ -326,19 +325,10 @@
 }
 
 .top .brand:hover {
-  color: var(--accent, #d4a35a);
+  color: var(--accent, #c4a06a);
 }
 .top .brand:hover .brand-tet-edge {
-  stroke: rgba(212, 163, 90, 0.95);
-}
-.top .brand:hover .brand-tet {
-  animation-duration: 2.8s;
-}
-
-@keyframes brand-tet-breathe {
-  0%, 100% { transform: rotate(0deg) scale(1); }
-  40% { transform: rotate(-4deg) scale(1.06); }
-  70% { transform: rotate(3deg) scale(1.02); }
+  stroke: rgba(138, 164, 181, 0.9);
 }
 
 .top-nav a {
@@ -364,9 +354,9 @@
   border-radius: 1px;
   background: linear-gradient(
     90deg,
-    rgba(212, 163, 90, 0.15),
-    var(--accent, #d4a35a) 45%,
-    rgba(126, 182, 201, 0.7)
+    rgba(138, 164, 181, 0.2),
+    var(--accent, #c4a06a) 50%,
+    rgba(111, 147, 166, 0.65)
   );
   transform: scaleX(0);
   transform-origin: left center;
@@ -377,7 +367,7 @@
 .top-nav a:hover,
 .top-nav a:focus-visible,
 .top-nav a.is-active {
-  color: var(--accent, #d4a35a);
+  color: var(--accent, #c4a06a);
 }
 
 .top-nav a:hover::after,
@@ -387,7 +377,7 @@
 }
 
 .top-nav a:focus-visible {
-  outline: 2px solid var(--accent-2, #7eb6c9);
+  outline: 2px solid var(--accent-2, #6f93a6);
   outline-offset: 4px;
 }
 
@@ -433,10 +423,10 @@
 .top .lang-btn:hover { color: var(--ink, #e8eef4); }
 .top .lang-btn.is-active {
   background: rgba(126, 182, 201, 0.16);
-  color: var(--accent-2, #7eb6c9);
+  color: var(--accent-2, #6f93a6);
 }
 .top .lang-btn:focus-visible {
-  outline: 2px solid var(--accent-2, #7eb6c9);
+  outline: 2px solid var(--accent-2, #6f93a6);
   outline-offset: 2px;
   z-index: 1;
 }
@@ -446,10 +436,10 @@
   align-items: center;
   height: 30px;
   padding: 0 10px;
-  border: 1px solid rgba(212, 163, 90, 0.4);
+  border: 1px solid rgba(138, 164, 181, 0.4);
   border-radius: 6px;
-  background: rgba(212, 163, 90, 0.1);
-  color: var(--accent, #d4a35a);
+  background: rgba(138, 164, 181, 0.1);
+  color: var(--accent, #c4a06a);
   font-family: var(--font-display, Outfit, "Segoe UI", sans-serif);
   font-size: 13.5px;
   font-weight: 600;
@@ -460,9 +450,9 @@
   transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
 }
 .top .header-pdf:hover {
-  background: rgba(212, 163, 90, 0.22);
-  color: var(--accent, #d4a35a);
-  border-color: rgba(212, 163, 90, 0.65);
+  background: rgba(138, 164, 181, 0.22);
+  color: var(--accent, #c4a06a);
+  border-color: rgba(138, 164, 181, 0.65);
   transform: translateY(-1px);
 }
 
@@ -486,7 +476,7 @@
   background: rgba(126, 182, 201, 0.12);
 }
 .top .header-github:focus-visible {
-  outline: 2px solid var(--accent-2, #7eb6c9);
+  outline: 2px solid var(--accent-2, #6f93a6);
   outline-offset: 2px;
 }
 .top .header-github svg {
@@ -511,9 +501,9 @@
 }
 .top .wiki-menu-btn:hover,
 .top .site-nav-btn:hover {
-  border-color: rgba(212, 163, 90, 0.45);
-  color: var(--accent, #d4a35a);
-  background: rgba(212, 163, 90, 0.08);
+  border-color: rgba(138, 164, 181, 0.45);
+  color: var(--accent, #c4a06a);
+  background: rgba(138, 164, 181, 0.08);
 }
 .top .site-nav-btn__bars,
 .top .site-nav-btn__bars::before,
@@ -537,9 +527,9 @@
 .top .site-nav-btn__bars::before { top: -5px; }
 .top .site-nav-btn__bars::after { top: 5px; }
 .top.is-nav-open .site-nav-btn {
-  border-color: rgba(212, 163, 90, 0.55);
-  color: var(--accent, #d4a35a);
-  background: rgba(212, 163, 90, 0.12);
+  border-color: rgba(138, 164, 181, 0.55);
+  color: var(--accent, #c4a06a);
+  background: rgba(138, 164, 181, 0.12);
 }
 .top.is-nav-open .site-nav-btn__bars {
   background: transparent;

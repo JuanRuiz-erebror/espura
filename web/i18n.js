@@ -1,9 +1,9 @@
 (() => {
   const STRINGS = {
     es: {
-      "meta.title": "Espura — Una posible teoría de unificación de la física",
+      "meta.title": "PureSpace — Hipótesis de espacio cuantizado (TUEP)",
       "meta.description":
-        "Espura presenta TUEP (Teoría Unificada del Espacio Puro): una posible teoría de unificación de la física sobre espacio cuantizado en disfenoides. Hipótesis formalizada para análisis.",
+        "PureSpace presenta TUEP: hipótesis formalizada de espacio cuantizado en disfenoides (malla rígida; dinámica = tensión/distensión). Abierta a crítica; no teoría validada.",
       "nav.start": "Empieza",
       "nav.foundations": "Idea",
       "nav.physics": "Física",
@@ -54,7 +54,7 @@
       "lang.label": "Idioma",
       "hero.formalismo": "TUEP — Teoría Unificada del Espacio Puro",
       "hero.lede":
-        "Una posible teoría de unificación de la física: el universo como una sola sustancia espacial — una red rígida de disfenoides — de cuya tensión y distensión emergen la luz, la materia y la gravedad.",
+        "Hipótesis de trabajo: el Espacio físico como una sola sustancia — una red rígida de disfenoides — cuya única dinámica es tensión y distensión. Luz, materia y gravedad se exploran como regímenes de ese campo, no como ingredientes aparte.",
       "hero.cta.start": "Empieza aquí",
       "hero.cta.wiki": "Wiki",
       "hero.cta.sims": "Simulaciones",
@@ -62,7 +62,7 @@
       "hero.cta.report": "Informe científico",
       "hero.cta.github": "Clonar en GitHub",
       "hero.disclaimer":
-        "Hipótesis formalizada para análisis. No constituye teoría experimentalmente validada.",
+        "Hipótesis formalizada para revisión crítica. No es teoría experimentalmente validada ni un programa cerrado.",
       "path.title": "Empieza aquí",
       "path.lede":
         "Un solo recorrido: entender en minutos, profundizar en la wiki, jugar con la red, leer el informe.",
@@ -85,7 +85,7 @@
       "vision.cta": "Abrir a pantalla completa",
       "vision.cta.back": "Volver al camino",
       "who.kicker": "Formalismo TUEP",
-      "who.title": "Espura · el proyecto",
+      "who.title": "PureSpace · el proyecto",
       "who.title.sub": "el proyecto",
       "who.lede":
         "Cara pública de la <strong>Teoría Unificada del Espacio Puro</strong>: axiomas, red de disfenoides, ecuación maestra y criterios F1–F6. Un formalismo hipotético pensado para contrastarse con la física, la cosmología y la cosmogonía ya acumuladas.",
@@ -96,11 +96,11 @@
         "La intuición de partida —el Espacio como una sola sustancia— dialoga con lecturas anteriores, en particular <strong>SpaXium</strong> (inspiración citada, no marca). El trabajo propio está en formalizarla y someterla a prueba.",
       "who.aside.link": "Fuentes e inspiración",
       "sim.cta.back": "Volver al camino",
-      "uni.title": "Una posible teoría de unificación",
+      "uni.title": "Unificación: el problema abierto",
       "uni.lede":
-        "Unificar todas las fuerzas en un solo marco es el problema abierto más profundo de la física fundamental. TUEP es una propuesta hipotética para ese problema — ambiciosa, formalizada y abierta a crítica.",
+        "Unificar las fuerzas en un solo marco sigue abierto. TUEP es una hipótesis formalizada que intenta abordar ese problema con una ontología mínima — y con criterios explícitos de caída.",
       "uni.stakes":
-        "TUEP propone un marco único para espacio, masa, luz y gravedad. Espura lo presenta con rigor formal — y con honestidad sobre su estatus: <strong>posible</strong>, no demostrada.",
+        "TUEP propone un marco único para espacio, masa, luz y gravedad. PureSpace lo presenta como dossier técnico: <strong>hipótesis</strong>, no demostración.",
       "uni.timeline.aria": "Hitos de unificación en la historia de la física",
       "uni.t1.when": "siglo XVII",
       "uni.t1.body": "Unifica cielo y Tierra: la misma gravedad rige manzanas y planetas.",
@@ -119,7 +119,7 @@
       "uni.t5.body":
         "No existe aún una teoría de unificación aceptada. TUEP propone una vía: un solo Espacio cuantizado cuyo tensor de presión σ<sub>ij</sub> genera las cuatro fuerzas.",
       "uni.callout":
-        "Espura no afirma haber cerrado ese capítulo. Afirma que merece examinarse como candidata: con axiomas, ecuación maestra, falsabilidad y simulaciones didácticas.",
+        "PureSpace no afirma haber cerrado ese capítulo. Afirma que merece examinarse como candidata: con axiomas, ecuación maestra, falsabilidad y simulaciones didácticas.",
       "idea.title": "La idea en una mirada",
       "idea.lede":
         "En TUEP no hay «partículas en el vacío». Solo hay Espacio. Todo lo demás es un patrón de presión en esa red.",
@@ -245,42 +245,42 @@
         "Einstein unió masa y energía. TUEP interpreta la masa como tensión del propio Espacio y escribe c como ritmo de la red cuantizada. Es la misma relación, con otra ontología.",
       "crit.title": "Por qué no bastan las teorías de moda",
       "crit.lede":
-        "Supercuerdas, branas, multiversos y otros programas populares concentran talento y matemáticas profundas. Espura no las «refuta» en el laboratorio — aún no puede — pero las deja fuera como marco ontológico: prioriza coherencia, economía de postulados y falsabilidad explícita.",
+        "Supercuerdas, branas, multiversos y otros programas populares concentran talento y matemáticas profundas. PureSpace no las «refuta» en el laboratorio — aún no puede — pero las deja fuera como marco ontológico: prioriza coherencia, economía de postulados y falsabilidad explícita.",
       "crit.stakes":
         "El listón no es la moda académica. Es si un modelo puede decir, sin capas opcionales, <strong>qué es el espacio</strong>, <strong>cómo emerge c</strong> y <strong>cómo se cae si falla</strong>. Ahí TUEP se juega su estatus hipotético.",
       "crit.1.title": "Supercuerdas y el paisaje",
       "crit.1.body":
-        "Un programa con dimensiones extras, compactificaciones y un «paisaje» de vacíos multiplica grados de libertad antes de contactar con la física de baja energía. La unificación se vuelve aplazable: casi cualquier observación cabe en algún rincón del paisaje. Espura exige lo contrario — un solo Espacio 3D, sin almacén de mundos paralelos para salvar el ajuste.",
+        "Un programa con dimensiones extras, compactificaciones y un «paisaje» de vacíos multiplica grados de libertad antes de contactar con la física de baja energía. La unificación se vuelve aplazable: casi cualquier observación cabe en algún rincón del paisaje. PureSpace exige lo contrario — un solo Espacio 3D, sin almacén de mundos paralelos para salvar el ajuste.",
       "crit.2.title": "Entidades de más",
       "crit.2.body":
         "Cuerdas, branas, campos de fondo, moduli, gravitones «aparte»… La ontología crece más rápido que las predicciones únicas. TUEP arranca de una sustancia y un tensor σ<sub>ij</sub>: luz, masa y gravedad son regímenes, no ingredientes nuevos. Menos zoo, más disciplina.",
       "crit.3.title": "Falsabilidad aplazada",
       "crit.3.body":
-        "Muchas propuestas de moda posponen el choque con el experimento a escalas inaccesibles o a efectos tan débiles que nunca cortan el programa. El informe Espura fija criterios F1–F6: si fallan, el formalismo cae. Esa es la coherencia que se pide a un candidato a unificación — no el brillo mediático.",
+        "Muchas propuestas de moda posponen el choque con el experimento a escalas inaccesibles o a efectos tan débiles que nunca cortan el programa. El informe PureSpace fija criterios F1–F6: si fallan, el formalismo cae. Esa es la coherencia que se pide a un candidato a unificación — no el brillo mediático.",
       "crit.4.title": "Moda ≠ rigor",
       "crit.4.body":
-        "La comunidad puede sostener un programa décadas por inercia, estética o infraestructura. Espura no niega el valor matemático de esas líneas; niega que basten como teoría del Espacio. Prefiere axiomas I–VI auditables a un catálogo de extensiones ad hoc.",
+        "La comunidad puede sostener un programa décadas por inercia, estética o infraestructura. PureSpace no niega el valor matemático de esas líneas; niega que basten como teoría del Espacio. Prefiere axiomas I–VI auditables a un catálogo de extensiones ad hoc.",
       "crit.callout":
-        "Esto no es victoria empírica. Es un filtro metodológico: sin sustancia única, sin c finita por ciclo y sin criterios de caída, Espura no adoptaría el marco — por muy de moda que esté.",
-      "cand.title": "Por qué Espura es candidata a la unificación",
+        "Esto no es victoria empírica. Es un filtro metodológico: sin sustancia única, sin c finita por ciclo y sin criterios de caída, PureSpace no adoptaría el marco — por muy de moda que esté.",
+      "cand.title": "Por qué merece examen crítico",
       "cand.lede":
-        "Unificar la física sigue abierto. Entre los programas que lo intentan, Espura sostiene que TUEP reúne hoy el mejor fundamento: no porque esté demostrada, sino porque concentra en un solo marco lo que otras líneas diluyen, multiplican o aplazan.",
+        "Unificar la física sigue abierto. PureSpace no reclama el «mejor» programa: ofrece un marco con ontología mínima, continuidad con lo medido y criterios F1–F6 que pueden tumbarlo. El veredicto lo pone el contraste, no el tono del dossier.",
       "cand.stakes":
-        "No es una probabilidad de laboratorio. Es un argumento de <strong>economía ontológica</strong>, <strong>continuidad con lo ya medido</strong> y <strong>falsabilidad explícita</strong>. Si otro marco cumple mejor esos tres filtros, Espura cede el puesto.",
+        "No es una probabilidad de laboratorio. Es un argumento de <strong>economía ontológica</strong>, <strong>continuidad con lo ya medido</strong> y <strong>falsabilidad explícita</strong>. Si otro marco cumple mejor esos tres filtros, PureSpace cede el puesto.",
       "cand.1.title": "Una sola sustancia",
       "cand.1.body":
-        "Luz, masa y gravedad no son tres zoos: son regímenes del mismo tensor σ<sub>ij</sub> sobre una red rígida. Menos entidades, más unificación real — el criterio de Occam aplicado al Espacio mismo.",
+        "Luz, masa y gravedad no son tres zoos: se exploran como regímenes del mismo tensor σ<sub>ij</sub> sobre una red rígida. Menos entidades a priori — Occam aplicado al Espacio mismo.",
       "cand.2.title": "Hereda lo contrastado",
       "cand.2.body":
-        "No parte de cero frente a Newton, Planck, Maxwell y Einstein: recupera sus formas en el límite adecuado y aclara el medio donde viven. Unifica sin tirar el siglo XX a la papelera.",
+        "No parte de cero frente a Newton, Planck, Maxwell y Einstein: recupera sus formas en el límite adecuado y aclara el medio donde viven. No tira el siglo XX a la papelera.",
       "cand.3.title": "Puede caer",
       "cand.3.body":
-        "F1–F6 no son adorno: si fallan, el formalismo cae. Un candidato serio a unificación debe arriesgarse a morir ante el dato — no refugiarse en un paisaje de vacíos o en escalas inaccesibles.",
+        "F1–F6 no son adorno: si fallan, el formalismo cae. Una hipótesis seria debe arriesgarse a morir ante el dato — no refugiarse en un paisaje de vacíos o en escalas inaccesibles.",
       "cand.4.title": "Gravedad y cuántica en el mismo tablero",
       "cand.4.body":
-        "El agujero del Modelo Estándar —la gravedad— es aquí el cuarto régimen de la misma red, no un anexo. Eso es exactamente el problema que la unificación promete cerrar.",
+        "El agujero del Modelo Estándar —la gravedad— se trata aquí como cuarto régimen de la misma red, no como anexo. Ese es el problema que cualquier unificación tendría que cerrar.",
       "cand.callout":
-        "Hipótesis formalizada, no veredicto. El fundamento se juega en el informe, la wiki y el contraste experimental — no en el marketing de la unificación.",
+        "Hipótesis formalizada, no veredicto. El fundamento se juega en el informe, la wiki y el contraste experimental — no en reclamar el puesto de teoría unificada.",
       "rep.title": "Informe científico",
       "rep.lede":
         "Memoria técnica para comité: axiomas, geometría del disfenoides, ondas hertzianas, unificación y correspondencia con la mecánica cuántica aceptada, más falsabilidad F1–F6.",
@@ -365,7 +365,7 @@
         "No hay cosmogonía desarrollada. El Espacio (Axioma I) y el pulso τ se postulan; no se deduce un origen del tiempo ni un «antes» de la malla. Hablar de singularidad inicial sería proyectar RG estándar sobre un formalismo que aún no modela la expansión.",
       "faq.q15": "¿La gravedad llega al infinito?",
       "faq.a15":
-        "En el límite newtoniano débil TUEP recupera ~1/r² (esquema). SpaXium afirma además un <strong>tope de influencia</strong>: el valle de subpresión avanza a saltos y, bajo cierto umbral, no «engendra» la siguiente franja. Eso choca con el alcance infinito del potencial clásico; en Espura queda como hipótesis abierta — no hay radio de corte medido ni contraste cosmológico cerrado.",
+        "En el límite newtoniano débil TUEP recupera ~1/r² (esquema). SpaXium afirma además un <strong>tope de influencia</strong>: el valle de subpresión avanza a saltos y, bajo cierto umbral, no «engendra» la siguiente franja. Eso choca con el alcance infinito del potencial clásico; en PureSpace queda como hipótesis abierta — no hay radio de corte medido ni contraste cosmológico cerrado.",
       "faq.q16": "¿El calor viaja por el vacío a la velocidad de la luz?",
       "faq.a16":
         "Distinción didáctica: la <strong>luz</strong> son trenes libres (ondas hertzianas) que sí se propagan a ≤ c. El <strong>calor</strong> es agitación mecánica de materia; sin moléculas/nudos que lo porten no atraviesa el vacío. Lo que llega del Sol como «calor radiante» es información electromagnética que, al absorberse, agita la materia local. Coherente con el tope de velocidad para patrones masivos; no sustituye la radiometría estándar.",
@@ -396,9 +396,9 @@
       "faq.q25": "¿Cómo se genera una onda a partir de tensiones en disfenoides?",
       "faq.a25":
         "La geometría <strong>no</strong> se ondula: vértices fijos. Cada celda tiene una desviación ψ = P − P₀ y 4 vecinas por cara. En cada latido actualiza ψ mirando a esas vecinas (Eq. 6). Un cúmulo con crestas (+) y valles (−) se <strong>releva</strong> por la red — como la ola del estadio. Eso es el tren de onda. La forma del disfenoides fija <em>quién toca a quién</em>, no una ondulación del sólido. Demo: consola · Planck · Red elástica. Wiki: <a href=\"wiki/pages/03-dinamica-tension.html\">03 · Dinámica</a> §7a.",
-      "faq.q26": "¿Espura es lo mismo que SpaXium?",
+      "faq.q26": "¿PureSpace es lo mismo que SpaXium?",
       "faq.a26":
-        "<strong>No.</strong> <strong>Espura</strong> es el proyecto y la marca pública; <strong>TUEP</strong> es el formalismo (axiomas, ecuaciones, F1–F6). SpaXium (y otras líneas) se citan como <em>fuentes de intuición</em>, no como nombre del modelo ni como validación. Donde SpaXium sugiere y TUEP formaliza, o donde quedan huecos, la wiki lo marca.",
+        "<strong>No.</strong> <strong>PureSpace</strong> es el proyecto y la marca pública; <strong>TUEP</strong> es el formalismo (axiomas, ecuaciones, F1–F6). SpaXium (y otras líneas) se citan como <em>fuentes de intuición</em>, no como nombre del modelo ni como validación. Donde SpaXium sugiere y TUEP formaliza, o donde quedan huecos, la wiki lo marca.",
       "faq.q27": "¿Qué es la luz en este marco?",
       "faq.a27":
         "Hipótesis: un <strong>tren libre</strong> de tensión / distensión (modo transversal / dipolar de σ<sub>ij</sub>) que avanza a lo sumo una celda por ciclo → tope <em>c</em>. No es una bolita en el vacío ni un fluido E/B aparte. Recuperar Maxwell completo sigue abierto. Wiki: <a href=\"wiki/pages/04-ondas-hertzianas.html\">04 · Ondas hertzianas</a>.",
@@ -458,18 +458,18 @@
       "sim.bh.d": "Dominio de subpresión extrema.",
       "sim.dm": "Materia oscura",
       "sim.dm.d": "𝒯 sin canal electromagnético.",
-      "st.title": "Ambición histórica, estatus claro",
+      "st.title": "Estatus del dossier",
       "st.lede":
-        "Una teoría de unificación, si prosperara, sería un hito. Por eso el listón debe ser alto: Espura distingue intuición de fuentes, formalismo TUEP y consenso experimental. Las simulaciones son didácticas, no un motor físico completo.",
-      "st.1.l": "Pretensión",
-      "st.1.v": "posible unificación de la física",
+        "El listón es alto a propósito: PureSpace distingue intuición de fuentes, formalismo TUEP y consenso experimental. Las simulaciones son didácticas, no un motor físico completo.",
+      "st.1.l": "Alcance",
+      "st.1.v": "hipótesis de espacio-sustancia · marco único tentativo",
       "st.2.l": "Estatus",
       "st.2.v": "hipótesis formalizada · informe general",
       "st.3.l": "Validación",
       "st.3.v": "no reclamada",
       "src.title": "Fuentes e inspiración",
       "src.lede":
-        "TUEP se construye en Espura; SpaXium y otras líneas se citan como inspiración o herramientas, no como aval institucional ni como marca del proyecto.",
+        "TUEP se construye en PureSpace; SpaXium y otras líneas se citan como inspiración o herramientas, no como aval institucional ni como marca del proyecto.",
       "src.1.d":
         "Ontología del espacio como sustancia — inspiración conceptual, no afiliación",
       "src.2.title": "LQG, Regge/CDT, Shape Dynamics",
@@ -479,13 +479,13 @@
       "src.3.d":
         "Michelson–Morley, Bell, LIGO y el formalismo MQ aceptado como contraste",
       "footer":
-        "Espura · investigación y divulgación · TUEP (Teoría Unificada del Espacio Puro)",
+        "PureSpace · investigación y divulgación · TUEP (Teoría Unificada del Espacio Puro)",
       "footer.github": "Clonar el repositorio en GitHub",
     },
     en: {
-      "meta.title": "Espura — A possible unification theory of physics",
+      "meta.title": "PureSpace — Quantized-space hypothesis (TUPS)",
       "meta.description":
-        "Espura presents TUEP (Unified Theory of Pure Space): a possible unification theory of physics based on space quantized into disphenoids. A formalized hypothesis for analysis.",
+        "PureSpace presents TUPS: a formalized hypothesis of space quantized into disphenoids (rigid mesh; dynamics = tension/distension). Open to criticism; not a validated theory.",
       "nav.start": "Start",
       "nav.foundations": "Idea",
       "nav.physics": "Physics",
@@ -510,13 +510,13 @@
       "sims.scale.falsify.kicker": "Empirical contrast",
       "sims.scale.falsify.title": "F1–F6",
       "sims.scale.falsify.hint": "models · bounds · gaps",
-      "sims.bar.eyebrow": "TUEP console",
+      "sims.bar.eyebrow": "TUPS console",
       "sims.bar.title": "Choose the scale",
       "sims.nav.aria": "Wave scale",
-      "sims.scale.bridges.kicker": "TUEP bridges",
+      "sims.scale.bridges.kicker": "TUPS bridges",
       "sims.scale.bridges.title": "Foundations",
       "sims.scale.bridges.hint": "c · τ · σ · Bell · MO",
-      "sims.kernel.title": "TUEP numerical core (2D visualization)",
+      "sims.kernel.title": "TUPS numerical core (2D visualization)",
       "sims.stage.aria": "Simulation console",
       "sims.sidebar.aria": "Controls and legends",
       "sims.side.now": "Now",
@@ -534,9 +534,9 @@
       "sims.split.macro": "Planck · 2D lattice / horizon line",
       "sims.split.inset": "Macro · spiral disc + vectors",
       "lang.label": "Language",
-      "hero.formalismo": "TUEP — Unified Theory of Pure Space",
+      "hero.formalismo": "TUPS — Theory of Unified Pure Space",
       "hero.lede":
-        "A possible unification theory of physics: the universe as a single spatial substance — a rigid network of disphenoids — from whose tension and distension emerge light, matter, and gravity.",
+        "Working hypothesis: physical Space as a single substance — a rigid network of disphenoids — whose only dynamics is tension and distension. Light, matter, and gravity are explored as regimes of that field, not as separate ingredients.",
       "hero.cta.start": "Start here",
       "hero.cta.wiki": "Wiki",
       "hero.cta.sims": "Simulations",
@@ -544,7 +544,7 @@
       "hero.cta.report": "Scientific report",
       "hero.cta.github": "Clone on GitHub",
       "hero.disclaimer":
-        "A formalized hypothesis for analysis. It does not constitute an experimentally validated theory.",
+        "A formalized hypothesis for critical review. Not an experimentally validated theory, nor a closed program.",
       "path.title": "Start here",
       "path.lede":
         "One path: understand in minutes, go deeper in the wiki, play with the lattice, read the report.",
@@ -566,11 +566,11 @@
         "Hypothetical · the same space at every scale · open full screen to explore",
       "vision.cta": "Open full screen",
       "vision.cta.back": "Back to the path",
-      "who.kicker": "TUEP formalism",
-      "who.title": "Espura · the project",
+      "who.kicker": "TUPS formalism",
+      "who.title": "PureSpace · the project",
       "who.title.sub": "the project",
       "who.lede":
-        "Public face of the <strong>Unified Theory of Pure Space</strong>: axioms, disphenoid lattice, master equation, and criteria F1–F6. A hypothetical formalism meant to be tested against the physics, cosmology, and cosmogony already on the books.",
+        "Public face of the <strong>Theory of Unified Pure Space</strong>: axioms, disphenoid lattice, master equation, and criteria F1–F6. A hypothetical formalism meant to be tested against the physics, cosmology, and cosmogony already on the books.",
       "who.claim":
         "It is not presented as a validated theory. It is presented so it can be examined.",
       "who.aside.kicker": "Provenance",
@@ -578,11 +578,11 @@
         "The starting intuition —Space as a single substance— converses with earlier readings, especially <strong>SpaXium</strong> (cited inspiration, not the brand). The work itself is to formalize it and put it under scrutiny.",
       "who.aside.link": "Sources & inspiration",
       "sim.cta.back": "Back to the path",
-      "uni.title": "A possible unification theory",
+      "uni.title": "Unification: the open problem",
       "uni.lede":
-        "Unifying all forces in a single framework is the deepest open problem in fundamental physics. TUEP is a hypothetical proposal for that problem — ambitious, formalized, and open to critique.",
+        "Unifying the forces in a single framework remains open. TUPS is a formalized hypothesis that tries to address that problem with a minimal ontology — and with explicit fall-down criteria.",
       "uni.stakes":
-        "TUEP proposes a single framework for space, mass, light, and gravity. Espura presents it with formal rigor — and with honesty about its status: <strong>possible</strong>, not proven.",
+        "TUPS proposes a single framework for space, mass, light, and gravity. PureSpace presents it as a technical dossier: <strong>hypothesis</strong>, not proof.",
       "uni.timeline.aria": "Milestones of unification in the history of physics",
       "uni.t1.when": "17th c.",
       "uni.t1.body":
@@ -600,12 +600,12 @@
       "uni.t5.when": "today",
       "uni.t5.title": "The open problem",
       "uni.t5.body":
-        "There is still no accepted unification theory. TUEP proposes a path: a single quantized Space whose pressure tensor σ<sub>ij</sub> generates the four forces.",
+        "There is still no accepted unification theory. TUPS proposes a path: a single quantized Space whose pressure tensor σ<sub>ij</sub> generates the four forces.",
       "uni.callout":
-        "Espura does not claim to have closed that chapter. It claims the idea deserves scrutiny as a candidate: with axioms, a master equation, falsifiability, and didactic simulations.",
+        "PureSpace does not claim to have closed that chapter. It claims the idea deserves scrutiny as a candidate: with axioms, a master equation, falsifiability, and didactic simulations.",
       "idea.title": "The idea at a glance",
       "idea.lede":
-        "In TUEP there are no “particles in the void.” There is only Space. Everything else is a pressure pattern in that network.",
+        "In TUPS there are no “particles in the void.” There is only Space. Everything else is a pressure pattern in that network.",
       "idea.chain.aria": "Causal chain of the model",
       "idea.c1.title": "Space = substance",
       "idea.c1.body":
@@ -667,7 +667,7 @@
         "It means volume and area are built from disphenoid units. The interior of each cell is not a void: it is spatial substance in a state of tension. Without tension on the faces, there is no local manifestation of physical extent.",
       "q.3.title": "Why the mesh is rigid",
       "q.3.body":
-        "Vertices do not displace (ẋ<sub>v</sub> = 0). If the geometry deformed like a gel, we would mix point motion with field dynamics. In TUEP geometry is the fixed stage; physics lives in face and edge states.",
+        "Vertices do not displace (ẋ<sub>v</sub> = 0). If the geometry deformed like a gel, we would mix point motion with field dynamics. In TUPS geometry is the fixed stage; physics lives in face and edge states.",
       "q.4.title": "Immediate consequence",
       "q.4.body":
         "Light does not “travel through vacuum”: it is a train of (+)↔(−) activations advancing at most one cell per cycle. That is why <strong>c = ℓ<sub>P</sub> / Δτ</strong> is both the speed of light and the network’s maximum pace.",
@@ -725,45 +725,45 @@
       "eq.c": "ℓ<sub>P</sub> / Δτ — one cell hop per cycle",
       "eq.s": "spatial pressure tensor: unifies the forces",
       "eq.lede":
-        "Einstein united mass and energy. TUEP reads mass as tension of Space itself and writes c as the pace of the quantized network. Same relation, different ontology.",
+        "Einstein united mass and energy. TUPS reads mass as tension of Space itself and writes c as the pace of the quantized network. Same relation, different ontology.",
       "crit.title": "Why fashionable theories are not enough",
       "crit.lede":
-        "Superstrings, branes, multiverses and other popular programs concentrate talent and deep mathematics. Espura does not “refute” them in the lab — it cannot yet — but sets them aside as an ontological frame: it prioritizes coherence, economy of postulates, and explicit falsifiability.",
+        "Superstrings, branes, multiverses and other popular programs concentrate talent and deep mathematics. PureSpace does not “refute” them in the lab — it cannot yet — but sets them aside as an ontological frame: it prioritizes coherence, economy of postulates, and explicit falsifiability.",
       "crit.stakes":
-        "The bar is not academic fashion. It is whether a model can say, without optional layers, <strong>what space is</strong>, <strong>how c emerges</strong>, and <strong>how it falls if it fails</strong>. That is where TUEP stakes its hypothetical status.",
+        "The bar is not academic fashion. It is whether a model can say, without optional layers, <strong>what space is</strong>, <strong>how c emerges</strong>, and <strong>how it falls if it fails</strong>. That is where TUPS stakes its hypothetical status.",
       "crit.1.title": "Superstrings and the landscape",
       "crit.1.body":
-        "A program with extra dimensions, compactifications, and a “landscape” of vacua multiplies degrees of freedom before contacting low-energy physics. Unification becomes deferrable: almost any observation fits some corner of the landscape. Espura demands the opposite — a single 3D Space, with no warehouse of parallel worlds to rescue the fit.",
+        "A program with extra dimensions, compactifications, and a “landscape” of vacua multiplies degrees of freedom before contacting low-energy physics. Unification becomes deferrable: almost any observation fits some corner of the landscape. PureSpace demands the opposite — a single 3D Space, with no warehouse of parallel worlds to rescue the fit.",
       "crit.2.title": "Too many entities",
       "crit.2.body":
-        "Strings, branes, background fields, moduli, gravitons “on the side”… Ontology grows faster than unique predictions. TUEP starts from one substance and one tensor σ<sub>ij</sub>: light, mass, and gravity are regimes, not new ingredients. Less zoo, more discipline.",
+        "Strings, branes, background fields, moduli, gravitons “on the side”… Ontology grows faster than unique predictions. TUPS starts from one substance and one tensor σ<sub>ij</sub>: light, mass, and gravity are regimes, not new ingredients. Less zoo, more discipline.",
       "crit.3.title": "Deferred falsifiability",
       "crit.3.body":
-        "Many fashionable proposals postpone contact with experiment to inaccessible scales or effects so weak they never cut the program. The Espura report fixes criteria F1–F6: if they fail, the formalism falls. That is the coherence asked of a unification candidate — not media shine.",
+        "Many fashionable proposals postpone contact with experiment to inaccessible scales or effects so weak they never cut the program. The PureSpace report fixes criteria F1–F6: if they fail, the formalism falls. That is the coherence asked of a unification candidate — not media shine.",
       "crit.4.title": "Fashion ≠ rigor",
       "crit.4.body":
-        "A community can sustain a program for decades by inertia, aesthetics, or infrastructure. Espura does not deny the mathematical value of those lines; it denies that they suffice as a theory of Space. It prefers auditable axioms I–VI to a catalog of ad hoc extensions.",
+        "A community can sustain a program for decades by inertia, aesthetics, or infrastructure. PureSpace does not deny the mathematical value of those lines; it denies that they suffice as a theory of Space. It prefers auditable axioms I–VI to a catalog of ad hoc extensions.",
       "crit.callout":
-        "This is not empirical victory. It is a methodological filter: without a single substance, without finite c per cycle, and without fall-down criteria, Espura would not adopt the frame — however fashionable it is.",
-      "cand.title": "Why Espura is a unification candidate",
+        "This is not empirical victory. It is a methodological filter: without a single substance, without finite c per cycle, and without fall-down criteria, PureSpace would not adopt the frame — however fashionable it is.",
+      "cand.title": "Why it deserves critical scrutiny",
       "cand.lede":
-        "Unifying physics remains open. Among programs that attempt it, Espura holds that TUEP gathers the strongest foundation today: not because it is proven, but because it concentrates in one frame what other lines dilute, multiply, or defer.",
+        "Unifying physics remains open. PureSpace does not claim the “best” program: it offers a frame with minimal ontology, continuity with what is measured, and F1–F6 criteria that can kill it. The verdict belongs to contrast, not to dossier tone.",
       "cand.stakes":
-        "This is not a lab probability. It is an argument of <strong>ontological economy</strong>, <strong>continuity with what is already measured</strong>, and <strong>explicit falsifiability</strong>. If another frame meets those three filters better, Espura yields the seat.",
+        "This is not a lab probability. It is an argument of <strong>ontological economy</strong>, <strong>continuity with what is already measured</strong>, and <strong>explicit falsifiability</strong>. If another frame meets those three filters better, PureSpace yields the seat.",
       "cand.1.title": "A single substance",
       "cand.1.body":
-        "Light, mass, and gravity are not three zoos: they are regimes of the same tensor σ<sub>ij</sub> on a rigid mesh. Fewer entities, more real unification — Occam’s razor applied to Space itself.",
+        "Light, mass, and gravity are not three zoos: they are explored as regimes of the same tensor σ<sub>ij</sub> on a rigid mesh. Fewer entities a priori — Occam’s razor applied to Space itself.",
       "cand.2.title": "It inherits what is tested",
       "cand.2.body":
-        "It does not start from scratch against Newton, Planck, Maxwell, and Einstein: it recovers their forms in the proper limit and clarifies the medium they live in. Unification without throwing the twentieth century in the bin.",
+        "It does not start from scratch against Newton, Planck, Maxwell, and Einstein: it recovers their forms in the proper limit and clarifies the medium they live in. It does not throw the twentieth century in the bin.",
       "cand.3.title": "It can fall",
       "cand.3.body":
-        "F1–F6 are not decoration: if they fail, the formalism falls. A serious unification candidate must risk dying by the data — not hide in a landscape of vacua or inaccessible scales.",
+        "F1–F6 are not decoration: if they fail, the formalism falls. A serious hypothesis must risk dying by the data — not hide in a landscape of vacua or inaccessible scales.",
       "cand.4.title": "Gravity and quantum on the same board",
       "cand.4.body":
-        "The Standard Model’s gap —gravity— is here the fourth regime of the same mesh, not an annex. That is exactly the problem unification promises to close.",
+        "The Standard Model’s gap —gravity— is treated here as the fourth regime of the same mesh, not an annex. That is the problem any unification would have to close.",
       "cand.callout":
-        "Formalized hypothesis, not a verdict. The foundation is fought in the report, the wiki, and experimental contrast — not in unification marketing.",
+        "Formalized hypothesis, not a verdict. The foundation is fought in the report, the wiki, and experimental contrast — not by claiming the seat of a unified theory.",
       "rep.title": "Scientific report",
       "rep.lede":
         "Technical brief for a committee: axioms, disphenoid geometry, Hertzian waves, unification and correspondence with accepted quantum mechanics, plus falsifiability F1–F6.",
@@ -801,37 +801,37 @@
       "rep.panel.5": "Falsifiability criteria F1–F6",
       "faq.title": "Frequently asked questions",
       "faq.lede":
-        "Common doubts about TUEP: what the formalism answers clearly, and what remains open — without dressing up its hypothetical status.",
+        "Common doubts about TUPS: what the formalism answers clearly, and what remains open — without dressing up its hypothetical status.",
       "faq.tag.open": "Open question",
       "faq.tag.postulate": "Postulate",
-      "faq.q1": "Is TUEP proven or validated?",
+      "faq.q1": "Is TUPS proven or validated?",
       "faq.a1":
         "<strong>No.</strong> It is a formalized hypothesis (axioms, schematic equations, F1–F6). It does not replace the Standard Model or General Relativity. The simulations are didactic, not evidence.",
       "faq.q2": "Why disphenoids and not regular tetrahedra?",
       "faq.a2":
-        "A regular tetrahedron cannot fill Euclidean space without gaps. The tetragonal disphenoid does form a closed monohedral honeycomb (face-to-face). That is why TUEP chooses it as the brick: geometric coherence under the axioms, not aesthetic taste.",
+        "A regular tetrahedron cannot fill Euclidean space without gaps. The tetragonal disphenoid does form a closed monohedral honeycomb (face-to-face). That is why TUPS chooses it as the brick: geometric coherence under the axioms, not aesthetic taste.",
       "faq.q3": "Why does Space exist?",
       "faq.a3":
-        "TUEP does not explain that: Space is the starting point (Axiom I), not a conclusion. The theory describes what a universe made only of Space would be like; not why there is something rather than nothing.",
+        "TUPS does not explain that: Space is the starting point (Axiom I), not a conclusion. The theory describes what a universe made only of Space would be like; not why there is something rather than nothing.",
       "faq.q4": "Where does the “heartbeat” or cycle τ (time) come from?",
       "faq.a4":
         "There is no cosmogony of the metronome either. Change is indexed by τ ∈ ℕ (global Present); Δτ is calibrated with c ≡ ℓ<sub>P</sub>/Δτ. The pulse is the grammar of change, not an object born inside the frame.",
       "faq.q5": "Is gravity attraction or a push from Space?",
       "faq.a5":
-        "In TUEP (hypothesis): matter is confined tension that leaves an <strong>underpressure</strong> well; the surroundings at normal pressure <strong>push</strong> bodies toward that well (−∇P). It recovers the Newtonian form in the weak field; it is not full GR yet.",
+        "In TUPS (hypothesis): matter is confined tension that leaves an <strong>underpressure</strong> well; the surroundings at normal pressure <strong>push</strong> bodies toward that well (−∇P). It recovers the Newtonian form in the weak field; it is not full GR yet.",
       "faq.q6": "What is an atom or mass in this frame?",
       "faq.a6":
         "Didactic reading: mass ≈ a tension knot that cannot disperse (local underpressure); orbitals ≈ stationary modes / coiled trains at level frequencies. A qualitative bridge to one-electron QM, not a first-principles spectrum.",
       "faq.q7": "What is the “law of caps”?",
       "faq.a7":
-        "Source intuition (SpaXium): no natural effect runs to infinity — speed, atomic shells, phases, range… show <strong>caps</strong>. TUEP formalizes part of this: hop ≤ 1 cell per cycle → <em>c ≡ ℓ<sub>P</sub>/Δτ</em>; lattice magnitudes in ℕ; no linear continuum to ∞. The rest (finite range of G, shell caps) stays qualitative hypothesis, not a measured table.",
+        "Source intuition (SpaXium): no natural effect runs to infinity — speed, atomic shells, phases, range… show <strong>caps</strong>. TUPS formalizes part of this: hop ≤ 1 cell per cycle → <em>c ≡ ℓ<sub>P</sub>/Δτ</em>; lattice magnitudes in ℕ; no linear continuum to ∞. The rest (finite range of G, shell caps) stays qualitative hypothesis, not a measured table.",
       "faq.q8": "Why can’t a particle travel at the speed of light?",
       "faq.a8":
-        "In the TUEP story: a mass knot spends update budget each cycle on holding itself and translating; c is the maximum of one cell hop per τ. A “coiled” pattern cannot spend the whole budget on translation alone like a free train. Internal coherence of the model, not a new experimental proof.",
+        "In the TUPS story: a mass knot spends update budget each cycle on holding itself and translating; c is the maximum of one cell hop per τ. A “coiled” pattern cannot spend the whole budget on translation alone like a free train. Internal coherence of the model, not a new experimental proof.",
       "faq.q9": "Temperature and phase changes: why the jumps?",
       "faq.a9":
-        "Didactic reading (SpaXium inspiration + TUEP lattice): temperature is agitation of matter patterns; heat is not a fluid that “travels” through vacuum. As excitation builds, the tension regime jumps (liquid→gas, insulator→conductor…) when a stability <strong>cap</strong> is crossed — not a continuum of intermediate states. Absolute zero is an asymptotic limit; the mesh keeps a residual activity floor. Qualitative hypothesis, not calibrated thermodynamics.",
-      "faq.q10": "How does TUEP explain the expansion of the universe?",
+        "Didactic reading (SpaXium inspiration + TUPS lattice): temperature is agitation of matter patterns; heat is not a fluid that “travels” through vacuum. As excitation builds, the tension regime jumps (liquid→gas, insulator→conductor…) when a stability <strong>cap</strong> is crossed — not a continuum of intermediate states. Absolute zero is an asymptotic limit; the mesh keeps a residual activity floor. Qualitative hypothesis, not calibrated thermodynamics.",
+      "faq.q10": "How does TUPS explain the expansion of the universe?",
       "faq.a10":
         "It doesn’t yet. The report does not develop cosmology (dark energy, CMB, nucleosynthesis). A rigid-vertex mesh raises the question at once: do cell counts grow, or is “expansion” a large-scale tension pattern? An open front, not a prediction.",
       "faq.q11": "What is a black hole in this frame?",
@@ -839,28 +839,28 @@
         "Didactic reading: a domain of <strong>extreme underpressure</strong> where confined tension is so dense that light (free trains) cannot leave the −∇P well. Console demos are visual — not horizon dynamics or Hawking thermodynamics. Full GR treatment is still missing.",
       "faq.q12": "And a neutron star?",
       "faq.a12":
-        "As a qualitative hypothesis: matter in a near-collapse tension regime (a very dense knot, not yet a horizon). TUEP does not compute Tolman–Oppenheimer–Volkoff masses or nuclear equations of state; it only places those objects on the same underpressure scale as gravity.",
+        "As a qualitative hypothesis: matter in a near-collapse tension regime (a very dense knot, not yet a horizon). TUPS does not compute Tolman–Oppenheimer–Volkoff masses or nuclear equations of state; it only places those objects on the same underpressure scale as gravity.",
       "faq.q13": "How does quantum entanglement fit?",
       "faq.a13":
-        "It is the highest wall alongside Lorentz. Bell and the experiments (Nobel 2022) rule out local realistic hidden variables. TUEP explores speculative readings (collective wave, global Present τ, network superdeterminism); <strong>none closes Bell</strong>. This is not communicated as an explanation of entanglement.",
-      "faq.q14": "Is there a Big Bang or initial singularity in TUEP?",
+        "It is the highest wall alongside Lorentz. Bell and the experiments (Nobel 2022) rule out local realistic hidden variables. TUPS explores speculative readings (collective wave, global Present τ, network superdeterminism); <strong>none closes Bell</strong>. This is not communicated as an explanation of entanglement.",
+      "faq.q14": "Is there a Big Bang or initial singularity in TUPS?",
       "faq.a14":
         "No developed cosmogony. Space (Axiom I) and the pulse τ are postulated; there is no derived origin of time or an “before” the mesh. Talking about an initial singularity would project standard GR onto a formalism that still does not model expansion.",
       "faq.q15": "Does gravity reach infinity?",
       "faq.a15":
-        "In the weak Newtonian limit TUEP recovers ~1/r² (schematic). SpaXium also claims an <strong>influence cap</strong>: the underpressure well advances in jumps and, below a threshold, does not “spawn” the next fringe. That clashes with the classical infinite-range potential; in Espura it remains an open hypothesis — no measured cutoff radius or closed cosmological contrast.",
+        "In the weak Newtonian limit TUPS recovers ~1/r² (schematic). SpaXium also claims an <strong>influence cap</strong>: the underpressure well advances in jumps and, below a threshold, does not “spawn” the next fringe. That clashes with the classical infinite-range potential; in PureSpace it remains an open hypothesis — no measured cutoff radius or closed cosmological contrast.",
       "faq.q16": "Does heat travel through vacuum at the speed of light?",
       "faq.a16":
         "Didactic distinction: <strong>light</strong> is free trains (Hertzian waves) that do propagate at ≤ c. <strong>Heat</strong> is mechanical agitation of matter; without molecules/knots carrying it, it does not cross vacuum. What arrives from the Sun as “radiant heat” is electromagnetic information that, when absorbed, agitates local matter. Consistent with the speed cap for massive patterns; it does not replace standard radiometry.",
       "faq.q17": "How are electric and magnetic fields represented?",
       "faq.a17":
-        "In accepted physics, <strong>E</strong> and <strong>B</strong> are Maxwell fields. In TUEP (hypothesis) they are <strong>not</strong> two fluids that “flood” the vacuum as independent entities: electromagnetism would be the <strong>dipolar (spin-1) sector</strong> of the same stress tensor σ<sub>ij</sub> — a transverse tension (+) / distension (−) pattern that travels along faces at ≤ c (Axioms V–VI; Hertzian waves). Wave polarization is the transverse vector e ⊥ k; the photon, a finite train of cycles.<br><br>Related intuitions —“the vacuum is not empty; it is filled with oscillating fields that set how light propagates”—: TUEP agrees the medium is <strong>Space-as-substance</strong>, and that c is a propagation cap (c ≡ ℓ<sub>P</sub>/Δτ), not a property of nothing. But it does not assign to E “the speed” and to B “the direction” as two separate ontological roles; both would be effective readings of the same σ<sub>ij</sub> mode. That a material medium (water, glass, air) slows light fits qualitatively with local interference to the tension pattern; there is not yet an n(ω) derived from the lattice.<br><br><strong>Honest limit:</strong> Maxwell’s equations, charge, and the U(1) group have not been derived. Ontological reinterpretation, not full electrodynamics.",
+        "In accepted physics, <strong>E</strong> and <strong>B</strong> are Maxwell fields. In TUPS (hypothesis) they are <strong>not</strong> two fluids that “flood” the vacuum as independent entities: electromagnetism would be the <strong>dipolar (spin-1) sector</strong> of the same stress tensor σ<sub>ij</sub> — a transverse tension (+) / distension (−) pattern that travels along faces at ≤ c (Axioms V–VI; Hertzian waves). Wave polarization is the transverse vector e ⊥ k; the photon, a finite train of cycles.<br><br>Related intuitions —“the vacuum is not empty; it is filled with oscillating fields that set how light propagates”—: TUPS agrees the medium is <strong>Space-as-substance</strong>, and that c is a propagation cap (c ≡ ℓ<sub>P</sub>/Δτ), not a property of nothing. But it does not assign to E “the speed” and to B “the direction” as two separate ontological roles; both would be effective readings of the same σ<sub>ij</sub> mode. That a material medium (water, glass, air) slows light fits qualitatively with local interference to the tension pattern; there is not yet an n(ω) derived from the lattice.<br><br><strong>Honest limit:</strong> Maxwell’s equations, charge, and the U(1) group have not been derived. Ontological reinterpretation, not full electrodynamics.",
       "faq.q18": "What do colliders “see” if there are no little-ball particles?",
       "faq.a18":
-        "In the Standard Model, a collider (LHC…) creates and catalogs <strong>particles</strong> as field excitations. SpaXium (cited source) reads it differently: breaking an atom does not yield new corpuscles, but <strong>harmonics / wave segments</strong> of the same pattern; what the SM lists as hundreds of species would be damped modes the atom recycles as heat or other radiation.<br><br>TUEP takes that intuition as a qualitative hypothesis: mass = a tension knot; excess energy opens the knot and frees <strong>wave trains</strong> at different frequencies. It does <strong>not</strong> derive the spectrum, scattering amplitudes, or gauge symmetries — there the SM wins by empirical knockout. Didactic demo: console → atomic scale → <a href=\"simulations/#atom\">Collision</a>.",
+        "In the Standard Model, a collider (LHC…) creates and catalogs <strong>particles</strong> as field excitations. SpaXium (cited source) reads it differently: breaking an atom does not yield new corpuscles, but <strong>harmonics / wave segments</strong> of the same pattern; what the SM lists as hundreds of species would be damped modes the atom recycles as heat or other radiation.<br><br>TUPS takes that intuition as a qualitative hypothesis: mass = a tension knot; excess energy opens the knot and frees <strong>wave trains</strong> at different frequencies. It does <strong>not</strong> derive the spectrum, scattering amplitudes, or gauge symmetries — there the SM wins by empirical knockout. Didactic demo: console → atomic scale → <a href=\"simulations/#atom\">Collision</a>.",
       "faq.q19": "Is rest “zero pressure” or empty void?",
       "faq.a19":
-        "<strong>No.</strong> In TUEP rest is uniform baseline pressure <code>P₀</code>: the lattice is “tense” but balanced. The deviation is ψ = P − P₀; ψ = 0 does not mean “no Space”, but no waves. Absolute void does not exist in this frame (Axiom I).",
+        "<strong>No.</strong> In TUPS rest is uniform baseline pressure <code>P₀</code>: the lattice is “tense” but balanced. The deviation is ψ = P − P₀; ψ = 0 does not mean “no Space”, but no waves. Absolute void does not exist in this frame (Axiom I).",
       "faq.q20": "Who activates the first tension?",
       "faq.a20":
         "A declared ontological gap. The formalism does <strong>not</strong> yet derive cosmogenesis from ψ ≡ 0. At each beat the Global Present updates <em>all</em> cells at once; there is no external agent that “turns on” a disphenoid. The console <strong>injects</strong> the seed as a didactic initial condition.",
@@ -875,20 +875,20 @@
         "<strong>EXACT</strong>: what you see follows the cited formula (e.g. leapfrog ψ and ω). <strong>PARTIAL</strong>: real numbers, but the drawing simplifies (continuous field, not every face). <strong>METAPHOR</strong>: orienting image; do not treat the detail as a prediction. Always hypothetical.",
       "faq.q24": "If the lattice has axes, doesn’t that break relativity?",
       "faq.a24":
-        "Honeycomb homogeneity ≠ continuous isotropy. TUEP does not postulate Lorentz as a fundamental symmetry: it requires <strong>effective</strong> Lorentz at λ ≫ ℓ<sub>P</sub> (P6 / F1–F6 path). Full 3D emergence is still open. Wiki: <a href=\"wiki/pages/lorentz-efectivo-sigma.html\">Effective Lorentz + σ</a>.",
+        "Honeycomb homogeneity ≠ continuous isotropy. TUPS does not postulate Lorentz as a fundamental symmetry: it requires <strong>effective</strong> Lorentz at λ ≫ ℓ<sub>P</sub> (P6 / F1–F6 path). Full 3D emergence is still open. Wiki: <a href=\"wiki/pages/lorentz-efectivo-sigma.html\">Effective Lorentz + σ</a>.",
       "faq.q25": "How does a wave arise from tensions on disphenoids?",
       "faq.a25":
         "The geometry does <strong>not</strong> undulate: fixed vertices. Each cell has a deviation ψ = P − P₀ and 4 face neighbours. At each beat it updates ψ from those neighbours (Eq. 6). A cluster with crests (+) and troughs (−) is <strong>relayed</strong> across the lattice — like a stadium wave. That is the wave train. Disphenoid shape fixes <em>who touches whom</em>, not a solid ripple. Demo: console · Planck · Elastic lattice. Wiki: <a href=\"wiki/pages/03-dinamica-tension.html\">03 · Dynamics</a> §7a.",
-      "faq.q26": "Is Espura the same as SpaXium?",
+      "faq.q26": "Is PureSpace the same as SpaXium?",
       "faq.a26":
-        "<strong>No.</strong> <strong>Espura</strong> is the project and public brand; <strong>TUEP</strong> is the formalism (axioms, equations, F1–F6). SpaXium (and related lines) are cited as <em>sources of intuition</em>, not as the model’s name or as validation. Where SpaXium suggests and TUEP formalizes — or where gaps remain — the wiki marks it.",
+        "<strong>No.</strong> <strong>PureSpace</strong> is the project and public brand; <strong>TUPS</strong> is the formalism (axioms, equations, F1–F6). SpaXium (and related lines) are cited as <em>sources of intuition</em>, not as the model’s name or as validation. Where SpaXium suggests and TUPS formalizes — or where gaps remain — the wiki marks it.",
       "faq.q27": "What is light in this frame?",
       "faq.a27":
         "Hypothesis: a <strong>free train</strong> of tension / distension (transverse / dipolar mode of σ<sub>ij</sub>) that advances at most one cell per cycle → cap <em>c</em>. Not a little ball in vacuum nor a separate E/B fluid. Full Maxwell recovery remains open. Wiki: <a href=\"wiki/pages/04-ondas-hertzianas.html\">04 · Hertzian waves</a>.",
       "faq.q28": "What is dark matter here?",
       "faq.a28":
         "Didactic reading: tension / «mass» that <strong>pushes</strong> space (underpressure) <strong>without</strong> an electromagnetic channel — it emits no light trains. The console demo is visual; it is not a fit to rotation curves or cosmological lenses. Qualitative hypothesis.",
-      "faq.q29": "What is inertia in TUEP?",
+      "faq.q29": "What is inertia in TUPS?",
       "faq.a29":
         "Hypothesis: «mass» is tension stored in a knot. The more tension the pattern carries, the more cycle budget it spends to maintain itself and the harder it is to accelerate; when braking, that tension spreads to neighbours. Bridge to E = 𝒯·c² without a point particle. Didactic — not full relativistic mechanics.",
       "faq.q30": "What is a photon / finite train?",
@@ -896,16 +896,16 @@
         "Hypothesis: a <strong>finite packet of cycles</strong> of tension / distension (Hertzian train) — not a little ball of light. Energy is read as E = hν (or N cycles × lattice budget); polarisation, the transverse σ<sub>ij</sub> mode. It does not replace QED: no derived amplitudes or photon statistics. Wiki: <a href=\"wiki/pages/04-ondas-hertzianas.html\">04 · Hertzian waves</a>.",
       "faq.q31": "Why is there + and − charge?",
       "faq.a31":
-        "Didactic reading: «charge» is not a sticker on a little ball, but the <strong>tension state of the Space around</strong> a wave figure. An open train that <em>expels</em> pressure is read as (−); a knot that <em>concentrates</em> tension, as (+). SpaXium→TUEP ontology — <strong>not</strong> Maxwell/QED charge nor a derived U(1).",
+        "Didactic reading: «charge» is not a sticker on a little ball, but the <strong>tension state of the Space around</strong> a wave figure. An open train that <em>expels</em> pressure is read as (−); a knot that <em>concentrates</em> tension, as (+). SpaXium→TUPS ontology — <strong>not</strong> Maxwell/QED charge nor a derived U(1).",
       "faq.q32": "How does an orbital differ from a free train?",
       "faq.a32":
         "A <strong>free train</strong> (light) travels and spreads. An <strong>orbital / knot</strong> is a pattern that stays localised (standing or coiled) and does not disperse like a free wave: it spends cycle budget on «keeping being» mass. Same lattice; different tension regime. Demo: console · Atom vs Planck · Travelling.",
       "faq.q33": "Is the Standard Model quantum vacuum the same as P₀?",
       "faq.a33":
-        "<strong>They are not the same.</strong> In the SM/QFT the «vacuum» is the lowest-energy state of quantum fields (with fluctuations, zero-point energy, etc.). In TUEP, <code>P₀</code> is the lattice’s <strong>baseline pressure</strong> — a balanced <em>mechanical</em> vacuum (ψ = 0), not a sea of virtual particles. Equating them would be speculation; today they are different readings. Hypothesis vs consensus.",
+        "<strong>They are not the same.</strong> In the SM/QFT the «vacuum» is the lowest-energy state of quantum fields (with fluctuations, zero-point energy, etc.). In TUPS, <code>P₀</code> is the lattice’s <strong>baseline pressure</strong> — a balanced <em>mechanical</em> vacuum (ψ = 0), not a sea of virtual particles. Equating them would be speculation; today they are different readings. Hypothesis vs consensus.",
       "faq.q34": "Does the grating / double slit prove light is only a wave?",
       "faq.a34":
-        "<strong>No.</strong> A <strong>diffraction grating</strong> (or the double slit) shows <strong>wave</strong> behaviour: interference and diffraction fit phase and superposition. That does <em>not</em> prove light is «only a wave» and nothing else. With very weak light (nearly one photon at a time) one sees <strong>localised hits</strong> that, piled up, rebuild the pattern — the standard wave–particle reading in QM/QED. The grating backs the wave side; quantised detection, the «particle» side. In TUEP (hypothesis) light is read as a tension train on the lattice — more Space-wave than little ball — <strong>without replacing</strong> that consensus. Wiki: <a href=\"wiki/pages/04-ondas-hertzianas.html\">04 · Hertzian waves</a>.",
+        "<strong>No.</strong> A <strong>diffraction grating</strong> (or the double slit) shows <strong>wave</strong> behaviour: interference and diffraction fit phase and superposition. That does <em>not</em> prove light is «only a wave» and nothing else. With very weak light (nearly one photon at a time) one sees <strong>localised hits</strong> that, piled up, rebuild the pattern — the standard wave–particle reading in QM/QED. The grating backs the wave side; quantised detection, the «particle» side. In TUPS (hypothesis) light is read as a tension train on the lattice — more Space-wave than little ball — <strong>without replacing</strong> that consensus. Wiki: <a href=\"wiki/pages/04-ondas-hertzianas.html\">04 · Hertzian waves</a>.",
       "faq.more": "Read limitations in the wiki",
       "faq.f": "Criteria F1–F6",
       "nav.contact": "Contact",
@@ -941,28 +941,28 @@
       "sim.bh.d": "Domain of extreme underpressure.",
       "sim.dm": "Dark matter",
       "sim.dm.d": "𝒯 without an electromagnetic channel.",
-      "st.title": "Historical ambition, clear status",
+      "st.title": "Dossier status",
       "st.lede":
-        "A unification theory, if it succeeded, would be a milestone. That is why the bar must be high: Espura distinguishes source intuition, TUEP formalism, and experimental consensus. The simulations are didactic, not a full physical engine.",
-      "st.1.l": "Claim",
-      "st.1.v": "possible unification of physics",
+        "The bar is high on purpose: PureSpace distinguishes source intuition, TUPS formalism, and experimental consensus. The simulations are didactic, not a full physical engine.",
+      "st.1.l": "Scope",
+      "st.1.v": "space-as-substance hypothesis · tentative single frame",
       "st.2.l": "Status",
       "st.2.v": "formalized hypothesis · general report",
       "st.3.l": "Validation",
       "st.3.v": "not claimed",
       "src.title": "Sources and inspiration",
       "src.lede":
-        "TUEP is built in Espura; SpaXium and other lines are cited as inspiration or tools, not as institutional endorsement or as the project brand.",
+        "TUPS is built in PureSpace; SpaXium and other lines are cited as inspiration or tools, not as institutional endorsement or as the project brand.",
       "src.1.d":
         "Ontology of space as substance — conceptual inspiration, not affiliation",
       "src.2.title": "LQG, Regge/CDT, Shape Dynamics",
       "src.2.d":
-        "Tetrahedra in quantum gravity: a studied family; verified wiki note (not an endorsement of TUEP)",
+        "Tetrahedra in quantum gravity: a studied family; verified wiki note (not an endorsement of TUPS)",
       "src.3.title": "Experimental consensus",
       "src.3.d":
         "Michelson–Morley, Bell, LIGO, and accepted QM formalism as contrast",
       "footer":
-        "Espura · research and outreach · TUEP (Unified Theory of Pure Space)",
+        "PureSpace · research and outreach · TUPS (Theory of Unified Pure Space)",
       "footer.github": "Clone the repository on GitHub",
     },
   };
@@ -1048,8 +1048,8 @@
     if (supported.includes(next)) apply(next);
   });
 
-  window.ESPURA_I18N = STRINGS;
-  window.applyEspuraLang = apply;
+  window.PURESPACE_I18N = STRINGS;
+  window.applyPureSpaceLang = apply;
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);

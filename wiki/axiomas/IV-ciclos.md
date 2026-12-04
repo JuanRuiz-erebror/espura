@@ -9,27 +9,25 @@ demo: null
 
 # Axioma IV · Ciclos discretos
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica. Las ecuaciones de actualización son un modelo propuesto; su estabilidad numérica y su medida de «tensión total» siguen por fijar.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica. Las ecuaciones de actualización son un modelo propuesto; su estabilidad numérica y su medida de «tensión total» siguen por fijar.
 
 ## La idea simple
 
-Si el universo avanza fotograma a fotograma (Axioma III), hace falta una **regla** que convierta un fotograma en el siguiente. Imagina una enorme cuadrícula de bombillas donde, a cada golpe de un metrónomo universal, cada bombilla decide su nuevo estado mirando **solo a sus vecinas más próximas**. Todas deciden a la vez. Ese golpe de metrónomo es un **ciclo**.
+Si el universo avanza fotograma a fotograma (Axioma III), hace falta una **regla** que convierta un estado en el siguiente. En cada golpe de un metrónomo universal, cada celda decide su nuevo estado mirando solo a sus vecinas más próximas. Todas deciden a la vez. Ese golpe es un **ciclo**.
 
-Como cada celda solo se entera de lo que pasa justo a su lado, un empujón en un punto se transmite de vecina en vecina, igual que una ola se abre paso en un estanque. Así nacen las ondas. Además, la regla admite «nudos»: patrones que se quedan atrapados y no se deshacen, y que más adelante serán la materia.
-
-Hay un detalle de contabilidad: la tensión total no se crea ni se destruye de un ciclo al siguiente, solo se reparte, como el dinero que pasa de una cuenta a otra. La malla, recuerda, sigue siendo rígida: lo que se actualiza es la tensión, no la geometría.
+Como cada celda solo se entera de lo que ocurre a su lado, un empujón se transmite de vecina en vecina. Así nacen las ondas. La regla también admite «nudos»: patrones que se quedan atrapados y no se deshacen — candidatos a materia. La tensión total no se crea ni se destruye de un ciclo al siguiente; solo se reparte. La malla sigue rígida: lo que se actualiza es la tensión, no la geometría.
 
 ## En una mirada
 
-- Todo el Espacio se actualiza **a la vez**, en pasos o **ciclos**.
-- Cada celda solo mira a sus **vecinas** (las que comparten cara con ella).
+- Todo el Espacio se actualiza **a la vez**, en pasos o ciclos.
+- Cada celda solo mira a sus **vecinas** (las que comparten cara).
 - De esta regla salen **ondas** que se propagan de celda en celda.
-- La regla permite **nudos estables**: candidatos a ser la materia.
+- La regla permite **nudos estables**: candidatos a materia.
 - La tensión total se **conserva**; la malla sigue **fija**.
 
 ## Dónde encaja en el camino
 
-Ya sabes que todo es Espacio (I), hecho de celdas rígidas (II) y ordenado por un contador común (III). Este axioma pone la **regla del juego**: lo que cambia de un ciclo al siguiente, siempre con información local. Lo siguiente (Axioma V) muestra una consecuencia inmediata: si la información solo salta de celda en celda, existe una velocidad máxima, la de la luz. Hilo general: **Espacio → celdas → solo tensión → luz, materia y gravedad**.
+Tras el Espacio (I), las celdas rígidas (II) y el contador común (III), este axioma pone la **regla del juego**: qué cambia de un ciclo al siguiente, siempre con información local. El Axioma V extraerá la consecuencia inmediata: si la información solo salta de celda en celda, existe una velocidad máxima.
 
 ## Enunciado
 
@@ -49,21 +47,11 @@ Aquí \(\mathcal{H}_i\) es la tensión elástica local de la celda \(i\) y \(S_{
 
 ## Desarrollo
 
-### Primero en palabras claras
+El Axioma III elimina el tiempo como dimensión. Un universo sin tiempo geométrico necesita algún generador de cambio. Ese generador es el contador \(\tau\): cada «tic» global actualiza a la vez todas las celdas. No hay una flecha que viaja por una dimensión; hay una regla que transforma un estado en el siguiente.
 
-La regla de cada ciclo, en tres pasos:
+La regla es **local**: cada celda se actualiza solo con información de sus vecinas inmediatas (las 4 que comparten cara). La **simultaneidad** es de la red (todas se actualizan con el mismo \(\tau\)); la **localidad** es de la información (nada llega más lejos que una celda por ciclo; Axioma V).
 
-1. **Mirar:** cada celda lee lo que le llega de sus cuatro vecinas por cara.
-2. **Combinar:** suma esas aportaciones y añade un efecto «recuperador» que, cuando es lo bastante fuerte, permite que se formen nudos estables.
-3. **Actualizar:** todas las celdas escriben su nuevo estado al mismo tiempo.
-
-Las ecuaciones de más abajo son la versión precisa de estos tres pasos. Con ellas todavía hay trabajo abierto (por ejemplo, la estabilidad numérica), y conviene decirlo ya: es un modelo propuesto, no uno ajustado a datos.
-
-### El argumento, paso a paso
-
-El Axioma III elimina el tiempo como dimensión. Pero un universo sin tiempo geométrico necesita **algún generador de cambio**. Ese generador es el contador \(\tau\): cada «tic» global actualiza a la vez todas las celdas. No hay una flecha que viaja por una dimensión; hay una regla que transforma un estado en el siguiente.
-
-La regla es **local**: cada celda se actualiza solo con información de sus vecinas inmediatas (las 4 que comparten cara). La **simultaneidad** es de la red (todas las celdas se actualizan con el mismo \(\tau\)); la **localidad** es de la información (nada llega más lejos que una celda por ciclo; Axioma V).
+En la práctica, cada ciclo hace tres cosas: cada celda lee lo que llega de sus vecinas; combina esas aportaciones con un efecto recuperador que, si es lo bastante fuerte, permite nudos estables; y todas escriben el nuevo estado al mismo tiempo. Las ecuaciones de más abajo son la versión precisa de ese esquema. Conviene decirlo ya: es un modelo propuesto, no uno ajustado a datos; la estabilidad numérica sigue abierta.
 
 ### Variables de estado
 
@@ -192,6 +180,6 @@ $$
 
 ## Referencias
 
-- Informe científico Espura / TUEP v3, §3 (Axioma IV), §6 (Eq. 5–7), §8.1 (solitones), Apéndice C.1 (límite continuo), §14.
+- Informe Científico General PureSpace / TUEP, §3 (Axioma IV), §6 (Eq. 5–7), §8.1 (solitones), Apéndice C.1 (límite continuo), §14.
 - Memoria técnica: `studies/defense/axiomas/IV-ciclos/memoria.md`.
 - 't Hooft (superdeterminismo, autómatas celulares); Skyrme; ver Apéndice E del informe.

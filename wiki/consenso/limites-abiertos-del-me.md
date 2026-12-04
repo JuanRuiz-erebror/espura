@@ -9,19 +9,21 @@ demo: null
 
 # Modelo Estándar · lo que no cubre
 
-> Estatus: **límites del consenso** reconocidos por la física aceptada. No son «victorias» de Espura: son problemas abiertos que cualquier alternativa (incluida TUEP) debe respetar o superar con predicciones.
+> Estatus: **límites del consenso** reconocidos por la física aceptada. No son «victorias» de PureSpace: son problemas abiertos que cualquier alternativa (incluida TUEP) debe respetar o superar con predicciones.
 
 ## La idea simple
 
 El ME es extraordinariamente bueno en su dominio… y **calla** fuera de él. No incluye la gravedad. No explica de qué está hecha la materia oscura. No da la energía oscura. No deriva por qué hay tres generaciones ni los valores de las masas. Esa lista no desautoriza el ME: delimita dónde termina el mapa contrastado.
 
+![Límites abiertos del Modelo Estándar](../../web/img/illustrations/eq-me-open.svg)
+
 ## En una mirada
 
-- **Gravedad:** fuera; convive con RG clásica → [ME + gravedad](../contraste/modelo-estandar-gravedad.md).
-- **Materia oscura / energía oscura:** fenomenología cosmológica; sin candidato ME obligatorio.
-- **Masas y mezclas:** parámetros libres (Yukawas, CKM, PMNS); neutrinos añadidos a mano.
-- **Jerarquía / naturalidad del Higgs; fuerte \(CP\); bariogénesis completa; asimetría materia–antimateria:** abiertos.
-- **Espura:** puede *aspirar* a unificar ontológicamente; hoy **no** resuelve estos puntos con números → [Comparación](../contraste/comparacion-espura-modelo-estandar.md), [12 · Limitaciones](../apartados/12-limitaciones-contraste.md).
+- Gravedad: fuera; convive con RG clásica → [ME + gravedad](../contraste/modelo-estandar-gravedad.md).
+- Materia oscura / energía oscura: fenomenología cosmológica; sin candidato ME obligatorio.
+- Masas y mezclas: parámetros libres; neutrinos añadidos a mano.
+- Jerarquía del Higgs, CP fuerte, bariogénesis completa: abiertos.
+- PureSpace puede *aspirar* a unificar ontológicamente; hoy **no** resuelve estos puntos con números → [Comparación](../contraste/comparacion-espura-modelo-estandar.md), [12 · Limitaciones](../apartados/12-limitaciones-contraste.md).
 
 ## Dónde encaja
 
@@ -31,7 +33,7 @@ Cierra la sección de consenso. Puente natural hacia **Física de contraste** y 
 
 ### 1. Gravedad
 
-El ME no cuantiza la gravitación. La RG funciona clásicamente (órbitas, lentes, LIGO/Virgo/KAGRA). Unir ambos sin contradicción experimental es el **problema abierto** central de la física fundamental contemporánea — no un veredicto a favor de ninguna candidata de unificación, incluida Espura.
+El ME no cuantiza la gravitación. La RG funciona clásicamente (órbitas, lentes, LIGO/Virgo/KAGRA). Unir ambos sin contradicción experimental es el **problema abierto** central de la física fundamental contemporánea — no un veredicto a favor de ninguna candidata de unificación, incluida PureSpace.
 
 ### 2. Sector oscuro y cosmología
 
@@ -57,7 +59,9 @@ Ejemplos de preguntas abiertas internas:
 
 Cualquier teoría nueva (cuerdas, SUSY, LQG, TUEP, …) debe **reproducir** el ME en el régimen ya medido (baja energía respecto a la escala nueva), o chocar con datos. Eso es una exigencia de honestidad, no un favor al ME.
 
-## Contraste con Espura
+![Modelo Estándar vs hipótesis TUEP](../../web/img/illustrations/eq-me-vs-tuep.svg)
+
+## Contraste con PureSpace
 
 | Problema abierto del consenso | ¿TUEP lo resuelve hoy? |
 |-------------------------------|-------------------------|
@@ -68,10 +72,10 @@ Cualquier teoría nueva (cuerdas, SUSY, LQG, TUEP, …) debe **reproducir** el M
 
 ## Falsabilidad y riesgos
 
-- Usar «el ME está incompleto» como si eso validara Espura.
+- Usar «el ME está incompleto» como si eso validara PureSpace.
 - Confundir *problema abierto del consenso* con *resultado de SpaXium/TUEP*.
 
 ## Referencias
 
 - PDG; informes de física de partículas y cosmología observacional.
-- [Qué dice hoy](modelo-estandar-hoy.md); [ME + gravedad](../contraste/modelo-estandar-gravedad.md); [Comparación Espura ↔ ME](../contraste/comparacion-espura-modelo-estandar.md); [12 · Limitaciones](../apartados/12-limitaciones-contraste.md).
+- [Qué dice hoy](modelo-estandar-hoy.md); [ME + gravedad](../contraste/modelo-estandar-gravedad.md); [Comparación PureSpace ↔ ME](../contraste/comparacion-espura-modelo-estandar.md); [12 · Limitaciones](../apartados/12-limitaciones-contraste.md).

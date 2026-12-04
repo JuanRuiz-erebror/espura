@@ -9,27 +9,27 @@ demo: null
 
 # Axioma III · Sin tiempo dimensional
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica. La recuperación de las fórmulas relativistas es, hoy, un **esquema de trabajo**, no una derivación cerrada.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica. La recuperación de las fórmulas relativistas es, hoy, un **esquema de trabajo**, no una derivación cerrada.
 
 ## La idea simple
 
-Solemos imaginar el tiempo como un río por el que viajamos, o como una cuarta dimensión parecida a las tres del espacio. TUEP propone otra imagen: el universo se parece más a una película que se proyecta **fotograma a fotograma**. En cada fotograma, todo el Espacio tiene un estado definido, **a la vez**. Lo que llamamos «tiempo» sería simplemente **contar fotogramas**, no recorrer una dimensión.
+Solemos imaginar el tiempo como un río o como una cuarta dimensión parecida a las tres del espacio. TUEP propone otra lectura: el universo avanza **fotograma a fotograma**. En cada fotograma, todo el Espacio tiene un estado definido a la vez. Lo que llamamos «tiempo» sería contar esos fotogramas, no recorrer una dimensión.
 
-Un reloj, de hecho, no mide ningún río: cuenta oscilaciones. Si vamos rápido y nuestro reloj marca menos, TUEP busca explicarlo como un asunto mecánico: parte del «esfuerzo» del reloj se gasta en desplazar su patrón por el Espacio y le queda menos para hacer sus propios tics. Los datos de la relatividad (muones, GPS…) no se discuten: se trata de reproducirlos con otra interpretación.
+Un reloj no mide ningún río: cuenta oscilaciones. Si vamos rápido y el reloj marca menos, TUEP busca explicarlo de forma mecánica: parte del presupuesto de actualización se gasta en desplazar el patrón por la red y queda menos para los tics internos. Los datos de la relatividad (muones, GPS…) no se discuten: se trata de reproducirlos con otra interpretación.
 
-Que no haya tiempo como dimensión **no significa que no haya cambio**. Hay cambio, y está ordenado por un contador común. Esta parte es la más delicada de comparar con la relatividad y hoy es un **esquema de trabajo**, no una derivación cerrada.
+Que no haya tiempo como dimensión **no significa que no haya cambio**. Hay cambio, ordenado por un contador común. Esta parte es la más delicada frente a la relatividad y hoy es un esquema de trabajo, no una derivación cerrada.
 
 ## En una mirada
 
 - El tiempo **no es una dimensión** que se mezcle con el espacio.
-- Lo que existe es el **Presente Global**: la «foto» completa del Espacio en este instante.
-- El cambio se cuenta con un número entero de «fotogramas» (en las fórmulas, \(\tau\)).
-- Los relojes que van más lentos se explican como un efecto **mecánico** (menos tics por fotograma), no como geometría del tiempo.
+- Existe el **Presente Global**: el estado completo del Espacio en este instante.
+- El cambio se cuenta con un número entero de pasos (en las fórmulas, τ).
+- Los relojes más lentos se leen como efecto **mecánico** (menos ciclos internos por paso), no como geometría del tiempo.
 - Es el axioma más expuesto a la comparación con la relatividad.
 
 ## Dónde encaja en el camino
 
-Ya conoces el Espacio único (I) y su malla rígida (II). Este axioma añade que la malla comparte un **mismo contador de cambio**, sin tiempo geométrico. Lo siguiente (Axioma IV) da la regla concreta que pasa de un fotograma al siguiente. Hilo general: **Espacio → celdas → solo tensión → luz, materia y gravedad**; aquí aparece el «reloj común» que hace posible la dinámica.
+Tras el Espacio único (I) y la malla rígida (II), este axioma añade un **contador de cambio compartido**, sin tiempo geométrico. El Axioma IV dará la regla que pasa de un fotograma al siguiente.
 
 ## Enunciado
 
@@ -47,26 +47,20 @@ $$
 
 ## Desarrollo
 
-### Primero en palabras claras
-
-Un pequeño vocabulario, sin fórmulas:
-
-- **Presente Global:** la fotografía completa de todas las celdas en un mismo instante.
-- **Fotograma número τ:** el número de orden de esa fotografía (1, 2, 3…). Es solo un contador.
-- **Tiempo \(t\) de los relojes:** una forma cómoda de medir ese contador en segundos; no es una dimensión.
-- **Reloj lento:** un reloj que, por moverse o por estar bajo gravedad, completa menos ciclos internos entre dos fotogramas.
-
-Las ecuaciones aparecen más abajo y son un esquema; entender la idea no las necesita.
-
-### El argumento, paso a paso
-
-Si el Espacio es la única sustancia (Axioma I), añadir una dimensión temporal que se mezcle con las espaciales **diluye** esa sustancia en un «espacio-tiempo» de cuatro dimensiones. Para mantener la ontología limpia, TUEP prohíbe esa mezcla como entidad fundamental.
+Si el Espacio es la única sustancia (Axioma I), añadir una dimensión temporal que se mezcle con las espaciales diluye esa sustancia en un «espacio-tiempo» de cuatro dimensiones. Para mantener la ontología limpia, TUEP prohíbe esa mezcla como entidad fundamental.
 
 En su lugar postula un **Presente Global**: en cada paso \(\tau\), toda la red tiene un estado definido y compartido, \(\mathcal{C}(\tau)\). No hay «pasado» ni «futuro» físicos que existan como regiones del universo; solo existe el estado actual y la regla que lo actualiza (Axioma IV). El cambio se **cuenta**, no se «recorre».
 
+Vocabulario operativo:
+
+- **Presente Global:** la configuración completa de todas las celdas en un mismo paso.
+- **Contador τ:** el número de orden de esa configuración (1, 2, 3…). Solo indexa.
+- **Tiempo \(t\) de los relojes:** una medida continua aproximada de ese conteo; no es una dimensión.
+- **Reloj lento:** uno que, por movimiento o por gravedad, completa menos ciclos internos entre dos pasos globales.
+
 ### Qué se prohíbe y qué se conserva
 
-- **Prohibición ontológica.** Se rechaza la métrica de Minkowski como «lo que hay». No se prohíbe usarla como **herramienta efectiva** si resulta recuperable.
+- **Prohibición ontológica.** Se rechaza la métrica de Minkowski como «lo que hay». No se prohíbe usarla como herramienta efectiva si resulta recuperable.
 - **Conservación operacional.** Los relojes, las mediciones y los resultados experimentales relativistas son hechos a reproducir. TUEP no discute los datos (dilatación de muones, GPS, etc.), discute su interpretación ontológica.
 - **Parámetro efectivo.** \(t\) queda como una medida continua aproximada del conteo \(\tau\,\Delta\tau\); en la métrica emergente del informe (Eq. 17) \(t\) es «solo un parámetro de conteo continuo efectivo», no una dimensión.
 
@@ -173,6 +167,6 @@ $$
 
 ## Referencias
 
-- Informe científico Espura / TUEP v3, §3 (Axioma III), §11.3 (Eq. 16–17), §12 (dilatación mecánica; Proposición 2), §13, §14.
+- Informe Científico General PureSpace / TUEP, §3 (Axioma III), §11.3 (Eq. 16–17), §12 (dilatación mecánica; Proposición 2), §13, §14.
 - Memoria técnica: `studies/defense/axiomas/III-sin-tiempo/memoria.md`.
 - Shape Dynamics (Barbour et al.); Einstein (1905); ver Apéndice E del informe.

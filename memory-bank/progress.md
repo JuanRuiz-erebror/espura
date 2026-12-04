@@ -1,11 +1,11 @@
-# Progress — Espura
+# Progress — PureSpace
 
 ## Qué funciona
-- [x] Repo `Projects/Espura` con git
+- [x] Repo `Projects/Espura` con git (carpeta histórica; marca pública **PureSpace**)
 - [x] Memory bank completo
 - [x] Informe Científico General Espura/TUEP (`Informe_Cientifico_General_Espura_TUEP.*`; sin nº de versión; rev. 03/12/2026)
 - [x] Borradores v1/v2 en `reports/drafts/`
-- [x] Web pública **Espura** con recorrido didáctico (axiomas, cuantización, luz/gravedad)
+- [x] Web pública **PureSpace** (TUEP ES / TUPS EN) con recorrido didáctico (axiomas, cuantización, luz/gravedad)
 - [x] PDF servible en `web/public/informe-espura-tuep.pdf` (legacy `informe-tuep-v3.1.pdf`)
 - [x] Stubs de simulations/ y studies/
 - [x] README, AGENTS.md, WORKFLOW, .cursorrules
@@ -37,6 +37,7 @@
 - [x] Wiki PDF: fórmulas tipográficas + PDF por apartado + PDF completo ES/EN
 - [x] Wiki física de contraste completa + sin «SpaXium vs TUEP»
 - [x] Pedagogía wiki completa: camino + «La idea simple» (axiomas/apartados ES+EN)
+- [x] Wiki voz ES+EN completa (90 MD): axiomas, 01–12, consenso/contraste/filosofía/SpaXium, índice/glosario — prosa natural, mirada llana; PureSpace + TUEP (ES) / TUPS (EN); HTML rebuild (04/12/2026)
 - [x] Wiki comparación exhaustiva Espura ↔ Modelo Estándar (ES+EN)
 - [x] Wiki correlación Espura ↔ Newton · Planck · Maxwell · Einstein (ES+EN)
 - [x] Wiki: fórmulas largas sin scroll horizontal (columna + zoom KaTeX + ?v= cache-bust)
@@ -69,6 +70,7 @@
 - [x] PDF tipográfico paquete árbitro (`reports/scientific/build_referee_pdfs.py`)
 - [x] Pack outreach comité (`docs/outreach/` + one-pagers ES/EN PDF + enlaces landing)
 - [x] Automatización outreach dry-run (`docs/outreach/automation/`: contacts + prepare/send; sin envío hasta confirmación)
+- [x] Pase anti-gurú copy web+outreach (04/12/2026): hero/candidato/estatus; one-pagers PureSpace; firma/emails; outbox regenerado — sin envío
 - [x] Nota dispersión 3D v1: sin LIV lineal bajo centrosimetría (P1 reforzada)
 - [x] F3 P4/P4b (S_x=0 + cota S_L) y F5 P5/P5b (fase BMV newtoniana)
 - [x] F6 P6–P6c (Lorentz efectivo / χ Kuhn / umbrales SME) — contrato experimental; emergencia aún no teorema
@@ -98,6 +100,10 @@
 - [ ] Pulir suelo bosque / contraste malla Planck en Cascada
 
 ## Pendiente
+- [x] Look sobrio oscuro académico (landing + wiki + sims; malla 2D conservada)
+- [x] Wiki ES: reescritura de claridad (idea simple / en una mirada / menos plantilla IA); HTML rebuild
+- [ ] Wiki EN: mismo pase de voz que ES
+- [ ] Propagar rebrand PureSpace/TUPS a informes PDF y dominio/email si aplica
 - [ ] Push + redeploy Vercel para publicar one-pagers en espura.vercel.app
 - [ ] Envío manual del pack outreach (gmail; no automatizar spam)
 - [ ] Ampliar informe (BN, materia oscura) si se pide

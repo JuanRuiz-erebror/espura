@@ -6,7 +6,7 @@
   <text x="170" y="28" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="13" font-weight="600">c ≡ ℓ_P / Δτ  [geometric cap]</text>
   <g>
     <rect x="50" y="70" width="50" height="50" rx="4" fill="rgba(126,182,201,0.15)" stroke="#7eb6c9"/>
-    <rect x="120" y="70" width="50" height="50" rx="4" fill="rgba(212,163,90,0.2)" stroke="#d4a35a"/>
+    <rect x="120" y="70" width="50" height="50" rx="4" fill="rgba(138,164,181,0.2)" stroke="#d4a35a"/>
     <rect x="190" y="70" width="50" height="50" rx="4" fill="rgba(126,182,201,0.15)" stroke="#7eb6c9"/>
     <rect x="260" y="70" width="50" height="50" rx="4" fill="rgba(126,182,201,0.1)" stroke="#8aa0b4" stroke-dasharray="3 3"/>
   </g>

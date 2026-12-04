@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 210" role="img" aria-hidden="true">
+  <title>Classical ether vs Space-substance</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
+  <text x="260" y="26" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="14" font-weight="600">Classical ether ≠ TUPS Space-substance</text>
+
+  <rect x="18" y="48" width="220" height="120" rx="8" fill="rgba(232,90,154,0.07)" stroke="#e85a9a"/>
+  <text x="128" y="74" text-anchor="middle" fill="#e85a9a" font-family="system-ui,sans-serif" font-size="13" font-weight="600">ether (19th c.)</text>
+  <text x="128" y="100" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="12">medium in the void</text>
+  <text x="128" y="122" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="12">rigid preferred frame</text>
+  <text x="128" y="148" text-anchor="middle" fill="#e85a9a" font-family="system-ui,sans-serif" font-size="12">ruled out (MM + SR)</text>
+
+  <path d="M250 108 L278 108" stroke="#8aa0b4" stroke-width="2"/>
+  <path d="M272 100 L284 108 L272 116" fill="#8aa0b4"/>
+
+  <rect x="298" y="48" width="204" height="120" rx="8" fill="rgba(212,163,90,0.08)" stroke="#d4a35a"/>
+  <text x="400" y="74" text-anchor="middle" fill="#d4a35a" font-family="system-ui,sans-serif" font-size="13" font-weight="600">Space-substance</text>
+  <text x="400" y="100" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="12">no separate “void”</text>
+  <text x="400" y="122" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="12">the mesh is the medium</text>
+  <text x="400" y="148" text-anchor="middle" fill="#7eb6c9" font-family="system-ui,sans-serif" font-size="12">hypothesis · F1/F6 open</text>
+
+  <text x="260" y="192" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="12">shared “medium” intuition · different ontology and risks</text>
+</svg>

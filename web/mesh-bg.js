@@ -122,8 +122,8 @@
       ctx.lineTo(p2.x, p2.y);
       ctx.closePath();
       ctx.fillStyle = warm
-        ? `rgba(212, 163, 90, ${a * 0.9})`
-        : `rgba(126, 182, 201, ${a})`;
+        ? `rgba(196, 160, 106, ${a * 0.8})`
+        : `rgba(111, 147, 166, ${a})`;
       ctx.fill();
     }
 
@@ -138,8 +138,8 @@
       const ten = tensionAt(mx, my, t);
       const alpha = 0.14 + ten * 0.42;
       ctx.strokeStyle = ten > 0.62
-        ? `rgba(212, 163, 90, ${alpha})`
-        : `rgba(180, 210, 230, ${alpha})`;
+        ? `rgba(196, 160, 106, ${alpha})`
+        : `rgba(160, 185, 205, ${alpha})`;
       ctx.beginPath();
       ctx.moveTo(a.x, a.y);
       ctx.lineTo(b.x, b.y);

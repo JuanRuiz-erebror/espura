@@ -10,31 +10,30 @@ demo: null
 
 # 02 · Cuantización de área y volumen
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
 
 ## La idea simple
 
-En el apartado anterior tenemos el ladrillo y la malla: una forma. Ahora preguntamos por el **tamaño**. ¿Puede una cara de una celda tener cualquier área, o solo ciertos valores permitidos? La propuesta es que solo ciertos valores, como una escalera: puedes estar en el peldaño 1, el 2 o el 3, pero no en el 2,37. Cada cara tiene un «peldaño» (un número $j$), y a cada peldaño le corresponde un área concreta, siempre múltiplo de un tamaño mínimo diminuto, del orden de la longitud de Planck al cuadrado.
+Ya tenemos el ladrillo y la malla: la forma. Ahora toca el **tamaño**. ¿Puede una cara tener cualquier área, o solo ciertos valores? La propuesta es una escalera: peldaño 1, 2 o 3, pero no el 2,37. Cada cara lleva un «nivel» y a cada nivel le corresponde un área concreta, siempre múltiplo de un mínimo diminuto — del orden de la longitud de Planck al cuadrado.
 
-Esta escalera no la inventa Espura: la **toma prestada** de la gravedad cuántica de lazos, que obtiene una fórmula de la misma forma. Aquí se usa como **analogía de trabajo**, no como identidad: no decimos que la red de Espura *sea* una red de espín ni que herede los resultados de esa teoría. Solo aprovechamos su lenguaje para hablar de «niveles de excitación» por cara. El contraste verificado con LQG, Regge/CDT y el riesgo de red rígida está en [Tetraedros en gravedad cuántica](tetraedros-gravedad-cuantica.html).
+Esa escalera no la inventa PureSpace: la **toma prestada** de la gravedad cuántica de lazos, que llega a una fórmula de la misma forma. Aquí es **analogía de trabajo**, no identidad: no decimos que la red de TUEP *sea* una red de espín ni que herede sus resultados. Solo usamos ese lenguaje para hablar de niveles de excitación por cara. El contraste con LQG, Regge/CDT y el riesgo de red rígida está en [Tetraedros en gravedad cuántica](tetraedros-gravedad-cuantica.html).
 
-Y una imagen para el interior de la celda: no es una caja vacía llena de nada, es **Espacio mismo con más o menos tensión**. Si todas las caras están en el peldaño cero, la celda está «en reposo»: no hay extensión excitada. Los números de este apartado dan la escala; no son todavía una medición ni una predicción contrastada.
+El interior de la celda no es una caja vacía: es **Espacio con más o menos tensión**. Si todas las caras están en el peldaño cero, la celda está en reposo: no hay extensión excitada. Los números de este apartado fijan la escala; aún no son una medición ni una predicción contrastada.
 
 ## En una mirada
 
-- **Idea:** cada cara tiene un número cuántico $j_f\in\{0,\tfrac12,1,\tfrac32,\dots\}$ y un área discreta $A(j)=8\pi\gamma\,\ell_P^{2}\sqrt{j(j+1)}$.
-- **Origen:** misma forma que el espectro de área de la gravedad cuántica de lazos (LQG); en TUEP es **analogía operativa, no identidad**.
-- **Parámetro libre:** $\gamma$ (tipo Barbero–Immirzi). En LQG suele tomarse $\gamma\approx0{,}2375$; en TUEP **queda por fijar**.
-- **Volumen:** forma análoga (esquemática); en baja excitación es del orden $\ell_P^3$, con $V_0=\ell_P^3/12$ según el apartado 01.
-- **Lectura TUEP:** el interior de la celda es Espacio tensado, no caja vacía; con todos los $j_f=0$ no hay excitación local.
+- Cada cara de la red solo puede estar en **ciertos niveles** de área, no en cualquier valor continuo.
+- La forma de esa escalera se **toma prestada** de la gravedad cuántica de lazos; en TUEP es analogía, no la misma teoría.
+- Hay un **parámetro libre** (el que en esa literatura se llama tipo Barbero–Immirzi); aquí todavía no está fijado.
+- El volumen sigue una idea parecida: a baja excitación es del orden del volumen mínimo del apartado 01.
+- El interior de la celda es Espacio tensado, no un recipiente vacío; sin excitación en las caras, no hay «extensión» local manifiesta.
 
 ## Dónde encaja en el camino
 
-Viene justo después del **01**: allí fijamos la forma rígida del ladrillo; aquí le damos **escala discreta** a sus caras y a su volumen. Seguimos en el terreno de «cómo está hecho el tablero», sin movimiento todavía.
+Viene justo después del **01**: allí la forma rígida del ladrillo; aquí la **escala discreta** de caras y volumen. Seguimos en «cómo está hecho el tablero», sin movimiento todavía.
 
-Lo que prepara: el **03** necesita una medida de cuánta tensión cabe en cada cara para escribir la regla de actualización de la red. Los «niveles por cara» de este apartado son el vocabulario que esa dinámica usará.
+Lo que prepara: el **03** necesita medir cuánta tensión cabe en cada cara para escribir la regla de la red. Los niveles por cara de este apartado son el vocabulario de esa dinámica.
 
-Hilo del camino: 01 geometría de celdas → **02 área/volumen cuantizados** → 03 dinámica de tensión → 04 ondas de luz → 05 nudos de materia → 06 ecuación maestra $E=\mathcal T c^2$.
 
 ## Desarrollo
 
@@ -84,7 +83,7 @@ El informe v3 §5.1 escribe «$A_{\min}\sim5\times10^{-70}\,\mathrm{m}^2$». Tom
 
 En LQG el operador de área sobre una superficie atravesada por enlaces con espines $j_i$ tiene espectro $A=8\pi\gamma\ell_P^2\sum_i\sqrt{j_i(j_i+1)}$ (resultado de la cuantización canónica, con sus supuestos propios). TUEP toma **solo la forma matemática** para una cara. Las diferencias de fondo:
 
-| Aspecto | LQG | TUEP (Espura) |
+| Aspecto | LQG | TUEP (PureSpace) |
 |---|---|---|
 | Estatus del espacio | Geometría **cuántica** dinámica (red de espín, estados de superposición) | Red **rígida** de disfenoides; dinámica = tensión/distensión |
 | Dónde viven los $j$ | Etiquetas de aristas de una red de espín (estados de la gravedad) | Etiquetas de **caras** de una teselación fija |

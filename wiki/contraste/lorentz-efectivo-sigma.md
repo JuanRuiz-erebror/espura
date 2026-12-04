@@ -9,19 +9,21 @@ demo: tension
 
 # Lorentz efectivo + σ · ruta de coherencia
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica. Esta ficha fija el **programa** que conecta red de disfenoides, isotropía efectiva y unificación por tensión; no afirma que Lorentz ni el Modelo Estándar estén demostrados desde TUEP.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica. Esta ficha fija el **programa** que conecta red de disfenoides, isotropía efectiva y unificación por tensión; no afirma que Lorentz ni el Modelo Estándar estén demostrados desde TUEP.
 
 ## La idea simple
 
-La red fija de Espura **elige** un marco. La relatividad observada exige que ese marco no se note. La salida coherente no es fingir que el panal es isótropo «porque hay tetraedros en todas direcciones» (eso es falso: es un cristal), sino mostrar que, a longitudes mucho mayores que la celda, la dinámica de tensión se comporta como un medio efectivo con una sola $c$ y sin eje de laboratorio detectable — mientras las cuatro fuerzas son **patrones locales** de la misma tensión, no cuatro vacíos distintos.
+La red fija de PureSpace **elige** un marco. La relatividad observada exige que ese marco no se note. La salida coherente no es fingir que el panal es isótropo «porque hay tetraedros en todas direcciones» (eso es falso: es un cristal), sino mostrar que, a longitudes mucho mayores que la celda, la dinámica de tensión se comporta como un medio efectivo con una sola $c$ y sin eje de laboratorio detectable — mientras las cuatro fuerzas son **patrones locales** de la misma tensión, no cuatro vacíos distintos.
+
+![Capas Lorentz sobre la red](../../web/img/illustrations/eq-lorentz-layers.svg)
 
 ## En una mirada
 
-- **Homogeneidad ≠ isotropía:** la malla BCC/Kuhn es homogénea; a escala $\ell_P$ sigue teniendo ejes preferentes.
-- **Lema (centrosimetría):** con $W(\mathbf{d})=W(-\mathbf{d})$ no hay LIV **lineal**; solo correcciones pares $\sim(k\ell_P)^{2}$ y anisotropía cuártica.
-- **P6:** residual Lorentz $\varepsilon_L\lesssim A_L(\ell_P/\lambda)^{2}$; contrato vía F1 + SME (no «$c$ de ida» ingenua).
-- **Unificación:** cuatro regímenes de $\sigma_{ij}$ sobre un **vacío** que debe permanecer isótropo; los defectos/ondas rompen isotropía solo localmente.
-- **Estatus:** lemas parciales + programa; emergencia 3D completa y ME cuantitativo **abiertos**.
+- Homogeneidad no es isotropía: la malla es homogénea, pero a escala de celda sigue teniendo ejes preferentes.
+- Con centrosimetría no hay violación lineal de Lorentz; solo correcciones pares y anisotropía de orden superior.
+- El residual Lorentz debe caer como el cuadrado de (celda / longitud de onda); el contrato pasa por F1 y SME.
+- Las cuatro fuerzas serían regímenes locales de tensión sobre un vacío que debe permanecer isótropo.
+- Estatus: lemas parciales y un programa; la emergencia 3D completa y el ME cuantitativo siguen abiertos.
 
 ## Dónde encaja en el camino
 
@@ -29,14 +31,14 @@ Tras [07 · Unificación](07-unificacion-fuerzas.html), [09 · Dilatación](09-d
 
 ## Desarrollo
 
-### 1. Dos preguntas, una red
+### 1. Lorentz y unificación sobre la misma red
 
 | Pregunta | Respuesta TUEP (hipótesis) |
 |----------|----------------------------|
 | ¿Cómo no rompe Lorentz una red fija? | Lorentz **efectivo** a $\lambda\gg\ell_P$; marco ontológico oculto bajo cotas |
 | ¿Cómo unifican las fuerzas? | Mismos disfenoides; distintos **regímenes** de $\sigma_{ij}$ |
 
-La coherencia exige que (1) el vacío homogéneo no elija eje de lab, y (2) las fuerzas sean excitaciones/defectos sobre ese vacío — no propiedades anisótropas del vacío mismo.
+La coherencia exige que el vacío homogéneo no elija eje de laboratorio, y que las fuerzas sean excitaciones o defectos sobre ese vacío — no propiedades anisótropas del vacío mismo.
 
 ### 2. Capas
 
@@ -112,6 +114,8 @@ $$
 | SME / LIV | Lenguaje de cotas para F1/F6; P6b |
 | LQG / CDT | Evitan cristal rígido; TUEP asume el riesgo y exige emergencia |
 | ME gauge | Unificación TUEP = organización por $\sigma$; **no** ME derivado |
+
+![Cristal rígido vs isotropía emergente](../../web/img/illustrations/eq-crystal-lorentz.svg)
 
 ## Falsabilidad y riesgos
 

@@ -10,13 +10,15 @@ fig: ../img/illustrations/ph-layers.svg
 
 # Filosofía · Sustancia única
 
-> Estatus: hipótesis formalizada (Espura / TUEP). Esta ficha es **ontología** — una forma de pensar qué hay —, no una demostración de laboratorio.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). Esta ficha es **ontología** — una forma de pensar qué hay —, no una demostración de laboratorio.
 
 ## La idea simple
 
 Imagina el mar. Hay olas, espuma, remolinos, corrientes. Ninguna de esas cosas es «otra sustancia» aparte del agua: son maneras en que el agua está. La pregunta filosófica de TUEP es la misma, aplicada al universo entero: **¿y si solo hubiera Espacio?** Luz, materia y gravedad no serían actores puestos sobre un escenario vacío; serían el propio Espacio, tensado de distintas formas.
 
 Eso cambia el sentido de la palabra «ser». No preguntamos primero *qué objetos hay en el espacio*, sino *qué formas puede adoptar el Espacio*. Es monismo: una sola sustancia, muchas figuras. El detalle geométrico vive en el [Axioma I](../axiomas/I-sustancialidad.md); aquí importa la intuición.
+
+![Espacio = única sustancia](../../web/img/illustrations/idea-1.svg)
 
 ## En una mirada
 
@@ -50,7 +52,7 @@ Una ontología elegante puede ser falsa. La belleza no cuenta como prueba.
 
 Si un fenómeno exigiera, de forma ineludible, una entidad que *no* pueda pensarse como forma del Espacio, el monismo de TUEP quedaría en entredicho — aunque el resto del formalismo siguiera en pie. La filosofía aquí no es ornamento: marca un límite de sentido.
 
-## Contraste (en palabras)
+## Contraste
 
 La física aceptada describe muy bien *cómo* se comportan campos y partículas; suele dejar abierto *de qué están hechos* en último término. TUEP apuesta por una respuesta: solo Espacio. SpaXium aporta intuición; el formalismo propio es TUEP. Ninguna de esas lecturas debe confundirse con un hecho ya medido.
 

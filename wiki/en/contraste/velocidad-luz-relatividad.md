@@ -1,22 +1,26 @@
 ---
 id: ct-c
-title: "c and relativity (measured vs TUEP)"
+title: "c and relativity (measured vs TUPS)"
 status: complete
 group: contraste
 report: "§3, §12, §14"
 demo: wave
 ---
 
-# $c$ and relativity (measured vs TUEP)
+# $c$ and relativity (measured vs TUPS)
 
-> Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation.
+> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation.
+
+## The simple idea
+
+In accepted physics, $c$ is invariant: it defines the metre, limits signalling and appears in special relativity and in gravitational waves. TUPS **defines** $c$ as the network’s maximum rate — at most one cell per cycle. Taking the measured $c$ yields the cycle interval from the Planck length: that is a definition, not an independent prediction. The dispute is not the number; it is the ontology.
 
 ## At a glance
 
-- In accepted physics, $c=299\,792\,458$ m/s is **definitional** for the metre and appears as the invariant of special relativity (SR) and as the speed of gravitational waves in GR (within bounds).
-- TUEP **defines** $c\equiv\ell_P/\Delta\tau$: the network’s maximum rate (Axiom V). Taking the measured $c$ yields $\Delta\tau=\ell_P/c$ (Planck time): that is a **definition**, not an independent prediction.
-- Observed relativity (dilation, isotropy, no signalling >$c$) must be recovered as an **effective limit** of network dynamics (section 09; F1/F6).
-- Consistency: TUEP does not compete with the numerical value of $c$; it competes on **ontology** (metric invariant vs cell-hop bound?).
+- In consensus physics, $c$ is invariant and definitional for the metre.
+- In TUPS, $c$ is the network hop cap (Axiom V).
+- Dilation, isotropy and no signalling >$c$ must emerge from the dynamics (section 09; F1/F6).
+- PureSpace does not compete with the numerical value of $c$; it competes on the reading of what $c$ is.
 
 ## Development
 
@@ -28,23 +32,23 @@ demo: wave
 | SR | Lorentz transformations; $E^2=(pc)^2+m^2c^4$ |
 | Signalling | No information channel exceeds $c$ |
 
-### 2. Definitions (TUEP)
+### 2. Definitions (TUPS)
 
-| Symbol | Espura / TUEP hypothesis |
-|--------|--------------------------|
+| Symbol | PureSpace / TUPS hypothesis |
+|--------|-----------------------------|
 | $\ell_P$ | Cell scale (Planck length as disphenoid size) |
 | $\Delta\tau$ | Duration of one global update cycle |
 | $c$ | $c\equiv\ell_P/\Delta\tau$: at most **one cell per cycle** |
 | $\tau$ | Integer counter of the Global Present (Axioms III–IV); not a dimension $t$ |
 
-### 3. How the gap is closed
+### 3. Observed relativity and a fixed lattice
 
-The gap would be: “a fixed lattice breaks Lorentz”. Espura answers in two layers:
+The natural objection is: “a fixed lattice breaks Lorentz”. PureSpace answers in two layers:
 
-1. **Effective kinematics:** at $\lambda\gg\ell_P$, the network must look isotropic with a unique $c$ (F1); dilation is read as stress dynamics (section 09), not as a fundamental “proper time”.
-2. **No signalling:** Axiom V forbids hops >1 cell/cycle ⇒ hard bound $c$ for $\sigma_{ij}$ perturbations.
+1. **Effective kinematics.** At lengths much larger than the cell, the network must look isotropic with a unique $c$ (F1); dilation is read as stress dynamics (section 09), not as a fundamental “proper time”.
+2. **No signalling.** Axiom V forbids hops of more than one cell per cycle: a hard $c$ bound for $\sigma_{ij}$ perturbations.
 
-**Partial justifications (2026-12):** parity lemma under centrosymmetry (no linear LIV); P6 contract $\varepsilon_L\lesssim A_L(\ell_P/\lambda)^{2}$; Prop. 2 as a symptom of a sine-Gordon-like continuum. Honeycomb homogeneity does **not** imply continuous isotropy. Full program: [effective Lorentz + $\sigma$](lorentz-efectivo-sigma.html).
+**Partial justifications (2026-12):** parity lemma under centrosymmetry (no linear LIV); P6 contract $\varepsilon_L\lesssim A_L(\ell_P/\lambda)^{2}$; Prop. 2 as a symptom of a sine-Gordon-like continuum. Honeycomb homogeneity does **not** imply continuous isotropy. Full programme: [effective Lorentz + $\sigma$](lorentz-efectivo-sigma.html).
 
 Still open: full derivation of the Lorentz group from the **3D** network; geometric $A_L$; operational F6 via F1+SME (not a naive one-way $c$).
 
@@ -61,6 +65,8 @@ $$
 
 *At most 1 cell per cycle Δτ.*
 
+**Energy–momentum relation (consensus; TUPS must recover it in the limit):**
+
 $$
 E^{2}=(pc)^{2}+m^{2}c^{4}
 $$
@@ -68,6 +74,8 @@ $$
 ![Rest / effective relativistic limit](../../../web/img/illustrations/eq-master-rest.en.svg)
 
 *If 𝒯 ≡ m at rest, E=mc² is recovered as an operational reading.*
+
+**Lattice dispersion (report Eq. 7, 1D sketch):**
 
 $$
 \omega(k)=\frac{2c}{\ell_P}\left|\sin\frac{k\ell_P}{2}\right|
@@ -79,14 +87,14 @@ $$
 
 *Computed curve: v_g/c = cos(k ℓ_P/2).*
 
-## Contrast with the accepted
+## Contrast with accepted physics
 
 | Line | Honest relation |
 |------|-----------------|
-| Value of $c$ | Consensus; TUEP **adopts** it, does not predict it |
-| SR / Lorentz | Kinematic consensus; TUEP must emerge it (open) |
+| Value of $c$ | Consensus; TUPS **adopts** it, does not predict it |
+| SR / Lorentz | Kinematic consensus; TUPS must emerge it (open) |
 | GW speed (LIGO) | Compatible with EM $c$ within bounds |
-| TUEP | Network ontology; F1/F6 risk if the frame cannot be hidden |
+| TUPS | Network ontology; F1/F6 risk if the frame cannot be hidden |
 
 ## Falsifiability and risks
 

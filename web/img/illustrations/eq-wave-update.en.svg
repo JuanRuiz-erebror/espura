@@ -5,7 +5,7 @@
   <text x="160" y="24" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="12" font-weight="600">ψᵢ(τ+1) = 2ψᵢ − ψᵢ(τ−1) + Σ(ψⱼ−ψᵢ)</text>
   <g>
     <circle cx="80" cy="90" r="16" fill="rgba(126,182,201,0.15)" stroke="#7eb6c9"/><text x="80" y="94" text-anchor="middle" fill="#7eb6c9" font-size="11" font-family="system-ui,sans-serif">τ−1</text>
-    <circle cx="160" cy="90" r="16" fill="rgba(212,163,90,0.2)" stroke="#d4a35a"/><text x="160" y="94" text-anchor="middle" fill="#d4a35a" font-size="11" font-family="system-ui,sans-serif">τ</text>
+    <circle cx="160" cy="90" r="16" fill="rgba(138,164,181,0.2)" stroke="#d4a35a"/><text x="160" y="94" text-anchor="middle" fill="#d4a35a" font-size="11" font-family="system-ui,sans-serif">τ</text>
     <circle cx="240" cy="90" r="16" fill="rgba(126,182,201,0.2)" stroke="#7eb6c9"/><text x="240" y="94" text-anchor="middle" fill="#7eb6c9" font-size="11" font-family="system-ui,sans-serif">τ+1</text>
   </g>
   <path d="M100 90 L140 90" stroke="#8aa0b4" stroke-width="1.4" marker-end="url(#arr)"/>

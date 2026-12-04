@@ -1,5 +1,5 @@
-f#!/usr/bin/env python3
-"""Genera PDF A4 de los one-pagers Espura / TUEP (Chrome headless).
+#!/usr/bin/env python3
+"""Genera PDF A4 de los one-pagers PureSpace / TUEP·TUPS (Chrome headless).
 
 Uso (desde la raíz del repo):
   python3 docs/outreach/build_one_pagers.py
@@ -38,10 +38,14 @@ def find_chrome() -> str:
 def html_to_pdf(chrome: str, html: Path, pdf: Path) -> None:
     pdf.parent.mkdir(parents=True, exist_ok=True)
     url = html.resolve().as_uri()
+    user_data = Path("/tmp") / f"purespace-chrome-pdf-{pdf.stem}"
+    user_data.mkdir(parents=True, exist_ok=True)
     cmd = [
         chrome,
         "--headless=new",
         "--disable-gpu",
+        "--no-sandbox",
+        f"--user-data-dir={user_data}",
         "--allow-file-access-from-files",
         "--no-pdf-header-footer",
         f"--print-to-pdf={pdf}",

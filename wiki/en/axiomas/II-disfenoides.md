@@ -9,36 +9,36 @@ demo: mesh
 
 # Axiom II · Rigid Disphenoids
 
-> Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation. The **geometric** realizability of the tessellation is demonstrated; its **physical** viability is not.
+> Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation. The **geometric** realizability of the tessellation is demonstrated; its **physical** viability is not.
 
 ## The simple idea
 
-If Space is a single substance, does it have a "grain"? Think of a wall of identical bricks: from afar it is a smooth surface, up close you see the pieces. TUEP proposes that, at a tiny scale (the Planck scale), Space is made of **identical** pieces called **disphenoids**: small blocks with four triangular faces that fit face to face and edge to edge, filling all of space.
+If Space is a single substance, does it have grain? From afar a wall looks smooth; up close you see the bricks. TUPS proposes that, at the Planck scale, Space is made of identical pieces — **disphenoids**: blocks with four triangular faces that fit face to face and edge to edge.
 
-The most important point is that **the pieces neither move nor deform**. The mesh is like a wall whose bricks are welded in place. What changes is how "tight" or "relaxed" the faces and edges are. It is like the wave that a crowd makes in a stadium: nobody leaves their seat to travel, and yet the wave runs around the whole stand.
+The decisive point: **the pieces neither move nor deform**. They stay fixed. What changes is how tight or relaxed the faces and edges are — like the wave a crowd makes in a stadium: nobody leaves their seat, and yet the wave runs around the stand.
 
-This separates two things: the **support**, which is fixed, and the **content**, which is the tension that keeps changing on it. Almost everything that follows (light, matter, gravity) is a story about how that tension is distributed.
+That separates the **support** (fixed) from the **content** (the tension that changes). Light, matter and gravity will later be stories about that tension.
 
 ## At a glance
 
-- Space is made of **identical pieces** (disphenoids) that fit together.
-- The pieces are **fixed**: the mesh does not stretch or move.
-- What changes is the **tension** (tighter, more relaxed) on faces and edges.
-- It answers "what bricks is Space built from?".
-- It is demonstrated that these pieces **fit geometrically**; that nature actually works this way is not demonstrated.
+- Space would be made of **identical pieces** (disphenoids) that fit together.
+- Those pieces are **fixed**: the mesh does not stretch or move.
+- What changes is the **tension** on faces and edges (tighter / more relaxed).
+- It answers: what bricks is Space built from?
+- It is shown that these pieces **fit in Euclidean geometry**; that nature works this way is **not** shown.
 
 ## Where it sits on the path
 
-From Axiom I you already know that everything is Space. This axiom adds the **structure**: Space is made of rigid, identical cells. What follows (Axioms III and IV) explains how that mesh changes without needing a geometric "time". Remember the thread: **Space → cells → tension only → light, matter and gravity**; here we are at the "cells" step.
+Axiom I said that everything is Space. Here the structure is added: rigid, identical cells. The following axioms explain how that mesh changes without treating time as one more physical dimension.
 
 ## Statement
 
 At the Planck scale, Space is partitioned into identical cells shaped as tetragonal disphenoids, coupled face to face and edge to edge. The vertices are geometrically fixed: there is no stretching or contraction of the mesh.
 
-**Formulation** (report v3, §3). Rigid monohedral tessellation of \(\mathcal{E}^3\) by tetragonal disphenoids of scale \(l_P\simeq1{,}616\times10^{-35}\,\mathrm{m}\), with
+**Formulation** (report, §3). Rigid monohedral tessellation of \(\mathcal{E}^3\) by tetragonal disphenoids of scale \(l_P\simeq1{,}616\times10^{-35}\,\mathrm{m}\), with
 
 $$
-\dot{\mathbf{x}}_v = 0\quad\forall\,\text{vértice } v.
+\dot{\mathbf{x}}_v = 0\quad\forall\,\text{vertex } v.
 $$
 
 ![Rigid mesh: fixed vertices](../../../web/img/illustrations/ax-2.en.svg)
@@ -47,24 +47,14 @@ $$
 
 ## Development
 
-### First, in plain words
-
-Three ideas to keep before any geometry:
-
-- **Identical pieces that fit together:** a single type of brick, repeated, filling everything.
-- **Fixed mesh:** the vertices do not move; this is the golden rule of the project's simulations.
-- **Tension on the mesh:** what "happens" in the universe is the change of tension on faces and edges, not the movement of the pieces.
-
-The `mesh` demo in the simulation console shows exactly this. The angles and the honeycomb vocabulary appear further down; on a first read you can skip them.
-
-### The argument, step by step
-
-Axiom I says that Space is the only substance. To speak of tensions, volumes and propagation at the minimal scale, a **structure** is needed: a set of identical elementary pieces that couple to one another. TUEP chooses the **tetragonal disphenoid**: a polyhedron with 4 vertices, 6 edges and 4 congruent triangular faces. It is the minimal 3-simplex (the smallest number of vertices and faces that encloses a volume).
+To speak of tensions and propagation at the minimal scale, a structure is needed: identical elementary pieces coupled to one another. TUPS chooses the **tetragonal disphenoid** (four vertices, six edges, four triangular faces). It is the simplest piece that encloses volume in three dimensions.
 
 Two central ideas:
 
-1. **Closed tessellation.** Every interior face belongs to exactly two cells; tension passes from one cell to the other through the shared face. It never crosses "nothing".
-2. **Rigidity.** The mesh neither stretches nor compresses. The dynamics is a **tension field on a fixed mesh**: a wave is a cascade of (+)↔(−) activation of faces and edges, not a displacement of vertices. The "shear" of Axiom VI is an anisotropic tension pattern on fixed geometry.
+1. **Closed tessellation.** Every interior face belongs to exactly two cells; tension passes from one to the other through that shared face, never through “nothing”.
+2. **Rigidity.** The mesh does not stretch. A wave is a relay of tension (+) / distension (−) among neighbours, not a displacement of vertices. The `mesh` demo in the console shows that fixed lattice.
+
+The angles and honeycomb vocabulary come below; on a first reading you can skip them.
 
 ### Why not a regular tetrahedron
 
@@ -85,7 +75,7 @@ Five fit around an edge: \(5\theta\approx352{,}6439^\circ\neq360^\circ\), with d
 According to the report (Definition 1 and §4.2), the tetragonal disphenoid admits a realization with edges in proportion
 
 $$
-a:a:b,\qquad b=a\sqrt{2}\quad(\text{forma de Kuhn}),
+a:a:b,\qquad b=a\sqrt{2}\quad(\text{Kuhn form}),
 $$
 
 ![Rigid-lattice sketch](../../../web/img/illustrations/ax-2.en.svg)
@@ -118,16 +108,16 @@ with cells centred at points of \(\Lambda\) and vertices on the appropriate dual
 
 ### Associated quantization
 
-Each face \(f\) carries a quantum number \(j_f\) and the cell contributes a discrete volume. TUEP borrows the spectral structure of LQG as an **operational analogy** (it does not ontologically identify its lattice with LQG): see §5 of the report and the formulas section. The interior of the disphenoid does **not** contain another substance: it is Space in a state of tension. With \(j_f=0\) on all faces there is no locally excited extension: the disphenoid is the quantum of volume, not a hollow box.
+Each face \(f\) carries a quantum number \(j_f\) and the cell contributes a discrete volume. TUPS borrows the spectral structure of LQG as an **operational analogy** (it does not ontologically identify its lattice with LQG): see §5 of the report and the formulas section. The interior of the disphenoid does **not** contain another substance: it is Space in a state of tension. With \(j_f=0\) on all faces there is no locally excited extension: the disphenoid is the quantum of volume, not a hollow box.
 
 ### Fit within the system
 
 | Rests on | Serves for |
-|-------------|------------|
+|----------|------------|
 | Axiom I (single substance) | Tension dynamics (IV), \(c\) (V), tensor \(\sigma_{ij}\) (VI), simulations |
 | 3D geometry | All thematic sections |
 
-In the project's simulations the mesh is always rigid and the field lives as a state on it; at atomic scale the cells may be hidden visually, but the field remains on the fixed lattice.
+In the project’s simulations the mesh is always rigid and the field lives as a state on it; at atomic scale the cells may be hidden visually, but the field remains on the fixed lattice.
 
 ## Formulas
 
@@ -161,7 +151,7 @@ Rigidity: \(\dot{\mathbf{x}}_v=0\). The dynamics is described with \(\psi_i(\tau
 
 ## Figure
 
-![Disfenoides acoplados cara–cara; la malla es rígida y solo cambia la tensión](../../../web/img/illustrations/ax-2.svg)
+![Disphenoids coupled face to face; the mesh is rigid and only tension changes](../../../web/img/illustrations/ax-2.en.svg)
 
 *Didactic sketch. The `mesh` demo in the simulation console shows the rigid mesh with a field on it.*
 
@@ -169,7 +159,7 @@ Rigidity: \(\dot{\mathbf{x}}_v=0\). The dynamics is described with \(\psi_i(\tau
 ## Contrast with accepted physics
 
 | Line | Honest relationship |
-|-------|------------------|
+|------|---------------------|
 | Tetrahedral–octahedral honeycomb | Fills space, but uses two pieces: it fails monohedrality. |
 | Honeycomb of regular tetrahedra | Does not exist (dihedral deficit \(\approx7{,}356^\circ\)). |
 | LQG (spin networks, quantized area and volume) | It also quantizes geometry; the ontology is different (here the mesh is rigid and the dynamics is tension on it). \(A(j)\), \(V\) are borrowed. |
@@ -182,13 +172,13 @@ Rigidity: \(\dot{\mathbf{x}}_v=0\). The dynamics is described with \(\psi_i(\tau
 - **Physical viability:** depends on F1 (isotropy of \(c\)), F3 (Holometer / holographic noise: no simple detectable pixelation) and F6 (possible rest frame of the lattice). A fixed lattice may introduce privileged directions.
 - **Open work:**
   - Fix the exact disphenoid variant for numerical calculations.
-  - Demonstrate effective isotropy of light on that lattice, and quantify the residual anisotropy.
+  - Demonstrate effective isotropy of light on that lattice, and quantify residual anisotropy.
   - Fix \(\gamma\) and the normalization of \(V_0\).
 - **Failure:** if it is shown that no dynamics on this lattice can reproduce the observed isotropy without fine-tuning, the axiom loses physical value and remains a pedagogical analogy.
 
 ## References
 
-- Espura / TUEP scientific report v3, §3 (Axiom II), §4 (geometric proof; Theorems 1–2; Eq. 2), §5 (Eq. 3–4), §14.
+- PureSpace / TUPS Scientific General Report, §3 (Axiom II), §4 (geometric proof; Theorems 1–2), §5, §14.
 - Technical memorandum: `studies/defense/axiomas/II-disfenoides/memoria.md`.
 - Honeycomb literature: tetragonal disphenoid honeycomb (isohedral); Sommerville / Hill; Kuhn tetrahedra (orthoschemes).
 - LQG: area and volume operators (references in Appendix E of the report).

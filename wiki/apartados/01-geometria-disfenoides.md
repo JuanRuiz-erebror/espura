@@ -10,32 +10,31 @@ demo: mesh
 
 # 01 · Geometría del disfenoides
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.
 
 ## La idea simple
 
-Imagina que quieres embaldosar el suelo, pero en tres dimensiones: llenar una habitación entera con bloques idénticos, sin dejar rendijas y sin que dos bloques se pisen. La pregunta de este apartado es muy concreta: **¿qué forma de bloque sirve?** La respuesta intuitiva (la pirámide de cuatro caras perfectamente iguales) parece la candidata obvia, pero al apilarla alrededor de una arista siempre queda una pequeña rendija. Es como intentar cerrar un abanico de cinco gajos cuando necesitas un poco más.
+Imagina embaldosar no un suelo, sino una habitación entera: bloques idénticos, sin rendijas y sin que dos se pisen. ¿Qué forma sirve? La pirámide de cuatro caras iguales parece la respuesta obvia, pero al apilar cinco alrededor de una arista siempre queda un hueco pequeño: como cerrar un abanico al que le falta un gajo.
 
-Existe, sin embargo, un bloque de cuatro caras que sí encaja exactamente: el **disfenoides tetragonal**. Sus caras son cuatro triángulos iguales entre sí (isósceles, algo «achatados»), y los ángulos entre caras valen justo lo necesario para sumar una vuelta completa alrededor de cada arista. Es la pieza con la que Espura propone pensar el Espacio: una malla de celdas todas iguales, pegadas cara con cara y arista con arista.
+Hay otra pieza de cuatro caras que sí encaja: el **disfenoides tetragonal**. Sus caras son cuatro triángulos iguales (isósceles, un poco «achatados») y los ángulos entre caras suman justo una vuelta completa en cada arista. PureSpace / TUEP propone pensar el Espacio como una malla de esas celdas, pegadas cara con cara y arista con arista.
 
-Lo más importante para el resto del camino: esa malla es **rígida**. Los vértices no se mueven nunca. Lo que cambia con el tiempo no es la forma de la red, sino cuán «tensas» o «distendidas» están sus celdas, como una trama de cuerda fija sobre la que se propagan temblores. Aquí solo hacemos geometría elemental, que puedes comprobar con lápiz y papel. Que la naturaleza use de verdad esta red a escala de Planck es una **hipótesis**, sin respaldo empírico.
+Lo decisivo para lo que sigue: la malla es **rígida**. Los vértices no se mueven. Lo que cambia no es la forma de la red, sino cuán tensa o distendida está cada celda — como una trama de cuerda fija por la que pasan temblores. Aquí solo hay geometría elemental, comprobable con lápiz y papel. Que la naturaleza use esta red a escala de Planck es una **hipótesis**, sin respaldo empírico.
 
 ## En una mirada
 
-- **Problema:** hallar un único bloque que llene el espacio euclidiano sin rendijas ni solapes.
-- **Lo que no sirve:** el tetraedro regular. Cinco copias alrededor de una arista dejan un hueco de $\approx 7{,}356^\circ$ (diedro $\arccos(1/3)\approx 70{,}5288^\circ$); seis se solapan.
-- **Lo que sí sirve:** el disfenoides tetragonal, con 4 caras isósceles iguales y diedros de $90^\circ$ y $60^\circ$ que cierran $360^\circ$ en cada arista.
-- **Consecuencia para TUEP:** el Axioma II (un solo ladrillo, acoplado cara–cara y arista–arista) es **geométricamente realizable**.
-- **Malla rígida** ($\dot{\mathbf x}_v=0$): toda la dinámica posterior (03–10) es tensión (+) / distensión (−) sobre esta red fija.
-- **Estatus:** resultado de geometría comprobable; que la naturaleza lo use es hipótesis.
+- Buscamos **un solo tipo de bloque** que llene el espacio sin huecos ni solapes.
+- El tetraedro regular **no sirve**: cinco alrededor de una arista dejan rendija; seis se pisan.
+- El **disfenoides tetragonal** sí cierra: cuatro caras iguales y ángulos entre caras que suman una vuelta completa.
+- Eso hace **posible** el Axioma II (un ladrillo, acoplado cara–cara y arista–arista).
+- La malla queda **rígida**: lo que cambia después es tensión y distensión, no la forma de la red.
+- La geometría se puede comprobar; que la naturaleza la use sigue siendo hipótesis.
 
 ## Dónde encaja en el camino
 
-Es el **primer escalón** tras los axiomas. Los Axiomas [I](../axiomas/I-sustancialidad.md) y [II](../axiomas/II-disfenoides.md) dicen *qué* hay (una sola sustancia, el Espacio, partida en celdas idénticas); este apartado responde *cómo puede ser esa celda* de forma consistente. Todavía no hay fuerzas, partículas ni luz: solo el tablero. Sobre tetraedros en LQG/Regge/CDT frente al disfenoides rígido de TUEP: [Tetraedros en gravedad cuántica](tetraedros-gravedad-cuantica.html).
+Es el **primer escalón** tras los axiomas. Los Axiomas [I](../axiomas/I-sustancialidad.md) y [II](../axiomas/II-disfenoides.md) dicen *qué* hay (una sola sustancia, el Espacio, en celdas idénticas); este apartado responde *cómo puede ser esa celda* sin contradicción. Todavía no hay fuerzas, partículas ni luz: solo el tablero. Sobre tetraedros en LQG/Regge/CDT frente al disfenoides rígido de TUEP: [Tetraedros en gravedad cuántica](tetraedros-gravedad-cuantica.html).
 
-Lo que prepara: el **02** pondrá números discretos al tamaño de las caras y de las celdas, y el **03** hará «jugar» a esas celdas con reglas de tensión. Sin esta geometría, los apartados siguientes no tendrían dónde ocurrir.
+Lo que prepara: el **02** pone números discretos al tamaño de caras y celdas; el **03** hace jugar a esas celdas con reglas de tensión. Sin esta geometría, lo que sigue no tendría dónde ocurrir.
 
-Hilo del camino: **01 geometría de celdas** → 02 área/volumen cuantizados → 03 dinámica de tensión → 04 ondas de luz → 05 nudos de materia → 06 ecuación maestra $E=\mathcal T c^2$.
 
 ## Desarrollo
 

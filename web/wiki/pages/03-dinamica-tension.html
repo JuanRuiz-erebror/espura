@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>03 · Dinámica de tensión / distensión — Wiki Espura</title>
-  <meta name="description" content="Wiki Espura / TUEP: 03 · Dinámica de tensión / distensión. Hipótesis formalizada; no validación empírica." />
+  <title>03 · Dinámica de tensión / distensión — Wiki PureSpace</title>
+  <meta name="description" content="Wiki PureSpace / TUEP: 03 · Dinámica de tensión / distensión. Hipótesis formalizada; no validación empírica." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <link rel="stylesheet" href="../../site-header.css" />
-  <link rel="stylesheet" href="../css/wiki.css?v=9e802ef16a" />
+  <link rel="stylesheet" href="../css/wiki.css?v=435075bc40" />
   
 </head>
 <body class="wiki-page" data-demo="tension" data-lang="es">
@@ -60,8 +60,8 @@
 <li><a href="eter-michelson-morley.html">Éter clásico y Michelson–Morley</a></li>
 <li><a href="velocidad-luz-relatividad.html">c y relatividad (lo medido vs TUEP)</a></li>
 <li><a href="masa-energia.html">E = mc² y la ecuación maestra</a></li>
-<li><a href="comparacion-espura-modelo-estandar.html">Comparación Espura ↔ Modelo Estándar</a></li>
-<li><a href="correlacion-newton-planck-maxwell-einstein.html">Correlación Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Comparación PureSpace ↔ Modelo Estándar</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Correlación PureSpace ↔ Newton · Planck · Maxwell · Einstein</a></li>
 <li><a href="constantes-h-G-ellP.html">Constantes h, G, ℓ_P en TUEP</a></li>
 <li><a href="modelo-estandar-gravedad.html">Modelo Estándar + gravedad (problema abierto)</a></li>
 <li><a href="bell-correlaciones.html">Bell y correlaciones</a></li>
@@ -99,26 +99,25 @@
           <p class="wiki-report">Informe canónico: §6</p>
         </header>
         <div class="wiki-body">
-          <blockquote class="status-banner">Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.</blockquote>
+          <blockquote class="status-banner">Estatus: hipótesis formalizada (PureSpace / TUEP). No constituye validación empírica.</blockquote>
 <h2 id="la-idea-simple">La idea simple</h2>
-<p>Hasta ahora teníamos un tablero fijo y una escala. Falta lo que lo hace vivo: <strong>que algo ocurra</strong>. En Espura, el «movimiento» no es que las piezas se desplacen; es como una gran pantalla de píxeles donde cada celda cambia su nivel de tensión en cada «fotograma». En cada ciclo, todas las celdas miran a sus cuatro vecinas por cara y actualizan su estado a la vez, siguiendo una misma regla.</p>
-<p>Una <strong>onda</strong>, por tanto, no es nada que viaje por un espacio vacío: es el <strong>relevo</strong> de un patrón de tensión (+) y distensión (−) que pasa de celda en celda, como la ola de un estadio, donde nadie corre por las gradas pero la ola da la vuelta. La red nunca se deforma ni sus vértices se mueven.</p>
-<p>Dos cosas salen de esta regla. Primero, un <strong>límite de velocidad natural</strong>: como una perturbación solo puede avanzar una celda por ciclo, existe una velocidad máxima $c$. Segundo, la regla tiene un «resorte» no lineal que permite <strong>nudos estables</strong> de tensión: serán la semilla de la materia (apartado 05). Este apartado es un <strong>modelo propuesto</strong>: los parámetros no están calibrados y falta completar una derivación.</p>
+<p>Hasta ahora había un tablero fijo y una escala. Falta lo que lo hace vivo: <strong>que algo ocurra</strong>. En PureSpace / TUEP el «movimiento» no desplaza piezas: es como una pantalla de píxeles en la que cada celda cambia su nivel de tensión en cada fotograma. En cada ciclo, todas miran a sus cuatro vecinas por cara y se actualizan a la vez, con la misma regla.</p>
+<p>Una <strong>onda</strong> no viaja por un vacío: es el <strong>relevo</strong> de un patrón de tensión y distensión de celda en celda — la ola del estadio: nadie corre por las gradas y la ola da la vuelta. La red no se deforma; los vértices no se mueven.</p>
+<p>De esa regla salen dos cosas. Primera: un <strong>tope de velocidad</strong> natural, porque una perturbación solo puede avanzar una celda por ciclo. Segunda: un «resorte» no lineal que permite <strong>nudos estables</strong> de tensión — la semilla de la materia (apartado 05). Esto es un <strong>modelo propuesto</strong>: los parámetros no están calibrados y aún falta cerrar una derivación.</p>
 <h2 id="en-una-mirada">En una mirada</h2>
 <ul>
-<li>- <strong>Tiempo:</strong> actualización discreta y simultánea $\mathcal{C}(\tau)\to\mathcal{C}(\tau+1)$ de todas las celdas, con $\tau\in\mathbb N$ (Presente Global); el tiempo no es dimensión física.</li>
-<li>- <strong>Qué cambia:</strong> no los vértices ($\dot{\mathbf x}_v=0$), sino el estado de cada celda: fase $U_i$, flujos por cara $\mathcal T_{ij}$, desviación de presión $\psi_i$.</li>
-<li>- <strong>Onda:</strong> cascada de activación (+) ↔ (−) de caras y aristas, no desplazamiento de la malla.</li>
-<li>- <strong>Acoplo:</strong> cada celda con sus 4 vecinas por cara (apartado 01); el potencial periódico $\beta\sin\Theta_i$ admite <strong>solitones</strong> (base del 05).</li>
-<li>- <strong>Velocidad:</strong> linealizando aparece una ecuación de onda discreta con máximo $c=\ell_P/\Delta\tau$ (Axioma V); para $\lambda\gg\ell_P$, $\omega\approx ck$.</li>
-<li>- <strong>Estatus:</strong> modelo propuesto; $\alpha,\beta,\omega_0$ sin calibrar y derivación de Eq. 6 desde Eq. 5 incompleta.</li>
-<li>- <strong>Tensión → onda:</strong> la malla no se deforma; la onda es el relevo de $\psi$ (o de caras ±) entre vecinos — ola del estadio. Ver §7a.</li>
-<li>- <strong>Simulación mecánica (v1.1):</strong> panal acotado con $\psi=P-P_0$, $K_{\mathrm{eff}}=2P_0$ y leapfrog Eq. 6 (<code>elasticMesh</code>); CI «cúmulo → tren» con $\omega$ exacta del esquema; vistas ①②③ (hasta ~$3\cdot10^3$ celdas, render cristal); reposo = $P_0$ uniforme. Nota: <code>Mecanica_red_disfenoides_v1</code>.</li>
+<li>El tiempo aquí es un <strong>contador de ciclos</strong> compartido: todas las celdas avanzan a la vez. No es una dimensión física.</li>
+<li>Los vértices <strong>no se mueven</strong>. Solo cambia el estado de cada celda: cómo de tensa o distendida está, y cómo empuja a sus vecinas.</li>
+<li>Una onda es ese patrón que <strong>pasa de vecina en vecina</strong>, no un objeto que cruza el vacío ni una malla que se ondula.</li>
+<li>Cada celda habla con <strong>cuatro vecinas</strong> (las de cara). La regla admite nudos que no se deshacen: base de la materia del apartado 05.</li>
+<li>Como solo se salta una celda por ciclo, hay una <strong>velocidad máxima</strong> (la de la luz en este marco). A longitudes mucho mayores que una celda, el comportamiento se parece al de una onda continua habitual.</li>
+<li>La onda es el relevo de la tensión — otra vez la ola del estadio. Detalle en §7a.</li>
+<li>Hay una <strong>simulación mecánica</strong> que muestra cómo un cúmulo de presión se convierte en tren de onda sobre la red rígida; el reposo es presión basal uniforme, no «vacío».</li>
+<li>Estatus: modelo propuesto. Faltan calibrar parámetros y cerrar del todo la derivación entre las ecuaciones del informe.</li>
 </ul>
 <h2 id="dónde-encaja-en-el-camino">Dónde encaja en el camino</h2>
-<p>Aquí termina el «tablero» y empieza el «juego». El <strong>01</strong> dio la red rígida y el <strong>02</strong> su escala discreta; este apartado añade la <strong>regla de evolución</strong>, apoyándose en los Axiomas <a href="../axiomas/IV-ciclos.md">IV</a> (ciclos discretos), <a href="../axiomas/V-velocidad-c.md">V</a> (salto máximo, $c$) y <a href="../axiomas/VI-tensor-sigma.md">VI</a> (un solo campo de esfuerzos). La demo numérica de presión/ondas está enlazada desde <a href="lorentz-efectivo-sigma.html">Lorentz efectivo + $\sigma$</a>.</p>
-<p>Lo que prepara, justo lo que sigue: el <strong>04</strong> estudia las ondas de tipo transversal (la luz) como un modo de esta dinámica, y el <strong>05</strong> los nudos estables como materia. Ambos son casos de la misma regla.</p>
-<p>Hilo del camino: 01 geometría de celdas → 02 área/volumen cuantizados → <strong>03 dinámica de tensión</strong> → 04 ondas de luz → 05 nudos de materia → 06 ecuación maestra $E=\mathcal T c^2$.</p>
+<p>Aquí termina el «tablero» y empieza el «juego». El <strong>01</strong> dio la red rígida y el <strong>02</strong> su escala; este apartado añade la <strong>regla de evolución</strong>, con los Axiomas <a href="../axiomas/IV-ciclos.md">IV</a> (ciclos), <a href="../axiomas/V-velocidad-c.md">V</a> (salto máximo) y <a href="../axiomas/VI-tensor-sigma.md">VI</a> (un solo campo de esfuerzos). La demo de presión y ondas está en <a href="lorentz-efectivo-sigma.html">Lorentz efectivo + σ</a>.</p>
+<p>Justo después: el <strong>04</strong> toma el modo transversal (luz) y el <strong>05</strong> los nudos estables (materia). Ambos son la misma regla, en regímenes distintos.</p>
 <h2 id="desarrollo">Desarrollo</h2>
 <h3 id="1-qué-operan-los-axiomas-aquí">1. Qué operan los axiomas aquí</h3>
 <p>Este apartado «pone en marcha» la red del apartado 01 usando tres axiomas: el <strong>IV</strong> (evolución secuencial discreta, conservación global de tensión), el <strong>V</strong> (un salto de celda por ciclo como máximo; $c\equiv\ell_P/\Delta\tau$) y el <strong>VI</strong> (todas las interacciones son regímenes de un solo campo de esfuerzos $\sigma_{ij}$). Aquí solo se trabaja el sector <strong>escalar</strong> (presión) y de <strong>fase</strong>; el tensor completo se trata en el apartado 07.</p>
@@ -136,9 +135,9 @@
 U_i(\tau+1)=U_i(\tau)\cdot\exp\!\Big(-i\alpha\sum_{j\in\partial i}\mathcal{T}_{ij}(\tau)-i\beta\sin\Theta_i(\tau)\Big)
 $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-cycle-U.svg" alt="Actualización local de la fase interna" loading="lazy" /></figure><p class="formula-viz__cap">Los flujos de las caras vecinas giran U_i en cada ciclo.</p></div></div>
 <ul>
-<li>- El sumatorio $\sum_{j\in\partial i}$ recorre las 4 celdas vecinas por cara: es el <strong>acoplo local</strong>.</li>
-<li>- $\beta\sin\Theta_i$ es un <strong>potencial periódico no lineal</strong> (tipo sine-Gordon): permite configuraciones localizadas estables (kinks, skyrmiones) que modelan el confinamiento de tensión.</li>
-<li>- La actualización es <strong>simultánea</strong> en toda la red (Presente Global), con conservación global de la tensión elástica total, salvo términos fuente topológicos acotados.</li>
+<li>El sumatorio $\sum_{j\in\partial i}$ recorre las 4 celdas vecinas por cara: es el <strong>acoplo local</strong>.</li>
+<li>$\beta\sin\Theta_i$ es un <strong>potencial periódico no lineal</strong> (tipo sine-Gordon): permite configuraciones localizadas estables (kinks, skyrmiones) que modelan el confinamiento de tensión.</li>
+<li>La actualización es <strong>simultánea</strong> en toda la red (Presente Global), con conservación global de la tensión elástica total, salvo términos fuente topológicos acotados.</li>
 </ul>
 <p><strong>Nota de notación (a precisar).</strong> Como $U_i\in SU(2)$, el exponente de Eq. 5 debe leerse como un elemento del álgebra $\mathfrak{su}(2)$ (p. ej. el escalar multiplicado por un generador adecuado); tal como está escrito, el argumento es un escalar y daría solo una fase $U(1)$. La formulación explícita en $\mathfrak{su}(2)$ es trabajo pendiente y no afecta al argumento cualitativo.</p>
 <h3 id="4-onda-discreta-de-presión-eq-6">4. Onda discreta de presión (Eq. 6)</h3>
@@ -162,9 +161,9 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 <p>La velocidad de fase para $\lambda\gg\ell_P$ es $c$; la <strong>velocidad máxima de propagación</strong> de información es $c$ (Axioma V). La corrección de primer orden es $\omega\approx ck\left[1-\tfrac{(k\ell_P)^2}{24}+\dots\right]$: <strong>cuadrática</strong> en $k\ell_P$, lo que la hace extraordinariamente pequeña para cualquier longitud de onda experimental (p. ej. $k\ell_P\sim10^{-28}$ para luz visible).</p>
 <h3 id="6-tres-comentarios-de-rigor-análisis-propio-abiertos-a-revisión">6. Tres comentarios de rigor (análisis propio, abiertos a revisión)</h3>
 <ol>
-<li>1. <strong>Discreto vs. continuo en $\tau$.</strong> Eq. 7 supone $\Delta\tau\to0$ (tiempo continuo) con paso espacial $\ell_P$ fijo. Si se mantiene el tiempo <strong>discreto</strong> con $c\Delta\tau=\ell_P$ en una cadena 1D, el esquema de Eq. 6 es exactamente el esquema de diferencias centradas de la ecuación de ondas con número de Courant igual a 1, que resulta <strong>exacto</strong> ($\omega=ck$ para todo $k$, sin dispersión). Es decir, la dispersión de Eq. 7 depende de cómo se trate $\tau$; la forma física correcta (y por tanto la predicción para F2) <strong>no está fijada</strong> y debe decidirse.</li>
-<li>2. <strong>Isotropía.</strong> En una red 3D con cuatro vecinas por celda, el límite continuo tiene la forma $\omega^2\approx\tfrac{c^2}{\ell_P^2}\sum_\delta(\mathbf k\cdot\boldsymbol\delta)^2$. La simetría cúbica global del panal garantiza que el tensor de orden 2 sea isotrópico (≈ $c$ igual en todas direcciones a orden $k^2$), pero <strong>no a orden $k^4$</strong>, donde aparecen anisotropías cúbicas suprimidas por $(k\ell_P)^2$. Es un riesgo relevante para F1 y F2 (ver abajo). No está demostrado para el modelo completo.</li>
-<li>3. <strong>Término de fuente.</strong> La conservación global exacta en la actualización simultánea depende de la forma concreta de la regla (las reglas simplécticas conservan una energía modificada). Falta una demostración de conservación para Eq. 5–6.</li>
+<li><strong>Discreto vs. continuo en $\tau$.</strong> Eq. 7 supone $\Delta\tau\to0$ (tiempo continuo) con paso espacial $\ell_P$ fijo. Si se mantiene el tiempo <strong>discreto</strong> con $c\Delta\tau=\ell_P$ en una cadena 1D, el esquema de Eq. 6 es exactamente el esquema de diferencias centradas de la ecuación de ondas con número de Courant igual a 1, que resulta <strong>exacto</strong> ($\omega=ck$ para todo $k$, sin dispersión). Es decir, la dispersión de Eq. 7 depende de cómo se trate $\tau$; la forma física correcta (y por tanto la predicción para F2) <strong>no está fijada</strong> y debe decidirse.</li>
+<li><strong>Isotropía.</strong> En una red 3D con cuatro vecinas por celda, el límite continuo tiene la forma $\omega^2\approx\tfrac{c^2}{\ell_P^2}\sum_\delta(\mathbf k\cdot\boldsymbol\delta)^2$. La simetría cúbica global del panal garantiza que el tensor de orden 2 sea isotrópico (≈ $c$ igual en todas direcciones a orden $k^2$), pero <strong>no a orden $k^4$</strong>, donde aparecen anisotropías cúbicas suprimidas por $(k\ell_P)^2$. Es un riesgo relevante para F1 y F2 (ver abajo). No está demostrado para el modelo completo.</li>
+<li><strong>Término de fuente.</strong> La conservación global exacta en la actualización simultánea depende de la forma concreta de la regla (las reglas simplécticas conservan una energía modificada). Falta una demostración de conservación para Eq. 5–6.</li>
 </ol>
 <h3 id="7-representación-la-malla-no-se-mueve">7. Representación: la malla no se mueve</h3>
 <pre><code>τ      :  ( + )   ( − )   ( + )   ( − )     ← patrón de tensión por cara
@@ -177,10 +176,10 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 <p><strong>La geometría del disfenoides no se ondula.</strong> Los vértices permanecen fijos ($\dot x_v=0$). Lo que viaja es solo el <strong>estado</strong> de cada celda.</p>
 <p>Cadena didáctica (hipótesis TUEP):</p>
 <ol>
-<li>1. Cada disfenoides lleva una desviación de presión $\psi=P-P_0$ (o un patrón en sus caras).</li>
-<li>2. Cada celda tiene <strong>4 vecinas por cara</strong>; en cada latido $\tau$ actualiza $\psi$ mirando a esas vecinas (Eq. 6).</li>
-<li>3. Un <strong>cúmulo</strong> con crestas (+) y valles (−) ordenados se <strong>releva</strong> a lo largo del grafo.</li>
-<li>4. Ese relevo es lo que llamamos <strong>tren de onda</strong>. Como la ola del estadio: nadie cambia de asiento; cambia quién está de pie.</li>
+<li>Cada disfenoides lleva una desviación de presión $\psi=P-P_0$ (o un patrón en sus caras).</li>
+<li>Cada celda tiene <strong>4 vecinas por cara</strong>; en cada latido $\tau$ actualiza $\psi$ mirando a esas vecinas (Eq. 6).</li>
+<li>Un <strong>cúmulo</strong> con crestas (+) y valles (−) ordenados se <strong>releva</strong> a lo largo del grafo.</li>
+<li>Ese relevo es lo que llamamos <strong>tren de onda</strong>. Como la ola del estadio: nadie cambia de asiento; cambia quién está de pie.</li>
 </ol>
 <p>Papel de la geometría: fija <strong>quién toca a quién</strong> (panal BCC, 4 caras) y por tanto la forma de la dispersión / $c$ efectiva. No «escultura» una ondulación del sólido.</p>
 <p>Demo: consola Planck · <strong>Red elástica</strong> (vistas cerca → amplia). FAQ landing: <em>¿Cómo se genera una onda a partir de tensiones?</em> Wiki <a href="04-ondas-hertzianas.md">04 · Ondas hertzianas</a> para el modo transversal (luz).</p>
@@ -202,9 +201,9 @@ $$</div>
 <p>Sello de fidelidad: <strong>EXACTO</strong> para $\psi$, $K_{\mathrm{eff}}$ y $\omega$ del esquema; caras = lectura isótropa de $\psi$ (no Maxwell dinámico). Nota: <code>Mecanica_red_disfenoides_v1</code>.</p>
 <h3 id="8-lugar-en-el-sistema">8. Lugar en el sistema</h3>
 <ul>
-<li>- Es la <strong>dinámica de fondo</strong> para la luz (apartado 04), la materia (05), la unificación de fuerzas (07) y la gravedad por subpresión (08).</li>
-<li>- Es el lugar donde se <strong>calibrarían</strong> $\alpha$, $\beta$, $\omega_0$ con simulaciones a escala intermedia; hoy no lo están.</li>
-<li>- La simulación mecánica v1.1 demuestra <strong>numéricamente</strong> la cascada $\psi$ en red rígida; no cierra aún el sector tensorial ni Lorentz 3D.</li>
+<li>Es la <strong>dinámica de fondo</strong> para la luz (apartado 04), la materia (05), la unificación de fuerzas (07) y la gravedad por subpresión (08).</li>
+<li>Es el lugar donde se <strong>calibrarían</strong> $\alpha$, $\beta$, $\omega_0$ con simulaciones a escala intermedia; hoy no lo están.</li>
+<li>La simulación mecánica v1.1 demuestra <strong>numéricamente</strong> la cascada $\psi$ en red rígida; no cierra aún el sector tensorial ni Lorentz 3D.</li>
 </ul>
 <h2 id="fórmulas">Fórmulas</h2>
 <p>Actualización de fase (Eq. 5) — la tensión en las caras vecinas gira el estado local:</p>
@@ -236,21 +235,21 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 </table></div>
 <h2 id="falsabilidad-y-riesgos">Falsabilidad y riesgos</h2>
 <ul>
-<li>- <strong>F2 (dispersión de $\gamma$ en GRB, Fermi-LAT).</strong> TUEP exige $\omega(k)\approx ck$ hasta energías extremas o, si hay corrección, que sea compatible con los límites. La corrección de Eq. 7 es cuadrática en $k\ell_P$ (muy suprimida), pero el comentario 1 de la sección 6 muestra que la forma depende del tratamiento de $\tau$.</li>
-<li>- <strong>F1 (isotropía de $c$).</strong> La red tiene direcciones privilegiadas; hay que mostrar que la anisotropía a orden $k^4$ está por debajo de las cotas.</li>
-<li>- <strong>Conservación.</strong> Debe demostrarse la conservación de tensión total (Axioma IV) en la regla discreta.</li>
-<li>- <strong>Riesgos.</strong> Parámetros sin calibrar; derivación pendiente de Eq. 6 a partir de Eq. 5; notación en $\mathfrak{su}(2)$ por precisar; estabilidad numérica de las simulaciones a escala intermedia.</li>
-<li>- <strong>Trabajo abierto.</strong> Calibrar $\alpha,\beta,\omega_0$; simulaciones a escala intermedia (siempre con malla rígida, vía <code>fieldMesh.js</code>); cuantificar la anisotropía cúbica de la red.</li>
-<li>- <strong>Criterio de caída.</strong> Una dinámica que no pueda reproducir la isotropía y la ausencia de dispersión observadas a baja energía, sin ajustes ad hoc.</li>
+<li><strong>F2 (dispersión de $\gamma$ en GRB, Fermi-LAT).</strong> TUEP exige $\omega(k)\approx ck$ hasta energías extremas o, si hay corrección, que sea compatible con los límites. La corrección de Eq. 7 es cuadrática en $k\ell_P$ (muy suprimida), pero el comentario 1 de la sección 6 muestra que la forma depende del tratamiento de $\tau$.</li>
+<li><strong>F1 (isotropía de $c$).</strong> La red tiene direcciones privilegiadas; hay que mostrar que la anisotropía a orden $k^4$ está por debajo de las cotas.</li>
+<li><strong>Conservación.</strong> Debe demostrarse la conservación de tensión total (Axioma IV) en la regla discreta.</li>
+<li><strong>Riesgos.</strong> Parámetros sin calibrar; derivación pendiente de Eq. 6 a partir de Eq. 5; notación en $\mathfrak{su}(2)$ por precisar; estabilidad numérica de las simulaciones a escala intermedia.</li>
+<li><strong>Trabajo abierto.</strong> Calibrar $\alpha,\beta,\omega_0$; simulaciones a escala intermedia (siempre con malla rígida, vía <code>fieldMesh.js</code>); cuantificar la anisotropía cúbica de la red.</li>
+<li><strong>Criterio de caída.</strong> Una dinámica que no pueda reproducir la isotropía y la ausencia de dispersión observadas a baja energía, sin ajustes ad hoc.</li>
 </ul>
 <h2 id="referencias">Referencias</h2>
 <ul>
-<li>- Informe científico v3, §6 (Eq. 5–7, §6.1–6.4, Figura 2): <code>reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md</code>.</li>
-<li>- Nota <code>Mecanica_red_disfenoides_v1</code> (v1.1) · kernel <code>elasticMesh.js</code> · consola <code>/simulations/#min</code> (Red elástica) y <code>/simulations/#bridges</code> · viz <code>/kernel/viz/</code> (pestaña elastic).</li>
-<li>- Informe §6.5 · Apéndice C.1 · <a href="../contraste/lorentz-efectivo-sigma.md">Lorentz efectivo + σ</a> · <a href="../filosofia/presente-global.md">Presente global</a>.</li>
-<li>- Memoria de defensa: <a href="../../studies/defense/apartados/03-dinamica-tension/memoria.md"><code>studies/defense/apartados/03-dinamica-tension/memoria.md</code></a>.</li>
-<li>- Entradas relacionadas: <a href="01-geometria-disfenoides.md">01 · Geometría</a>; <a href="04-ondas-hertzianas.md">04 · Ondas hertzianas</a>; <a href="05-materia-atomos-espin.md">05 · Materia, átomos y espín ½</a>; <a href="../axiomas/IV-ciclos.md">Axiomas IV–V</a>, <a href="../axiomas/V-velocidad-c.md">V</a>.</li>
-<li>- Contexto (contraste, no fuente de TUEP): modelo sine-Gordon y solitones; T. H. R. Skyrme (1961); teorías de campos en retículo (K. Wilson, 1974).</li>
+<li>Informe científico v3, §6 (Eq. 5–7, §6.1–6.4, Figura 2): <code>reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md</code>.</li>
+<li>Nota <code>Mecanica_red_disfenoides_v1</code> (v1.1) · kernel <code>elasticMesh.js</code> · consola <code>/simulations/#min</code> (Red elástica) y <code>/simulations/#bridges</code> · viz <code>/kernel/viz/</code> (pestaña elastic).</li>
+<li>Informe §6.5 · Apéndice C.1 · <a href="../contraste/lorentz-efectivo-sigma.md">Lorentz efectivo + σ</a> · <a href="../filosofia/presente-global.md">Presente global</a>.</li>
+<li>Memoria de defensa: <a href="../../studies/defense/apartados/03-dinamica-tension/memoria.md"><code>studies/defense/apartados/03-dinamica-tension/memoria.md</code></a>.</li>
+<li>Entradas relacionadas: <a href="01-geometria-disfenoides.md">01 · Geometría</a>; <a href="04-ondas-hertzianas.md">04 · Ondas hertzianas</a>; <a href="05-materia-atomos-espin.md">05 · Materia, átomos y espín ½</a>; <a href="../axiomas/IV-ciclos.md">Axiomas IV–V</a>, <a href="../axiomas/V-velocidad-c.md">V</a>.</li>
+<li>Contexto (contraste, no fuente de TUEP): modelo sine-Gordon y solitones; T. H. R. Skyrme (1961); teorías de campos en retículo (K. Wilson, 1974).</li>
 </ul>
         </div>
         

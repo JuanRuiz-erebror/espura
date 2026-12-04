@@ -10,31 +10,35 @@ fig: ../img/illustrations/eq-master.svg
 
 # $E=mc^{2}$ and the master equation
 
-> Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation.
+> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation.
+
+## The simple idea
+
+The relation $E=mc^{2}$ is tested physics: fission, fusion, annihilation, accelerators. PureSpace does not claim to “discover it again”. It offers another reading of *what* mass is: not a separate substance, but topological tension confined on the lattice. The same numerical formula; a different ontology.
 
 ## At a glance
 
-- $E=mc^{2}$ is **experimental consensus** (annihilation, fission/fusion, accelerators).
-- TUEP writes the **master equation** $E=\mathcal T\cdot c^{2}=\mathcal T\cdot(\ell_P/\Delta\tau)^{2}$ and identifies $\mathcal T$ with mass as **confined topological tension**.
-- Same numerical relation, different ontology: not a new proof of Einstein; a reinterpretation of what $m$ is.
-- Consistency with the Standard Model: the observed mass spectrum is respected; what remains open is computing $\mathcal T$ from the network **without** putting $m$ in by hand.
+- $E=mc^{2}$ is experimental consensus.
+- TUPS writes the same relation as a master equation: energy = tension × $c^{2}$, with $c$ fixed by the network rhythm.
+- Not a new proof of Einstein; a reinterpretation of what mass is.
+- The observed mass spectrum is respected. What remains open is computing that tension from the lattice without putting mass in by hand.
 
 ## Development
 
 ### 1. Definitions
 
-| Symbol | Consensus (SR / SM) | TUEP (hypothesis) |
+| Symbol | Consensus (SR / SM) | TUPS (hypothesis) |
 |--------|---------------------|-------------------|
 | $m$ | Rest / inertial mass | $\mathcal T$: tension confined in a network knot |
 | $E$ | Energy | Same magnitude; origin = tension × $c^{2}$ |
 | $c$ | Invariant | $\ell_P/\Delta\tau$ |
 | Photon | $m=0$, $E=pc=h\nu$ | Travelling train; equivalent mass $h\nu/c^{2}$, no rest mass |
 
-### 2. What Espura resolves (and what it does not)
+### 2. What PureSpace contributes (and what it does not)
 
-**Resolves (conceptually):** unifies mass, light and network in one language: if $\mathcal T$ travels → radiation; if trapped → matter; if it deforms neighbouring $P$ → gravity (sections 04–08).
+**Contributes (conceptually).** One language for mass, light and network: if tension travels, it is radiation; if trapped, matter; if it deforms neighbouring pressure, gravity (sections 04–08).
 
-**Does not yet resolve:** deriving $E^{2}=(pc)^{2}+m^{2}c^{4}$ from the network; computing $m_e$, $m_p$ from dynamical $\alpha,\beta$; showing $\mathcal T$ is not tautological ($\mathcal T\equiv m$ by definition until an independent calculation).
+**Does not yet resolve.** Deriving $E^{2}=(pc)^{2}+m^{2}c^{4}$ from the network; computing $m_e$ or $m_p$ from the dynamics; showing $\mathcal T$ is not tautological ($\mathcal T\equiv m$ by definition until an independent calculation).
 
 ## Formulas
 
@@ -46,6 +50,8 @@ $$
 
 *Energy = Space tension × (ℓ_P/Δτ)².*
 
+**Rest case (TUPS reading of $E=mc^{2}$):**
+
 $$
 \mathcal T\equiv m\quad\Rightarrow\quad E=mc^{2}
 $$
@@ -53,6 +59,8 @@ $$
 ![Rest / effective relativistic limit](../../../web/img/illustrations/eq-master-rest.en.svg)
 
 *Energy = Space tension × (ℓ_P/Δτ)².*
+
+**Numerical examples (consensus values, re-expressed):**
 
 $$
 \begin{aligned}
@@ -67,6 +75,8 @@ $$
 
 *Didactic geometric support; not a measurement.*
 
+**Photon:**
+
 $$
 E_\gamma=h\nu,\qquad \mathcal T_\gamma=\frac{h\nu}{c^{2}}\quad(\text{equivalent; }m_{\mathrm{rest}}=0)
 $$
@@ -75,12 +85,12 @@ $$
 
 *Example N=8: λ=8ℓ_P, ν=1/(8Δτ).*
 
-## Contrast with the accepted
+## Contrast with accepted physics
 
 | Line | Honest relation |
 |------|-----------------|
-| $E=mc^{2}$ | Well tested; TUEP **adopts** and interprets it |
-| Standard Model | Masses as parameters / Higgs mechanisms etc.; TUEP does not replace that calculation |
+| $E=mc^{2}$ | Well tested; TUPS **adopts** and interprets it |
+| Standard Model | Masses as parameters / Higgs mechanisms etc.; TUPS does not replace that calculation |
 | Master equation | Ontological synthesis; not a differential prediction by itself |
 | Closed gap | “What is mass?” → confined tension (hypothesis) |
 | Open gap | Compute $\mathcal T$ without using $m$ as input |

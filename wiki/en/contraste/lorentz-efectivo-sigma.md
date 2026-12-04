@@ -9,19 +9,21 @@ demo: tension
 
 # Effective Lorentz + σ · coherence route
 
-> Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation. This page states the **program** linking the disphenoid network, effective isotropy and unification by tension; it does not claim that Lorentz or the Standard Model are derived from TUEP.
+> Status: formalized hypothesis (PureSpace / TUPS). Not empirical validation. This page states the **programme** that connects the disphenoid lattice, effective isotropy and unification by tension; it does not claim that Lorentz or the Standard Model are derived from TUPS.
 
 ## The simple idea
 
-Espura’s fixed network **picks** a frame. Observed relativity requires that frame to stay invisible. The coherent way out is not to pretend the honeycomb is isotropic “because tetrahedra point every which way” (false: it is a crystal), but to show that at lengths much larger than the cell, tension dynamics behave as an effective medium with a single $c$ and no detectable lab axis — while the four forces are **local patterns** of the same tension, not four different vacua.
+PureSpace’s fixed lattice **picks** a frame. Observed relativity requires that frame to stay invisible. The coherent way out is not to pretend the honeycomb is isotropic “because tetrahedra point every which way” (false: it is a crystal), but to show that at lengths much larger than the cell, tension dynamics behave as an effective medium with a single $c$ and no detectable lab axis — while the four forces are **local patterns** of the same tension, not four different vacua.
+
+![Lorentz layers on the lattice](../../../web/img/illustrations/eq-lorentz-layers.en.svg)
 
 ## At a glance
 
-- **Homogeneity ≠ isotropy:** the BCC/Kuhn mesh is homogeneous; at scale $\ell_P$ it still has preferred axes.
-- **Lemma (centrosymmetry):** with $W(\mathbf{d})=W(-\mathbf{d})$ there is no **linear** LIV; only even corrections $\sim(k\ell_P)^{2}$ and quartic anisotropy.
-- **P6:** Lorentz residual $\varepsilon_L\lesssim A_L(\ell_P/\lambda)^{2}$; contract via F1 + SME (not a naive one-way $c$).
-- **Unification:** four regimes of $\sigma_{ij}$ on a vacuum that must stay isotropic; defects/waves break isotropy only locally.
-- **Status:** partial lemmas + program; full 3D emergence and quantitative SM **open**.
+- Homogeneity is not isotropy: the mesh is homogeneous, but at cell scale it still has preferred axes.
+- With centrosymmetry there is no linear Lorentz violation; only even corrections and higher-order anisotropy.
+- The Lorentz residual should fall as the square of (cell / wavelength); the contract runs through F1 and SME.
+- The four forces would be local tension regimes on a vacuum that must stay isotropic.
+- Status: partial lemmas and a programme; full 3D emergence and a quantitative SM remain open.
 
 ## Where it fits on the path
 
@@ -29,14 +31,14 @@ After [07 · Unification](07-unificacion-fuerzas.html), [09 · Dilation](09-dila
 
 ## Development
 
-### 1. Two questions, one network
+### 1. Lorentz and unification on the same lattice
 
-| Question | TUEP answer (hypothesis) |
+| Question | TUPS answer (hypothesis) |
 |----------|--------------------------|
-| How does a fixed network not break Lorentz? | **Effective** Lorentz at $\lambda\gg\ell_P$; ontological frame hidden under bounds |
+| How does a fixed lattice not break Lorentz? | **Effective** Lorentz at $\lambda\gg\ell_P$; ontological frame hidden under bounds |
 | How do the forces unify? | Same disphenoids; different **regimes** of $\sigma_{ij}$ |
 
-Coherence requires (1) homogeneous vacuum chooses no lab axis, and (2) forces are excitations/defects on that vacuum — not anisotropic properties of the vacuum itself.
+Coherence requires that the homogeneous vacuum choose no lab axis, and that the forces be excitations or defects on that vacuum — not anisotropic properties of the vacuum itself.
 
 ### 2. Layers
 
@@ -86,7 +88,7 @@ $$
 \right)
 $$
 
-![Group velocity (data)](../../web/img/illustrations/eq-vg.svg)
+![Group velocity (data)](../../../web/img/illustrations/eq-vg.svg)
 
 *The $k^{2}$ term is isotropic; anisotropy enters at higher order.*
 
@@ -102,18 +104,20 @@ $$
 \nu(v)=\nu_0\sqrt{1-\frac{v^{2}}{c^{2}}}
 $$
 
-![Cycle budget (data)](../../web/img/illustrations/eq-nu-v.svg)
+![Cycle budget (data)](../../../web/img/illustrations/eq-nu-v.svg)
 
-## Contrast with what is accepted
+## Contrast with accepted physics
 
 | Line | Honest relation |
 |------|-----------------|
-| SR / Lorentz | Kinematic consensus; TUEP **recovers** it as a limit (open in 3D) |
+| SR / Lorentz | Kinematic consensus; TUPS **recovers** it as a limit (open in 3D) |
 | SME / LIV | Bound language for F1/F6; P6b |
-| LQG / CDT | Avoid a rigid crystal; TUEP owns the risk and requires emergence |
-| SM gauge | TUEP unification = organisation by $\sigma$; **not** a derived SM |
+| LQG / CDT | Avoid a rigid crystal; TUPS owns the risk and requires emergence |
+| SM gauge | TUPS unification = organisation by $\sigma$; **not** a derived SM |
 
 ## Falsifiability and risks
+
+![Rigid crystal vs emergent isotropy](../../../web/img/illustrations/eq-crystal-lorentz.en.svg)
 
 - Fail if $\Delta c/c$ or directional SME exceed bounds (F1/P6b).  
 - Fail if linear LIV (breaks lemma / centrosymmetry).  

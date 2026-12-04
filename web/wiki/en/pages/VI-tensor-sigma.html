@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Axiom VI · Tensor σᵢⱼ — Wiki Espura</title>
-  <meta name="description" content="Espura / TUEP wiki: Axiom VI · Tensor σᵢⱼ. Formalized hypothesis; not empirical validation." />
+  <title>Axiom VI · Tensor σᵢⱼ — Wiki PureSpace</title>
+  <meta name="description" content="PureSpace / TUPS wiki: Axiom VI · Tensor σᵢⱼ. Formalized hypothesis; not empirical validation." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <link rel="stylesheet" href="../../../site-header.css" />
-  <link rel="stylesheet" href="../../css/wiki.css?v=9e802ef16a" />
+  <link rel="stylesheet" href="../../css/wiki.css?v=435075bc40" />
   
 </head>
 <body class="wiki-page" data-demo="tension" data-lang="en">
@@ -23,7 +23,7 @@
 <p class="wiki-toc-group">Start here</p>
 <ul>
 <li><a href="00-indice.html">Start here · the path</a></li>
-<li><a href="glosario.html">TUEP glossary</a> <span class="stub-tag">stub</span></li>
+<li><a href="glosario.html">TUPS glossary</a> <span class="stub-tag">stub</span></li>
 </ul>
 <p class="wiki-toc-group">1 · Axioms (the ground)</p>
 <ul>
@@ -58,16 +58,16 @@
 <p class="wiki-toc-group">4 · Physics contrast</p>
 <ul>
 <li><a href="eter-michelson-morley.html">Classical aether and Michelson–Morley</a></li>
-<li><a href="velocidad-luz-relatividad.html">c and relativity (measured vs TUEP)</a></li>
+<li><a href="velocidad-luz-relatividad.html">c and relativity (measured vs TUPS)</a></li>
 <li><a href="masa-energia.html">E = mc² and the master equation</a></li>
-<li><a href="comparacion-espura-modelo-estandar.html">Espura ↔ Standard Model comparison</a></li>
-<li><a href="correlacion-newton-planck-maxwell-einstein.html">Espura ↔ Newton · Planck · Maxwell · Einstein</a></li>
-<li><a href="constantes-h-G-ellP.html">Constants h, G, ℓ_P in TUEP</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">PureSpace ↔ Standard Model comparison</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">PureSpace ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="constantes-h-G-ellP.html">Constants h, G, ℓ_P in TUPS</a></li>
 <li><a href="modelo-estandar-gravedad.html">Standard Model + gravity (open problem)</a></li>
 <li><a href="bell-correlaciones.html">Bell and correlations</a></li>
 <li><a href="ligo-ondas-gravitatorias.html">LIGO and gravitational waves</a></li>
 <li><a href="optica-dispersion.html">Continuous optics vs discrete network</a></li>
-<li><a href="tetraedros-gravedad-cuantica.html">Tetrahedra in quantum gravity · LQG, Regge/CDT and TUEP</a></li>
+<li><a href="tetraedros-gravedad-cuantica.html">Tetrahedra in quantum gravity · LQG, Regge/CDT and TUPS</a></li>
 <li><a href="lorentz-efectivo-sigma.html">Effective Lorentz + σ · coherence route</a></li>
 </ul>
 <p class="wiki-toc-group">5 · Philosophy / ontology</p>
@@ -83,7 +83,7 @@
 <ul>
 <li><a href="ontologia-espacio-sustancia.html">Source · Space-as-substance ontology</a></li>
 <li><a href="sistema-hexa-numerico.html">Source · Hexa-numeric system</a></li>
-<li><a href="herencia-y-diferencias.html">Source · What TUEP formalizes</a></li>
+<li><a href="herencia-y-diferencias.html">Source · What TUPS formalizes</a></li>
 <li><a href="limites-afiliacion.html">Source · Affiliation limits</a></li>
 </ul>
 </nav>
@@ -99,28 +99,26 @@
           <p class="wiki-report">Canonical report: §3, §10</p>
         </header>
         <div class="wiki-body">
-          <blockquote class="status-banner">Status: formalized hypothesis (Espura / TUEP). Does not constitute empirical validation. The unification is <strong>operational</strong> (by sectors of the same field), not a derivation of the gauge groups or of the coupling constants.</blockquote>
+          <blockquote class="status-banner">Status: formalized hypothesis (PureSpace / TUPS). Does not constitute empirical validation. The unification is <strong>operational</strong> (by sectors of the same field), not a derivation of the gauge groups or of the coupling constants.</blockquote>
 <h2 id="the-simple-idea">The simple idea</h2>
-<p>If everything is tension on a fixed mesh, why do such different things as light, gravity or nuclear forces exist? Because of the <strong>shapes</strong> that tension can take. Think of a stretched cloth. You can pull it in all directions at once (pressure); send a vibration across it (a passing wave); stretch it one way and relax it the perpendicular way, alternating (a "squeeze and release" ripple); or tie a knot in it that does not come undone.</p>
-<p>TUEP proposes that each shape corresponds to one of the forces we know: a transverse vibration would be light; the alternating squeeze and release, gravitational waves; the knot, matter and the nuclear force; the pressure spread around a mass, gravity. <strong>A single "material", several ways of tensioning it.</strong></p>
-<p>To describe how a point is tensioned in each direction, a small table of numbers called the <strong>tensor \(\sigma_{ij}\)</strong> is used. You do not need to know how to handle it to follow the idea. And, as always, the mesh does not move: "stretching" here means more tension along one axis and less along another.</p>
-<p>This unification is <strong>operational</strong>: it reinterprets how the forces are distributed, but it does not yet derive their strengths or the particles of the Standard Model.</p>
+<p>If everything is tension on a fixed mesh, why do such different things as light, gravity or nuclear forces exist? Because of the <strong>shapes</strong> that tension can take. Think of a stretched cloth: you can compress it equally in all directions, send a vibration across it, alternate squeeze and release on perpendicular axes, or tie a knot that does not come undone.</p>
+<p>TUPS proposes that each shape corresponds to a known phenomenon: transverse vibration → light; alternating squeeze and release → gravitational waves; knot → matter and the nuclear force; pressure spread around a mass → gravity. One material, several ways of tensioning it.</p>
+<p>To describe how a point is tensioned in each direction, a table of numbers called the <strong>tensor \(\sigma_{ij}\)</strong> is used. You do not need to handle it to follow the idea. The mesh does not move: “stretching” here means more tension along one axis and less along another. This unification is <strong>operational</strong>: it reinterprets how the forces are distributed, but it does not yet derive their strengths or the particles of the Standard Model.</p>
 <h2 id="at-a-glance">At a glance</h2>
 <ul>
-<li>- The four forces would be <strong>four ways of being tensioned</strong> of one and the same field of Space.</li>
-<li>- Pressure, transverse vibration, "squeeze and release", and knots: each pattern corresponds to a known phenomenon.</li>
-<li>- There are no forces made of different materials: shape, range and topology change.</li>
-<li>- The mesh stays <strong>rigid</strong>: "stretching" is a distribution of tension, not a movement of vertices.</li>
-<li>- The constants and the specific particles remain to be derived; the idea is a reinterpretation, not a theory of everything.</li>
+<li>The four forces would be <strong>four ways of being tensioned</strong> of one and the same field of Space.</li>
+<li>Pressure, transverse vibration, squeeze-and-release, and knots: each pattern corresponds to a known phenomenon.</li>
+<li>There are no forces made of different materials: shape, range and topology change.</li>
+<li>The mesh stays <strong>rigid</strong>: “stretching” is a distribution of tension, not a movement of vertices.</li>
+<li>The constants and the specific particles remain to be derived; the idea is a reinterpretation, not a theory of everything.</li>
 </ul>
 <h2 id="where-it-sits-on-the-path">Where it sits on the path</h2>
-<p>With Axiom I you have a single Space, with II a mesh of rigid cells, with III–IV a counter and a local rule, and with V a top speed. This last axiom <strong>gathers everything</strong> into one field of stresses and reads it in four ways. It closes the thread: <strong>Space → cells → tension only → light, matter and gravity</strong>. What comes afterwards is applying this framework to the topics of the report (atom, gravity, black holes, entanglement…) and subjecting it to the falsifiability criteria.</p>
+<p>With I–V you have substance, mesh, counter, local rule and maximum speed. This axiom <strong>gathers everything</strong> into one field of stresses and reads it in four ways. What follows is applying the framework to the topics of the report and subjecting it to the falsifiability criteria.</p>
 <h2 id="statement">Statement</h2>
 <p>All fundamental interactions are regimes of the same stress field \(\sigma_{ij}\): hydrostatic pressure, transverse dipoles, quadrupolar shear and topological interlocking. There are no forces of a different substance.</p>
-<p><strong>Formulation</strong> (report v3, §3 and Proposition 1, §10). Under Axioms I–VI there are no four ontologically distinct interactions: there are <strong>four spectral sectors</strong> of the same field \(\sigma_{ij}\) on the disphenoid lattice, discriminated by range, polarization and topology.</p>
+<p><strong>Formulation</strong> (report, §3 and Proposition 1, §10). Under Axioms I–VI there are no four ontologically distinct interactions: there are <strong>four spectral sectors</strong> of the same field \(\sigma_{ij}\) on the disphenoid lattice, discriminated by range, polarization and topology.</p>
 <h2 id="development">Development</h2>
-<h3 id="first-in-plain-words">First, in plain words</h3>
-<p>A table of equivalences, with no formulas:</p>
+<p>If Space is all that exists (Axiom I) and it is structured as a rigid mesh (Axiom II), only its <strong>tension state</strong> can change. That state, at each point, is described by a symmetric stress tensor \(\sigma_{ij}\). Everything we call a “force” would be a different regime of that same tensor:</p>
 <div class="table-wrap"><table>
 <tr><th>If the tension…</th><th>…then it is</th></tr>
 <tr><td>spreads equally in all directions</td><td>pressure</td></tr>
@@ -129,14 +127,13 @@
 <tr><td>stays tied in a closed knot</td><td>matter and the nuclear force</td></tr>
 <tr><td>lowers the pressure around a mass</td><td>gravity</td></tr>
 </table></div>
-<p>The detailed table and the equations come further down. These correspondences are a reading proposed by TUEP, not verified results.</p>
-<h3 id="the-argument-step-by-step">The argument, step by step</h3>
-<p>If Space is all that exists (Axiom I) and it is structured as a rigid mesh (Axiom II), only its <strong>tension state</strong> can change. That state, at each point, is described by a symmetric stress tensor \(\sigma_{ij}\). Everything we call a "force" would be a different regime of that same tensor:</p>
+<p>These correspondences are a reading proposed by TUPS, not verified results.</p>
+<p>In spin terms:</p>
 <ul>
-<li>- <strong>Pressure (trace, spin 0):</strong> isotropic compression or distension.</li>
-<li>- <strong>Dipoles (spin 1):</strong> transverse patterns travelling at \(c\): light and electromagnetism.</li>
-<li>- <strong>Shear (spin 2):</strong> \(h_+\), \(h_\times\): gravitational waves.</li>
-<li>- <strong>Topological interlocking:</strong> nonlinear knots: matter and the nuclear force.</li>
+<li><strong>Pressure (trace, spin 0):</strong> isotropic compression or distension.</li>
+<li><strong>Dipoles (spin 1):</strong> transverse patterns travelling at \(c\): light and electromagnetism.</li>
+<li><strong>Shear (spin 2):</strong> \(h_+\), \(h_\times\): gravitational waves.</li>
+<li><strong>Topological interlocking:</strong> nonlinear knots: matter and the nuclear force.</li>
 </ul>
 <h3 id="the-tensor">The tensor</h3>
 <p>Scalar pressure is not enough: LIGO observes quadrupolar polarizations. One introduces (Eq. 12 of the report, example for propagation along \(z\))</p>
@@ -144,11 +141,11 @@
 \sigma_{ij}=\begin{pmatrix}P+h_{+} & h_{\times} & 0\\ h_{\times} & P-h_{+} & 0\\ 0&0&P\end{pmatrix},\qquad P=\tfrac13\,\mathrm{Tr}\,\sigma .
 $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-sigma-pressure.en.svg" alt="Pressure as trace of σ" loading="lazy" /></figure><p class="formula-viz__cap">Pressure, shear and dipole modes in one field.</p></div></div>
 <ul>
-<li>- \(P\): hydrostatic pressure.</li>
-<li>- \(h_+,h_\times\): spin-2 polarizations, shear at nearly constant volume.</li>
-<li>- Dipolar modes (spin 1): live in the antisymmetric / vector part of the flux through faces (electromagnetism).</li>
+<li>\(P\): hydrostatic pressure.</li>
+<li>\(h_+,h_\times\): spin-2 polarizations, shear at nearly constant volume.</li>
+<li>Dipolar modes (spin 1): live in the antisymmetric / vector part of the flux through faces (electromagnetism).</li>
 </ul>
-<p><strong>Essential geometric clarification.</strong> "Shear" does not mean that the vertices move: it is a field with high tension along one axis and distension along the perpendicular one, with the fixed geometry of the disphenoid. It is a field on a rigid mesh, not a classical deformable solid. For this reason the hypothesis is compatible with the project rule \(\dot{\mathbf{x}}_v=0\).</p>
+<p><strong>Essential geometric clarification.</strong> “Shear” does not mean that the vertices move: it is a field with high tension along one axis and distension along the perpendicular one, with the fixed geometry of the disphenoid. It is a field on a rigid mesh, not a classical deformable solid. For this reason the hypothesis is compatible with the project rule \(\dot{\mathbf{x}}_v=0\).</p>
 <h3 id="unification-table-report-10-2">Unification table (report §10.2)</h3>
 <div class="table-wrap"><table>
 <tr><th>Force</th><th>Regime of \(\sigma_{ij}\)</th><th>Mechanism in the lattice</th><th>Range</th></tr>
@@ -160,9 +157,9 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 <h3 id="master-equation-a-single-energetic-reading">Master equation: a single energetic reading</h3>
 <p>Once everything is tension on the lattice:</p>
 <ul>
-<li>- if \(\mathcal{T}\) <strong>propagates</strong> from cell to cell: radiation;</li>
-<li>- if it <strong>stays trapped</strong> in a closed cycle: matter;</li>
-<li>- if it <strong>deforms the neighbouring basal pressure</strong>: gravity.</li>
+<li>if \(\mathcal{T}\) <strong>propagates</strong> from cell to cell: radiation;</li>
+<li>if it <strong>stays trapped</strong> in a closed cycle: matter;</li>
+<li>if it <strong>deforms the neighbouring basal pressure</strong>: gravity.</li>
 </ul>
 <p>And in all cases</p>
 <div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
@@ -173,14 +170,14 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 <div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
 P_{\mathrm{esp}}(\mathbf{x})=P_0\left(1-\frac{2G\mathcal{T}}{r\,c^{2}}\right),\qquad \mathbf{g}=-\frac{1}{\rho_0}\nabla P_{\mathrm{esp}}(\mathbf{x}).
 $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-g-grad.en.svg" alt="Gradient → g (data)" loading="lazy" /></figure><p class="formula-viz__cap">|g| ∝ |∇P_esp| from the 1−r_s/r profile.</p></div></div>
-<p>Between two solitons the Newtonian form is reproduced (Eq. 15): \(F_G=G\,\mathcal{T}_1\mathcal{T}_2/r^{2}\). The weakness of gravity relative to electromagnetism is explained as an average pressure residue after cancellation of dipolar charges. In the weak field the spatial refractive index \(n(P)=\sqrt{P_0/P_{\mathrm{esp}}}\) leads to an emergent isotropic Schwarzschild-type metric (Eq. 16–17). <strong>These expressions are TUEP outlines</strong>, not verified results.</p>
+<p>Between two solitons the Newtonian form is reproduced (Eq. 15): \(F_G=G\,\mathcal{T}_1\mathcal{T}_2/r^{2}\). The weakness of gravity relative to electromagnetism is explained as an average pressure residue after cancellation of dipolar charges. In the weak field the spatial refractive index \(n(P)=\sqrt{P_0/P_{\mathrm{esp}}}\) leads to an emergent isotropic Schwarzschild-type metric (Eq. 16–17). <strong>These expressions are TUPS outlines</strong>, not verified results.</p>
 <p>Gravitational waves (spin 2) are read without moving vertices: in one half-cycle faces and edges along the \(x\) axis are in overpressure and those along the \(y\) axis in underpressure; in the next half-cycle this is reversed (§11.5).</p>
 <h3 id="what-remains-underived">What remains underived</h3>
 <p>The unification is <strong>qualitative-operational</strong>:</p>
 <ul>
-<li>- The gauge groups of the Standard Model (\(SU(3)\times SU(2)\times U(1)\)) are <strong>not derived</strong> from \(\sigma_{ij}\).</li>
-<li>- The <strong>coupling constants</strong> and the <strong>mass spectrum</strong> are not yet obtained from \(\alpha,\beta,l_P\).</li>
-<li>- Scattering amplitudes with precision comparable to the Standard Model: pending.</li>
+<li>The gauge groups of the Standard Model (\(SU(3)\times SU(2)\times U(1)\)) are <strong>not derived</strong> from \(\sigma_{ij}\).</li>
+<li>The <strong>coupling constants</strong> and the <strong>mass spectrum</strong> are not yet obtained from \(\alpha,\beta,l_P\).</li>
+<li>Scattering amplitudes with precision comparable to the Standard Model: pending.</li>
 </ul>
 <h3 id="fit-within-the-system">Fit within the system</h3>
 <div class="table-wrap"><table>
@@ -193,7 +190,7 @@ $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class=
 <div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
 \sigma_{ij}=\begin{pmatrix}P+h_{+} & h_{\times} & 0\\ h_{\times} & P-h_{+} & 0\\ 0&0&P\end{pmatrix}.
 $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-sigma-matrix.en.svg" alt="σᵢⱼ regime matrix" loading="lazy" /></figure><p class="formula-viz__cap">Pressure, shear and dipole modes in one field.</p></div></div>
-<p>Baryon number (topological soliton, Eq. 10), "matter / nuclear" sector:</p>
+<p>Baryon number (topological soliton, Eq. 10), “matter / nuclear” sector:</p>
 <div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
 B=-\frac{1}{24\pi^{2}}\int_{\mathbb{R}^{3}}\epsilon_{ijk}\,\mathrm{Tr}\!\big[(U^\dagger\partial_iU)(U^\dagger\partial_jU)(U^\dagger\partial_kU)\big]\,d^{3}x\in\mathbb{Z}.
 $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-knot-B.en.svg" alt="Topological knot (baryon number)" loading="lazy" /></figure><p class="formula-viz__cap">Topological integer; mass = tension trapped in the knot.</p></div></div>
@@ -204,35 +201,35 @@ P_{\mathrm{esp}}=P_0\Bigl(1-\frac{2G\mathcal{T}}{rc^{2}}\Bigr),\qquad \mathbf{g}
 $$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../../img/eq-g-grad.en.svg" alt="Gradient → g (data)" loading="lazy" /></figure><p class="formula-viz__cap">|g| ∝ |∇P_esp| from the 1−r_s/r profile.</p></div></div>
 <p>Master equation: \(E=\mathcal{T}c^{2}\).</p>
 <h2 id="figure">Figure</h2>
-<p><figure class="wiki-fig"><img class="fig-zoom" src="../../img/ax-6.svg" alt="Tensor σᵢⱼ: presión, dipolos, cizalladura y nudos como regímenes de un mismo campo" loading="lazy" /></figure></p>
+<p><figure class="wiki-fig"><img class="fig-zoom" src="../../img/ax-6.en.svg" alt="Tensor σᵢⱼ: pressure, dipoles, shear and knots as regimes of one field" loading="lazy" /></figure></p>
 <p><em>Didactic sketch. The <code>tension</code> demo in the simulation console shows a tension field on a rigid mesh; it illustrates the idea, it does not validate it.</em></p>
 <h2 id="contrast-with-accepted-physics">Contrast with accepted physics</h2>
 <div class="table-wrap"><table>
 <tr><th>Line</th><th>Honest relationship</th></tr>
-<tr><td>Standard Model</td><td>Experimental consensus of very high precision. The gauge groups and constants are <strong>not</strong> derived in TUEP.</td></tr>
-<tr><td>General Relativity</td><td>Gravity as curvature of \(g_{\mu\nu}\); TUEP proposes underpressure + spin 2 on a rigid lattice, with an effective metric only in the weak field.</td></tr>
-<tr><td>LIGO / Virgo</td><td>They observe quadrupolar polarizations; TUEP admits them if \(\sigma_{ij}\) includes shear (F4); this is not a prediction of its own.</td></tr>
+<tr><td>Standard Model</td><td>Experimental consensus of very high precision. The gauge groups and constants are <strong>not</strong> derived in TUPS.</td></tr>
+<tr><td>General Relativity</td><td>Gravity as curvature of \(g_{\mu\nu}\); TUPS proposes underpressure + spin 2 on a rigid lattice, with an effective metric only in the weak field.</td></tr>
+<tr><td>LIGO / Virgo</td><td>They observe quadrupolar polarizations; TUPS admits them if \(\sigma_{ij}\) includes shear (F4); this is not a prediction of its own.</td></tr>
 <tr><td>Emergent / analogue gravity (Unruh, Volovik, Verlinde)</td><td>Conceptual affinity: effective geometry from a medium.</td></tr>
 <tr><td>Skyrme / solitons</td><td>Tool for the nuclear sector (baryon number \(B\)).</td></tr>
-<tr><td>Grand unified theories</td><td>Contrast: they seek to unify couplings at high energy; TUEP reinterprets ontologically without deriving the couplings.</td></tr>
+<tr><td>Grand unified theories</td><td>Contrast: they seek to unify couplings at high energy; TUPS reinterprets ontologically without deriving the couplings.</td></tr>
 </table></div>
 <h2 id="falsifiability-and-risks">Falsifiability and risks</h2>
 <ul>
-<li>- <strong>Criteria involved:</strong> F4 (polarizations in LIGO/Virgo: dominance of spin-2 \(h_+,h_\times\); compatible if \(\sigma_{ij}\) includes shear) and F5 (gravitational entanglement / BMV: a prediction on entanglement entropy mediated by \(P_{\mathrm{esp}}\); still under experimental construction).</li>
-<li>- <strong>Criterion of failure:</strong> if fields of a substance distinct from Space were demonstrated, or if gravitational phenomenology required ingredients that \(\sigma_{ij}\) cannot include, the axiom falls.</li>
-<li>- <strong>Open work:</strong></li>
+<li><strong>Criteria involved:</strong> F4 (polarizations in LIGO/Virgo: dominance of spin-2 \(h_+,h_\times\); compatible if \(\sigma_{ij}\) includes shear) and F5 (gravitational entanglement / BMV: a prediction on entanglement entropy mediated by \(P_{\mathrm{esp}}\); still under experimental construction).</li>
+<li><strong>Criterion of failure:</strong> if fields of a substance distinct from Space were demonstrated, or if gravitational phenomenology required ingredients that \(\sigma_{ij}\) cannot include, the axiom falls.</li>
+<li><strong>Open work:</strong></li>
 </ul>
 <p>  - Derive coupling constants and the particle spectrum (masses, CKM/PMNS mixings) from \(\alpha,\beta,l_P\).</p>
 <p>  - Preserve effective Lorentz without fine-tuning and recover Standard Model amplitudes.</p>
 <p>  - Reproduce quantum nonlocality and contextuality (report §13: speculative lines, unresolved).</p>
 <ul>
-<li>- <strong>Risk of misreading:</strong> "unification" here is an <strong>operational reinterpretation</strong> with quantitative predictions still pending; it is not a validated theory of everything. The committee should demand differential predictions before any endorsement.</li>
+<li><strong>Risk of misreading:</strong> “unification” here is an <strong>operational reinterpretation</strong> with quantitative predictions still pending; it is not a validated theory of everything. The committee should demand differential predictions before any endorsement.</li>
 </ul>
 <h2 id="references">References</h2>
 <ul>
-<li>- Espura / TUEP scientific report v3, §3 (Axiom VI), §10 (Eq. 12; unification table; Proposition 1), §8.1 (Eq. 10), §9, §11 (Eq. 13–17), §14–16.</li>
-<li>- Technical memorandum: <code>studies/defense/axiomas/VI-tensor-sigma/memoria.md</code>.</li>
-<li>- LIGO / Virgo (polarizations); Skyrme; Unruh, Volovik, Verlinde; see Appendix E of the report.</li>
+<li>PureSpace / TUPS Scientific General Report, §3 (Axiom VI), §10 (Eq. 12; unification table; Proposition 1), §8.1 (Eq. 10), §9, §11 (Eq. 13–17), §14–16.</li>
+<li>Technical memorandum: <code>studies/defense/axiomas/VI-tensor-sigma/memoria.md</code>.</li>
+<li>LIGO / Virgo (polarizations); Skyrme; Unruh, Volovik, Verlinde; see Appendix E of the report.</li>
 </ul>
         </div>
         
