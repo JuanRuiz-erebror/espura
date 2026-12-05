@@ -4,7 +4,7 @@
 | Área | Tecnología |
 |------|------------|
 | Informes | HTML + MathJax → PDF (Chrome headless); Markdown; LaTeX opcional |
-| Simulaciones | Consola: JS + Three.js (`fieldMesh.js`) para LOD 3D; Canvas 2D para HUD log Powers of Ten (`cascadeScaleHud.js`). Kernel: Node ESM `simulations/tuep-kernel/` (`npm test`). Python/numpy para estudios |
+| Simulaciones | Consola: JS + Three.js (`fieldMesh.js`) para LOD 3D; Canvas 2D para HUD log Powers of Ten (`cascadeScaleHud.js`). Kernel: Node ESM `simulations/tuep-kernel/` (`npm test`; incluye `maxwellLattice` P1–P4 + `shearWave`). Python/numpy para estudios |
 | Web | HTML/CSS/JS; `serve.py` (estáticos + `POST /api/contact`); wiki MD→HTML (`wiki/build_wiki.py`) |
 | Contacto | SQLite en `data/contact.db` (gitignored); listar con `scripts/list_contacts.py` |
 | Wiki PDF | `fpdf2` + `matplotlib` + ImageMagick (`wiki/build_pdfs.py`): fórmulas + figuras SVG→PNG; PDF por entrada + completa |

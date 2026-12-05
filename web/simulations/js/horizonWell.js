@@ -1,17 +1,23 @@
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import {
-  spacePressure as tuepSpacePressure,
-  lapseFromPressure as tuepLapse,
+  createHorizonGrid2d,
+  rebuildHorizonFields,
+  stepHorizon2d,
+  injectHorizonTrain,
+  faceTensionColor,
+  horizonEnergy2d,
+  horizonCentroid,
+  horizonCrossingAmp,
+  horizonProbe,
 } from "./kernelBridge.js";
 
 /**
- * Agujero negro didáctico TUEP — vista partida (hipotético):
- * · Izquierda / Planck (capa 0): malla 2D + horizonte; trenes parabólicos
- *   (ápice bajo la barra) + α frena el ascenso; zoom solo panel izq.
- * · Derecha / Macro (capa 1): RT Schwarzschild esquemático
- *   d²x/dλ²≈−(3/2)Rₛ x/r³ → r_ph=1.5 Rₛ; órbita/zoom solo panel der.
- * Lapso α = √(P_esp/P₀) vía kernel (Eq. 13–16). Didáctico — no integrador RG. ẋ_v=0.
+ * Agujero negro TUEP — vista partida.
+ * Honestidad: más allá del horizonte la ciencia oficial no tiene observación
+ * empírica; el interior aquí es SUPOSICIÓN con lógica TUEP (subpresión +
+ * tensión/distensión en red rígida). El leapfrog 2D es exacto en el grafo
+ * del núcleo; no valida el interior real. 3D = lente Schwarzschild PARCIAL.
  */
 export function createHorizonWell(engine) {
   // ——— MACRO (capa 1, derecha) ———
@@ -305,7 +311,7 @@ void main() {
     addArrow(new THREE.Vector3(Math.cos(a) * R, elev, Math.sin(a) * R), 0.48 + (i % 2) * 0.12);
   }
 
-  // ——— PLANCK 2D (capa 0, izquierda) ———
+  // ——— PLANCK 2D (capa 0, izquierda) — malla triangular + div(κ∇) ———
   const SCH_LAYER = 0;
   const planck = new THREE.Group();
   planck.visible = false;
@@ -316,10 +322,30 @@ void main() {
     obj.traverse((c) => c.layers.set(layer));
   }
 
-  const HORIZON_Y = 1.55;
-  const GRID_Y0 = -1.7;
+  const HORIZON_Y = 0.55;
+  const GRID_Y0 = -1.75;
+  const GRID_YTOP = 2.4;
   const GRID_X0 = -2.4;
   const GRID_X1 = 2.4;
+  const RS_2D = 0.55;
+  const NX = 40;
+  const NY = 40;
+
+  /** @type {ReturnType<typeof createHorizonGrid2d>} */
+  let hGrid = createHorizonGrid2d({
+    nx: NX,
+    ny: NY,
+    x0: GRID_X0,
+    x1: GRID_X1,
+    y0: GRID_Y0,
+    horizonY: HORIZON_Y,
+    yTop: GRID_YTOP,
+    rs: RS_2D,
+    kappa0: 0.13,
+    underFrac: 0.9,
+    drift0: 0.24,
+    ambientAmp: 0.18,
+  });
 
   const horizonLine = new THREE.Mesh(
     new THREE.BoxGeometry(5.2, 0.045, 0.04),
@@ -340,101 +366,89 @@ void main() {
   horizonGlow.position.set(0, HORIZON_Y, 0.01);
   planck.add(horizonGlow);
 
-  const aboveBand = new THREE.Mesh(
-    new THREE.PlaneGeometry(5.0, 0.55),
-    new THREE.MeshBasicMaterial({
-      color: 0x1a1010,
+  // Abanico de refracción bajo el horizonte (didáctico)
+  const refractGroup = new THREE.Group();
+  const refractMats = [];
+  for (let r = 0; r < 7; r++) {
+    const ang = -0.55 + (r / 6) * 1.1;
+    const len = 0.85 + (r % 2) * 0.2;
+    const geo = new THREE.BufferGeometry().setFromPoints([
+      new THREE.Vector3(0, HORIZON_Y - 0.02, 0.03),
+      new THREE.Vector3(Math.sin(ang) * len * 1.4, HORIZON_Y - Math.cos(ang * 0.15) * len, 0.03),
+    ]);
+    const mat = new THREE.LineBasicMaterial({
+      color: r % 2 ? 0x7ec8e0 : 0xe8b86a,
       transparent: true,
-      opacity: 0.35,
+      opacity: 0.0,
+      depthWrite: false,
+    });
+    refractMats.push(mat);
+    refractGroup.add(new THREE.Line(geo, mat));
+  }
+  planck.add(refractGroup);
+
+  // Bandas de zona (narrativa TUEP): exterior / pozo-hipótesis
+  const exteriorBand = new THREE.Mesh(
+    new THREE.PlaneGeometry(5.05, Math.max(0.2, GRID_YTOP - HORIZON_Y - 0.05)),
+    new THREE.MeshBasicMaterial({
+      color: 0x1a2834,
+      transparent: true,
+      opacity: 0.22,
       side: THREE.DoubleSide,
       depthWrite: false,
     })
   );
-  aboveBand.position.set(0, HORIZON_Y + 0.35, -0.02);
-  planck.add(aboveBand);
+  exteriorBand.position.set(0, (HORIZON_Y + GRID_YTOP) * 0.5, -0.04);
+  planck.add(exteriorBand);
 
-  // Red triangular 2D muy fina → se lee el juego P / −P entre celdas
-  const hx = 0.11;
-  const hy = hx * Math.sqrt(3) * 0.5;
-  const meshW = GRID_X1 - GRID_X0;
-  const meshH = HORIZON_Y - 0.1 - GRID_Y0;
-  const cols = Math.ceil(meshW / hx) + 1;
-  const rows = Math.ceil(meshH / hy) + 1;
-  const ox = GRID_X0;
-  const oy = GRID_Y0;
+  const wellBand = new THREE.Mesh(
+    new THREE.PlaneGeometry(5.05, Math.max(0.2, HORIZON_Y - GRID_Y0 - 0.05)),
+    new THREE.MeshBasicMaterial({
+      color: 0x0c1c28,
+      transparent: true,
+      opacity: 0.28,
+      side: THREE.DoubleSide,
+      depthWrite: false,
+    })
+  );
+  wellBand.position.set(0, (GRID_Y0 + HORIZON_Y) * 0.5, -0.04);
+  planck.add(wellBand);
 
-  /** @type {{ x: number, y: number }[]} */
-  const pts2d = [];
-  const idx2 = (c, r) => r * (cols + 1) + c;
-  for (let r = 0; r <= rows; r++) {
-    for (let c = 0; c <= cols; c++) {
-      pts2d.push({
-        x: ox + c * hx + (r % 2 ? hx * 0.5 : 0),
-        y: oy + r * hy,
-      });
+  // Triángulos 1:1 con faces[] del kernel (símil caras de disfenoides)
+  const cellPos = [];
+  const cellCol = [];
+  const faces = hGrid.faces;
+  for (let f = 0; f < faces.length; f += 3) {
+    for (let t = 0; t < 3; t++) {
+      const kk = faces[f + t];
+      cellPos.push(hGrid.x[kk], hGrid.y[kk], 0);
+      cellCol.push(0.2, 0.4, 0.5);
     }
   }
+  /** Cada vértice de cara → índice de nodo del kernel */
+  const cellNodeOfVert = Int32Array.from(faces);
 
-  /** @type {number[][]} */
-  const tris = [];
-  /** @type {number[][]} */
-  const edgePairs = [];
-  const seenE = new Set();
-  function addEdge(a, b) {
-    const key = a < b ? `${a}|${b}` : `${b}|${a}`;
-    if (seenE.has(key)) return;
-    seenE.add(key);
-    edgePairs.push([a, b]);
-  }
-  for (let r = 0; r < rows; r++) {
-    for (let c = 0; c < cols; c++) {
-      const odd = r % 2;
-      const i0 = idx2(c, r);
-      const i1 = idx2(c + 1, r);
-      const i2 = idx2(c + (odd ? 0 : 1), r + 1);
-      const i3 = idx2(c + (odd ? 1 : 0), r + 1);
-      const ok = (...ids) => ids.every((i) => pts2d[i] && pts2d[i].y < HORIZON_Y - 0.05);
-      if (ok(i0, i1, i2)) {
-        tris.push([i0, i1, i2]);
-        addEdge(i0, i1);
-        addEdge(i0, i2);
-        addEdge(i1, i2);
-      }
-      if (ok(i1, i3, i2)) {
-        tris.push([i1, i3, i2]);
-        addEdge(i1, i3);
-        addEdge(i2, i3);
-        addEdge(i1, i2);
-      }
-    }
-  }
-
-  const triPos = [];
-  const triCol = [];
-  for (const tri of tris) {
-    for (const i of tri) {
-      triPos.push(pts2d[i].x, pts2d[i].y, 0);
-      triCol.push(0.2, 0.45, 0.55);
-    }
-  }
-  const triGeo = new THREE.BufferGeometry();
-  triGeo.setAttribute("position", new THREE.Float32BufferAttribute(triPos, 3));
-  triGeo.setAttribute("color", new THREE.Float32BufferAttribute(triCol, 3));
-  const triMesh = new THREE.Mesh(
-    triGeo,
+  const cellGeo = new THREE.BufferGeometry();
+  cellGeo.setAttribute("position", new THREE.Float32BufferAttribute(cellPos, 3));
+  cellGeo.setAttribute("color", new THREE.Float32BufferAttribute(cellCol, 3));
+  const cellMesh = new THREE.Mesh(
+    cellGeo,
     new THREE.MeshBasicMaterial({
       vertexColors: true,
       transparent: true,
-      opacity: 0.72,
+      opacity: 0.82,
       side: THREE.DoubleSide,
       depthWrite: false,
     })
   );
-  planck.add(triMesh);
+  planck.add(cellMesh);
 
   const edgePos = [];
-  for (const [a, b] of edgePairs) {
-    edgePos.push(pts2d[a].x, pts2d[a].y, 0.01, pts2d[b].x, pts2d[b].y, 0.01);
+  const edges = hGrid.edges;
+  for (let e = 0; e < edges.length; e += 2) {
+    const a = edges[e];
+    const b = edges[e + 1];
+    edgePos.push(hGrid.x[a], hGrid.y[a], 0.01, hGrid.x[b], hGrid.y[b], 0.01);
   }
   const edgeGeo = new THREE.BufferGeometry();
   edgeGeo.setAttribute("position", new THREE.Float32BufferAttribute(edgePos, 3));
@@ -444,85 +458,64 @@ void main() {
   );
   planck.add(edgeLines);
 
-  const nodeGeo = new THREE.SphereGeometry(0.012, 4, 3);
-  /** @type {THREE.Mesh[]} */
-  const nodes = [];
-  for (let pi = 0; pi < pts2d.length; pi++) {
-    if (pi % 3 !== 0) continue; // malla densa: nodos cada 3 vértices (perf)
-    const p = pts2d[pi];
-    if (p.y > HORIZON_Y - 0.05) continue;
-    if (p.x < GRID_X0 - 0.2 || p.x > GRID_X1 + 0.3) continue;
-    const n = new THREE.Mesh(
-      nodeGeo,
-      new THREE.MeshBasicMaterial({ color: 0xe8eef4, transparent: true, opacity: 0.16 })
-    );
-    n.position.set(p.x, p.y, 0.02);
-    planck.add(n);
-    nodes.push(n);
-  }
-
-  const triCenters = tris.map(([a, b, c]) => ({
-    x: (pts2d[a].x + pts2d[b].x + pts2d[c].x) / 3,
-    y: (pts2d[a].y + pts2d[b].y + pts2d[c].y) / 3,
-  }));
-
-  /**
-   * Trenes lógicos (sin bolitas): parábola bajo el horizonte.
-   * Suben (P) → ápice bajo la barra → caen (−P). Nunca tocan la barra.
-   * Lapso α=1−Rₛ/r solo frena el tramo ascendente cerca del horizonte.
-   * @typedef {{
-   *   x: number, y: number, vx: number, vy: number,
-   *   g: number, ceil: number, alpha: number,
-   *   trail: { x: number, y: number, s: number }[],
-   * }} MeshTrain
-   */
-  /** @type {MeshTrain[]} */
-  const trains = [];
-  const N_TRAINS = 7;
-  const TRAIL_LEN = 14;
-  const BAR_CLEAR = 0.52;
-  const CEIL_Y = HORIZON_Y - BAR_CLEAR;
-  /** Rₛ didáctico 2D (zona de congelación cerca de la barra) */
-  const RS_2D = 0.45;
-  /** Intensidad acumulada por triángulo (P>0 ámbar, P<0 cian) */
-  const triPulse = new Float32Array(triCenters.length);
-
-  /**
-   * α(y) desde kernel: r = Rₛ + Δy, T = Rₛ/2 (G=c=1 ⇒ r_h=2T),
-   * P_esp = Eq.13, α = √(P/P₀). →0 en el horizonte, →1 lejos.
-   */
-  function lapseAt(y) {
-    const delta = Math.max(1e-6, HORIZON_Y - y);
-    const T = RS_2D / 2;
-    const r = RS_2D + delta;
-    const P = tuepSpacePressure(T, r, { P0: 1, G: 1, c: 1 });
-    return tuepLapse(Math.max(0, P), 1);
-  }
-
-  function spawnSchTrain(i) {
-    let tr = trains[i];
-    if (!tr) {
-      tr = { x: 0, y: 0, vx: 0.5, vy: 1, g: 2.2, ceil: CEIL_Y, alpha: 1, trail: [] };
-      trains[i] = tr;
+  function resetHorizonField() {
+    hGrid = createHorizonGrid2d({
+      nx: NX,
+      ny: NY,
+      x0: GRID_X0,
+      x1: GRID_X1,
+      y0: GRID_Y0,
+      horizonY: HORIZON_Y,
+      yTop: GRID_YTOP,
+      rs: RS_2D,
+      kappa0: 0.13,
+      underFrac: 0.9,
+      drift0: 0.24,
+      ambientAmp: 0.18,
+    });
+    rebuildHorizonFields(hGrid);
+    // Trenes ± en el exterior (Eq.13–16) → refracción → pozo (hipótesis)
+    const jExt = hGrid.jHorizon + Math.max(4, Math.floor((NY - hGrid.jHorizon) * 0.55));
+    injectHorizonTrain(hGrid, {
+      cx: (NX - 1) * 0.34,
+      cy: jExt,
+      width: 3.6,
+      amp: 1.2,
+      boost: 0.75,
+      kWave: 1.2,
+      phase: 0,
+    });
+    const g2 = createHorizonGrid2d({
+      nx: NX,
+      ny: NY,
+      x0: GRID_X0,
+      x1: GRID_X1,
+      y0: GRID_Y0,
+      horizonY: HORIZON_Y,
+      yTop: GRID_YTOP,
+      rs: RS_2D,
+      kappa0: 0.13,
+      underFrac: 0.9,
+      drift0: 0.24,
+      ambientAmp: 0,
+    });
+    injectHorizonTrain(g2, {
+      cx: (NX - 1) * 0.72,
+      cy: jExt - 1,
+      width: 3.2,
+      amp: 0.95,
+      boost: 0.65,
+      kWave: 1.05,
+      phase: 1.4,
+    });
+    for (let k = 0; k < hGrid.n; k++) {
+      if (hGrid.zone[k] === 2 || hGrid.zone[k] === 1) {
+        hGrid.psi[k] += g2.psi[k];
+        hGrid.psiPrev[k] += g2.psiPrev[k];
+      }
     }
-    const side = i % 2 === 0 ? 1 : -1;
-    const midY = (GRID_Y0 + CEIL_Y) * 0.5;
-    tr.x = GRID_X0 + 0.5 + ((i + 0.5) / N_TRAINS) * (GRID_X1 - GRID_X0 - 1.0);
-    tr.y = midY - 0.15 + Math.random() * 0.4;
-    tr.ceil = CEIL_Y - 0.05 * (i % 3) - Math.random() * 0.12;
-    tr.g = 1.9 + Math.random() * 0.55;
-    // Parábola: v_y = √(2 g Δh) → ápice en tr.ceil, siempre bajo la barra
-    const rise = Math.max(0.35, tr.ceil - tr.y);
-    tr.vy = Math.sqrt(2 * tr.g * rise);
-    tr.vx = side * (0.55 + Math.random() * 0.65 + (i % 3) * 0.08);
-    tr.alpha = lapseAt(tr.y);
-    tr.trail.length = 0;
   }
-
-  function resetSchTrains() {
-    for (let i = 0; i < N_TRAINS; i++) spawnSchTrain(i);
-  }
-  resetSchTrains();
+  resetHorizonField();
   setLayerDeep(planck, SCH_LAYER);
   setLayerDeep(macro, MACRO_LAYER);
 
@@ -575,16 +568,26 @@ void main() {
   let liveRs = RS;
   let liveAlpha = 1;
   let livePesp = 1;
+  let liveN = 1;
+  let liveNu = 1;
+  let liveEnergy = 0;
+  let stepsAcc = 0;
 
   return {
     insetCamera: insetCam,
-    /** Lectura didáctica en vivo para el panel de ecuaciones */
+    /** Lectura en vivo: 2D = Eq.13–16 + leapfrog; 3D = RT esquemático */
     getLiveMath() {
-      const T2 = RS_2D / 2;
-      const rProbe = RS_2D + Math.max(1e-6, HORIZON_Y - (trains[0]?.y ?? GRID_Y0));
-      const P = tuepSpacePressure(T2, rProbe, { P0: 1, G: 1, c: 1 });
-      const aK = tuepLapse(Math.max(0, P), 1);
-      livePesp = P;
+      const cen = horizonCentroid(hGrid);
+      const probeJ = Number.isFinite(cen.j) ? cen.j : NY * 0.4;
+      const probe = horizonProbe(hGrid, (NX - 1) * 0.5, probeJ);
+      livePesp = probe.P;
+      liveAlpha = probe.alpha;
+      liveN = Number.isFinite(probe.n) ? probe.n : Number.isFinite(probe.nRef) ? probe.nRef : 99;
+      liveNu = probe.nu;
+      liveEnergy = horizonEnergy2d(hGrid);
+      const z = probe.zone;
+      const zoneName =
+        z === 2 ? "exterior" : z === 1 ? "horizonte" : "pozo·hipótesis";
       return {
         elev: liveElev,
         strength: liveStrength,
@@ -594,9 +597,18 @@ void main() {
         photonR: 1.5 * liveRs,
         diskAngle: diskRoot.rotation.y,
         alpha: liveAlpha,
-        alphaKernel: aK,
+        alphaKernel: liveAlpha,
         Pesp: livePesp,
+        n: liveN,
+        nu: liveNu,
+        energy: liveEnergy,
         rs2d: RS_2D,
+        tau2d: hGrid.tau,
+        centroidJ: cen.j,
+        zone: zoneName,
+        under: probe.under,
+        seal2d: "HIPÓTESIS·TUEP",
+        seal3d: "PARCIAL",
       };
     },
     show(cfg = {}) {
@@ -612,7 +624,8 @@ void main() {
       const s = liveRs / RS;
       darkCore.scale.setScalar(s);
       rim.scale.setScalar(s);
-      resetSchTrains();
+      resetHorizonField();
+      stepsAcc = 0;
       lastT = 0;
       diskRoot.rotation.y = 0;
       // Vista casi ecuatorial → arcos de lente (secundaria encima del horizonte)
@@ -648,9 +661,9 @@ void main() {
       lastFrameKey = key;
 
       const cx = (GRID_X0 + GRID_X1) * 0.5;
-      const cy = (GRID_Y0 + HORIZON_Y) * 0.5;
+      const cy = (GRID_Y0 + GRID_YTOP) * 0.5;
       const halfW = (GRID_X1 - GRID_X0) * 0.52;
-      const halfH = (HORIZON_Y - GRID_Y0) * 0.52;
+      const halfH = (GRID_YTOP - GRID_Y0) * 0.52;
       const vFov = (cam.fov * Math.PI) / 180;
       const hFov = 2 * Math.atan(Math.tan(vFov / 2) * aspect);
       const dist = Math.max(halfH / Math.tan(vFov / 2), halfW / Math.tan(hFov / 2)) * 1.06;
@@ -669,7 +682,8 @@ void main() {
       }
     },
     reset() {
-      resetSchTrains();
+      resetHorizonField();
+      stepsAcc = 0;
       lastT = uniforms.uTime.value;
       insetCam.position.set(0.2, 0.95, 8.6);
       insetControls.target.set(0, 0, 0);
@@ -711,105 +725,49 @@ void main() {
         ar.g.scale.setScalar(pulse);
       }
 
-      // Física 2D: parábola (g↓) + α frena solo el ascenso cerca del horizonte
+      // Física 2D: leapfrog triangular div(κ∇), κ∝α²
+      stepsAcc += dt * 55;
+      const nSteps = Math.min(4, Math.floor(stepsAcc));
+      stepsAcc -= nSteps;
+      for (let s = 0; s < nSteps; s++) stepHorizon2d(hGrid);
+      const en = horizonEnergy2d(hGrid);
+      const cen = horizonCentroid(hGrid);
+      if (en < 0.04 || (hGrid.tau > 180 && Number.isFinite(cen.j) && cen.j < hGrid.jHorizon - 4)) {
+        resetHorizonField();
+      }
+
       let alphaSum = 0;
-      for (let i = 0; i < trains.length; i++) {
-        const tr = trains[i];
-        // Gravedad hacia “abajo” (alejarse del horizonte) → arco parabólico
-        tr.vy -= tr.g * dt;
-        const alpha = lapseAt(tr.y);
-        tr.alpha = alpha;
-        alphaSum += alpha;
-        // α≈1 en casi toda la malla; cerca de la barra mata v_y>0 (no escapan)
-        const vyUp = Math.max(0, tr.vy) * alpha;
-        const vyDown = Math.min(0, tr.vy);
-        tr.x += tr.vx * dt;
-        tr.y += (vyUp + vyDown) * dt;
-
-        // Ápice siempre bajo la barra (nunca chocan)
-        if (tr.y > tr.ceil) {
-          tr.y = tr.ceil;
-          tr.vy = Math.min(0, tr.vy);
-        }
-        if (tr.y > CEIL_Y) {
-          tr.y = CEIL_Y;
-          tr.vy = Math.min(0, tr.vy);
-        }
-        if (tr.x < GRID_X0 + 0.35) {
-          tr.x = GRID_X0 + 0.35;
-          tr.vx = Math.abs(tr.vx);
-        } else if (tr.x > GRID_X1 - 0.35) {
-          tr.x = GRID_X1 - 0.35;
-          tr.vx = -Math.abs(tr.vx);
-        }
-        if (Math.abs(tr.vx) < 0.35) {
-          tr.vx = (tr.vx >= 0 ? 1 : -1) * (0.35 + Math.random() * 0.15);
-        }
-
-        // + presión (sube) / − subpresión (cae); ~0 en el ápice
-        const sign = tr.vy > 0.1 ? 1 : tr.vy < -0.1 ? -1 : 0.15;
-        tr.trail.unshift({ x: tr.x, y: tr.y, s: sign });
-        if (tr.trail.length > TRAIL_LEN) tr.trail.length = TRAIL_LEN;
-
-        const midY = (GRID_Y0 + CEIL_Y) * 0.5;
-        if (tr.y < midY - 0.55 && tr.vy < 0) spawnSchTrain(i);
-      }
-      liveAlpha = trains.length ? alphaSum / trains.length : 1;
-
-      // Trenes + tensión de fondo cerca del horizonte (1−α)
-      for (let i = 0; i < triPulse.length; i++) triPulse[i] *= 0.72;
-      const paintR = 0.1;
-      for (const tr of trains) {
-        for (let s = 0; s < tr.trail.length; s++) {
-          const p = tr.trail[s];
-          const w = (1 - s / TRAIL_LEN) * (0.7 + 0.3 * Math.abs(p.s));
-          const pol = p.s >= 0 ? 1 : -1;
-          for (let i = 0; i < triCenters.length; i++) {
-            const c = triCenters[i];
-            const dx = c.x - p.x;
-            const dy = c.y - p.y;
-            const d2 = dx * dx + dy * dy;
-            if (d2 > paintR * paintR) continue;
-            const fall = 1 - Math.sqrt(d2) / paintR;
-            triPulse[i] += pol * w * fall;
-          }
-        }
-      }
-
-      const colAttr = /** @type {THREE.BufferAttribute} */ (triGeo.getAttribute("color"));
-      for (let i = 0; i < triCenters.length; i++) {
-        const ten = THREE.MathUtils.clamp(triPulse[i], -1, 1);
-        const warm = ten > 0.12;
-        const cool = ten < -0.12;
-        // Tensión de fondo: α→0 cerca de la barra → tinte más denso
-        // α del kernel en cada celda → tinte de congelación (tick visual acoplado)
-        const aCell = lapseAt(triCenters[i].y);
-        const stress = 1 - aCell;
-        let r = 0.16 + 0.18 * stress;
-        let g = 0.3 + 0.06 * stress;
-        let b = 0.36 + 0.22 * stress;
-        if (warm) {
-          const u = Math.min(1, ten);
-          r = 0.28 + 0.62 * u;
-          g = 0.32 + 0.38 * u;
-          b = 0.22 + 0.12 * u;
-        } else if (cool) {
-          const u = Math.min(1, -ten);
-          r = 0.18 + 0.12 * u;
-          g = 0.38 + 0.35 * u;
-          b = 0.48 + 0.42 * u;
-        }
-        const base = 3 * i;
-        for (let k = 0; k < 3; k++) colAttr.setXYZ(base + k, r, g, b);
+      let alphaN = 0;
+      const colAttr = /** @type {THREE.BufferAttribute} */ (cellGeo.getAttribute("color"));
+      let peak = 1e-6;
+      for (let k = 0; k < hGrid.n; k++) peak = Math.max(peak, Math.abs(hGrid.psi[k]));
+      for (let v = 0; v < cellNodeOfVert.length; v++) {
+        const k = cellNodeOfVert[v];
+        alphaSum += hGrid.alpha[k];
+        alphaN++;
+        const ten = THREE.MathUtils.clamp(hGrid.psi[k] / peak, -1, 1);
+        const nR = hGrid.nRef ? hGrid.nRef[k] : 1;
+        const [r, g, b] = faceTensionColor(hGrid.under[k], ten, hGrid.zone[k], nR);
+        colAttr.setXYZ(v, r, g, b);
       }
       colAttr.needsUpdate = true;
-      triMesh.material.opacity = 0.72;
-      edgeLines.material.opacity = 0.14 + 0.1 * (1 - liveAlpha);
-      for (let i = 0; i < nodes.length; i++) {
-        /** @type {THREE.MeshBasicMaterial} */ (nodes[i].material).opacity = 0.06;
-        nodes[i].scale.setScalar(0.45);
+      liveAlpha = alphaN ? alphaSum / alphaN : 1;
+      liveEnergy = en;
+      cellMesh.material.opacity = 0.9;
+      edgeLines.material.opacity = 0.18 + 0.08 * (1 - liveAlpha);
+      // Brillo + abanico de refracción al cruzar
+      const cross = horizonCrossingAmp(hGrid);
+      horizonGlow.material.opacity = Math.min(0.9, 0.2 + 2.0 * cross);
+      horizonLine.scale.set(1, 1 + Math.min(1.8, cross * 4), 1);
+      horizonLine.material.color.setRGB(
+        0.9 + 0.1 * Math.min(1, cross * 3),
+        0.65 + 0.25 * Math.min(1, cross * 2),
+        0.3 + 0.5 * Math.min(1, cross * 2)
+      );
+      const fanOp = Math.min(0.55, 0.05 + 1.4 * cross);
+      for (let ri = 0; ri < refractMats.length; ri++) {
+        refractMats[ri].opacity = fanOp * (0.55 + 0.45 * Math.sin(t * 2.2 + ri));
       }
-      horizonGlow.material.opacity = 0.28 + 0.18 * Math.sin(t * 1.9);
     },
     dispose() {
       engine.root.remove(macro);
@@ -833,14 +791,18 @@ void main() {
       horizonLine.material.dispose();
       horizonGlow.geometry.dispose();
       horizonGlow.material.dispose();
-      aboveBand.geometry.dispose();
-      aboveBand.material.dispose();
-      triGeo.dispose();
-      triMesh.material.dispose();
+      refractGroup.traverse((o) => {
+        if (o.geometry) o.geometry.dispose();
+        if (o.material) o.material.dispose();
+      });
+      exteriorBand.geometry.dispose();
+      exteriorBand.material.dispose();
+      wellBand.geometry.dispose();
+      wellBand.material.dispose();
+      cellGeo.dispose();
+      cellMesh.material.dispose();
       edgeGeo.dispose();
       edgeLines.material.dispose();
-      nodeGeo.dispose();
-      for (const n of nodes) n.material.dispose();
     },
   };
 }

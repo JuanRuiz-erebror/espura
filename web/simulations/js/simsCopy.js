@@ -214,6 +214,11 @@ export function bridgeModesCopy() {
       title: S("Mecánica de red", "Lattice mechanics"),
       sub: S("Presión · K_eff · ondas", "Pressure · K_eff · waves"),
     },
+    {
+      id: "maxwell",
+      title: S("Maxwell de red", "Lattice Maxwell"),
+      sub: S("E,F · h₊ (1D kernel)", "E,F · h₊ (1D kernel)"),
+    },
     { id: "entangle", title: S("Entrelazo τ", "τ entanglement"), sub: S("Dos sitios, un mismo latido", "Two sites, one heartbeat") },
     { id: "dark", title: S("Materia oscura", "Dark matter"), sub: S("Empuja sin brillar", "Pushes without shining") },
     { id: "inertia", title: S("Inercia", "Inertia"), sub: S("Cuesta más mover lo «pesado»", "The «heavy» is harder to move") },
@@ -326,7 +331,7 @@ export function sigmaRegimes() {
 export function macroModesCopy() {
   return [
     { id: "bodies", title: S("2 cuerpos", "2 bodies"), sub: S("Empuje por subpresión", "Push by under-pressure") },
-    { id: "well", title: S("Agujero negro", "Black hole"), sub: S("Valle extremo · luz atrapada", "Extreme valley · trapped light") },
+    { id: "well", title: S("Agujero negro", "Black hole"), sub: S("Más allá del horizonte: hipótesis", "Beyond the horizon: hypothesis") },
     { id: "gwaves", title: S("Ondas gravitatorias", "Gravitational waves"), sub: S("Cuadrupolo h₊ / hₓ", "Quadrupole h₊ / hₓ") },
   ];
 }
@@ -433,7 +438,7 @@ export function ui() {
       { id: "hx", title: S("Cruz (hₓ)", "Cross (hₓ)"), sub: S("mismo efecto a 45°", "same effect at 45°") },
     ],
     // Split labels (agujero negro)
-    splitMacro: S("Planck · red 2D / línea-horizonte", "Planck · 2D lattice / horizon line"),
+    splitMacro: S("Planck · malla △ / horizonte", "Planck · △ mesh / horizon"),
     splitInset: S("Macro · disco espiral + vectores", "Macro · spiral disc + vectors"),
     // Falsify
     falsifyTitle: S("¿TUEP aguanta los datos?", "Does TUEP survive the data?"),
@@ -495,26 +500,26 @@ export function atomScene({ view, spectro, type }) {
   return {
     hudTitle: S(`Átomo · ${type}`, `Atom · ${type}`),
     hudLine: S(
-      `Orbital ${spectro}: núcleo enrollado · electrones en la cáscara`,
-      `Orbital ${spectro}: coiled nucleus · electrons on the shell`
+      `Orbital ${spectro}: nudo central · trenes e⁻ libres en la cáscara`,
+      `Orbital ${spectro}: central knot · free e⁻ trains on the shell`
     ),
     doing: S(
-      "No hay bolitas: el núcleo y el electrón son ondas de tensión en la red.",
-      "No little balls: nucleus and electron are tension waves on the lattice."
+      "Centro = nudo (masa). Cáscara = trenes abiertos que aparecen, se expanden y se van.",
+      "Centre = knot (mass). Shell = open trains that appear, expand and leave."
     ),
     more: S(
-      `Estás viendo el orbital ${spectro}. En esta lectura no hay «bolitas» de materia: el núcleo es una onda de tensión más enrollada (más masa) y el electrón es una onda abierta en la cáscara.\n\nLa nube muestra dónde es más probable encontrar esa onda abierta. Los colores ayudan a separar núcleo, nivel y electrón. La «carga» aquí se lee como tensión del entorno, no como un sticker pegado a una partícula.\n\nEs hipótesis formalizada y didáctica: los radios y ángulos siguen fórmulas conocidas hasta n≤3; el dibujo de la nube sigue siendo estilo visual.`,
-      `You are looking at orbital ${spectro}. In this reading there are no matter «little balls»: the nucleus is a more coiled tension wave (more mass) and the electron is an open wave on the shell.\n\nThe cloud shows where that open wave is more likely. Colours help separate nucleus, level and electron. «Charge» here is read as surrounding tension, not a sticker on a particle.\n\nThis is a formalized didactic hypothesis: radii and angles follow known formulas up to n≤3; the cloud drawing is still a visual style.`
+      `Estás viendo el orbital ${spectro}.\n\n· Núcleo: tren enrollado en el centro — patrón que se queda (masa).\n· Electrón: tren libre en la cáscara — olas que nacen en un punto, se abren y se desvanecen; luego reaparecen en otro sitio. No es una bolita en órbita.\n\nMisma red; dos regímenes: nudo localizado vs tren que viaja en la cáscara. La «carga» se lee como tensión del entorno, no como sticker.\n\nHipótesis didáctica: radios/ángulos hasta n≤3 del kernel; el dibujo de la nube es estilo visual.`,
+      `You are looking at orbital ${spectro}.\n\n· Nucleus: coiled train at the centre — a pattern that stays (mass).\n· Electron: free train on the shell — ripples that appear at a point, open out and fade; then reappear elsewhere. Not a little ball in orbit.\n\nSame lattice; two regimes: localised knot vs train travelling on the shell. «Charge» is surrounding tension, not a sticker.\n\nDidactic hypothesis: radii/angles up to n≤3 from the kernel; the cloud drawing is visual style.`
     ),
     legend: {
       what: S(
-        "Núcleo = onda enrollada (más masa). Electrón = onda abierta en la cáscara. La «carga» es la tensión del entorno.",
-        "Nucleus = coiled wave (more mass). Electron = open wave on the shell. «Charge» is the surrounding tension."
+        "Núcleo = nudo (se queda). e⁻ = tren libre en la cáscara (aparece → se abre → se va).",
+        "Nucleus = knot (stays). e⁻ = free train on the shell (appears → opens → leaves)."
       ),
       keys: [
-        K("#e8a45a", "Núcleo (onda enrollada)", "Nucleus (coiled wave)"),
+        K("#e8a45a", "Núcleo (nudo / masa)", "Nucleus (knot / mass)"),
         K("#6ec0e8", "Cáscara / nivel", "Shell / level"),
-        K("#a8d8f0", "Electrón (onda abierta)", "Electron (open wave)"),
+        K("#a8d8f0", "e⁻ tren libre", "e⁻ free train"),
       ],
       note: S("Hipótesis · didáctico", "Hypothesis · didactic"),
     },
@@ -542,26 +547,33 @@ export function macroScene({ mode, polName = "h₊" }) {
   if (mode === "well") {
     return {
       hudTitle: S("Agujero negro", "Black hole"),
-      hudLine: S("Izquierda 2D · derecha 3D · la luz se frena en el horizonte", "Left 2D · right 3D · light slows at the horizon"),
+      hudLine: S(
+        "Más allá del horizonte: no hay dato empírico · hipótesis TUEP",
+        "Beyond the horizon: no empirical data · TUPS hypothesis"
+      ),
       doing: S(
-        "Valle extremo de presión: cerca del centro la luz casi no avanza.",
-        "Extreme pressure valley: near the centre light barely advances."
+        "Exterior: ondas en P_esp (Eq.13–16). Horizonte: refracción, cruce ↓. Pozo: subpresión (hipótesis; sin dato empírico).",
+        "Exterior: waves in P_esp (Eq.13–16). Horizon: refraction, cross ↓. Well: under-pressure (hypothesis; no empirical data)."
       ),
       more: S(
-        "Piensa en un valle muy profundo de presión en el espacio. Izquierda (2D): ves la red y una barra — el horizonte. Las ondas que suben se frenan al acercarse: el «tiempo» local se ralenta (lapso α).\n\nDerecha (3D): un dibujo de cómo la luz se curva alrededor del valle. No es un agujero negro de película calibrado; es una lectura didáctica de las mismas ideas de presión/subpresión.\n\nHipótesis TUEP · no sustituye la relatividad general medida.",
-        "Think of a very deep pressure valley in space. Left (2D): you see the lattice and a bar — the horizon. Rising waves slow as they approach: local «time» crawls (lapse α).\n\nRight (3D): a sketch of how light bends around the valley. This is not a calibrated movie black hole; it is a didactic reading of the same pressure/under-pressure ideas.\n\nTUEP hypothesis · it does not replace measured general relativity."
+        "Qué sí se sabe en el consenso: el horizonte es una superficie de no retorno para la luz en RG; fuera hay lentes y sombra del disco. Qué no se sabe por observación: qué ocurre «dentro» / más allá del horizonte — no hay experimento que lo vea; la singularidad y el interior son extrapolación teórica, no dato de laboratorio.\n\nQué muestra esta demo (hipótesis TUEP, no validada):\n· Izquierda (2D): malla de disfenoides rígida (ẋ_v=0). Exterior → horizonte (refracción n↑) → pozo de subpresión. Las ondas de tensión/distensión cruzan ↓ y no vuelven a subir, siguiendo la lógica TUEP de P_esp, α, n y leapfrog en la red.\n· Derecha (3D): lente Schwarzschild esquemática (PARCIAL).\n\nNo sustituye RG medida ni afirma conocer el interior real.",
+        "What consensus does know: the horizon is a no-return surface for light in GR; outside there are lenses and the disk shadow. What is not known by observation: what happens «inside» / beyond the horizon — no experiment sees it; the singularity and interior are theoretical extrapolation, not lab data.\n\nWhat this demo shows (TUPS hypothesis, not validated):\n· Left (2D): rigid disphenoid mesh (ẋ_v=0). Exterior → horizon (refraction n↑) → under-pressure well. Tension/distension waves cross ↓ and do not climb back, following TUPS logic of P_esp, α, n and lattice leapfrog.\n· Right (3D): schematic Schwarzschild lens (PARTIAL).\n\nIt does not replace measured GR nor claim to know the real interior."
       ),
       legend: {
         what: S(
-          "2D: las ondas se congelan en la barra (horizonte). 3D: la luz se curva alrededor.",
-          "2D: waves freeze at the bar (horizon). 3D: light bends around."
+          "Hipótesis: ondas TUEP cruzan el horizonte hacia un pozo de subpresión.",
+          "Hypothesis: TUPS waves cross the horizon into an under-pressure well."
         ),
         keys: [
+          K("#8aa0b4", "Exterior (observable en principio)", "Exterior (in principle observable)"),
           K("#e8b86a", "Horizonte", "Horizon"),
-          K("#ffd090", "Disco / presión", "Disc / pressure"),
-          K("#4ec4e8", "Empuje hacia el valle", "Push into the valley"),
-          K("#f07830", "Rayo curvado", "Bent ray"),
+          K("#e8a45a", "Tensión ψ>0 (hipótesis)", "Tension ψ>0 (hypothesis)"),
+          K("#5ec4e0", "Pozo / interior (conjetura)", "Well / interior (conjecture)"),
         ],
+        note: S(
+          "Interior = SUPOSICIÓN · lógica TUEP · sin validación empírica",
+          "Interior = CONJECTURE · TUPS logic · no empirical validation"
+        ),
       },
     };
   }
@@ -716,6 +728,34 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
             K("#5ec4e0", "Cian = presión baja", "Cyan = low pressure"),
             K("#7a90a0", "Borde fijo", "Fixed edge"),
           ],
+        },
+      };
+    case "maxwell":
+      return {
+        hudTitle: S("Maxwell de red · sector vectorial", "Lattice Maxwell · vector sector"),
+        hudLine: S(
+          "Cadena 1D · E y F (o h₊) · piezas fijas",
+          "1D chain · E and F (or h₊) · fixed pieces"
+        ),
+        doing: S(
+          "Paquete E,F viajero (o cizalladura h₊). No es el panal de disfenoides todavía.",
+          "Travelling E,F packet (or shear h₊). Not the disphenoid honeycomb yet."
+        ),
+        more: S(
+          "Demo del programa Maxwell de red (P1–P4) y de la cizalladura h₊ en el kernel TUEP.\n\n· Maxwell: leapfrog Faraday–Ampère en una cadena 1D (E, F). Sello PARCIAL: laboratorio cúbico, no cableado aún al panal Kuhn.\n· Cizalladura: h₊ (espín 2) con el mismo estilo leapfrog que la presión, sin mover vértices.\n\nNo sustituye Maxwell continuo ni QED. Hipótesis numérica interna.",
+          "Demo of the lattice Maxwell programme (P1–P4) and shear h₊ in the TUPS kernel.\n\n· Maxwell: Faraday–Ampère leapfrog on a 1D chain (E, F). PARTIAL seal: cubic lab, not yet wired to the Kuhn honeycomb.\n· Shear: h₊ (spin 2) with the same leapfrog style as pressure, without moving vertices.\n\nDoes not replace continuum Maxwell or QED. Internal numerical hypothesis."
+        ),
+        legend: {
+          what: S(
+            "Barras = amplitud de E (o h₊). La malla no se deforma.",
+            "Bars = E (or h₊) amplitude. The mesh does not deform."
+          ),
+          keys: [
+            K("#e8a45a", "E / tensión", "E / tension"),
+            K("#5ec4e0", "F / flujo", "F / flux"),
+            K("#c46ad0", "h₊ cizalladura", "h₊ shear"),
+          ],
+          note: S("PARCIAL · cadena 1D", "PARTIAL · 1D chain"),
         },
       };
     case "entangle":
@@ -936,9 +976,9 @@ export function liveEqLabels() {
     ),
     srcNote: S("SpaXium → TUEP · ẋᵥ=0", "SpaXium → TUEP · ẋᵥ=0"),
     // agujero negro
-    wellParabola: S("2D: parábola", "2D: parabola"),
-    wellBrakes: S("frena ascenso", "slows the ascent"),
-    wellApex: S("ápice bajo horizonte · no cruzan la barra", "apex below horizon · they do not cross the bar"),
+    wellParabola: S("hipótesis TUEP (interior)", "TUPS hypothesis (interior)"),
+    wellBrakes: S("sin dato empírico dentro", "no empirical data inside"),
+    wellApex: S("ondas ↓ · no vuelven ↑", "waves ↓ · no return ↑"),
     wellElev: S("elev", "elev"),
     // gwaves / macro
     gwSame: S("misma base P / −P → cuadrupolo", "same P / −P base → quadrupole"),

@@ -113,6 +113,18 @@ body {
   border-color: rgba(142, 196, 214, 0.35);
   background: rgba(40, 70, 90, 0.35);
 }
+a.badge.badge--kernel {
+  color: var(--accent);
+  border-color: rgba(94, 196, 224, 0.45);
+  background: rgba(40, 90, 110, 0.35);
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+a.badge.badge--kernel:hover {
+  border-color: rgba(94, 196, 224, 0.75);
+  background: rgba(50, 110, 130, 0.45);
+}
 
 .scale-btn {
   appearance: none;
@@ -362,10 +374,12 @@ body {
   gap: 0.35rem 0.65rem;
   padding: 0.45rem 0.75rem;
   border-radius: 10px;
-  border: 1px solid color-mix(in srgb, var(--scale-accent) 35%, transparent);
-  border-left: 3px solid var(--scale-accent);
-  background: rgba(5, 10, 16, 0.9);
+  border: 1px solid color-mix(in srgb, var(--scale-accent) 62%, transparent);
+  background: rgba(5, 10, 16, 0.97);
   box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+  box-shadow:
+    0 8px 28px rgba(0, 0, 0, 0.35),
+    inset 0 0 0 1px color-mix(in srgb, var(--scale-accent) 16%, transparent);
   backdrop-filter: blur(8px);
   pointer-events: none;
 }
@@ -916,15 +930,15 @@ body {
   display: block;
 }
 .sim-live-eq__body .eq-line.muted {
-  color: rgba(170, 195, 210, 0.78);
-  font-size: 0.86rem;
+  color: rgba(190, 214, 228, 0.92);
+  font-size: 0.88rem;
 }
 .sim-live-eq__body .eq-doing {
   margin-bottom: 0.15rem;
   padding: 0.45rem 0.55rem;
   border-radius: 0.45rem;
-  border-left: 3px solid rgba(94, 196, 224, 0.7);
-  background: rgba(94, 196, 224, 0.08);
+  border: 1px solid rgba(94, 196, 224, 0.62);
+  background: rgba(94, 196, 224, 0.16);
   font-size: 0.98rem;
   font-weight: 550;
   line-height: 1.45;
@@ -1563,6 +1577,8 @@ body {
     justify-content: flex-end;
     align-items: center;
     gap: 0.3rem;
+    margin-left: auto;
+    max-width: 100%;
   }
   .scale-nav {
     flex: 1 1 100%;
@@ -1571,10 +1587,11 @@ body {
     overflow-y: hidden;
     justify-content: flex-start;
     gap: 0.35rem;
-    padding: 0.15rem 0.85rem 0.2rem 0.05rem;
+    padding: 0.18rem max(0.95rem, env(safe-area-inset-right)) 0.24rem max(0.1rem, env(safe-area-inset-left));
     scroll-snap-type: x mandatory;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
+    touch-action: pan-x;
   }
   .scale-nav::-webkit-scrollbar { display: none; height: 0; }
   .scale-nav::after {
@@ -1582,7 +1599,7 @@ body {
     flex: 0 0 0.5rem;
   }
   .scale-btn {
-    min-width: 10.5rem;
+    min-width: 9.9rem;
     max-width: none;
     flex: 0 0 auto;
     scroll-snap-align: start;
@@ -1619,6 +1636,16 @@ body {
     padding: 0.5rem max(0.65rem, env(safe-area-inset-right)) 0.45rem max(0.65rem, env(safe-area-inset-left));
     gap: 0.45rem;
   }
+  .scale-meta {
+    width: 100%;
+    justify-content: flex-start;
+  }
+  .scale-meta .badge.tau {
+    order: 2;
+  }
+  .scale-meta .badge--kernel {
+    order: 3;
+  }
   .scale-bar__eyebrow { font-size: 0.6rem; letter-spacing: 0.1em; }
   .scale-bar__title { font-size: 0.88rem; }
   .badge {
@@ -1630,7 +1657,7 @@ body {
     line-height: 1.25;
   }
   .scale-btn {
-    min-width: 9.2rem;
+    min-width: 8.7rem;
     border-radius: 0.75rem;
   }
   .scale-btn strong {
@@ -1646,8 +1673,12 @@ body {
     right: 0.28rem;
   }
   .scale-nav {
-    margin-inline: -0.15rem;
-    padding-inline: 0.15rem;
+    margin-inline: 0;
+    padding: 0;
+    overflow: visible;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem;
   }
 
   .stage {
@@ -1855,12 +1886,17 @@ body {
   .scale-bar__lead { display: none; }
   .scale-meta {
     width: 100%;
-    justify-content: space-between;
-    align-items: center;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 0.25rem 0.35rem;
   }
   .scale-btn {
-    min-width: 8.4rem;
+    min-width: 0;
+    width: 100%;
     gap: 0.35rem;
+  }
+  .scale-nav {
+    grid-template-columns: 1fr;
   }
   .scale-thumb { width: 40px; height: 28px; }
   .scale-thumb svg { width: 40px; height: 28px; }
@@ -1881,7 +1917,7 @@ body {
 }
 
 @media (max-width: 400px) {
-  .scale-btn { min-width: 7.6rem; }
+  .scale-btn { min-width: 7.2rem; }
   .scale-btn strong { font-size: 0.82rem; }
   .badge { letter-spacing: 0.01em; }
   .falsify-tab {

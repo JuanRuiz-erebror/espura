@@ -65,7 +65,7 @@ Before contrasting TUPS, it helps to recall what **accepted** physics says today
 
 ### Step 6 — Contrast with experiments
 
-Start with the [TUPS ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html) and the [correlation with Newton · Planck · Maxwell · Einstein](correlacion-newton-planck-maxwell-einstein.html). Then constants, Michelson–Morley, \(c\), Bell, LIGO, [tetrahedra in quantum gravity](tetraedros-gravedad-cuantica.html) and the [effective Lorentz + σ route](lorentz-efectivo-sigma.html). They help keep **hypothesis** distinct from **measured fact**.
+Start with the [TUPS ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html) and the [correlation with Newton · Planck · Maxwell · Einstein](correlacion-newton-planck-maxwell-einstein.html). For electricity and light in detail: [full Maxwell and TUPS modes](electromagnetismo-maxwell-tuep.html) and [everyday electromagnetism](electromagnetismo-cotidiano.html). Then constants, Michelson–Morley, \(c\), Bell, LIGO, [tetrahedra in quantum gravity](tetraedros-gravedad-cuantica.html) and the [effective Lorentz + σ route](lorentz-efectivo-sigma.html). They help keep **hypothesis** distinct from **measured fact**.
 
 ### Step 7 — Philosophy (a separate layer)
 

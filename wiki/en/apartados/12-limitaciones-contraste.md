@@ -75,7 +75,7 @@ Masses, three generations, CKM/PMNS mixings, quantized electric charge, chiralit
 What is set out in [entry 08](08-gravedad-subpresion.html): a possible pending factor 2 between Eqs. 16 and 17 (affecting light deflection and PPN \(\gamma\)); second order is missing, as are frame dragging, field equations for shear, horizon dynamics and black-hole thermodynamics. The Newtonian form at the Planck scale is an algebraic identity with the Planck mass, not a derivation of \(G\).
 
 **3.7 The stress map and the vector sector.**
-The tensor is symmetric; the report places spin 1 in an “antisymmetric / vector part of the face flux” without a field equation of its own. There is no Maxwell derived from the lattice nor charge quantization. See [07 · Unification](07-unificacion-fuerzas.html).
+The tensor is symmetric; the report places spin 1 in an “antisymmetric / vector part of the face flux”. There is **no** continuum Maxwell derived nor quantised charge. There is: (i) a pedagogical Maxwell↔TUPS-modes map; (ii) a numerical P1–P4 programme in the kernel (`maxwellLattice`: DEC identities, E,F leapfrog, ω(k), 3D Coulomb Jacobi) and a shear stub `h₊/hₓ` (`shearWave`); (iii) a PARTIAL demo in console · Bridges · Lattice Maxwell (1D chain, not Kuhn honeycomb). Public kernel: [/kernel/](/kernel/) (hub + viz + `npm test`). Wiring to the honeycomb, continuum limit and U(1) remain open. See [07 · Unification](07-unificacion-fuerzas.html), [full Maxwell and TUPS modes](electromagnetismo-maxwell-tuep.html).
 
 **3.8 Cosmology.**
 Report v3 does not develop cosmological expansion, dark energy, the CMB, nucleosynthesis or structure formation. A lattice of **rigid, fixed vertices** directly raises the question of how an expanding universe is accommodated. Nor does it develop dark matter or black holes beyond the schematic (although there are didactic visualizations in the simulations, which are **not** physical results). It is an unworked front.
@@ -99,7 +99,8 @@ The project’s simulations are **didactic**: they visualize the ideas on the sa
 | Amplitudes / renormalization | High | No calculation |
 | Spectrum and internal symmetries | High | No derivation |
 | Nonlinear gravity / PPN | High | Schematic weak field |
-| Vector sector (Maxwell) | Medium-high | No field equation |
+| Vector sector (Maxwell) | Medium-high | Map + kernel P1–P4 (1D/cubic lab); honeycomb/continuum open |
+| Bell / multiparticle (kernel) | **Critical** | Textbook CHSH in `entangle.js` ≠ lattice closure |
 | Cosmology | Medium-high | Not developed |
 | F2/F3/F5 without quantitative prediction | Medium | Pending |
 

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-hidden="true">
+  <title>Maxwell’s four equations</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
+  <text x="180" y="22" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="13" font-weight="600">Maxwell · four laws (consensus)</text>
+  <rect x="16" y="40" width="158" height="72" rx="8" fill="rgba(126,182,201,0.08)" stroke="rgba(126,182,201,0.35)"/>
+  <text x="95" y="62" text-anchor="middle" fill="#7eb6c9" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Gauss (E)</text>
+  <text x="95" y="84" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="12">∇·E = ρ/ε₀</text>
+  <text x="95" y="102" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="10">charge sources E</text>
+  <rect x="186" y="40" width="158" height="72" rx="8" fill="rgba(212,163,90,0.08)" stroke="rgba(212,163,90,0.35)"/>
+  <text x="265" y="62" text-anchor="middle" fill="#d4a35a" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Gauss (B)</text>
+  <text x="265" y="84" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="12">∇·B = 0</text>
+  <text x="265" y="102" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="10">no magnetic monopoles</text>
+  <rect x="16" y="124" width="158" height="72" rx="8" fill="rgba(212,163,90,0.08)" stroke="rgba(212,163,90,0.35)"/>
+  <text x="95" y="146" text-anchor="middle" fill="#d4a35a" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Faraday</text>
+  <text x="95" y="168" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="12">∇×E = −∂B/∂t</text>
+  <text x="95" y="186" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="10">changing B → loop E</text>
+  <rect x="186" y="124" width="158" height="72" rx="8" fill="rgba(126,182,201,0.08)" stroke="rgba(126,182,201,0.35)"/>
+  <text x="265" y="146" text-anchor="middle" fill="#7eb6c9" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Ampère–Maxwell</text>
+  <text x="265" y="168" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="11">∇×B = μ₀J + μ₀ε₀∂E/∂t</text>
+  <text x="265" y="186" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="10">current &amp; ∂E → loop B</text>
+</svg>

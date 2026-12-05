@@ -187,7 +187,7 @@ Minimal glossary: \(\sigma_{ij}\) stress map; \(P\) pressure; \(h_+,h_\times\) L
 **Risks and open work:**
 
 1. **Coupling constants:** \(\alpha_{\mathrm{em}}\approx1/137\), \(\alpha_s\), \(G\) and their hierarchy are not derived (gravity is ∼10³⁶ times weaker than electromagnetism between protons; the report attributes this to “cancellations”, without a calculation).
-2. **Spin 1 in a symmetric tensor:** a field equation for the vector sector is missing (Maxwell on the lattice: charges, sign, conservation, derived \(1/r^2\)).
+2. **Spin 1 in a symmetric tensor:** a field equation for the vector sector is missing (Maxwell on the lattice: charges, sign, conservation, derived \(1/r^2\)). Pedagogical map and everyday reading: [full Maxwell and TUPS modes](electromagnetismo-maxwell-tuep.html), [everyday electromagnetism](electromagnetismo-cotidiano.html).
 3. **Amplitudes:** no scattering amplitudes comparable to the Standard Model (see [entry 12](12-limitaciones-contraste.md)).
 4. **Chirality and parity violation** of the weak sector: no mechanism.
 5. **Discrete charges:** quantization and sign of electric charge have no construction.

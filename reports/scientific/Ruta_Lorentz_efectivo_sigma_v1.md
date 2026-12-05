@@ -148,7 +148,7 @@ Falsación: F1/F2/SME/χ  (no «c de ida» ingenua)
 2. Demostración (o contraejemplo) de estabilidad $\chi=0$ en 3D.  
 3. Diccionario TUEP ↔ operadores SME.  
 4. Microderivación 3D de Prop. 2 + contracción / campos.  
-5. Ecuación de campo del sector vectorial (Maxwell de red).  
+5. Ecuación de campo del sector vectorial (Maxwell de red) — **propuesta v1:** `Maxwell_red_sector_vectorial_v1.md` (flujo de caras $F$ + $E$; Faraday/Ampère discretos; límite continuo pendiente de prueba).  
 6. Constantes de acoplo y espectro desde $\alpha,\beta,\ell_P$.
 
 Hasta (1)–(4), Lorentz efectivo es **hipótesis de emergencia con lemas parciales**, no teorema global.  

@@ -170,7 +170,7 @@ $$
 | Clarifies | Medium = Space; not classical ether |
 | Open | Maxwell + charge + $U(1)$ from the lattice |
 
-Detail: [04 · Hertzian waves](04-ondas-hertzianas.html), [ether and Michelson–Morley](eter-michelson-morley.html).
+Detail: [04 · Hertzian waves](04-ondas-hertzianas.html), [full Maxwell and TUPS modes](electromagnetismo-maxwell-tuep.html), [everyday electromagnetism](electromagnetismo-cotidiano.html), [ether and Michelson–Morley](eter-michelson-morley.html).
 
 ### 5. Einstein — mass–energy, relativity and gravity
 

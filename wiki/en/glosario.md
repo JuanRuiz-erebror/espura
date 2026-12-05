@@ -40,6 +40,9 @@ Working vocabulary of TUPS in plain language. Formal definitions live in Appendi
 - **\(\mathcal{T}\) (tension):** magnitude of Space stress; enters \(E=\mathcal{T}\,c^{2}\).
 - **\(P_0\):** rest pressure of the lattice (background); waves are read on \(\psi=P-P_0\).
 - **\(\sigma_{ij}\):** stress tensor; regimes (pressure, \(h_+\), \(h_\times\), dipoles…) are *read as* the four forces — an operational reinterpretation, not a validated theory.
+- **Dipolar sector (spin 1):** \(\sigma\) / face-flux drawer associated with electromagnetism (light, \(V\), \(\mathbf J\)); pedagogical map, **not** derived Maxwell. See [Maxwell · TUPS modes](electromagnetismo-maxwell-tuep.html).
+- **Charge \(\pm\) (reading):** tension state around a wave figure; not QED’s \(U(1)\) nor \(e\) quantized from the lattice.
+- **Potential / current (reading):** \(\Delta V\) ≈ dipolar-landscape slope; \(\mathbf J\) ≈ ordered reconfiguration of modes (shells / carriers). Scenes: [everyday electromagnetism](electromagnetismo-cotidiano.html).
 - **Wave train:** a \(+/-\) pattern that advances; on the console, the **elastic lattice** (Eq. 6 leapfrog) is the EXACT face–face demo; continuous GPU trains are PARTIAL.
 - **Lapse \(\alpha=\sqrt{P/P_0}\):** didactic reading of dilation / analog horizon (Eq. 13–16).
 
@@ -69,7 +72,7 @@ $$
 
 ## Falsifiability and risks
 
-- Read this glossary with [F1–F6](apartados/11-falsabilidad-F1-F6.html) and [limitations](apartados/12-limitaciones-contraste.html).
+- Read this glossary with [F1–F6](11-falsabilidad-F1-F6.html) and [limitations](12-limitaciones-contraste.html).
 - Reading risk: treating didactic definitions as a closed catalogue or as validation.
 
 ## References

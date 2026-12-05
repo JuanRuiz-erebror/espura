@@ -108,7 +108,16 @@ class EspuraHandler(SimpleHTTPRequestHandler):
     def _serve_kernel(self, head_only: bool = False) -> bool:
         parsed = urlparse(self.path)
         path = parsed.path
-        if path == "/kernel" or path == "/kernel/":
+        if path == "/kernel":
+            self.send_response(302)
+            self.send_header("Location", "/kernel/")
+            self.end_headers()
+            return True
+        if path == "/kernel/":
+            index = KERNEL / "index.html"
+            if index.is_file():
+                self._send_file(index, head_only=head_only)
+                return True
             self.send_response(302)
             self.send_header("Location", "/kernel/viz/")
             self.end_headers()

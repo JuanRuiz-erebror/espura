@@ -75,9 +75,10 @@ export const FIDELITY = {
   "macro:well": {
     level: "partial",
     title: "Agujero (AH)",
-    drives3d: "α = √(P/P₀)",
-    formula: "Eq. 13–16 (lapso) + RT didáctico",
-    limit: "El lapso α sigue la fórmula; la lente 3D es esquemática.",
+    drives3d: "Hipótesis TUEP del interior · 3D lente esquemática",
+    formula: "P_esp, α, n · ψ± en red (conjetura más allá del horizonte)",
+    limit:
+      "La ciencia oficial no observa el interior del horizonte. Esta vista es SUPOSICIÓN con lógica TUEP (gravedad/ondas), no hecho empírico. 3D = PARCIAL.",
   },
   "macro:gwaves": {
     level: "partial",
@@ -117,6 +118,14 @@ export const FIDELITY = {
     drives3d: "ψ leapfrog · tren ω(κ,λ)",
     formula: "Eq.6 · ω=2asin(√(κλ)/2) · K_eff=2P₀",
     limit: "Misma sim que Planck·Red elástica. Escala cerca→amplia: tensiones→tren; no laboratorio.",
+  },
+  "bridges:maxwell": {
+    level: "partial",
+    title: "Maxwell de red · h₊",
+    drives3d: "E,F leapfrog 1D · h₊",
+    formula: "Faraday–Ampère DEC · ω≈c_eff|k| · P4 Coulomb 3D (kernel)",
+    limit:
+      "Laboratorio cúbico/cadena; no panal Kuhn. No sustituye Maxwell continuo ni U(1). Sello PARCIAL.",
   },
   "bridges:entangle": {
     level: "partial",

@@ -40,6 +40,7 @@
 - [x] Wiki voz ES+EN completa (90 MD): axiomas, 01–12, consenso/contraste/filosofía/SpaXium, índice/glosario — prosa natural, mirada llana; PureSpace + TUEP (ES) / TUPS (EN); HTML rebuild (04/12/2026)
 - [x] Wiki comparación exhaustiva Espura ↔ Modelo Estándar (ES+EN)
 - [x] Wiki correlación Espura ↔ Newton · Planck · Maxwell · Einstein (ES+EN)
+- [x] Wiki EM: Maxwell completo + modos TUEP + fenomenología cotidiana (ES+EN, HTML+PDF)
 - [x] Wiki: fórmulas largas sin scroll horizontal (columna + zoom KaTeX + ?v= cache-bust)
 - [x] Wiki sección **Modelo Estándar (consenso)** (3 páginas ES+EN); contraste = grupo 4
 - [x] Wiki tono académico (ideas primero; atribución en Referencias); `.formula-viz` + SVGs hexa/onda/dispersión
@@ -99,8 +100,23 @@
 - [x] Muestreo ψ átomo (12 puntos) + más polos e⁻; AH α en tick visual reforzado
 - [x] Cascada: contraste malla Planck + suelo bosque (pase 04/12/2026)
 - [x] Trenes Planck travel/radial/stand → leapfrog cara–cara EXACTO (coil = metáfora GPU)
+- [x] Maxwell de red P1–P4 + shear h₊/hₓ en tuep-kernel (tests verdes) + demo Puentes · Maxwell PARCIAL
+- [x] FAQ q35–37 (voltaje/corriente, imán/B, ¿Maxwell derivado?)
+- [x] FAQ q38: analogía de escala átomo↔sistema solar (disfenoide en orden femtómetro/nuclear) ES+EN
+- [x] Consola móvil/tablet: barra de escalas compactada (chips + badges + scroll táctil) en `web/simulations/panel.css`
+- [x] Wiki 10/12 + bell: honestidad multipartícula / CHSH de libro ≠ cierre en la red
+- [x] Informe §7.6 programa Maxwell + §10/§12.1 actualizados; F3/F5 gaps documentados en predictions
+- [x] Enlace claro al núcleo: `/kernel/` hub + nav + camino + footer + badge sims + viz Maxwell
+- [x] Nombre público **Núcleo numérico** (ES) / **Numerical core** (EN); navbar general en hub+viz
+- [x] AH 2D: campo Eq.13–16 + ondas leapfrog κ∝α² (kernel + consola); 3D RT esquemático
+- [x] AH 2D triangular (símil disfenoides): horizonte = techo; `div(κ∇)` armónico; subpresión frena/rebota; viz Malla 2D
+- [x] AH 2D: pozo de subpresión abajo + trenes ± + captura irreversible (no escape ↑)
+- [x] AH 2D: exterior visible encima del horizonte; pozo siempre coloreado por tensión; sello ≠ RG
+- [x] AH afinado a propuesta TUEP: Eq.13–16 exterior + pozo hipotético; honestidad «sin dato empírico»
 
 ## Pendiente
+- [ ] Cablear Maxwell DEC al panal de disfenoides (hoy: lab cúbico/cadena)
+- [ ] Regenerar PDF `web/public/informe-espura-tuep.pdf` con §7.6
 - [x] Toque académico tipográfico (04/12/2026): Source Serif 4 + Sans 3; header/hero/CTAs dossier; wiki+panel tokens; cache-bust acad1
 - [x] Look sobrio oscuro académico (landing + wiki + sims; malla 2D conservada)
 - [x] Wiki ES: reescritura de claridad (idea simple / en una mirada / menos plantilla IA); HTML rebuild

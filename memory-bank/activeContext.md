@@ -1,7 +1,7 @@
 # Active Context — TUEP / TUPS
 
 ## Foco actual
-**Sin marca-producto:** investigación independiente **TUEP**/ES · **TUPS**/EN. Cierre checklist wiki/web/teoría + push Vercel. Sims: trenes GPU = PARCIAL; **Red elástica** = EXACTO cara–cara.
+AH afinado: exterior Eq.13–16 real; horizonte refracción/cruce ↓; pozo = hipótesis subpresión+tensión atrapada; UI declara sin dato empírico. Abierto: DEC Maxwell→panal Kuhn; PDF; outreach.
 
 ## Decisiones activas
 - Carpeta en disco (histórica): `/home/erebror/Projects/Espura` — pendiente renombrar repo/carpeta si se desea
@@ -18,6 +18,17 @@
 - **Honestidad ondas:** PARCIAL = Eq.7 exacta en params; dibujo = campo continuo, no σ por cara
 
 ## Reciente
+- **Responsive consola móvil (04/12/2026):** ajuste de `web/simulations/panel.css` en barra de escalas (meta + carrusel de chips) para tablet/móvil: anchos mínimos más compactos, orden más estable de badges y scroll horizontal táctil más fluido/safe-area-aware.
+- **FAQ q38 escala átomo↔sistema solar (04/12/2026):** añadida analogía explícita de tamaño del disfenoide (orden femtómetro/nuclear) en ES+EN, enfatizando que la red discreta debe ser mucho más fina que la escala atómica.
+- **AH propuesta afinada (04/12/2026):** mapa exterior=`spacePressure`; drift∝g/under; pozo con nudo ± atrapado; bandas zona; HUD zona/P/α/n; tests 93.
+- **AH honestidad interior (04/12/2026):** sin observación oficial más allá del horizonte; sello HIPÓTESIS·TUEP.
+- **AH exterior+pozo (04/12/2026):** zona E; refracción; cruce ↓; pozo teñido; tests 92.
+- **AH pozo + trenes ± (04/12/2026):** `injectHorizonTrain`; κ dirigida + advección ↓; captura irreversible.
+- **AH malla △ + horizonte techo (04/12/2026):** triangular (6 vecinos); leapfrog L+A; hub/viz cableados.
+- **Núcleo numérico / Core (04/12/2026):** UI deja de decir «Kernel»; nav ES **Núcleo** / EN **Core**; hub+viz con `#site-header` general; badge/camino/footer/FAQ/search-index alineados. Ruta URL `/kernel/` se mantiene.
+- **AH 2D exacto (04/12/2026):** campo Eq.13–16 + leapfrog; panel izquierdo; HUD P/α/n/ν; fidelity `macro:well` EXACTO / 3D PARCIAL.
+- **Enlace núcleo (04/12/2026):** hub `simulations/tuep-kernel/index.html` en `/kernel/`; symlink `web/kernel`; nav + camino 4 + footer + badge consola; viz Maxwell·h₊; FAQ/wiki 12.
+- **Maxwell de red + shear (04/12/2026):** `maxwellLattice.js` P1–P4 + `shearWave.js`; tests 82/82; `MAXWELL_PROGRAM` en predictions; demo consola Puentes · Maxwell (E,F / h₊); FAQ q35–37; wiki 10/12 + bell honestidad kernel≠cierre; informe §7.6/§10; átomo copy nudo vs tren libre; wiki HTML + search-index rebuild.
 - **Checklist wiki/web/teoría (04/12/2026):** glosario complete ES+EN; PureSpace barrido one-pagers/firma; PDF `\ell`+𝒯 sanitizados; §07–12 contraste informe; Lorentz post-P6 explícito; uni.t5 sin superioridad; F1–F6 hueco en label; rebuild wiki HTML+PDF + one-pagers; push/redeploy.
 - **Sims UI quiet (04/12/2026):** sidebar sin «En pantalla»/leyenda/toast/tour permanente; una frase en Ahora + franja de colores; chips con miniatura; números plegados. Planck travel/radial/stand = leapfrog EXACTO.
 - **Sims fidelidad trenes EXACTO (04/12/2026):** travel/radial/stand usan leapfrog cara–cara (`injectWaveTrain` / Gaussian / `injectStandingWave`); sello EXACTO; coil = METÁFORA GPU. Átomo ψ multipunto; AH α en tick; Cascada Planck+bosque; título consola TUEP.
@@ -51,6 +62,8 @@
 - Cascada / Planck / Amazonia / filamento / export Blender: ver historial en progress.
 
 ## Siguiente
-1. `git push` + redeploy Vercel (commit `f0c4ef2` local; sin credenciales GitHub aquí)
-2. Outbox outreach solo con OK humano
-3. Demostración fina χ=0 / A_L / diccionario SME (post-P6)
+1. Cablear operadores DEC Maxwell al panal de disfenoides (post lab cúbico/cadena)
+2. Regenerar PDF informe público si se publica §7.6
+3. Outbox outreach solo con OK humano
+4. Demostración fina χ=0 / A_L / diccionario SME (post-P6)
+5. `git push` + redeploy cuando haya commit explícito

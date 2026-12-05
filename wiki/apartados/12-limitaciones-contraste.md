@@ -75,7 +75,7 @@ Masas, tres generaciones, mezclas CKM/PMNS, carga eléctrica cuantizada, quirali
 Lo expuesto en el [apartado 08](08-gravedad-subpresion.html): posible factor 2 pendiente entre Eqs. 16 y 17 (impacta en la deflexión de la luz y en PPN \(\gamma\)); falta segundo orden, arrastre de marcos, ecuaciones de campo para la cizalladura, dinámica de horizontes y termodinámica de agujeros negros. La forma newtoniana a escala de Planck es una identidad algebraica con la masa de Planck, no una derivación de \(G\).
 
 **3.7 El mapa de esfuerzos y el sector vectorial.**
-El tensor es simétrico; el informe sitúa el espín 1 en una parte «antisimétrica / vectorial del flujo de caras» sin ecuación de campo propia. No hay Maxwell derivado de la red ni cuantización de la carga. Véase [07 · Unificación](07-unificacion-fuerzas.html).
+El tensor es simétrico; el informe sitúa el espín 1 en una parte «antisimétrica / vectorial del flujo de caras». **No** hay Maxwell continuo derivado ni carga cuantizada. Sí hay: (i) mapa pedagógico Maxwell↔modos TUEP; (ii) programa numérico P1–P4 en el kernel (`maxwellLattice`: identidades DEC, leapfrog E,F, ω(k), Coulomb 3D Jacobi) y stub de cizalladura `h₊/hₓ` (`shearWave`); (iii) demo PARCIAL en consola · Puentes · Maxwell de red (cadena 1D, no panal Kuhn). Kernel público: [/kernel/](/kernel/) (hub + viz + `npm test`). Cableado al honeycomb, límite continuo y U(1) siguen abiertos. Véase [07 · Unificación](07-unificacion-fuerzas.html), [Maxwell completo y modos TUEP](electromagnetismo-maxwell-tuep.html).
 
 **3.8 Cosmología.**
 El informe v3 no desarrolla expansión cosmológica, energía oscura, CMB, nucleosíntesis ni formación de estructura. Una red de **vértices rígidos y fijos** plantea de forma directa la pregunta de cómo se acomoda un universo en expansión. Tampoco desarrolla materia oscura ni agujeros negros más allá de lo esquemático (aunque existan visualizaciones didácticas en las simulaciones, que **no** son resultados físicos). Es un frente sin trabajar.
@@ -99,7 +99,8 @@ Las simulaciones del proyecto son **didácticas**: visualizan las ideas sobre la
 | Amplitudes / renormalización | Alta | Sin cálculo |
 | Espectro y simetrías internas | Alta | Sin derivación |
 | Gravedad no lineal / PPN | Alta | Campo débil esquemático |
-| Sector vectorial (Maxwell) | Media-alta | Sin ecuación de campo |
+| Sector vectorial (Maxwell) | Media-alta | Mapa + kernel P1–P4 (lab 1D/cúbico); panal/continuo abiertos |
+| Bell / multipartícula (kernel) | **Crítica** | CHSH de libro en `entangle.js` ≠ cierre en la red |
 | Cosmología | Media-alta | Sin desarrollar |
 | F2/F3/F5 sin predicción cuantitativa | Media | Pendiente |
 

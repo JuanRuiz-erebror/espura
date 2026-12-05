@@ -62,6 +62,8 @@
 <li><a href="masa-energia.html">E = mc² y la ecuación maestra</a></li>
 <li><a href="comparacion-espura-modelo-estandar.html">Comparación TUEP ↔ Modelo Estándar</a></li>
 <li><a href="correlacion-newton-planck-maxwell-einstein.html">Correlación TUEP ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="electromagnetismo-maxwell-tuep.html">Electromagnetismo · Maxwell completo y modos TUEP</a></li>
+<li><a href="electromagnetismo-cotidiano.html">Electromagnetismo cotidiano · lecturas TUEP</a></li>
 <li><a href="constantes-h-G-ellP.html">Constantes h, G, ℓ_P en TUEP</a></li>
 <li><a href="modelo-estandar-gravedad.html">Modelo Estándar + gravedad (problema abierto)</a></li>
 <li><a href="bell-correlaciones.html">Bell y correlaciones</a></li>
@@ -147,7 +149,7 @@
 <p><strong>3.6 Gravedad más allá del campo débil.</strong></p>
 <p>Lo expuesto en el <a href="08-gravedad-subpresion.html">apartado 08</a>: posible factor 2 pendiente entre Eqs. 16 y 17 (impacta en la deflexión de la luz y en PPN \(\gamma\)); falta segundo orden, arrastre de marcos, ecuaciones de campo para la cizalladura, dinámica de horizontes y termodinámica de agujeros negros. La forma newtoniana a escala de Planck es una identidad algebraica con la masa de Planck, no una derivación de \(G\).</p>
 <p><strong>3.7 El mapa de esfuerzos y el sector vectorial.</strong></p>
-<p>El tensor es simétrico; el informe sitúa el espín 1 en una parte «antisimétrica / vectorial del flujo de caras» sin ecuación de campo propia. No hay Maxwell derivado de la red ni cuantización de la carga. Véase <a href="07-unificacion-fuerzas.html">07 · Unificación</a>.</p>
+<p>El tensor es simétrico; el informe sitúa el espín 1 en una parte «antisimétrica / vectorial del flujo de caras». <strong>No</strong> hay Maxwell continuo derivado ni carga cuantizada. Sí hay: (i) mapa pedagógico Maxwell↔modos TUEP; (ii) programa numérico P1–P4 en el kernel (<code>maxwellLattice</code>: identidades DEC, leapfrog E,F, ω(k), Coulomb 3D Jacobi) y stub de cizalladura <code>h₊/hₓ</code> (<code>shearWave</code>); (iii) demo PARCIAL en consola · Puentes · Maxwell de red (cadena 1D, no panal Kuhn). Kernel público: <a href="/kernel/">/kernel/</a> (hub + viz + <code>npm test</code>). Cableado al honeycomb, límite continuo y U(1) siguen abiertos. Véase <a href="07-unificacion-fuerzas.html">07 · Unificación</a>, <a href="electromagnetismo-maxwell-tuep.html">Maxwell completo y modos TUEP</a>.</p>
 <p><strong>3.8 Cosmología.</strong></p>
 <p>El informe v3 no desarrolla expansión cosmológica, energía oscura, CMB, nucleosíntesis ni formación de estructura. Una red de <strong>vértices rígidos y fijos</strong> plantea de forma directa la pregunta de cómo se acomoda un universo en expansión. Tampoco desarrolla materia oscura ni agujeros negros más allá de lo esquemático (aunque existan visualizaciones didácticas en las simulaciones, que <strong>no</strong> son resultados físicos). Es un frente sin trabajar.</p>
 <p><strong>3.9 Naturaleza del Presente Global y de la actualización.</strong></p>
@@ -165,7 +167,8 @@
 <tr><td>Amplitudes / renormalización</td><td>Alta</td><td>Sin cálculo</td></tr>
 <tr><td>Espectro y simetrías internas</td><td>Alta</td><td>Sin derivación</td></tr>
 <tr><td>Gravedad no lineal / PPN</td><td>Alta</td><td>Campo débil esquemático</td></tr>
-<tr><td>Sector vectorial (Maxwell)</td><td>Media-alta</td><td>Sin ecuación de campo</td></tr>
+<tr><td>Sector vectorial (Maxwell)</td><td>Media-alta</td><td>Mapa + kernel P1–P4 (lab 1D/cúbico); panal/continuo abiertos</td></tr>
+<tr><td>Bell / multipartícula (kernel)</td><td><strong>Crítica</strong></td><td>CHSH de libro en <code>entangle.js</code> ≠ cierre en la red</td></tr>
 <tr><td>Cosmología</td><td>Media-alta</td><td>Sin desarrollar</td></tr>
 <tr><td>F2/F3/F5 sin predicción cuantitativa</td><td>Media</td><td>Pendiente</td></tr>
 </table></div>

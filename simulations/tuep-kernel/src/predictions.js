@@ -81,6 +81,9 @@ export const F3_PREDICTIONS = {
   P4_positional: 0,
   P4b_formula: "S_L ≲ ℓ_P⁴/(c L)",
   holometerASD_m_per_sqrtHz: tensionLengthNoiseASD(40),
+  gap:
+    "Cota de tensión de red (P4b). Espectro S(f) completo frente a Holometer: aún esquema; no curva de rechazo cerrada.",
+  status: "weak",
 };
 
 /** F5 — fase BMV newtoniana φ = G m1 m2 τ /(ħ d) */
@@ -92,6 +95,9 @@ export const F5_PREDICTIONS = {
   P5_formula: "φ = G m1 m2 τ /(ħ d)",
   P5b_order: "(ℓ_P/d)²",
   examplePhase: bmvEntanglingPhase(1e-14, 1e-14, 1e-4, 1),
+  gap:
+    "Fase newtoniana de referencia (consenso BMV). Falta predicción diferencial TUEP (entropía / presión espacial) distinta de GR+QM.",
+  status: "pending",
 };
 
 export const F6_PREDICTIONS = {
@@ -105,4 +111,19 @@ export const F6_PREDICTIONS = {
   })(),
   note:
     "Marco ontológico sí; cinemática efectiva SR a λ≫ℓ_P. Falsación vía F1/SME/χ, no vía c de ida sola.",
+};
+
+/**
+ * Sector vectorial / Maxwell de red — predicciones internas (no cotas de lab).
+ * Cierre: tests en `test/maxwell-shear.test.js`.
+ */
+export const MAXWELL_PROGRAM = {
+  id: "EM-lattice-v1",
+  P_EM1: "div curl = 0 (DEC 1D)",
+  P_EM2: "leapfrog Faraday–Ampère estable",
+  P_EM3: "ω(k)≈c_eff|k| (k→0)",
+  P_EM4: "Coulomb 3D |E|~1/r² (Jacobi; tolerancia numérica)",
+  shear: "h₊/hₓ leapfrog 1D (espín 2)",
+  gap:
+    "Cablear mismos operadores al panal de disfenoides; U(1) y e cuantizada siguen abiertos.",
 };

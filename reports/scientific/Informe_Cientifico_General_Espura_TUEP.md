@@ -318,6 +318,17 @@ $$E_\gamma=h\nu=\mathcal{T}_\gamma\,c^{2},\qquad \nu=\frac{c}{\lambda}=\frac{1}{
 
 **Lectura TUEP (hipótesis).** El fotón es un **tren finito** de tensión / distensión en la red (§7.3): más «onda de Espacio» que bolita. Esta relectura **no sustituye** QED (no hay amplitudes ni estadística de fotones derivadas). Distinción operativa: tren **libre** (luz que viaja) vs **orbital/nudo** (patrón localizado = masa). FAQ pública q30–q34; wiki 04.
 
+### 7.6 Programa Maxwell de red (sector vectorial)
+
+  El espín 1 no vive en un $\sigma_{ij}$ simétrico puro: exige DOF orientados (flujo de caras $F$ + intensidad $E$). La nota interna `Maxwell_red_sector_vectorial_v1` fija el contrato DEC (Faraday / Ampère / Gauss / continuidad). Estado del kernel (hipótesis numérica, **no** teorema):
+
+  - P1–P2: identidades `curl∘grad=0` (plaqueta) + leapfrog 1D estable.
+  - P3: $\omega(k)\approx c_{\mathrm{eff}}|k|$ a baja $k$ (leapfrog).
+  - P4: Poisson 3D Jacobi con cociente $|E|$ ~ $1/r^{2}$ (tolerancia numérica).
+  - Cizalladura: stub $h_{+}/h_{\times}$ leapfrog 1D (`shearWave`), desacoplado de $\psi$.
+
+  Abierto: cablear el panal de disfenoides, límite continuo Maxwell, $U(1)$ y carga cuantizada. Demo consola: Puentes · Maxwell de red (sello PARCIAL). Kernel público: `/kernel/` (hub + viz + `npm test`). FAQ q37.
+
 ## 8. Materia, átomos, orbitales y espín $1/2$
 
 ### 8.1 Solitones topológicos (núcleo)
@@ -398,10 +409,10 @@ $$\sigma_{ij}=\begin{pmatrix}P+h_{+} & h_{\times} & 0 \\ h_{\times} & P-h_{+} & 
 
   - $h_{+}, h_{\times}$: polarizaciones de espín 2 (cizalladura a volumen casi constante).
 
-  - Los modos dipolares (espín 1) viven en la parte antisimétrica / vectorial del flujo de caras (electromagnetismo).
+  - Los modos dipolares (espín 1) viven en la parte antisimétrica / vectorial del flujo de caras (electromagnetismo). Programa numérico: §7.6 y `Maxwell_red_sector_vectorial_v1` (P1–P4 en laboratorio cúbico/cadena; panal Kuhn pendiente).
 
   Aclaración geométrica esencial.
-  «Cizalladura» en TUEP no significa que los vértices se muevan. Significa que el patrón de tensión en aristas/caras opuestas es anisotrópico: alta tensión en un eje, distensión en el perpendicular, con la geometría del disfenoides fija. Es un campo sobre una malla rígida, no un sólido deformable clásico.
+  «Cizalladura» en TUEP no significa que los vértices se muevan. Significa que el patrón de tensión en aristas/caras opuestas es anisotrópico: alta tensión en un eje, distensión en el perpendicular, con la geometría del disfenoides fija. Es un campo sobre una malla rígida, no un sólido deformable clásico. El kernel expone $h_{+}/h_{\times}$ en cadena 1D (`shearWave`); la dinámica 3D sobre disfenoides sigue abierta.
 
 ### 10.2 Tabla de unificación (las 4 fuerzas = 1 presión)
 
@@ -522,7 +533,7 @@ El tiempo no se dilata: el oscilador completa menos ciclos internos por pulso gl
 
 **Criterio anti–ajuste fino.** Los residuales deben escalar por expansión de red, no por un parámetro distinto por cada cota experimental. Si hace falta un knob por canal SME, el programa cae en el riesgo §16.
 
-**Abierto.** Cálculo de $A_L$ desde aristas $a{:}a{:}a\sqrt{2}$; diccionario TUEP↔SME; contracción de longitudes y transformación de campos; Maxwell de red (sector vectorial). Nota canónica: `Ruta_Lorentz_efectivo_sigma_v1`.
+**Abierto.** Cálculo de $A_L$ desde aristas $a{:}a{:}a\sqrt{2}$; diccionario TUEP↔SME; contracción de longitudes y transformación de campos. Maxwell de red: laboratorio P1–P4 en kernel (§7.6); cableado al panal y Lorentz EM emergente pendientes. Nota canónica: `Ruta_Lorentz_efectivo_sigma_v1`.
 
 ## 13. Correlaciones cuánticas como sistema cerrado de ondas
 
@@ -592,7 +603,7 @@ Riesgos internos del formalismo:
 
   - Derivar el espectro exacto de partículas (masas, mezclas CKM/PMNS) desde $\beta,\alpha,l_P$.
 
-  - Cerrar el sector vectorial (Maxwell de red) para que la unificación por $\sigma_{ij}$ no quede solo organizacional.
+  - Cerrar el sector vectorial sobre el panal de disfenoides (hoy: P1–P4 en lab cúbico/cadena, §7.6) para que la unificación por $\sigma_{ij}$ no quede solo organizacional.
 
   - Propagar trenes y átomos como cascada $\sigma$ cara–cara **EXACTA** (hoy PARCIAL en la UI didáctica; Eq. 6 sí es EXACTA en el kernel elástico).
 

@@ -31,6 +31,7 @@ export {
   bmvEntanglingPhase,
   F5_PREDICTIONS,
   F6_PREDICTIONS,
+  MAXWELL_PROGRAM,
 } from "./vendor/tuep-kernel/index.js";
 
 import {

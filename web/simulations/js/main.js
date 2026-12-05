@@ -19,6 +19,7 @@ import {
   createCosmosField,
 } from "./tuepBridges.js";
 import { createElasticDisphenoidSim } from "./elasticDisphenoidSim.js";
+import { createMaxwellField } from "./maxwellField.js";
 import { createCascadeScaleHud } from "./cascadeScaleHud.js";
 import { preloadCascadeTextures } from "./cascadeAssets.js";
 preloadCascadeTextures();
@@ -126,6 +127,7 @@ const michelson = createMichelsonField(engine);
 const cascade = createCascadeField(engine, { world, atomField: atomView });
 const polDetect = createPolDetectField(engine);
 const cosmos = createCosmosField(engine);
+const maxwell = createMaxwellField(engine);
 const stage = document.querySelector(".stage");
 const simMain = document.getElementById("sim-main");
 const cascadeHud = createCascadeScaleHud(simMain || viewport.parentElement || document.body, {
@@ -160,7 +162,7 @@ const state = {
   atomView: "atom",
   /** Congela átomo y colisión */
   paused: false,
-  /** @type {"ccap" | "dilation" | "sigma" | "elastic" | "entangle" | "dark" | "inertia" | "michelson" | "poldet" | "cosmos"} */
+  /** @type {"ccap" | "dilation" | "sigma" | "elastic" | "maxwell" | "entangle" | "dark" | "inertia" | "michelson" | "poldet" | "cosmos"} */
   bridgeMode: "ccap",
   /** @type {"over" | "under"} */
   elasticPulse: "over",
@@ -196,6 +198,11 @@ const BRIDGE_MODES = [
     id: "elastic",
     thumb: () =>
       `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><path d="M8 20 L18 6 L28 20 Z" fill="none" stroke="#e8a45a" stroke-width="1.4"/><path d="M12 18 L18 10 L24 18 Z" fill="#5ec4e0" opacity="0.55"/><circle cx="18" cy="14" r="2" fill="#ffe8b0"/></svg>`,
+  },
+  {
+    id: "maxwell",
+    thumb: () =>
+      `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><path d="M3 18 C7 8,11 24,15 14 S23 6,27 16 S31 22,35 12" fill="none" stroke="#e8a45a" stroke-width="1.5"/><path d="M3 20 C7 12,11 26,15 18 S23 10,27 18 S31 24,35 14" fill="none" stroke="#5ec4e0" stroke-width="1.2" opacity="0.85"/><rect x="4" y="22" width="28" height="1.5" fill="#3a4a58"/></svg>`,
   },
   {
     id: "entangle",
@@ -638,14 +645,14 @@ function paintLiveEq(tau) {
     }
     const elevDeg = (Math.asin(Math.min(1, m.elev)) * 180) / Math.PI;
     setLiveEq(
-      `<div class="eq-line"><code>d²x/dλ² ≈ −(3/2) Rₛ x / r³</code></div>` +
-        `<div class="eq-line"><code>r_ph = 1.5 Rₛ</code> · <code>b_c = (3√3/2) Rₛ</code></div>` +
-        `<div class="eq-line">${T.wellParabola} · <code>α≈${fmt(m.alpha ?? 1, 3)}</code> ${T.wellBrakes}</div>` +
-        (m.alphaKernel != null
-          ? `<div class="eq-line"><code>α=√(P_esp/P₀)</code> ≈ ${fmt(m.alphaKernel, 3)} · P≈${fmt(m.Pesp ?? 0, 3)} · ${S("tick visual acoplado", "visual tick coupled")}</div>`
-          : "") +
-        `<div class="eq-line">Rₛ ≈ ${fmt(m.rs, 2)} · ${T.wellElev} ≈ ${fmt(elevDeg, 0)}° · τ = ${tau}</div>`,
-      `AH · α≈${fmt(m.alpha ?? 1, 3)} · Rₛ=${fmt(m.rs, 2)}`
+      `<div class="eq-doing">${S(
+        "Propuesta TUEP: exterior (Eq.13–16) → horizonte → pozo de subpresión. Interior sin dato empírico.",
+        "TUPS proposal: exterior (Eq.13–16) → horizon → under-pressure well. Interior not empirically known."
+      )}</div>` +
+        `<div class="eq-line">${S("Zona", "Zone")}: <b>${m.zone ?? "—"}</b> · <code>P_esp</code>≈${fmt(m.Pesp ?? 0, 3)} · <code>α</code>≈${fmt(m.alpha ?? 1, 3)} · <code>n</code>≈${fmt(m.n ?? 1, 2)}</div>` +
+        `<div class="eq-line"><code>ν_loc</code>≈${fmt(m.nu ?? 1, 3)} · under≈${fmt(m.under ?? 0, 2)} · E_ψ≈${fmt(m.energy ?? 0, 3)} · τ=${m.tau2d ?? "—"}</div>` +
+        `<div class="eq-line muted">3D lente PARCIAL · <code>r_ph=1.5 Rₛ</code> · elev≈${fmt(elevDeg, 0)}°</div>`,
+      `AH · ${m.zone ?? "?"} · α≈${fmt(m.alpha ?? 1, 3)}`
     );
     return;
   }
@@ -752,6 +759,34 @@ function paintBridgeLiveEq(tau) {
         `<div class="eq-line">${T.cycles}: ${m.cyclesFlat} ${S("vs", "vs")} ${m.cyclesWell} · ${S("ratio", "ratio")}=${fmt(m.ratio, 3)}</div>` +
         `<div class="eq-line">${T.nuFlat}=${fmt(m.nuFlat, 3)} · ${T.nuWell}=${fmt(m.nuWell, 3)}</div>` +
         `<div class="eq-line muted">${T.pFlat}=${fmt(m.Pflat, 2)} · ${T.pWell}=${fmt(m.Pwell, 2)} · τ=${tau}</div>`
+    );
+    return;
+  }
+  if (state.bridgeMode === "maxwell") {
+    const m = maxwell.getLive?.();
+    if (!m) {
+      setLiveEq(null);
+      return;
+    }
+    const isShear = m.mode === "shear";
+    const doing = isShear
+      ? S(
+          "Barras = h₊ (cizalladura). Piezas fijas; late la tensión anisótropa.",
+          "Bars = h₊ (shear). Fixed pieces; anisotropic tension pulses."
+        )
+      : S(
+          "Barras = E (ámbar) · mezcla F (cian). Leapfrog Faraday–Ampère 1D.",
+          "Bars = E (amber) · F mix (cyan). 1D Faraday–Ampère leapfrog."
+        );
+    setDoing(doing);
+    setLiveEq(
+      `<div class="eq-doing">${doing}</div>` +
+        `<div class="eq-line">${isShear ? "h₊" : "E,F"} · τ=${m.tau} · ${S("energía", "energy")}≈${fmt(m.energy, 3)}</div>` +
+        (m.cEff != null
+          ? `<div class="eq-line">c_eff≈${fmt(m.cEff, 3)}</div>`
+          : "") +
+        `<div class="eq-line muted">${S("sello", "seal")} ${m.seal} · kernel ${m.status}</div>`,
+      `τ=${m.tau}`
     );
     return;
   }
@@ -1133,7 +1168,47 @@ function hideBridges() {
   michelson.hide();
   polDetect.hide();
   cosmos.hide();
+  maxwell.hide();
   setBridgeSubVisible(false);
+}
+
+function paintMaxwellSubmenu() {
+  if (!bridgeSub || !bridgeSubOpts) return;
+  setBridgeSubVisible(true);
+  bridgeSubOpts.innerHTML = "";
+  bridgeSubOpts.classList.add("bridge-sub__opts--thumbs");
+  if (bridgeSubKicker)
+    bridgeSubKicker.textContent = S("Sector vectorial", "Vector sector");
+  if (bridgeSubHint)
+    bridgeSubHint.textContent = S(
+      "E,F (Maxwell) · h₊ (cizalladura) — cadena 1D kernel",
+      "E,F (Maxwell) · h₊ (shear) — 1D kernel chain"
+    );
+  const mode = maxwell.getMode?.() || "em";
+  const thumbEm = `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><path d="M4 16 C10 6,16 22,22 12 S30 8,34 18" fill="none" stroke="#e8a45a" stroke-width="1.6"/><path d="M4 20 C10 12,16 24,22 16 S30 12,34 20" fill="none" stroke="#5ec4e0" stroke-width="1.2"/></svg>`;
+  const thumbSh = `<svg viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="28" rx="4" fill="#070c11"/><path d="M6 8 H30 M6 20 H30 M10 8 V20 M26 8 V20" stroke="#c46ad0" stroke-width="1.5" fill="none"/></svg>`;
+  addThumbSubChip(bridgeSubOpts, {
+    thumb: thumbEm,
+    title: S("Maxwell E,F", "Maxwell E,F"),
+    sub: S("Faraday–Ampère", "Faraday–Ampère"),
+    active: mode === "em",
+    onClick: () => {
+      maxwell.setMode("em");
+      paintMaxwellSubmenu();
+      paintLiveEq(engine.tau ?? 0);
+    },
+  });
+  addThumbSubChip(bridgeSubOpts, {
+    thumb: thumbSh,
+    title: S("Cizalladura h₊", "Shear h₊"),
+    sub: S("Espín 2 · 1D", "Spin 2 · 1D"),
+    active: mode === "shear",
+    onClick: () => {
+      maxwell.setMode("shear");
+      paintMaxwellSubmenu();
+      paintLiveEq(engine.tau ?? 0);
+    },
+  });
 }
 
 function paintElasticSubmenu() {
@@ -1331,6 +1406,7 @@ function applyBridges() {
     else if (state.bridgeMode === "dilation") dilation.reset();
     else if (state.bridgeMode === "sigma") sigmaField.reset();
     else if (state.bridgeMode === "elastic") elasticMesh.reset();
+    else if (state.bridgeMode === "maxwell") maxwell.reset();
     else if (state.bridgeMode === "entangle") entangle.reset();
     else if (state.bridgeMode === "dark") darkMatter.reset();
     else if (state.bridgeMode === "inertia") inertia.reset(lastFrameT);
@@ -1358,6 +1434,10 @@ function applyBridges() {
       drive: state.elasticDrive,
       camera: true,
     });
+  } else if (state.bridgeMode === "maxwell") {
+    paintMaxwellSubmenu();
+    maxwell.show();
+    engine.resetCamera([0, 1.8, 6.2], [0, 0, 0]);
   } else if (state.bridgeMode === "entangle") {
     entangle.show();
     engine.resetCamera([0, 3.2, 8.8], [0, 0.3, 0]);
@@ -1867,6 +1947,7 @@ engine.setFrame((t, tau, meta = {}) => {
   darkMatter.tick(t);
   inertia.tick(t);
   michelson.tick(t);
+  maxwell.tick(t);
   cascade.tick(t);
   if (state.scale === "global") {
     cascadeHud.update(cascade.getLive?.() ?? null);
@@ -2098,7 +2179,7 @@ if (!tourDismissed() && !isCascadeEmbed() && initial === "min") {
 
 const kernelBadge = document.getElementById("kernel-badge");
 if (kernelBadge) {
-  kernelBadge.hidden = true;
+  kernelBadge.hidden = false;
 }
 
 // Cambio de idioma: re-pintar todo el copy dinámico (chips, HUD, leyenda, submenús).

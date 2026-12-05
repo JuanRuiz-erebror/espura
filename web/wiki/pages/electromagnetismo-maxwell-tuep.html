@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Electromagnetismo · Maxwell completo y modos TUEP — Wiki TUEP</title>
+  <meta name="description" content="Wiki TUEP: Electromagnetismo · Maxwell completo y modos TUEP. Hipótesis formalizada; no validación empírica." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../site-header.css?v=acad1" />
+  <link rel="stylesheet" href="../css/wiki.css?v=86d3586e00" />
+  
+</head>
+<body class="wiki-page" data-demo="wave" data-lang="es">
+  <div id="site-header" data-base="../../" data-active="wiki" data-menu="1" data-menu-label="Abrir índice" data-lang="es" data-lang-es="#" data-lang-en="../en/pages/electromagnetismo-maxwell-tuep.html" data-pdf="../pdf/electromagnetismo-maxwell-tuep.pdf" data-pdf-label="PDF"></div>
+  <script type="module" src="../../site-header.js"></script>
+  <div class="wiki-app">
+    <aside class="wiki-side" aria-label="Wiki index">
+      <div class="wiki-side-scroll">
+        <nav class="wiki-toc">
+<p class="wiki-toc-group">Empieza aquí</p>
+<ul>
+<li><a href="00-indice.html">Empieza aquí · el camino</a></li>
+<li><a href="glosario.html">Glosario TUEP</a></li>
+</ul>
+<p class="wiki-toc-group">1 · Axiomas (la base)</p>
+<ul>
+<li><a href="I-sustancialidad.html">Axioma I · Sustancialidad única</a></li>
+<li><a href="II-disfenoides.html">Axioma II · Disfenoides rígidos</a></li>
+<li><a href="III-sin-tiempo.html">Axioma III · Sin tiempo dimensional</a></li>
+<li><a href="IV-ciclos.html">Axioma IV · Ciclos discretos</a></li>
+<li><a href="V-velocidad-c.html">Axioma V · Origen de c</a></li>
+<li><a href="VI-tensor-sigma.html">Axioma VI · Tensor σᵢⱼ</a></li>
+</ul>
+<p class="wiki-toc-group">2 · Apartados (el desarrollo)</p>
+<ul>
+<li><a href="01-geometria-disfenoides.html">01 · Geometría del disfenoides</a></li>
+<li><a href="02-cuantizacion-area-volumen.html">02 · Cuantización de área y volumen</a></li>
+<li><a href="03-dinamica-tension.html">03 · Dinámica de tensión / distensión</a></li>
+<li><a href="04-ondas-hertzianas.html">04 · Ondas hertzianas</a></li>
+<li><a href="05-materia-atomos-espin.html">05 · Materia, átomos y espín ½</a></li>
+<li><a href="06-ecuacion-maestra.html">06 · Ecuación maestra E = 𝒯 · c²</a></li>
+<li><a href="07-unificacion-fuerzas.html">07 · Unificación de fuerzas</a></li>
+<li><a href="08-gravedad-subpresion.html">08 · Gravedad por subpresión</a></li>
+<li><a href="09-dilatacion-mecanica.html">09 · Dilatación mecánica</a></li>
+<li><a href="10-correlaciones-cuanticas.html">10 · Correlaciones cuánticas</a></li>
+<li><a href="11-falsabilidad-F1-F6.html">11 · Falsabilidad F1–F6</a></li>
+<li><a href="12-limitaciones-contraste.html">12 · Limitaciones y contraste</a></li>
+</ul>
+<p class="wiki-toc-group">3 · Modelo Estándar (consenso)</p>
+<ul>
+<li><a href="modelo-estandar-hoy.html">Modelo Estándar · qué dice hoy</a></li>
+<li><a href="particulas-y-fuerzas.html">Modelo Estándar · partículas y fuerzas</a></li>
+<li><a href="limites-abiertos-del-me.html">Modelo Estándar · lo que no cubre</a></li>
+</ul>
+<p class="wiki-toc-group">4 · Física de contraste</p>
+<ul>
+<li><a href="eter-michelson-morley.html">Éter clásico y Michelson–Morley</a></li>
+<li><a href="velocidad-luz-relatividad.html">c y relatividad (lo medido vs TUEP)</a></li>
+<li><a href="masa-energia.html">E = mc² y la ecuación maestra</a></li>
+<li><a href="comparacion-espura-modelo-estandar.html">Comparación TUEP ↔ Modelo Estándar</a></li>
+<li><a href="correlacion-newton-planck-maxwell-einstein.html">Correlación TUEP ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li class="is-active"><a href="electromagnetismo-maxwell-tuep.html">Electromagnetismo · Maxwell completo y modos TUEP</a></li>
+<li><a href="electromagnetismo-cotidiano.html">Electromagnetismo cotidiano · lecturas TUEP</a></li>
+<li><a href="constantes-h-G-ellP.html">Constantes h, G, ℓ_P en TUEP</a></li>
+<li><a href="modelo-estandar-gravedad.html">Modelo Estándar + gravedad (problema abierto)</a></li>
+<li><a href="bell-correlaciones.html">Bell y correlaciones</a></li>
+<li><a href="ligo-ondas-gravitatorias.html">LIGO y ondas gravitatorias</a></li>
+<li><a href="optica-dispersion.html">Óptica continua vs red discreta</a></li>
+<li><a href="tetraedros-gravedad-cuantica.html">Tetraedros en gravedad cuántica · LQG, Regge/CDT y TUEP</a></li>
+<li><a href="lorentz-efectivo-sigma.html">Lorentz efectivo + σ · ruta de coherencia</a></li>
+</ul>
+<p class="wiki-toc-group">5 · Filosofía / ontología</p>
+<ul>
+<li><a href="sustancia-unica.html">Filosofía · Sustancia única</a></li>
+<li><a href="presente-global.html">Filosofía · Presente global</a></li>
+<li><a href="determinismo-y-azar.html">Filosofía · Determinismo y azar</a></li>
+<li><a href="bell-y-localidad.html">Filosofía · Bell y localidad</a></li>
+<li><a href="eter-vs-sustancia.html">Filosofía · Éter vs sustancia</a></li>
+<li><a href="estatus-hipotetico.html">Filosofía · Estatus hipotético</a></li>
+</ul>
+<p class="wiki-toc-group">Fuentes citadas</p>
+<ul>
+<li><a href="ontologia-espacio-sustancia.html">Fuente · Ontología del Espacio-sustancia</a></li>
+<li><a href="sistema-hexa-numerico.html">Fuente · Sistema hexa-numérico</a></li>
+<li><a href="herencia-y-diferencias.html">Fuente · Qué se formaliza en TUEP</a></li>
+<li><a href="limites-afiliacion.html">Fuente · Límites de afiliación</a></li>
+</ul>
+</nav>
+      </div>
+      <p class="wiki-side-foot">Hipótesis formalizada · sin validación empírica</p>
+    </aside>
+
+    <main class="wiki-main">
+      <article class="wiki-article">
+        <header class="wiki-article-head">
+          <p class="wiki-kicker">4 · Física de contraste</p>
+          <h1>Electromagnetismo · Maxwell completo y modos TUEP</h1>
+          <p class="wiki-report">Informe canónico: §7, §8.5, §10</p>
+        </header>
+        <div class="wiki-body">
+          <blockquote class="status-banner">Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.  </blockquote>
+<blockquote class="status-banner">Las ecuaciones de Maxwell son <strong>física contrastada</strong>. TUEP ofrece un <strong>mapa pedagógico</strong> de lectura sobre la red; <strong>no</strong> deriva aún Maxwell ni el grupo \(U(1)\).</blockquote>
+<h2 id="la-idea-simple">La idea simple</h2>
+<p>La electricidad y el magnetismo de la vida diaria —enchufe, imán, radio, luz— ya están descritos por Maxwell con una precisión enorme. TUEP no intenta «sustituir» esas ecuaciones hoy. Pregunta otra cosa: <em>si solo hay Espacio tensado, ¿en qué cajón de la red caben \(\mathbf E\), \(\mathbf B\), la carga y la corriente?</em></p>
+<p>Esta página es un <strong>mapa</strong>. Primero Maxwell completo (consenso). Después, cómo TUEP <em>leería</em> cada pieza como régimen del tensor \(\sigma_{ij}\). Lo que falta para llamarlo teoría del electromagnetismo está dicho con claridad al final.</p>
+<h2 id="en-una-mirada">En una mirada</h2>
+<ul>
+<li>Maxwell unifica electricidad, magnetismo y luz en cuatro leyes + continuidad.</li>
+<li>\(\mathbf E\) y \(\mathbf B\) son campos; \(\rho\) es densidad de carga; \(\mathbf J\) es corriente; \(V\) es potencial.</li>
+<li>En TUEP, el electromagnetismo se asocia al <strong>sector dipolar</strong> (espín 1) de la misma red que porta masa y gravedad.</li>
+<li>Potencial ≈ diferencia de paisaje dipolar; corriente ≈ reconfiguración ordenada de modos (cáscaras / portadores).</li>
+<li>Luz ≈ tren libre transversal a \(c=\ell_P/\Delta\tau\).</li>
+<li>Esto es <strong>relectura</strong>. Maxwell completo desde la red sigue <strong>abierto</strong>.</li>
+</ul>
+<h2 id="dónde-encaja-en-el-camino">Dónde encaja en el camino</h2>
+<p>Tras <a href="04-ondas-hertzianas.html">04 · Ondas hertzianas</a> y junto a la <a href="correlacion-newton-planck-maxwell-einstein.html">correlación Newton · Planck · Maxwell · Einstein</a>. Complementa <a href="07-unificacion-fuerzas.html">07 · Unificación</a> y <a href="12-limitaciones-contraste.html">12 · Limitaciones</a>. Para escenas del día a día: <a href="electromagnetismo-cotidiano.html">Electromagnetismo cotidiano</a>.</p>
+<h2 id="desarrollo">Desarrollo</h2>
+<h3 id="1-maxwell-completo-consenso">1. Maxwell completo (consenso)</h3>
+<p>En el vacío (SI), el sistema canónico es:</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\begin{aligned}
+\nabla\cdot\mathbf E &= \frac{\rho}{\varepsilon_0},\\
+\nabla\cdot\mathbf B &= 0,\\
+\nabla\times\mathbf E &= -\frac{\partial\mathbf B}{\partial t},\\
+\nabla\times\mathbf B &= \mu_0\mathbf J + \mu_0\varepsilon_0\frac{\partial\mathbf E}{\partial t}.
+\end{aligned}
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-maxwell-four.svg" alt="Las cuatro ecuaciones de Maxwell" loading="lazy" /></figure><p class="formula-viz__cap">Consenso: cuatro leyes. No son hipótesis de TUEP.</p></div></div>
+<p>A eso se suma la <strong>continuidad</strong> (conservación de carga)</p>
+<div class="math-block">$$
+\frac{\partial\rho}{\partial t}+\nabla\cdot\mathbf J=0,
+$$</div>
+<p>y, en ausencia de fuentes, las ondas a velocidad \(c=1/\sqrt{\mu_0\varepsilon_0}\).</p>
+<p>En electrostática, \(\mathbf E=-\nabla V\): el <strong>potencial</strong> resume el trabajo por unidad de carga entre dos puntos. En circuitos, la <strong>diferencia de potencial</strong> (voltaje) y la <strong>corriente</strong> son las lecturas prácticas de ese mismo marco.</p>
+<h3 id="2-qué-significan-las-piezas-lenguaje-llano">2. Qué significan las piezas (lenguaje llano)</h3>
+<div class="table-wrap"><table>
+<tr><th>Símbolo</th><th>Consenso (qué mide)</th><th>Una frase</th></tr>
+<tr><td>\(\mathbf E\)</td><td>Campo eléctrico</td><td>Empuja cargas; se «abre» desde \(\rho\)</td></tr>
+<tr><td>\(\mathbf B\)</td><td>Campo magnético</td><td>Desvía corrientes; no tiene monopolos</td></tr>
+<tr><td>\(\rho\)</td><td>Densidad de carga</td><td>Fuente de \(\mathbf E\)</td></tr>
+<tr><td>\(\mathbf J\)</td><td>Densidad de corriente</td><td>Carga en movimiento / flujo</td></tr>
+<tr><td>\(V\)</td><td>Potencial escalar</td><td>Paisaje: \(\mathbf E=-\nabla V\) (casi estático)</td></tr>
+<tr><td>\(\partial\mathbf B/\partial t\)</td><td>Inducción</td><td>Un imán que cambia «crea» bucles de \(\mathbf E\)</td></tr>
+<tr><td>\(\partial\mathbf E/\partial t\)</td><td>Corriente de desplazamiento</td><td>Un \(\mathbf E\) que cambia «crea» bucles de \(\mathbf B\) — y cierra la luz</td></tr>
+</table></div>
+<h3 id="3-mapa-de-modos-tuep-hipótesis">3. Mapa de modos TUEP (hipótesis)</h3>
+<p>En TUEP no hay cuatro «fluidos» aparte. Hay <strong>regímenes</strong> del mismo mapa de esfuerzos \(\sigma_{ij}\) sobre una red rígida de disfenoides (Axioma VI):</p>
+<div class="table-wrap"><table>
+<tr><th>Régimen TUEP</th><th>Polarización / patrón</th><th>Lectura electromagnética (mapa)</th><th>Estatus</th></tr>
+<tr><td>Dipolar (espín 1)</td><td>\(+\)/\(-\) transversal a la propagación</td><td>Luz, radio, \(\mathbf E\)/\(\mathbf B\) efectivos, \(V\), \(\mathbf J\)</td><td>Hipótesis de lectura</td></tr>
+<tr><td>Presión (espín 0)</td><td>Compresión / distensión isótropa</td><td>Gravedad débil (subpresión), no EM</td><td>Hipótesis (otro sector)</td></tr>
+<tr><td>Cuadrupolar (espín 2)</td><td>\(h_+\), \(h_\times\)</td><td>Ondas gravitatorias</td><td>Hipótesis (otro sector)</td></tr>
+<tr><td>Topológico</td><td>Nudo cerrado de tensión</td><td>Masa / nucleones; no es corriente libre</td><td>Hipótesis</td></tr>
+</table></div>
+<p><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-em-modes-map.svg" alt="Mapa de modos TUEP" loading="lazy" /></figure></p>
+<p><em>Una red; el EM se lee en el cajón dipolar. No es una derivación.</em></p>
+<p>El informe sitúa el espín 1 en la parte <strong>antisimétrica / vectorial del flujo de caras</strong>. Un tensor <em>simétrico</em> solo no basta: falta aún una variable de campo propia para el sector vectorial. Eso es una laguna de formalización, no un resultado.</p>
+<h3 id="4-cómo-se-traduciría-cada-ley-de-maxwell-pedagogía">4. Cómo se «traduciría» cada ley de Maxwell (pedagogía)</h3>
+<div class="table-wrap"><table>
+<tr><th>Ley de Maxwell (consenso)</th><th>Lectura TUEP sugerida</th><th>Qué falta</th></tr>
+<tr><td>\(\nabla\cdot\mathbf E=\rho/\varepsilon_0\)</td><td>La «carga» = estado de tensión alrededor de una figura de onda (cáscara / nudo); \(\mathbf E\) = gradiente efectivo de ese paisaje dipolar</td><td>Cuantización de \(e\); \(1/r^2\) derivado; signo \(\pm\) estable</td></tr>
+<tr><td>\(\nabla\cdot\mathbf B=0\)</td><td>No hay defectos monopolares magnéticos en la red a baja energía</td><td>Demostración desde la topología de caras</td></tr>
+<tr><td>\(\nabla\times\mathbf E=-\partial\mathbf B/\partial t\)</td><td>Un patrón dipolar magnético que evoluciona en \(\tau\) fuerza bucles de polarización eléctrica</td><td>Ecuación de evolución del flujo de caras</td></tr>
+<tr><td>\(\nabla\times\mathbf B=\mu_0\mathbf J+\mu_0\varepsilon_0\partial\mathbf E/\partial t\)</td><td>\(\mathbf J\) = reconfiguración de modos; \(\partial\mathbf E/\partial t\) = tren / desplazamiento que cierra la onda a \(c\)</td><td>Ampère–Maxwell efectivo desde leapfrog de red</td></tr>
+</table></div>
+<p><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-em-VJ.svg" alt="Potencial y corriente" loading="lazy" /></figure></p>
+<p><em>\(\Delta V\): diferencia de paisaje. \(\mathbf J\): flujo de reconfiguración. Hipótesis didáctica.</em></p>
+<h3 id="5-tres-puentes-cotidianos-antes-de-la-ficha-larga">5. Tres puentes cotidianos (antes de la ficha larga)</h3>
+<ol>
+<li><strong>Voltaje.</strong> Dos bornes a distinto potencial = dos regiones con distinto estado dipolar efectivo. El «salto» es \(\Delta V\), no un salto de celdas Planck (eso es otra escala).</li>
+<li><strong>Corriente.</strong> En un metal, modos electrónicos poco ligados se reconfiguran a lo largo del cristal; la red de Espacio de TUEP es el medio último, no el cable de cobre visto al microscopio.</li>
+<li><strong>Luz / radio.</strong> Tren libre transversal del sector dipolar; en el átomo, un salto entre orbitales libera ese tren (regla tipo Bohr–Einstein, ya en el apartado 04).</li>
+</ol>
+<h3 id="6-propuesta-de-formulación-programa">6. Propuesta de formulación (programa)</h3>
+<p>Se puede <strong>proponer</strong> (no demostrar aún) un Maxwell de red: variable de flujo por caras \(F\) + campo \(E\), con Faraday/Ampère discretos en \(\tau\) y límite continuo como objetivo. El \(\sigma_{ij}\) simétrico sigue siendo el mapa de regímenes; \(F\) es el DOF que faltaba para dinamizar el sector dipolar.</p>
+<h3 id="7-qué-no-se-afirma">7. Qué no se afirma</h3>
+<ul>
+<li>No se ha obtenido Maxwell desde \(\sigma_{ij}\) solo.</li>
+<li>La formulación con flujo de caras \(F\) es <strong>propuesta de programa</strong>; faltan operadores curl/div explícitos en el panal y pruebas de \(1/r^2\) e isotropía.</li>
+<li>No hay grupo gauge \(U(1)\) ni cuantización de la carga.</li>
+<li>No se sustituye QED ni la ingeniería eléctrica.</li>
+<li>Las simulaciones de la consola son <strong>didácticas</strong>, no un motor EM completo.</li>
+</ul>
+<h2 id="fórmulas">Fórmulas</h2>
+<p>Modo dipolar transversal (esquema del informe, Eq. 8):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+\sigma^{(\mathrm{EM})}_{ij}\;\propto\;(e_ik_j+e_jk_i),\qquad \mathbf e\perp\mathbf k.
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-em-dipole.svg" alt="Polarización transversal e ⊥ k" loading="lazy" /></figure><p class="formula-viz__cap">Tren hertziano: polarización ortogonal a la dirección de marcha.</p></div></div>
+<p>Tope de propagación (Axioma V):</p>
+<div class="formula-viz"><div class="formula-viz__math"><div class="math-block">$$
+c\equiv\frac{\ell_P}{\Delta\tau}.
+$$</div></div><div class="formula-viz__fig"><figure class="wiki-fig"><img class="fig-zoom" src="../img/eq-c-hop.svg" alt="Un salto por ciclo" loading="lazy" /></figure><p class="formula-viz__cap">Consenso recupera \(c\) medida; TUEP la lee como tasa máxima de salto.</p></div></div>
+<h2 id="contraste-con-lo-aceptado">Contraste con lo aceptado</h2>
+<div class="table-wrap"><table>
+<tr><th>Línea</th><th>Relación honesta</th></tr>
+<tr><td>Maxwell / ingeniería EM</td><td>Consenso operativo; TUEP debe recuperarlo en el límite continuo</td></tr>
+<tr><td>QED</td><td>Consenso cuántico; TUEP no lo sustituye</td></tr>
+<tr><td>Modo dipolar de \(\sigma_{ij}\)</td><td>Hipótesis de organización</td></tr>
+<tr><td>Carga \(\pm\), \(U(1)\), Maxwell desde la red</td><td>Abierto (véase 04, 07, 12)</td></tr>
+</table></div>
+<h2 id="falsabilidad-y-riesgos">Falsabilidad y riesgos</h2>
+<ul>
+<li>Si el sector vectorial no puede formularse sin romper isotropía de \(c\) a baja energía (F1), el mapa dipolar cae.</li>
+<li>Si no hay camino a \(1/r^2\) y conservación de carga, la lectura de \(\rho\) y \(V\) queda metafórica.</li>
+<li>El riesgo pedagógico: confundir <strong>mapa</strong> con <strong>derivación</strong>. Esta página es lo primero.</li>
+</ul>
+<h2 id="referencias">Referencias</h2>
+<ul>
+<li>Informe Científico General, §7 (ondas hertzianas), §8.5 (orbital / carga), §10 (tensor \(\sigma_{ij}\)).</li>
+<li>Wiki: <a href="04-ondas-hertzianas.html">04 · Ondas hertzianas</a>, <a href="07-unificacion-fuerzas.html">07 · Unificación</a>, <a href="12-limitaciones-contraste.html">12 · Limitaciones</a>, <a href="electromagnetismo-cotidiano.html">Electromagnetismo cotidiano</a>.</li>
+<li>Consenso: J. C. Maxwell (1865); formulación diferencial moderna en cualquier tratado de electrodinámica clásica.</li>
+</ul>
+        </div>
+        
+      <section class="wiki-demo" data-demo-root="wave" aria-label="Demostración gráfica">
+        <h2>Demostración gráfica</h2>
+        <p class="wiki-demo-note">Mini-demo didáctica — no es un motor físico completo.</p>
+        <div class="wiki-demo-stage" id="demo-stage"></div>
+      </section>
+        <nav class="wiki-pager" aria-label="Neighbors">
+          <a class="pager-prev" href="correlacion-newton-planck-maxwell-einstein.html"><span>Anterior</span><strong>Correlación TUEP ↔ Newton · Planck · Maxwell · Einstein</strong></a>
+<a class="pager-next" href="electromagnetismo-cotidiano.html"><span>Siguiente</span><strong>Electromagnetismo cotidiano · lecturas TUEP</strong></a>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <div class="wiki-backdrop" data-wiki-backdrop hidden></div>
+
+  <div class="fig-modal" id="fig-modal" hidden>
+    <div class="fig-modal__backdrop" data-fig-close tabindex="-1"></div>
+    <div class="fig-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="fig-modal-title">
+      <button type="button" class="fig-modal__close" data-fig-close aria-label="Close"><span aria-hidden="true">×</span></button>
+      <h2 id="fig-modal-title" class="fig-modal__title"></h2>
+      <img class="fig-modal__img" alt="" />
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../js/wiki.js?v=c4f7b887ea"></script>
+  <script defer src="../js/demos/wave.js"></script>
+</body>
+</html>

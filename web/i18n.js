@@ -12,6 +12,7 @@
       "nav.faq": "FAQ",
       "nav.wiki": "Wiki",
       "nav.sims": "Simulación",
+      "nav.kernel": "Núcleo",
       "sims.badge": "hipotético · didáctico",
       "sims.scale.min.kicker": "Escala de Planck",
       "sims.scale.min.title": "Tensión",
@@ -34,7 +35,8 @@
       "sims.scale.bridges.kicker": "Puentes TUEP",
       "sims.scale.bridges.title": "Fundamentos",
       "sims.scale.bridges.hint": "c · τ · σ · Bell · MO",
-      "sims.kernel.title": "Núcleo numérico TUEP (visualización 2D)",
+      "sims.kernel.title": "Núcleo numérico TUEP — fórmulas + tests + viz 2D",
+      "sims.kernel.badge": "Núcleo numérico",
       "sims.stage.aria": "Consola de simulaciones",
       "sims.sidebar.aria": "Controles y leyendas",
       "sims.side.now": "Ahora",
@@ -68,13 +70,15 @@
         "Hipótesis formalizada para revisión crítica. No es teoría experimentalmente validada ni un programa cerrado.",
       "path.title": "Empieza aquí",
       "path.lede":
-        "Un solo recorrido: entender en minutos, profundizar en la wiki, jugar con la red, leer el informe.",
+        "Un solo recorrido: wiki, consola, informe y núcleo numérico auditable.",
       "path.1.title": "Wiki — el camino",
       "path.1.body": "Axiomas y apartados en orden, con lenguaje sencillo primero.",
       "path.2.title": "Consola — la red en vivo",
       "path.2.body": "Malla rígida, tensión, orbitales y ondas. Didáctico, no un motor completo.",
       "path.3.title": "Informe científico",
       "path.3.body": "Formalismo, falsabilidad F1–F6 y contraste con la física aceptada.",
+      "path.4.title": "Núcleo numérico",
+      "path.4.body": "Fórmulas auditables + tests npm + viz 2D. Misma fuente que la consola.",
       "vision.title": "Visión global",
       "vision.lede":
         "Lo que llamamos vacío tal vez no esté vacío: quizá sea la sustancia misma. Si el Espacio no es un escenario hueco donde «pasan» las cosas, sino el único material del universo, entonces la luz, la materia y la gravedad no habitan el vacío: son patrones de tensión en esa misma sustancia.",
@@ -374,10 +378,10 @@
         "Distinción didáctica: la <strong>luz</strong> son trenes libres (ondas hertzianas) que sí se propagan a ≤ c. El <strong>calor</strong> es agitación mecánica de materia; sin moléculas/nudos que lo porten no atraviesa el vacío. Lo que llega del Sol como «calor radiante» es información electromagnética que, al absorberse, agita la materia local. Coherente con el tope de velocidad para patrones masivos; no sustituye la radiometría estándar.",
       "faq.q17": "¿Cómo se representan los campos eléctrico y magnético?",
       "faq.a17":
-        "En la física aceptada, <strong>E</strong> y <strong>B</strong> son campos de Maxwell. En TUEP (hipótesis) <strong>no</strong> son dos fluidos que «inundan» el vacío como entidades independientes: el electromagnetismo sería el <strong>sector dipolar (espín 1)</strong> del mismo tensor de tensión σ<sub>ij</sub> — un patrón transversal de tensión (+) / distensión (−) que viaja por las caras a ≤ c (Axiomas V–VI; ondas hertzianas). La polarización de la onda es el vector transversal e ⊥ k; el fotón, un tren finito de ciclos.<br><br>Hay intuiciones afines —«el vacío no está vacío; está lleno de campos oscilantes que fijan cómo se propaga la luz»—: TUEP comparte que el medio es el <strong>Espacio-sustancia</strong>, y que c es un tope de propagación (c ≡ ℓ<sub>P</sub>/Δτ), no una propiedad de la nada. Pero no asigna a E «la velocidad» y a B «la dirección» como dos roles ontológicos separados; ambos serían lecturas efectivas del mismo modo de σ<sub>ij</sub>. Que un medio material (agua, vidrio, aire) ralentice la luz encaja cualitativamente con interferencia local al patrón de tensión; no hay aún un índice n(ω) derivado desde la red.<br><br><strong>Límite honesto:</strong> aún no se han derivado las ecuaciones de Maxwell, la carga ni el grupo U(1). Es reinterpretación ontológica, no electrodinámica completa.",
+        "En física estándar, <strong>E</strong> y <strong>B</strong> se describen con Maxwell. En TUEP (hipótesis), se intenta leer ambos como dos caras del mismo patrón de tensión del Espacio, no como dos «sustancias» separadas. La luz sería una onda de esa tensión.<br><br><strong>Resumen simple:</strong> hay una reinterpretación útil para pensar, pero todavía no una derivación completa de Maxwell desde la red. Por eso sigue en estado abierto.",
       "faq.q18": "¿Qué «ven» los colisionadores si no hay partículas-bolita?",
       "faq.a18":
-        "En el Modelo Estándar, un colisionador (LHC…) crea y cataloga <strong>partículas</strong> como excitaciones de campos. SpaXium (fuente citada) lee otra cosa: al romper un átomo no salen corpúsculos nuevos, sino <strong>armónicos / tramos de onda</strong> del mismo patrón; lo que el ME lista como cientos de especies serían modos amortiguados que el átomo recicla en calor u otra radiación.<br><br>TUEP recoge esa intuición como hipótesis cualitativa: masa = nudo de tensión; un exceso de energía abre el nudo y libera <strong>trenes libres</strong> a distintas frecuencias. <strong>No</strong> deriva el espectro, las amplitudes de dispersión ni las simetrías gauge — ahí el ME gana por goleada empírica. Demo didáctica: consola → escala atómica → <a href=\"simulations/#atom\">Colisión</a>.",
+        "Según el consenso, un colisionador detecta <strong>partículas</strong>. En TUEP (hipótesis), se propone otra lectura: esos eventos podrían verse como reconfiguraciones de ondas/tensión en la red del Espacio.<br><br><strong>Límite honesto:</strong> hoy TUEP no reproduce con precisión todo lo que sí predice el Modelo Estándar en colisionadores. Por eso esta parte es didáctica y abierta, no una sustitución del consenso.",
       "faq.q19": "¿El reposo es «presión cero» o vacío vacío?",
       "faq.a19":
         "<strong>No.</strong> En TUEP el reposo es presión basal uniforme <code>P₀</code>: la red está «tensa» pero equilibrada. La desviación se escribe ψ = P − P₀; ψ = 0 no significa «sin Espacio», sino sin ondas. Vacío absoluto no existe en este marco (Axioma I).",
@@ -426,6 +430,18 @@
       "faq.q34": "¿La rejilla / doble rendija prueba que la luz es solo onda?",
       "faq.a34":
         "<strong>No.</strong> La <strong>rejilla</strong> (o la doble rendija) demuestra comportamiento <strong>ondulatorio</strong>: interferencia y difracción encajan con fase y superposición. Eso no prueba que la luz sea «solo onda» y nada más. Con luz muy débil (casi un fotón a la vez) se ven <strong>impactos localizados</strong> que, acumulados, reconstruyen el patrón — lectura estándar de la dualidad onda–partícula en MQ/QED. La rejilla refuerza el lado onda; la detección cuantizada, el lado «partícula». En TUEP (hipótesis) la luz se lee como tren de tensión en la red — más onda de Espacio que bolita — <strong>sin sustituir</strong> ese consenso. Wiki: <a href=\"wiki/pages/04-ondas-hertzianas.html\">04 · Ondas hertzianas</a>.",
+      "faq.q35": "¿Qué son el voltaje y la corriente en TUEP?",
+      "faq.a35":
+        "Lectura didáctica (hipótesis): el <strong>potencial</strong> se acerca a una diferencia de tensión / presión del Espacio entre regiones; la <strong>corriente</strong>, a una tasa de reconfiguración de modos a través de caras (en un metal: modos poco ligados que se reordenan). No sustituye V=IR ni la electrodinámica de circuitos. Wiki: <a href=\"wiki/pages/electromagnetismo-cotidiano.html\">Electromagnetismo cotidiano</a>.",
+      "faq.q36": "¿Cómo se lee un imán / campo B?",
+      "faq.a36":
+        "En el mapa pedagógico, <strong>B</strong> (o el flujo de red F) es la lectura rotacional / transversal del mismo sector dipolar que E — no un fluido aparte que «inunda» el vacío. Un imán permanente se acerca a un patrón de tensión anclado a un nudo material. Hipótesis; sin U(1) derivado. Wiki: <a href=\"wiki/pages/electromagnetismo-maxwell-tuep.html\">Maxwell completo y modos TUEP</a>.",
+      "faq.q37": "¿Maxwell ya está derivado desde la red?",
+      "faq.a37":
+        "<strong>No, todavía no.</strong> Hoy hay una versión <strong>didáctica</strong> que conecta ideas de Maxwell con modos de la red, y un <strong>núcleo numérico</strong> para probarlas paso a paso. Pero la derivación completa sigue abierta. Por eso en consola aparece como <strong>PARCIAL</strong>, no como resultado cerrado. Puedes ver el estado en el <a href=\"kernel/\">Núcleo numérico</a>.",
+      "faq.q38": "Si un átomo fuese del tamaño del sistema solar, ¿de qué tamaño sería un disfenoide?",
+      "faq.a38":
+        "Seguiría siendo minúsculo: del orden <strong>nuclear</strong> (femtómetros). Analogía útil: aunque hinches un átomo hasta «escala sistema solar», un disfenoide se parecería más a un núcleo atómico que a un grano de polvo. Ese contraste no es un fallo del modelo: es la condición para que la red discreta se vea casi continua a escala atómica. Hipótesis didáctica; no medida directa.",
       "faq.more": "Leer limitaciones en la wiki",
       "faq.f": "Criterios F1–F6",
       "nav.contact": "Contacto",
@@ -483,6 +499,7 @@
         "Michelson–Morley, Bell, LIGO y el formalismo MQ aceptado como contraste",
       "footer":
         "TUEP · investigación independiente · Teoría Unificada del Espacio Puro",
+      "footer.kernel": "Núcleo numérico (fórmulas + tests + viz)",
       "footer.github": "Clonar el repositorio en GitHub",
     },
     en: {
@@ -497,6 +514,7 @@
       "nav.faq": "FAQ",
       "nav.wiki": "Wiki",
       "nav.sims": "Simulation",
+      "nav.kernel": "Core",
       "sims.badge": "hypothetical · didactic",
       "sims.scale.min.kicker": "Planck scale",
       "sims.scale.min.title": "Tension",
@@ -519,7 +537,8 @@
       "sims.scale.bridges.kicker": "TUPS bridges",
       "sims.scale.bridges.title": "Foundations",
       "sims.scale.bridges.hint": "c · τ · σ · Bell · MO",
-      "sims.kernel.title": "TUPS numerical core (2D visualization)",
+      "sims.kernel.title": "TUPS numerical core — formulas + tests + 2D viz",
+      "sims.kernel.badge": "Numerical core",
       "sims.stage.aria": "Simulation console",
       "sims.sidebar.aria": "Controls and legends",
       "sims.side.now": "Now",
@@ -553,13 +572,15 @@
         "A formalized hypothesis for critical review. Not an experimentally validated theory, nor a closed program.",
       "path.title": "Start here",
       "path.lede":
-        "One path: understand in minutes, go deeper in the wiki, play with the lattice, read the report.",
+        "One path: wiki, console, report, and auditable numerical core.",
       "path.1.title": "Wiki — the path",
       "path.1.body": "Axioms and sections in order, plain language first.",
       "path.2.title": "Console — the live lattice",
       "path.2.body": "Rigid mesh, tension, orbitals, and waves. Didactic, not a full engine.",
       "path.3.title": "Scientific report",
       "path.3.body": "Formalism, falsifiability F1–F6, and contrast with accepted physics.",
+      "path.4.title": "Numerical core",
+      "path.4.body": "Auditable formulas + npm tests + 2D viz. Same source as the console.",
       "vision.title": "Global vision",
       "vision.lede":
         "What we call empty may not be empty: it may be the substance itself. If Space is not a hollow stage where things “happen,” but the only material of the universe, then light, matter, and gravity do not live in the void: they are tension patterns in that same substance.",
@@ -860,10 +881,10 @@
         "Didactic distinction: <strong>light</strong> is free trains (Hertzian waves) that do propagate at ≤ c. <strong>Heat</strong> is mechanical agitation of matter; without molecules/knots carrying it, it does not cross vacuum. What arrives from the Sun as “radiant heat” is electromagnetic information that, when absorbed, agitates local matter. Consistent with the speed cap for massive patterns; it does not replace standard radiometry.",
       "faq.q17": "How are electric and magnetic fields represented?",
       "faq.a17":
-        "In accepted physics, <strong>E</strong> and <strong>B</strong> are Maxwell fields. In TUPS (hypothesis) they are <strong>not</strong> two fluids that “flood” the vacuum as independent entities: electromagnetism would be the <strong>dipolar (spin-1) sector</strong> of the same stress tensor σ<sub>ij</sub> — a transverse tension (+) / distension (−) pattern that travels along faces at ≤ c (Axioms V–VI; Hertzian waves). Wave polarization is the transverse vector e ⊥ k; the photon, a finite train of cycles.<br><br>Related intuitions —“the vacuum is not empty; it is filled with oscillating fields that set how light propagates”—: TUPS agrees the medium is <strong>Space-as-substance</strong>, and that c is a propagation cap (c ≡ ℓ<sub>P</sub>/Δτ), not a property of nothing. But it does not assign to E “the speed” and to B “the direction” as two separate ontological roles; both would be effective readings of the same σ<sub>ij</sub> mode. That a material medium (water, glass, air) slows light fits qualitatively with local interference to the tension pattern; there is not yet an n(ω) derived from the lattice.<br><br><strong>Honest limit:</strong> Maxwell’s equations, charge, and the U(1) group have not been derived. Ontological reinterpretation, not full electrodynamics.",
+        "In standard physics, <strong>E</strong> and <strong>B</strong> are described by Maxwell. In TUPS (hypothesis), both are read as two aspects of one Space-tension pattern, not two separate “substances”. Light would be a wave in that pattern.<br><br><strong>Plain summary:</strong> this is a useful reinterpretation, but not yet a full derivation of Maxwell from the lattice. So this part remains open.",
       "faq.q18": "What do colliders “see” if there are no little-ball particles?",
       "faq.a18":
-        "In the Standard Model, a collider (LHC…) creates and catalogs <strong>particles</strong> as field excitations. SpaXium (cited source) reads it differently: breaking an atom does not yield new corpuscles, but <strong>harmonics / wave segments</strong> of the same pattern; what the SM lists as hundreds of species would be damped modes the atom recycles as heat or other radiation.<br><br>TUPS takes that intuition as a qualitative hypothesis: mass = a tension knot; excess energy opens the knot and frees <strong>wave trains</strong> at different frequencies. It does <strong>not</strong> derive the spectrum, scattering amplitudes, or gauge symmetries — there the SM wins by empirical knockout. Didactic demo: console → atomic scale → <a href=\"simulations/#atom\">Collision</a>.",
+        "By consensus, colliders detect <strong>particles</strong>. In TUPS (hypothesis), one possible reading is that those events could be wave/tension reconfigurations in the Space lattice.<br><br><strong>Honest limit:</strong> today TUPS does not reproduce the full collider precision of the Standard Model. So this is didactic and open, not a replacement of consensus physics.",
       "faq.q19": "Is rest “zero pressure” or empty void?",
       "faq.a19":
         "<strong>No.</strong> In TUPS rest is uniform baseline pressure <code>P₀</code>: the lattice is “tense” but balanced. The deviation is ψ = P − P₀; ψ = 0 does not mean “no Space”, but no waves. Absolute void does not exist in this frame (Axiom I).",
@@ -912,6 +933,18 @@
       "faq.q34": "Does the grating / double slit prove light is only a wave?",
       "faq.a34":
         "<strong>No.</strong> A <strong>diffraction grating</strong> (or the double slit) shows <strong>wave</strong> behaviour: interference and diffraction fit phase and superposition. That does <em>not</em> prove light is «only a wave» and nothing else. With very weak light (nearly one photon at a time) one sees <strong>localised hits</strong> that, piled up, rebuild the pattern — the standard wave–particle reading in QM/QED. The grating backs the wave side; quantised detection, the «particle» side. In TUPS (hypothesis) light is read as a tension train on the lattice — more Space-wave than little ball — <strong>without replacing</strong> that consensus. Wiki: <a href=\"wiki/pages/04-ondas-hertzianas.html\">04 · Hertzian waves</a>.",
+      "faq.q35": "What are voltage and current in TUPS?",
+      "faq.a35":
+        "Didactic reading (hypothesis): <strong>potential</strong> is close to a tension / pressure difference of Space between regions; <strong>current</strong>, to a rate of mode reconfiguration across faces (in a metal: loosely bound modes that rearrange). It does not replace V=IR or circuit electrodynamics. Wiki: <a href=\"wiki/en/pages/electromagnetismo-cotidiano.html\">Everyday electromagnetism</a>.",
+      "faq.q36": "How is a magnet / B field read?",
+      "faq.a36":
+        "In the pedagogical map, <strong>B</strong> (or lattice flux F) is the rotational / transverse reading of the same dipolar sector as E — not a separate fluid that «floods» the vacuum. A permanent magnet is close to a tension pattern anchored to a material knot. Hypothesis; no derived U(1). Wiki: <a href=\"wiki/en/pages/electromagnetismo-maxwell-tuep.html\">Full Maxwell and TUPS modes</a>.",
+      "faq.q37": "Is Maxwell already derived from the lattice?",
+      "faq.a37":
+        "<strong>Not yet.</strong> There is a <strong>didactic</strong> version that links Maxwell-like behaviour to lattice modes, plus a <strong>numerical core</strong> to test that path step by step. But the full derivation is still open. That is why the console marks it as <strong>PARTIAL</strong>, not a closed result. Current status is in the <a href=\"kernel/\">Numerical core</a>.",
+      "faq.q38": "If an atom were the size of the solar system, how large would one disphenoid be?",
+      "faq.a38":
+        "Still tiny: around the <strong>nuclear</strong> scale (femtometers). Useful analogy: even if you inflate an atom up to «solar-system scale», one disphenoid would look closer to an atomic nucleus than to a grain of dust. That contrast is not a bug in the model; it is the condition for a discrete lattice to look nearly continuous at atomic scales. Didactic hypothesis, not a direct measurement.",
       "faq.more": "Read limitations in the wiki",
       "faq.f": "Criteria F1–F6",
       "nav.contact": "Contact",
@@ -969,6 +1002,7 @@
         "Michelson–Morley, Bell, LIGO, and accepted QM formalism as contrast",
       "footer":
         "TUPS · independent research · Theory of Unified Pure Space",
+      "footer.kernel": "Numerical core (formulas + tests + viz)",
       "footer.github": "Clone the repository on GitHub",
     },
   };

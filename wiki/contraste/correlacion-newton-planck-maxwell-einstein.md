@@ -170,7 +170,7 @@ $$
 | Aclara | Medio = Espacio; no éter clásico |
 | Abierto | Maxwell + carga + $U(1)$ desde la red |
 
-Detalle: [04 · Ondas hertzianas](04-ondas-hertzianas.html), [éter y Michelson–Morley](eter-michelson-morley.html).
+Detalle: [04 · Ondas hertzianas](04-ondas-hertzianas.html), [Maxwell completo y modos TUEP](electromagnetismo-maxwell-tuep.html), [electromagnetismo cotidiano](electromagnetismo-cotidiano.html), [éter y Michelson–Morley](eter-michelson-morley.html).
 
 ### 5. Einstein — masa–energía, relatividad y gravedad
 

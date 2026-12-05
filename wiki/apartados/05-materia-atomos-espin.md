@@ -26,7 +26,7 @@ Para el **espín ½** usamos una imagen: algo anclado a su entorno por hilos no 
 - El espín ½ se lee por analogía: hace falta **dar dos vueltas** para recuperar el estado, no una.
 - Los orbitales serían **modos estacionarios** alrededor del núcleo (formas esféricas, de mancuerna, etc.).
 - Nudo u orbital **localizado** (masa); tren libre = luz que se propaga.
-- La carga se lee como estado de tensión alrededor de la figura — aún sin derivar el electromagnetismo completo.
+- La carga se lee como estado de tensión alrededor de la figura — aún sin derivar el electromagnetismo completo ([mapa Maxwell · modos](electromagnetismo-maxwell-tuep.html)).
 - La exclusión de Pauli aquí se **adopta**, no se deduce.
 - A escala atómica las celdas mínimas pueden ocultarse en el dibujo; el campo sigue en la red fija.
 - Estatus: la parte más especulativa del bloque 01–06.
@@ -213,5 +213,5 @@ Las figuras van emparejadas con cada bloque de fórmulas arriba; la demo `knot` 
 
 - Informe científico v3, §8 (Eq. 10–11, §8.1–8.4) y §13 (correlaciones): `reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md`.
 - Memoria de defensa: [`studies/defense/apartados/05-materia-atomos-espin/memoria.md`](../../studies/defense/apartados/05-materia-atomos-espin/memoria.md).
-- Entradas relacionadas: [03 · Dinámica de tensión](03-dinamica-tension.md); [04 · Ondas hertzianas](04-ondas-hertzianas.md); [06 · Ecuación maestra](06-ecuacion-maestra.md); [10 · Correlaciones cuánticas](10-correlaciones-cuanticas.md); [Axioma VI](../axiomas/VI-tensor-sigma.md).
+- Entradas relacionadas: [03 · Dinámica de tensión](03-dinamica-tension.md); [04 · Ondas hertzianas](04-ondas-hertzianas.md); [06 · Ecuación maestra](06-ecuacion-maestra.md); [10 · Correlaciones cuánticas](10-correlaciones-cuanticas.md); [Axioma VI](../axiomas/VI-tensor-sigma.md); [Maxwell · modos TUEP](electromagnetismo-maxwell-tuep.html); [EM cotidiano](electromagnetismo-cotidiano.html).
 - Contexto (contraste, no fuente de TUEP): T. H. R. Skyrme (1961); E. Witten (1983); G. S. Adkins, C. R. Nappi y E. Witten (1983); D. Finkelstein y J. Rubinstein (1968).

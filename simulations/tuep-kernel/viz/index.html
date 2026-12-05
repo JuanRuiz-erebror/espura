@@ -3,20 +3,24 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Espura — TUEP kernel (viz)</title>
+  <title>TUEP — Núcleo · viz 2D</title>
   <meta name="description" content="Visualización del núcleo numérico TUEP. Hipótesis formalizada — no validación empírica." />
   <meta name="theme-color" content="#0b1218" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/site-header.css?v=acad1" />
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-  <header class="top">
+  <div id="site-header" data-base="../../" data-active="kernel"></div>
+
+  <header class="viz-chrome">
     <div class="brand">
-      <span class="brand__name">Espura</span>
+      <a class="brand__name" href="/kernel/" style="color:inherit;text-decoration:none">Núcleo</a>
       <span class="brand__sep">·</span>
-      <span class="brand__sub">TUEP kernel</span>
+      <span class="brand__sub">viz 2D</span>
     </div>
     <p class="status">hipótesis formalizada — no validación empírica</p>
     <nav class="tabs" role="tablist" aria-label="Módulo">
@@ -27,6 +31,7 @@
       <button type="button" class="tab" data-panel="gravity" role="tab" aria-selected="false">Eq. 13–16</button>
       <button type="button" class="tab" data-panel="master" role="tab" aria-selected="false">E=𝒯c² · σ</button>
       <button type="button" class="tab" data-panel="disphenoid" role="tab" aria-selected="false">Mecánica red</button>
+      <button type="button" class="tab" data-panel="maxwell" role="tab" aria-selected="false">Maxwell · h₊</button>
       <button type="button" class="tab" data-panel="atom" role="tab" aria-selected="false">Átomo</button>
       <button type="button" class="tab" data-panel="bell" role="tab" aria-selected="false">Bell</button>
       <button type="button" class="tab" data-panel="cosmos" role="tab" aria-selected="false">Universo</button>
@@ -64,10 +69,14 @@
 
     <section id="panel-wave2d" class="panel" role="tabpanel" hidden>
       <div class="panel__head">
-        <h1>Malla 2D — tensión, nodos fijos</h1>
-        <p>Puente hacia honeycomb/BCC de la consola. Aún no disfenoides; misma regla <code>ẋ<sub>v</sub>=0</code>.</p>
+        <h1>Malla 2D — propuesta TUEP</h1>
+        <p>
+          <strong>Exterior:</strong> Eq.13–16 (<code>P_esp</code>, α, n). <strong>Horizonte:</strong> refracción, cruce ↓.
+          <strong>Pozo:</strong> subpresión + tensión atrapada — <em>hipótesis</em> (sin dato empírico oficial).
+          Red rígida <code>ẋ<sub>v</sub>=0</code>.
+        </p>
       </div>
-      <canvas id="wave2d-canvas" width="480" height="480" aria-label="Campo ψ 2D"></canvas>
+      <canvas id="wave2d-canvas" width="640" height="480" aria-label="Malla triangular con horizonte"></canvas>
       <div class="hud" id="wave2d-hud"></div>
       <div class="controls">
         <button type="button" id="wave2d-play" class="btn">Pausa</button>
@@ -174,6 +183,27 @@
       </div>
     </section>
 
+    <section id="panel-maxwell" class="panel" role="tabpanel" hidden>
+      <div class="panel__head">
+        <h1>Maxwell de red · E,F y cizalladura h₊</h1>
+        <p>Laboratorio 1D (PARCIAL): leapfrog Faraday–Ampère + stub h₊. No panal Kuhn. Consola · Puentes · Maxwell.</p>
+      </div>
+      <canvas id="maxwell-canvas" width="960" height="320" aria-label="Maxwell E,F / h₊"></canvas>
+      <div class="hud" id="maxwell-hud"></div>
+      <div class="controls">
+        <button type="button" id="maxwell-play" class="btn">Pausa</button>
+        <button type="button" id="maxwell-reset" class="btn btn--ghost">Reiniciar</button>
+        <label class="check">
+          <input type="radio" name="maxwell-mode" value="em" checked />
+          E,F
+        </label>
+        <label class="check">
+          <input type="radio" name="maxwell-mode" value="shear" />
+          h₊
+        </label>
+      </div>
+    </section>
+
     <section id="panel-atom" class="panel" role="tabpanel" hidden>
       <div class="panel__head">
         <h1>Auditoría — muestras R<sub>nℓ</sub>Y<sub>ℓm</sub></h1>
@@ -240,11 +270,14 @@
   </main>
 
   <footer class="foot">
-    <a href="/simulations/">← consola Three.js</a>
+    <a href="/kernel/">← núcleo numérico</a>
+    <a href="/simulations/">consola Three.js</a>
     <span>fuente: <code>simulations/tuep-kernel/</code></span>
     <a href="/kernel/ROADMAP.md">hoja de ruta fidelidad → Three.js</a>
   </footer>
 
+  <script type="module" src="/site-header.js?v=nucleo1"></script>
+  <script src="/i18n.js?v=nucleo1" defer></script>
   <script type="module" src="./app.js"></script>
 </body>
 </html>

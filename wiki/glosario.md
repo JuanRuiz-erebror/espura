@@ -40,6 +40,9 @@ Vocabulario operativo de TUEP en lenguaje llano. Las definiciones formales y ref
 - **\(\mathcal{T}\) (tensión):** magnitud de esfuerzo del Espacio; entra en \(E=\mathcal{T}\,c^{2}\).
 - **\(P_0\):** presión de reposo de la red (fondo); las ondas se leen sobre \(\psi=P-P_0\).
 - **\(\sigma_{ij}\):** tensor de esfuerzos; regímenes (presión, \(h_+\), \(h_\times\), dipolos…) se leen como las cuatro fuerzas — reinterpretación operativa, no teoría validada.
+- **Sector dipolar (espín 1):** cajón de \(\sigma\) / flujo de caras asociado al electromagnetismo (luz, \(V\), \(\mathbf J\)); mapa pedagógico, **no** Maxwell derivado. Véase [Maxwell · modos TUEP](electromagnetismo-maxwell-tuep.html).
+- **Carga \(\pm\) (lectura):** estado de tensión alrededor de una figura de onda; no es el \(U(1)\) de QED ni \(e\) cuantizada desde la red.
+- **Potencial / corriente (lectura):** \(\Delta V\) ≈ desnivel del paisaje dipolar; \(\mathbf J\) ≈ reconfiguración ordenada de modos (cáscaras / portadores). Escenas: [electromagnetismo cotidiano](electromagnetismo-cotidiano.html).
 - **Tren de onda:** patrón \(+/-\) que avanza; en la consola, la **red elástica** (Eq. 6 leapfrog) es la demo EXACTA cara–cara; los trenes GPU continuos son PARCIALES.
 - **Lapso \(\alpha=\sqrt{P/P_0}\):** lectura didáctica de dilatación / horizonte análogo (Eq. 13–16).
 
@@ -69,7 +72,7 @@ $$
 
 ## Falsabilidad y riesgos
 
-- Usar este glosario junto a [F1–F6](apartados/11-falsabilidad-F1-F6.html) y [limitaciones](apartados/12-limitaciones-contraste.html).
+- Usar este glosario junto a [F1–F6](11-falsabilidad-F1-F6.html) y [limitaciones](12-limitaciones-contraste.html).
 - Riesgo de lectura: tomar definiciones didácticas como catálogo cerrado o como validación.
 
 ## Referencias

@@ -187,7 +187,7 @@ Glosario mínimo: \(\sigma_{ij}\) mapa de esfuerzos; \(P\) presión; \(h_+,h_\ti
 **Riesgos y trabajo abierto:**
 
 1. **Constantes de acoplo:** no se derivan \(\alpha_{\mathrm{em}}\approx1/137\), \(\alpha_s\), \(G\) ni su jerarquía (la gravedad es ∼10³⁶ veces más débil que el electromagnetismo entre protones; el informe lo atribuye a «cancelaciones», sin cálculo).
-2. **Espín 1 en un tensor simétrico:** falta una ecuación de campo para el sector vectorial (Maxwell sobre la red: cargas, signo, conservación, \(1/r^2\) derivado).
+2. **Espín 1 en un tensor simétrico:** falta una ecuación de campo para el sector vectorial (Maxwell sobre la red: cargas, signo, conservación, \(1/r^2\) derivado). Mapa pedagógico y lectura cotidiana: [Maxwell completo y modos TUEP](electromagnetismo-maxwell-tuep.html), [electromagnetismo cotidiano](electromagnetismo-cotidiano.html).
 3. **Amplitudes:** sin amplitudes de dispersión comparables al Modelo Estándar (ver [apartado 12](12-limitaciones-contraste.md)).
 4. **Quiralidad y violación de paridad** del sector débil: sin mecanismo.
 5. **Cargas discretas:** cuantización y signo de la carga eléctrica sin construcción.

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" role="img" aria-hidden="true">
+  <title>TUPS modes map ↔ electromagnetism</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
+  <text x="180" y="22" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="13" font-weight="600">One lattice · several regimes</text>
+  <circle cx="180" cy="105" r="28" fill="none" stroke="rgba(138,164,181,0.35)" stroke-width="1.2"/>
+  <text x="180" y="109" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="11">σᵢⱼ</text>
+  <rect x="12" y="48" width="100" height="48" rx="7" fill="rgba(126,182,201,0.12)" stroke="#7eb6c9"/>
+  <text x="62" y="68" text-anchor="middle" fill="#7eb6c9" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Dipolar</text>
+  <text x="62" y="84" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="10">light · E,B · V,J</text>
+  <rect x="248" y="48" width="100" height="48" rx="7" fill="rgba(212,163,90,0.12)" stroke="#d4a35a"/>
+  <text x="298" y="68" text-anchor="middle" fill="#d4a35a" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Quadrupolar</text>
+  <text x="298" y="84" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="10">G-waves (LIGO)</text>
+  <rect x="12" y="128" width="100" height="48" rx="7" fill="rgba(138,164,181,0.12)" stroke="#8aa4b5"/>
+  <text x="62" y="148" text-anchor="middle" fill="#8aa4b5" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Pressure</text>
+  <text x="62" y="164" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="10">weak gravity</text>
+  <rect x="248" y="128" width="100" height="48" rx="7" fill="rgba(196,160,106,0.12)" stroke="#c4a06a"/>
+  <text x="298" y="148" text-anchor="middle" fill="#c4a06a" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Topological</text>
+  <text x="298" y="164" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="10">knots · mass</text>
+  <line x1="112" y1="72" x2="152" y2="92" stroke="rgba(126,182,201,0.45)" stroke-width="1.2"/>
+  <line x1="248" y1="72" x2="208" y2="92" stroke="rgba(212,163,90,0.45)" stroke-width="1.2"/>
+  <line x1="112" y1="152" x2="152" y2="118" stroke="rgba(138,164,181,0.45)" stroke-width="1.2"/>
+  <line x1="248" y1="152" x2="208" y2="118" stroke="rgba(196,160,106,0.45)" stroke-width="1.2"/>
+  <text x="180" y="198" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="10">pedagogical map · not a Maxwell derivation</text>
+</svg>

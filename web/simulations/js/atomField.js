@@ -506,7 +506,7 @@ void main() {
       nRings,
       maxAng,
       phase0,
-      speed: 0.55 + (active ? 0.12 : 0),
+      speed: 0.72 + (active ? 0.18 : 0),
       segs,
       active,
       lastCycle: -1,

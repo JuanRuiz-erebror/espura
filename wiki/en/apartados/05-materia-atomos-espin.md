@@ -26,7 +26,7 @@ For **spin ½** we use an image: something anchored to its surroundings by threa
 - Spin ½ is read by analogy: it takes **two full turns** to recover the state, not one.
 - Orbitals would be **stationary modes** around the nucleus (spherical shapes, dumbbells, and so on).
 - Knot or orbital **localised** (mass); free train = light that propagates.
-- Charge is read as a tension state around the figure — without a full derivation of electromagnetism yet.
+- Charge is read as a tension state around the figure — without a full derivation of electromagnetism yet ([Maxwell · modes map](electromagnetismo-maxwell-tuep.html)).
 - Pauli exclusion is **adopted** here, not derived.
 - At the atomic scale the minimal cells may be hidden in the drawing; the field still lives in the fixed lattice.
 - Status: the most speculative part of the 01–06 block.
@@ -213,5 +213,5 @@ Figures are paired with each formula block above; the `knot` demo shows the live
 
 - Scientific report v3, §8 (Eq. 10–11, §8.1–8.4) and §13 (correlations): `reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md`.
 - Defense memo: [`studies/defense/apartados/05-materia-atomos-espin/memoria.md`](../../../studies/defense/apartados/05-materia-atomos-espin/memoria.md).
-- Related entries: [03 · Tension dynamics](03-dinamica-tension.md); [04 · Hertzian waves](04-ondas-hertzianas.md); [06 · Master equation](06-ecuacion-maestra.md); [10 · Quantum correlations](10-correlaciones-cuanticas.md); [Axiom VI](../axiomas/VI-tensor-sigma.md).
+- Related entries: [03 · Tension dynamics](03-dinamica-tension.md); [04 · Hertzian waves](04-ondas-hertzianas.md); [06 · Master equation](06-ecuacion-maestra.md); [10 · Quantum correlations](10-correlaciones-cuanticas.md); [Axiom VI](../axiomas/VI-tensor-sigma.md); [Maxwell · TUPS modes](electromagnetismo-maxwell-tuep.html); [everyday EM](electromagnetismo-cotidiano.html).
 - Context (contrast, not a TUPS source): T. H. R. Skyrme (1961); E. Witten (1983); G. S. Adkins, C. R. Nappi and E. Witten (1983); D. Finkelstein and J. Rubinstein (1968).

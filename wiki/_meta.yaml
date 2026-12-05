@@ -251,6 +251,24 @@ entries:
     report: "§3, §6–7, §9–12"
     demo: tension
 
+  - id: ct-em-map
+    path: contraste/electromagnetismo-maxwell-tuep.md
+    title: "Electromagnetismo · Maxwell completo y modos TUEP"
+    group: contraste
+    status: complete
+    report: "§7, §8.5, §10"
+    demo: wave
+    fig: ../img/illustrations/eq-maxwell-four.svg
+
+  - id: ct-em-day
+    path: contraste/electromagnetismo-cotidiano.md
+    title: "Electromagnetismo cotidiano · lecturas TUEP"
+    group: contraste
+    status: complete
+    report: "§7, §8.5, §10"
+    demo: wave
+    fig: ../img/illustrations/eq-em-everyday.svg
+
   - id: ct-const
     path: contraste/constantes-h-G-ellP.md
     title: "Constantes h, G, ℓ_P en TUEP"

@@ -171,6 +171,29 @@ SIMS = {
             "href": "simulations/#falsify",
             "keywords": ["falsabilidad", "f1", "f6", "predicción"],
         },
+        {
+            "id": "kernel-hub",
+            "title": "Núcleo numérico TUEP",
+            "href": "kernel/",
+            "keywords": [
+                "núcleo",
+                "nucleo",
+                "kernel",
+                "tuep-kernel",
+                "npm",
+                "test",
+                "fórmulas",
+                "auditable",
+                "maxwell",
+                "viz",
+            ],
+        },
+        {
+            "id": "kernel-viz",
+            "title": "Núcleo · visualización 2D",
+            "href": "kernel/viz/",
+            "keywords": ["núcleo", "nucleo", "kernel", "viz", "onda", "maxwell", "bell", "dispersión"],
+        },
     ],
     "en": [
         {
@@ -202,6 +225,28 @@ SIMS = {
             "title": "Simulation · F1–F6 falsifiability",
             "href": "simulations/#falsify",
             "keywords": ["falsifiability", "f1", "f6", "prediction"],
+        },
+        {
+            "id": "kernel-hub",
+            "title": "TUPS numerical core",
+            "href": "kernel/",
+            "keywords": [
+                "core",
+                "kernel",
+                "tuep-kernel",
+                "npm",
+                "test",
+                "formulas",
+                "auditable",
+                "maxwell",
+                "viz",
+            ],
+        },
+        {
+            "id": "kernel-viz",
+            "title": "Core · 2D visualization",
+            "href": "kernel/viz/",
+            "keywords": ["core", "kernel", "viz", "wave", "maxwell", "bell", "dispersion"],
         },
     ],
 }

@@ -62,6 +62,8 @@
 <li><a href="masa-energia.html">E = mc² and the master equation</a></li>
 <li><a href="comparacion-espura-modelo-estandar.html">TUPS ↔ Standard Model comparison</a></li>
 <li><a href="correlacion-newton-planck-maxwell-einstein.html">TUPS ↔ Newton · Planck · Maxwell · Einstein</a></li>
+<li><a href="electromagnetismo-maxwell-tuep.html">Electromagnetism · Full Maxwell and TUPS modes</a></li>
+<li><a href="electromagnetismo-cotidiano.html">Everyday electromagnetism · TUPS readings</a></li>
 <li><a href="constantes-h-G-ellP.html">Constants h, G, ℓ_P in TUPS</a></li>
 <li><a href="modelo-estandar-gravedad.html">Standard Model + gravity (open problem)</a></li>
 <li><a href="bell-correlaciones.html">Bell and correlations</a></li>
@@ -147,7 +149,7 @@
 <p><strong>3.6 Gravity beyond the weak field.</strong></p>
 <p>What is set out in <a href="08-gravedad-subpresion.html">entry 08</a>: a possible pending factor 2 between Eqs. 16 and 17 (affecting light deflection and PPN \(\gamma\)); second order is missing, as are frame dragging, field equations for shear, horizon dynamics and black-hole thermodynamics. The Newtonian form at the Planck scale is an algebraic identity with the Planck mass, not a derivation of \(G\).</p>
 <p><strong>3.7 The stress map and the vector sector.</strong></p>
-<p>The tensor is symmetric; the report places spin 1 in an “antisymmetric / vector part of the face flux” without a field equation of its own. There is no Maxwell derived from the lattice nor charge quantization. See <a href="07-unificacion-fuerzas.html">07 · Unification</a>.</p>
+<p>The tensor is symmetric; the report places spin 1 in an “antisymmetric / vector part of the face flux”. There is <strong>no</strong> continuum Maxwell derived nor quantised charge. There is: (i) a pedagogical Maxwell↔TUPS-modes map; (ii) a numerical P1–P4 programme in the kernel (<code>maxwellLattice</code>: DEC identities, E,F leapfrog, ω(k), 3D Coulomb Jacobi) and a shear stub <code>h₊/hₓ</code> (<code>shearWave</code>); (iii) a PARTIAL demo in console · Bridges · Lattice Maxwell (1D chain, not Kuhn honeycomb). Public kernel: <a href="/kernel/">/kernel/</a> (hub + viz + <code>npm test</code>). Wiring to the honeycomb, continuum limit and U(1) remain open. See <a href="07-unificacion-fuerzas.html">07 · Unification</a>, <a href="electromagnetismo-maxwell-tuep.html">full Maxwell and TUPS modes</a>.</p>
 <p><strong>3.8 Cosmology.</strong></p>
 <p>Report v3 does not develop cosmological expansion, dark energy, the CMB, nucleosynthesis or structure formation. A lattice of <strong>rigid, fixed vertices</strong> directly raises the question of how an expanding universe is accommodated. Nor does it develop dark matter or black holes beyond the schematic (although there are didactic visualizations in the simulations, which are <strong>not</strong> physical results). It is an unworked front.</p>
 <p><strong>3.9 Nature of the Global Present and of the update.</strong></p>
@@ -165,7 +167,8 @@
 <tr><td>Amplitudes / renormalization</td><td>High</td><td>No calculation</td></tr>
 <tr><td>Spectrum and internal symmetries</td><td>High</td><td>No derivation</td></tr>
 <tr><td>Nonlinear gravity / PPN</td><td>High</td><td>Schematic weak field</td></tr>
-<tr><td>Vector sector (Maxwell)</td><td>Medium-high</td><td>No field equation</td></tr>
+<tr><td>Vector sector (Maxwell)</td><td>Medium-high</td><td>Map + kernel P1–P4 (1D/cubic lab); honeycomb/continuum open</td></tr>
+<tr><td>Bell / multiparticle (kernel)</td><td><strong>Critical</strong></td><td>Textbook CHSH in <code>entangle.js</code> ≠ lattice closure</td></tr>
 <tr><td>Cosmology</td><td>Medium-high</td><td>Not developed</td></tr>
 <tr><td>F2/F3/F5 without quantitative prediction</td><td>Medium</td><td>Pending</td></tr>
 </table></div>

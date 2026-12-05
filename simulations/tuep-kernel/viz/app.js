@@ -10,12 +10,18 @@ import {
   discreteEnergy,
   clonePositions,
   assertRigidNodes,
-  createGrid2d,
-  setGaussianBump,
-  step2d,
-  cloneNodePositions,
-  assertRigidGrid,
-  bumpCentroid,
+  createHorizonGrid2d,
+  injectHorizonTrain,
+  stepHorizon2d,
+  faceTensionColor,
+  horizonEnergy2d,
+  horizonHasBipolar,
+  horizonCentroid,
+  horizonExteriorCentroid,
+  horizonCrossingAmp,
+  horizonFrontRow,
+  cloneHorizonPositions,
+  assertHorizonRigid,
   delayQuadraticSec,
   delayLinearSec,
   vgOverCFromEnergyGeV,
@@ -62,6 +68,14 @@ import {
   splitCentroids,
   assertCollisionRigid,
   collisionL2,
+  createMaxwell1d,
+  injectMaxwellTrain,
+  stepMaxwell1d,
+  maxwellEnergy1d,
+  createShearField,
+  injectShearPlus,
+  stepShear,
+  shearEnergy,
 } from "../src/index.js";
 
 /* ——— tabs ——— */
@@ -74,6 +88,7 @@ const panels = {
   gravity: document.getElementById("panel-gravity"),
   master: document.getElementById("panel-master"),
   disphenoid: document.getElementById("panel-disphenoid"),
+  maxwell: document.getElementById("panel-maxwell"),
   atom: document.getElementById("panel-atom"),
   bell: document.getElementById("panel-bell"),
   cosmos: document.getElementById("panel-cosmos"),
@@ -247,7 +262,7 @@ waveWidth.addEventListener("change", () => {
 
 resetWave();
 
-/* ——— malla 2D ——— */
+/* ——— malla 2D triangular · horizonte superior ——— */
 const w2Canvas = document.getElementById("wave2d-canvas");
 const w2Ctx = w2Canvas.getContext("2d");
 const w2Hud = document.getElementById("wave2d-hud");
@@ -256,9 +271,40 @@ const w2Reset = document.getElementById("wave2d-reset");
 const w2 = { g: null, before: null, running: true };
 
 function resetW2() {
-  w2.g = createGrid2d({ nx: 48, ny: 48 });
-  setGaussianBump(w2.g, { width: 2.4, amp: 1 });
-  w2.before = cloneNodePositions(w2.g);
+  w2.g = createHorizonGrid2d({
+    nx: 36,
+    ny: 34,
+    x0: -2.2,
+    x1: 2.2,
+    y0: -1.6,
+    horizonY: 0.5,
+    yTop: 2.3,
+    rs: 0.55,
+    kappa0: 0.13,
+    underFrac: 0.9,
+    drift0: 0.24,
+    ambientAmp: 0.18,
+  });
+  injectHorizonTrain(w2.g, {
+    cy: w2.g.jHorizon + 5,
+    width: 3.6,
+    amp: 1.15,
+    boost: 0.7,
+    kWave: 1.2,
+  });
+  w2.before = cloneHorizonPositions(w2.g);
+}
+
+function mapW2(x, y, pad) {
+  const g = w2.g;
+  const W = w2Canvas.width;
+  const H = w2Canvas.height;
+  const sx = (W - 2 * pad) / (g.x1 - g.x0 + g.dx);
+  const sy = (H - 2 * pad) / (g.yTop - g.y0);
+  return {
+    X: pad + (x - g.x0) * sx,
+    Y: H - pad - (y - g.y0) * sy,
+  };
 }
 
 function drawW2() {
@@ -266,33 +312,105 @@ function drawW2() {
   const ctx = w2Ctx;
   const W = w2Canvas.width;
   const H = w2Canvas.height;
-  const cellW = W / g.nx;
-  const cellH = H / g.ny;
+  const pad = 16;
+  ctx.fillStyle = "#0b1218";
+  ctx.fillRect(0, 0, W, H);
+
   let peak = 0;
   for (let k = 0; k < g.n; k++) peak = Math.max(peak, Math.abs(g.psi[k]));
   const norm = peak > 1e-12 ? peak : 1;
-  for (let j = 0; j < g.ny; j++) {
-    for (let i = 0; i < g.nx; i++) {
-      const v = g.psi[j * g.nx + i] / norm;
-      const r = Math.round(40 + 180 * Math.max(0, v));
-      const b = Math.round(40 + 180 * Math.max(0, -v));
-      const gre = Math.round(50 + 100 * (1 - Math.abs(v)));
-      ctx.fillStyle = `rgb(${r},${gre},${b})`;
-      ctx.fillRect(i * cellW, j * cellH, cellW + 0.5, cellH + 0.5);
+
+  const faces = g.faces;
+  for (let f = 0; f < faces.length; f += 3) {
+    const a = faces[f];
+    const b = faces[f + 1];
+    const c = faces[f + 2];
+    const v = (g.psi[a] + g.psi[b] + g.psi[c]) / (3 * norm);
+    const well = (g.under[a] + g.under[b] + g.under[c]) / 3;
+    const zone = Math.max(g.zone[a], g.zone[b], g.zone[c]);
+    const nR = (g.nRef[a] + g.nRef[b] + g.nRef[c]) / 3;
+    const [r0, g0, b0] = faceTensionColor(
+      well,
+      v,
+      zone === 2 ? 2 : zone === 1 ? 1 : 0,
+      nR
+    );
+    const p0 = mapW2(g.x[a], g.y[a], pad);
+    const p1 = mapW2(g.x[b], g.y[b], pad);
+    const p2 = mapW2(g.x[c], g.y[c], pad);
+    ctx.fillStyle = `rgb(${Math.round(r0 * 255)},${Math.round(g0 * 255)},${Math.round(b0 * 255)})`;
+    ctx.beginPath();
+    ctx.moveTo(p0.X, p0.Y);
+    ctx.lineTo(p1.X, p1.Y);
+    ctx.lineTo(p2.X, p2.Y);
+    ctx.closePath();
+    ctx.fill();
+  }
+
+  // Aristas de la malla
+  ctx.strokeStyle = "rgba(180,210,230,0.22)";
+  ctx.lineWidth = 0.7;
+  const edges = g.edges;
+  for (let e = 0; e < edges.length; e += 2) {
+    const a = edges[e];
+    const b = edges[e + 1];
+    const p0 = mapW2(g.x[a], g.y[a], pad);
+    const p1 = mapW2(g.x[b], g.y[b], pad);
+    ctx.beginPath();
+    ctx.moveTo(p0.X, p0.Y);
+    ctx.lineTo(p1.X, p1.Y);
+    ctx.stroke();
+  }
+
+  const hL = mapW2(g.x0, g.horizonY, pad);
+  const hR = mapW2(g.x1 + g.dx * 0.5, g.horizonY, pad);
+  const cross = horizonCrossingAmp(g);
+  // Abanico de refracción bajo el horizonte
+  if (cross > 0.04) {
+    const cx = (hL.X + hR.X) * 0.5;
+    for (let r = 0; r < 7; r++) {
+      const ang = -0.5 + (r / 6) * 1.0;
+      const len = 40 + cross * 90;
+      ctx.strokeStyle =
+        r % 2 ? `rgba(126,200,224,${Math.min(0.55, cross * 2)})` : `rgba(232,184,106,${Math.min(0.55, cross * 2)})`;
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(cx + (r - 3) * 18, hL.Y);
+      ctx.lineTo(cx + (r - 3) * 18 + Math.sin(ang) * len, hL.Y + Math.cos(ang * 0.2) * len);
+      ctx.stroke();
     }
   }
+  ctx.strokeStyle = cross > 0.08 ? "#ffe0a0" : "#e8b86a";
+  ctx.lineWidth = 2 + Math.min(3, cross * 8);
+  ctx.beginPath();
+  ctx.moveTo(hL.X, hL.Y);
+  ctx.lineTo(hR.X, hR.Y);
+  ctx.stroke();
+  ctx.fillStyle = "#e8b86a";
+  ctx.font = "11px IBM Plex Mono, monospace";
+  ctx.fillText(cross > 0.08 ? "refracción · cruce ↓" : "horizonte", hL.X + 8, hL.Y + 14);
+  ctx.fillStyle = "#8aa0b4";
+  ctx.fillText("exterior (ondas)", hL.X + 8, hL.Y - 8);
+  ctx.fillText("pozo subpresión", hL.X + 8, mapW2(g.x0, g.y0 + 0.2, pad).Y);
+
   let rigid = true;
   try {
-    assertRigidGrid(w2.before, g);
+    assertHorizonRigid(w2.before, g);
   } catch {
     rigid = false;
   }
-  const c = bumpCentroid(g);
+  const cen = horizonCentroid(g);
+  const ext = horizonExteriorCentroid(g);
+  const front = horizonFrontRow(g, 0.05);
+  const bipolar = horizonHasBipolar(g, 0.06);
   w2Hud.innerHTML = `
     <span><b>τ</b>${g.tau}</span>
-    <span><b>centroide</b>${fmt(c.x, 2)}, ${fmt(c.y, 2)}</span>
-    <span><b>pico |ψ|</b>${fmt(peak, 4)}</span>
-    <span><b>ẋ<sub>v</sub></b>${rigid ? "0 (ok)" : "¡movió!"}</span>
+    <span><b>cruce</b>${fmt(cross, 3)}</span>
+    <span><b>ext j</b>${fmt(ext.j, 1)}</span>
+    <span><b>⟨j⟩</b>${fmt(cen.j, 1)}</span>
+    <span><b>frente</b>${front.jMin}–${front.jMax}</span>
+    <span><b>±</b>${bipolar ? "sí" : "—"}</span>
+    <span><b>ẋ<sub>v</sub></b>${rigid ? "0" : "!"}</span>
   `;
 }
 
@@ -789,6 +907,113 @@ function drawBell() {
 }
 
 /* ——— loop ——— */
+/* ——— Maxwell E,F / shear h₊ ——— */
+const mxCanvas = document.getElementById("maxwell-canvas");
+const mxCtx = mxCanvas?.getContext("2d");
+const mxHud = document.getElementById("maxwell-hud");
+const mxPlay = document.getElementById("maxwell-play");
+const mxReset = document.getElementById("maxwell-reset");
+const mxState = { mode: "em", m: null, shear: null, running: true };
+
+function resetMaxwell() {
+  mxState.m = createMaxwell1d(64, { kappaE: 0.15, kappaB: 0.15 });
+  injectMaxwellTrain(mxState.m, { k: 0.4, amp: 1, width: 4.5, x0: 14, direction: 1 });
+  mxState.shear = createShearField(64, { kappa: 0.18 });
+  injectShearPlus(mxState.shear, { k: 0.35, amp: 0.9 });
+}
+
+function drawMaxwell() {
+  if (!mxCtx || !mxCanvas) return;
+  const ctx = mxCtx;
+  const W = mxCanvas.width;
+  const H = mxCanvas.height;
+  const pad = 28;
+  const mid = H * 0.55;
+  ctx.fillStyle = "#070c11";
+  ctx.fillRect(0, 0, W, H);
+  ctx.strokeStyle = "#3a5064";
+  ctx.beginPath();
+  ctx.moveTo(pad, mid);
+  ctx.lineTo(W - pad, mid);
+  ctx.stroke();
+
+  const arr =
+    mxState.mode === "shear" ? mxState.shear.hPlus : mxState.m.E;
+  const arr2 = mxState.mode === "shear" ? null : mxState.m.F;
+  const n = arr.length;
+  const xAt = (i) => pad + ((W - 2 * pad) * i) / (n - 1);
+  let peak = 1e-9;
+  for (let i = 0; i < n; i++) {
+    peak = Math.max(peak, Math.abs(arr[i]));
+    if (arr2) peak = Math.max(peak, Math.abs(arr2[i]));
+  }
+  const yAt = (v) => mid - (v / peak) * (H * 0.32);
+
+  ctx.beginPath();
+  for (let i = 0; i < n; i++) {
+    const x = xAt(i);
+    const y = yAt(arr[i]);
+    if (i === 0) ctx.moveTo(x, y);
+    else ctx.lineTo(x, y);
+  }
+  ctx.strokeStyle = mxState.mode === "shear" ? "#c46ad0" : "#e8a45a";
+  ctx.lineWidth = 2;
+  ctx.stroke();
+
+  if (arr2) {
+    ctx.beginPath();
+    for (let i = 0; i < n; i++) {
+      const x = xAt(i);
+      const y = yAt(arr2[i]);
+      if (i === 0) ctx.moveTo(x, y);
+      else ctx.lineTo(x, y);
+    }
+    ctx.strokeStyle = "#5ec4e0";
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+  }
+
+  const tau = mxState.mode === "shear" ? mxState.shear.tau : mxState.m.tau;
+  const en =
+    mxState.mode === "shear"
+      ? shearEnergy(mxState.shear)
+      : maxwellEnergy1d(mxState.m);
+  if (mxHud) {
+    mxHud.innerHTML = `
+      <span><b>modo</b>${mxState.mode === "shear" ? "h₊" : "E,F"}</span>
+      <span><b>τ</b>${tau}</span>
+      <span><b>E</b>${fmt(en, 3)}</span>
+      <span><b>sello</b>PARCIAL</span>
+    `;
+  }
+}
+
+if (mxPlay) {
+  mxPlay.addEventListener("click", () => {
+    mxState.running = !mxState.running;
+    mxPlay.textContent = mxState.running ? "Pausa" : "Play";
+  });
+}
+if (mxReset) {
+  mxReset.addEventListener("click", () => {
+    resetMaxwell();
+    drawMaxwell();
+  });
+}
+document.querySelectorAll('input[name="maxwell-mode"]').forEach((el) => {
+  el.addEventListener("change", () => {
+    if (el.checked) {
+      mxState.mode = el.value === "shear" ? "shear" : "em";
+      resetMaxwell();
+      drawMaxwell();
+    }
+  });
+});
+if (mxCanvas) {
+  resetMaxwell();
+  drawMaxwell();
+}
+
 function frame() {
   if (panels.wave.classList.contains("is-active") && wave.running) {
     const steps = Number(waveSpeed.value);
@@ -798,10 +1023,22 @@ function frame() {
   if (panels.wave.classList.contains("is-active")) drawWave();
 
   if (panels.wave2d.classList.contains("is-active") && w2.running) {
-    step2d(w2.g);
-    if (w2.g.tau > 80) resetW2();
+    stepHorizon2d(w2.g);
+    stepHorizon2d(w2.g);
+    if (w2.g.tau > 140) resetW2();
   }
   if (panels.wave2d.classList.contains("is-active")) drawW2();
+
+  if (panels.maxwell?.classList.contains("is-active") && mxState.running) {
+    if (mxState.mode === "shear") {
+      stepShear(mxState.shear);
+      if (mxState.shear.tau > 120) resetMaxwell();
+    } else {
+      stepMaxwell1d(mxState.m);
+      if (mxState.m.tau > 120) resetMaxwell();
+    }
+  }
+  if (panels.maxwell?.classList.contains("is-active")) drawMaxwell();
 
   if (panels.clock.classList.contains("is-active") && clock.running) {
     const beta = Number(clockBeta.value);

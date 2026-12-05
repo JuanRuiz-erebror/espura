@@ -77,6 +77,10 @@ There are only two known ways out: (a) a state per cell with quantum structure (
 
 Make a 3D lattice with a Global Present compatible with contextuality and entanglement, without effective signaling. It is treated as a research program, with lower priority than F1/F6 until a minimal model exists (for example, a pair of coupled chains on the lattice with CHSH statistics).
 
+### 6bis. What the kernel does (and does not) today
+
+The tuep-kernel module `entangle.js` reproduces **textbook QM** numbers (Φ⁺, correlation, CHSH bound \(2\sqrt2\)). That is a didactic **calibrator** against consensus, **not** a derivation from the disphenoid lattice nor a Bell closure. Console · Bridges · τ entanglement draws shared synchrony; the seal is PARTIAL and the knot geometry is metaphor. Until a lattice model with Born + measurement + no-signaling exists, this entry stays **open and critical**.
+
 ## Formulas
 
 **Bipartite state as a collective mode:**

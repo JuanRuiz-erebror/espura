@@ -1,15 +1,24 @@
 # TUEP kernel — núcleo numérico reproducible
 
-**Estatus:** hipótesis formalizada (Espura / TUEP). **No** constituye validación empírica.
+**Estatus:** hipótesis formalizada (TUEP / TUPS). **No** constituye validación empírica.
 
-Este paquete integra las fórmulas canónicas del informe v3.1 en código puro (sin Three.js), con tests que un tercero puede ejecutar tras clonar el repo.
+Este paquete integra las fórmulas canónicas del informe en código puro (sin Three.js), con tests que un tercero puede ejecutar tras clonar el repo.
 
 La consola web (`web/simulations/`) **sigue** usando Three.js como capa visual didáctica. Este kernel **no la sustituye**: es la capa de cálculo auditable. La meta a medio plazo es que **todas** las sims Three.js tengan su contraparte fiel en este kernel ([ROADMAP.md](./ROADMAP.md)).
+
+## Enlace claro (web) — **Núcleo numérico** / **Numerical core**
+
+| Dónde | URL |
+|-------|-----|
+| **Hub** | [/kernel/](/kernel/) (nav: Núcleo / Core) |
+| Viz 2D | [/kernel/viz/](/kernel/viz/) |
+| GitHub | [simulations/tuep-kernel](https://github.com/JuanRuiz-erebror/espura/tree/main/simulations/tuep-kernel) |
+| Consola · Maxwell | [/simulations/#bridges](/simulations/#bridges) (chip *Maxwell de red*) |
 
 ## Requisitos
 
 - Node.js ≥ 18
-- Servidor Espura (`bash serve.sh`) para la viz
+- Servidor del repo (`bash serve.sh`) para la viz
 
 ## Uso
 
@@ -24,9 +33,9 @@ npm run demo:wave1d
 
 Con el servidor del repo en marcha:
 
-→ **http://127.0.0.1:8765/kernel/viz/**
+→ **http://127.0.0.1:8765/kernel/** (hub) · **…/kernel/viz/** (pestañas)
 
-Pestañas: onda 1D (mismo motor que los tests), Eq. 7 / P1, Prop. 2.
+Pestañas: onda 1D/2D, Eq. 7, Prop. 2, mecánica de red, **Maxwell · h₊**, átomo, Bell, …
 
 ## Módulos
 
@@ -38,7 +47,9 @@ Pestañas: onda 1D (mismo motor que los tests), Eq. 7 / P1, Prop. 2.
 | `src/master.js` | $c\equiv\ell_P/\Delta\tau$, $E=\mathcal{T}c^2$ |
 | `src/gravity.js` | Eq. 13–16: $P_{\mathrm{esp}}$, $g$, $r_h$, $\alpha$, $\nu_{\mathrm{loc}}$ |
 | `src/sigma.js` | Polarización $h_+$, $h_\times$, cota F4 |
-| `src/predictions.js` | P1–P6c, F3/F5/F6 |
+| `src/predictions.js` | P1–P6c, F3/F5/F6, `MAXWELL_PROGRAM` |
+| `src/maxwellLattice.js` | Sector vectorial E,F (P1–P4 lab cúbico/cadena) |
+| `src/shearWave.js` | Cizalladura $h_+/h_\times$ leapfrog 1D |
 | `src/wave1d.js` / `wave2d.js` | Redes rígidas 1D/2D, $\dot x_v=0$ |
 | `src/disphenoid.js` | Panal BCC (= `honeycomb.js`); tensión cara–cara |
 | `src/atom.js` | Orbitales $R_{n\ell}Y_{\ell m}$ en centroides |
@@ -57,4 +68,4 @@ Pestañas: onda 1D (mismo motor que los tests), Eq. 7 / P1, Prop. 2.
 
 ## Licencia / cita
 
-Proyecto Espura — formalismo TUEP. SpaXium solo como fuente citada.
+Formalismo TUEP / TUPS (investigación independiente). SpaXium solo como fuente citada.

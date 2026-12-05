@@ -129,7 +129,7 @@ Para que la propuesta alcance el estatus de teoría del electromagnetismo, habr�
 3. el **acoplo luz–materia** (constante de estructura fina, $g$-factores);
 4. la **invariancia de Lorentz** emergente a baja energía.
 
-Nada de esto está hecho; son los objetivos del apartado 07 (unificación) y del trabajo abierto.
+Nada de esto está hecho; son los objetivos del apartado 07 (unificación) y del trabajo abierto. Mapa pedagógico (Maxwell completo ↔ modos TUEP) y escenas del día a día: [Electromagnetismo · Maxwell y modos TUEP](electromagnetismo-maxwell-tuep.html), [Electromagnetismo cotidiano](electromagnetismo-cotidiano.html).
 
 ## Fórmulas
 

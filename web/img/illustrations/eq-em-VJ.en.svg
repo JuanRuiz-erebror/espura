@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 180" role="img" aria-hidden="true">
+  <title>Potential and current as a dipolar landscape</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
+  <text x="170" y="22" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="13" font-weight="600">V and J · didactic reading</text>
+  <ellipse cx="90" cy="95" rx="48" ry="36" fill="rgba(212,163,90,0.14)" stroke="#d4a35a"/>
+  <text x="90" y="92" text-anchor="middle" fill="#d4a35a" font-family="system-ui,sans-serif" font-size="14" font-weight="600">A</text>
+  <text x="90" y="110" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="10">high tension</text>
+  <ellipse cx="250" cy="95" rx="48" ry="36" fill="rgba(126,182,201,0.14)" stroke="#7eb6c9"/>
+  <text x="250" y="92" text-anchor="middle" fill="#7eb6c9" font-family="system-ui,sans-serif" font-size="14" font-weight="600">B</text>
+  <text x="250" y="110" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="10">low tension</text>
+  <line x1="138" y1="78" x2="202" y2="78" stroke="#e8eef4" stroke-width="1.6" marker-end="url(#arr2)"/>
+  <text x="170" y="70" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="11">ΔV</text>
+  <path d="M138 112 C170 128 190 128 202 112" fill="none" stroke="#7eb6c9" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="170" y="138" text-anchor="middle" fill="#7eb6c9" font-family="system-ui,sans-serif" font-size="11">J · reconfiguration</text>
+  <defs><marker id="arr2" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#e8eef4"/></marker></defs>
+  <text x="170" y="165" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="10">same dipolar sector · reading hypothesis</text>
+</svg>

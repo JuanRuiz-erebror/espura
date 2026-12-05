@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-hidden="true">
+  <title>Electromagnetism in everyday life</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
+  <text x="180" y="22" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="13" font-weight="600">Everyday life · same dipolar sector</text>
+  <g font-family="system-ui,sans-serif" font-size="11">
+    <rect x="14" y="40" width="104" height="58" rx="7" fill="rgba(126,182,201,0.1)" stroke="rgba(126,182,201,0.35)"/>
+    <text x="66" y="64" text-anchor="middle" fill="#7eb6c9" font-weight="600">Outlet</text>
+    <text x="66" y="82" text-anchor="middle" fill="#8aa0b4">current J</text>
+    <rect x="128" y="40" width="104" height="58" rx="7" fill="rgba(212,163,90,0.1)" stroke="rgba(212,163,90,0.35)"/>
+    <text x="180" y="64" text-anchor="middle" fill="#d4a35a" font-weight="600">Battery</text>
+    <text x="180" y="82" text-anchor="middle" fill="#8aa0b4">fixed ΔV</text>
+    <rect x="242" y="40" width="104" height="58" rx="7" fill="rgba(126,182,201,0.1)" stroke="rgba(126,182,201,0.35)"/>
+    <text x="294" y="64" text-anchor="middle" fill="#7eb6c9" font-weight="600">Lightning</text>
+    <text x="294" y="82" text-anchor="middle" fill="#8aa0b4">avalanche</text>
+    <rect x="14" y="112" width="104" height="58" rx="7" fill="rgba(212,163,90,0.1)" stroke="rgba(212,163,90,0.35)"/>
+    <text x="66" y="136" text-anchor="middle" fill="#d4a35a" font-weight="600">Magnet</text>
+    <text x="66" y="154" text-anchor="middle" fill="#8aa0b4">steady B</text>
+    <rect x="128" y="112" width="104" height="58" rx="7" fill="rgba(126,182,201,0.1)" stroke="rgba(126,182,201,0.35)"/>
+    <text x="180" y="136" text-anchor="middle" fill="#7eb6c9" font-weight="600">Wi‑Fi</text>
+    <text x="180" y="154" text-anchor="middle" fill="#8aa0b4">trains @ c</text>
+    <rect x="242" y="112" width="104" height="58" rx="7" fill="rgba(212,163,90,0.1)" stroke="rgba(212,163,90,0.35)"/>
+    <text x="294" y="136" text-anchor="middle" fill="#d4a35a" font-weight="600">LED</text>
+    <text x="294" y="154" text-anchor="middle" fill="#8aa0b4">jump → train</text>
+  </g>
+  <text x="180" y="188" text-anchor="middle" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="10">reading hypothesis · engineering uses Maxwell</text>
+</svg>

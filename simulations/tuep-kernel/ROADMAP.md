@@ -17,4 +17,6 @@ La consola visual **debe** tomar ω, P_esp, strains, S, a(τ), etc. de este kern
 2. [hecho] AH: α=`lapseFromPressure` en tick (trenes + tinte celdas)
 3. [hecho] travel/radial/stand → leapfrog cara–cara (injectWaveTrain / Gaussian / Standing); coil = METÁFORA GPU
 4. [hecho] Cascada Planck + suelo bosque (pase 04/12/2026) — seguir afinando si hace falta
-5. Opcional: sincronizar vendor kernel en CI; más patrones (k_y, esférico 3D)
+5. [hecho] Maxwell de red P1–P4 (`maxwellLattice`) + cizalladura `shearWave` + demo Puentes · Maxwell (PARCIAL)
+6. [hecho] AH 2D: malla △ · trenes ± · pozo de subpresión abajo · captura irreversible (no escape ↑); 3D RT PARCIAL
+7. Opcional: cablear DEC al panal Kuhn; más patrones (k_y, esférico 3D); sincronizar vendor en CI

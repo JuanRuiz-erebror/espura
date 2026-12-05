@@ -60,6 +60,8 @@ The usual objection is: “a local 3D network cannot carry entanglement”. TUPS
 
 Until then, section 10 is a **working hypothesis**, not a result.
 
+**Numerical core today.** `entangle.js` calibrates CHSH against textbook QM; it does not derive correlations from the mesh. Do not confuse the console demo with a Bell closure.
+
 ## Formulas
 
 $$

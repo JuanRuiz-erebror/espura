@@ -77,6 +77,10 @@ Solo hay dos salidas conocidas: (a) estado por celda con estructura cuántica (e
 
 Compatibilizar una red 3D con Presente Global frente a contextualidad y entrelazamiento, sin señalización efectiva. Se trata como programa de investigación, con prioridad baja respecto a F1/F6 hasta que exista un modelo mínimo (por ejemplo, un par de cadenas acopladas en la red con estadística CHSH).
 
+### 6bis. Qué hace (y no hace) el kernel hoy
+
+El módulo `entangle.js` del tuep-kernel reproduce números de **MQ de libro** (Φ⁺, correlación, cota CHSH \(2\sqrt2\)). Eso es un **calibrador didáctico** frente al consenso, **no** una derivación desde la red de disfenoides ni un cierre de Bell. La consola · Puentes · Entrelazo τ dibuja sincronía compartida; el sello es PARCIAL y la geometría de nudos es metáfora. Hasta existir un modelo de red con Born + medida + no señalización, este apartado permanece **abierto y crítico**.
+
 ## Fórmulas
 
 **Estado bipartito como modo colectivo:**

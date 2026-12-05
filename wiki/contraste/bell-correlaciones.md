@@ -60,6 +60,8 @@ La objeción habitual es: «una red local 3D no puede llevar entrelazamiento». 
 
 Hasta entonces, el apartado 10 es **hipótesis de trabajo**, no resultado.
 
+**Núcleo hoy.** `entangle.js` calibra CHSH contra la MQ de libro; no deriva correlaciones desde la malla. No confundir el demo de la consola con un cierre de Bell.
+
 ## Fórmulas
 
 $$

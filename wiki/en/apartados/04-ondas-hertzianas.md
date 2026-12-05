@@ -129,7 +129,7 @@ For the proposal to reach the status of a theory of electromagnetism, one would 
 3. the **light–matter coupling** (fine-structure constant, $g$-factors);
 4. emergent **Lorentz invariance** at low energy.
 
-None of this has been done; these are the goals of section 07 (unification) and of the open work.
+None of this has been done; these are the goals of section 07 (unification) and of the open work. Pedagogical map (full Maxwell ↔ TUPS modes) and everyday scenes: [Electromagnetism · Maxwell and TUPS modes](electromagnetismo-maxwell-tuep.html), [Everyday electromagnetism](electromagnetismo-cotidiano.html).
 
 ## Formulas
 
