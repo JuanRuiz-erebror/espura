@@ -89,6 +89,8 @@ Proposed work order (open):
 
 Today the loop is **open**: $\ell_P$ and measured $c$ are fixed and the rest is re-expressed.
 
+**Numeric lab (console · F1–F6 · h·G·ℓ_P):** kernel `runGeffLab` pins an under-pressure knot, relaxes graph Laplace (no $G$), fits $\delta P\approx -A/r$, and reports $G_{\mathrm{eff}}=A c^{2}/(2 P_0\mathcal{T})$ in $\ell_P=c=1$ units (where $G_{\mathrm{Newton}}\equiv 1$). That is the pipeline *method*, not a CODATA prediction; SI conversion with $a=\ell_P$ is circular.
+
 ### 4. Criterion that it “was explained”
 
 - A number **without** putting $G$ or $h$ as primary fit data.

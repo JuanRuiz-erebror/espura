@@ -89,6 +89,8 @@ Orden de trabajo propuesto (abierto):
 
 Hoy el círculo está **abierto**: se fijan $\ell_P$ y $c$ medido y se reexpresa el resto.
 
+**Lab numérico (consola · F1–F6 · h·G·ℓ_P):** `runGeffLab` en el núcleo fija un nudo de subpresión, relaja Laplace en el grafo (sin $G$), ajusta $\delta P\approx -A/r$ y reporta $G_{\mathrm{eff}}=A c^{2}/(2 P_0\mathcal{T})$ en unidades $\ell_P=c=1$ (donde $G_{\mathrm{Newton}}\equiv 1$). Es el *método* del pipeline, no una predicción CODATA; la conversión SI con $a=\ell_P$ es circular.
+
 ### 4. Criterio de que «sí se explicó»
 
 - Número **sin** poner $G$ o $h$ como dato de ajuste primario.

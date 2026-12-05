@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 168" role="img" aria-labelledby="t">
+  <title id="t">Cómo leer el gráfico del pozo</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="12"/>
+  <text x="260" y="26" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="13" font-weight="650">Cómo leer el gráfico</text>
+
+  <text x="28" y="58" fill="#8aa4b5" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Línea slate</text>
+  <text x="120" y="58" fill="#d5e0ea" font-family="system-ui,sans-serif" font-size="12">= bajada de presión medida celda a celda</text>
+
+  <text x="28" y="86" fill="#c4a06a" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Línea ámbar</text>
+  <text x="128" y="86" fill="#d5e0ea" font-family="system-ui,sans-serif" font-size="12">= curva ideal «A / distancia»</text>
+
+  <text x="28" y="118" fill="#c4a06a" font-family="system-ui,sans-serif" font-size="12" font-weight="700">A</text>
+  <text x="48" y="118" fill="#d5e0ea" font-family="system-ui,sans-serif" font-size="12">= número que dice «qué tan hondo cae el pozo al alejarte»</text>
+
+  <text x="28" y="148" fill="#8aa0b4" font-family="system-ui,sans-serif" font-size="11">Eje X: lejos del nudo · Eje Y: cuánto bajó la presión (más alto = pozo más hondo)</text>
+</svg>

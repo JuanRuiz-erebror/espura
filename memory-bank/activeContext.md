@@ -1,7 +1,7 @@
 # Active Context — TUEP / TUPS
 
 ## Foco actual
-AH afinado: exterior Eq.13–16 real; horizonte refracción/cruce ↓; pozo = hipótesis subpresión+tensión atrapada; UI declara sin dato empírico. Abierto: DEC Maxwell→panal Kuhn; PDF; outreach.
+Lab numérico **G_eff** (`runGeffLab`): nudo subpresión → Laplace grafo (sin G) → ajuste δP≈−A/r → G_eff en unidades ℓ_P=c=1; consola F1–F6 · h·G·ℓ_P. No predice CODATA. Abierto: DEC Maxwell→panal; cerrar pipeline ℏ_eff; PDF/outreach.
 
 ## Decisiones activas
 - Carpeta en disco (histórica): `/home/erebror/Projects/Espura` — pendiente renombrar repo/carpeta si se desea
@@ -18,6 +18,13 @@ AH afinado: exterior Eq.13–16 real; horizonte refracción/cruce ↓; pozo = hi
 - **Honestidad ondas:** PARCIAL = Eq.7 exacta en params; dibujo = campo continuo, no σ por cara
 
 ## Reciente
+- **Pipeline G_eff completo (06/12/2026):** ρ gauss/top-hat multi-celda · ajuste imagen Dirichlet (1/r−1/R) · factor Green k calibrado en ref. fija · barrido capas×r_core en CONST; dual G_eff crudo (~65%) / empalmado (~0.9–1.1); malla 3D pintada; sin forzar 100%.
+- **Malla 3D pintada + gap G_eff (06/12/2026):** vista Three.js en CONST (`sequestrationMeshView.js`) colorea disfenoides por ψ del Poisson + núcleo ρ.
+- **Secuestrado 3D (06/12/2026):** `sequestration3d.js` — Poisson grafo cara–cara; G no entra; hueco = discretización/borde/ρ.
+- **G_eff honesto (06/12/2026):** compara A medida vs A necesaria; fórmula *puede* dar G_lab si el pozo es hondo.
+- **Constantes UI v2 (05/12/2026):** G_eff vs G_lab explicado; SVGs geff/glab + pozo; fix plotLinear.
+- **F1–F6 copy claro (05/12/2026):** panel con columnas Lo medido / TUEP / Estado; CONST glosario h·G·ℓ_P + contraste SI; detalle técnico en `<details>`.
+- **Lab G_eff (05/12/2026):** kernel `geffExtract.js` + tests; panel CONST consola (slider nudo, curva −δP vs A/r, G_eff/h_eff lat); wiki constantes ES/EN nota lab; conversión SI declarada circular.
 - **Responsive consola móvil (04/12/2026):** ajuste de `web/simulations/panel.css` en barra de escalas (meta + carrusel de chips) para tablet/móvil: anchos mínimos más compactos, orden más estable de badges y scroll horizontal táctil más fluido/safe-area-aware.
 - **FAQ q38 escala átomo↔sistema solar (04/12/2026):** añadida analogía explícita de tamaño del disfenoide (orden femtómetro/nuclear) en ES+EN, enfatizando que la red discreta debe ser mucho más fina que la escala atómica.
 - **AH propuesta afinada (04/12/2026):** mapa exterior=`spacePressure`; drift∝g/under; pozo con nudo ± atrapado; bandas zona; HUD zona/P/α/n; tests 93.
@@ -62,8 +69,8 @@ AH afinado: exterior Eq.13–16 real; horizonte refracción/cruce ↓; pozo = hi
 - Cascada / Planck / Amazonia / filamento / export Blender: ver historial en progress.
 
 ## Siguiente
-1. Cablear operadores DEC Maxwell al panal de disfenoides (post lab cúbico/cadena)
-2. Regenerar PDF informe público si se publica §7.6
-3. Outbox outreach solo con OK humano
-4. Demostración fina χ=0 / A_L / diccionario SME (post-P6)
+1. Estabilizar k Green con derivación geométrica (sin calibrar a A_need) si se quiere menos «empalme»
+2. Cablear operadores DEC Maxwell al panal de disfenoides (post lab cúbico/cadena)
+3. Regenerar PDF informe / wiki HTML si se publica el lab en outreach
+4. Outbox outreach solo con OK humano
 5. `git push` + redeploy cuando haya commit explícito

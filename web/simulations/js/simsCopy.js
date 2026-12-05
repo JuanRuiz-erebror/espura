@@ -441,10 +441,10 @@ export function ui() {
     splitMacro: S("Planck · malla △ / horizonte", "Planck · △ mesh / horizon"),
     splitInset: S("Macro · disco espiral + vectores", "Macro · spiral disc + vectors"),
     // Falsify
-    falsifyTitle: S("¿TUEP aguanta los datos?", "Does TUEP survive the data?"),
+    falsifyTitle: S("¿Choca TUEP con lo ya medido?", "Does TUEP clash with what was measured?"),
     falsifyLine: S(
-      "No es validación — solo excluido / pendiente / en tensión",
-      "Not a validation — only excluded / pending / under tension"
+      "Comparativa: lo medido · qué dice TUEP · encaja / pendiente / tensión",
+      "Compare: measured · what TUPS says · fits / pending / tension"
     ),
     /** Tooltip del chip de orbital. */
     orbitalChipTitle(spectro, protons, electrons) {

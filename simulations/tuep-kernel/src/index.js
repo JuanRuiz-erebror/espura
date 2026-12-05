@@ -96,6 +96,34 @@ export {
   faceTensionFromCell,
 } from "./elasticMesh.js";
 export {
+  meanNeighborDistance,
+  meanCellVolume,
+  markKnotCore,
+  pinUnderpressureKnot,
+  relaxElasticLaplace,
+  binRadialDeltaP,
+  fitMinusAOverR,
+  fitMinusAOverRImage,
+  meanBoundaryRadius,
+  tensionFromKnot,
+  fitGeffFromGradient,
+  runGeffLab,
+  seedExactInverseR,
+  seedNewtonianWell,
+  runGeffFormulaIdentity,
+} from "./geffExtract.js";
+export {
+  GREEN_CALIB_REF,
+  markOuterShellBoundary,
+  buildSequestrationDensity,
+  sequestrationSourceScale,
+  solveSequestrationPoisson,
+  calibrateGraphGreenFactor,
+  getCachedGreenFactor,
+  runSequestration3dLab,
+  sweepSequestration3d,
+} from "./sequestration3d.js";
+export {
   radialHydrogen,
   realSpherical,
   hydrogenAmplitude,

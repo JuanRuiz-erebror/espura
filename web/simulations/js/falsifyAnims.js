@@ -298,24 +298,24 @@ export function fichaHtml(id, lang = "es") {
   );
   const labels = en
     ? {
-        efecto: "Effect sought",
-        observable: "Observable",
-        cota: "Consensus bound (not a TUPS yes)",
+        efecto: "What we look for",
+        observable: "What is measured",
+        cota: "Lab / textbook ceiling (not a TUPS yes)",
         pred: gapHint
-          ? "TUPS prediction / open gap (hypothesis — not closed)"
-          : "TUPS prediction (hypothesis)",
-        fallo: "Failure rule",
-        como: "How to test",
+          ? "TUPS claim / still open (hypothesis)"
+          : "TUPS claim (hypothesis)",
+        fallo: "When this branch would fail",
+        como: "How one would test it",
       }
     : {
-        efecto: "Efecto buscado",
-        observable: "Observable",
-        cota: "Cota de consenso (no es un sí a TUEP)",
+        efecto: "Qué se busca",
+        observable: "Qué se mide",
+        cota: "Techo de lab / libro (no es un sí a TUEP)",
         pred: gapHint
-          ? "Predicción TUEP / hueco abierto (hipótesis — no cerrada)"
-          : "Predicción TUEP (hipótesis)",
-        fallo: "Regla de fallo",
-        como: "Cómo contrastar",
+          ? "Afirmación TUEP / aún abierta (hipótesis)"
+          : "Afirmación TUEP (hipótesis)",
+        fallo: "Cuándo fallaría esta rama",
+        como: "Cómo se contrastaría",
       };
   return `<dl class="falsify-ficha">
     <div><dt>${labels.efecto}</dt><dd>${f.efecto}</dd></div>
