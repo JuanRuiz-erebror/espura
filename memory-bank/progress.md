@@ -1,6 +1,7 @@
 # Progress — TUEP / TUPS
 
 ## Qué funciona
+- [x] SEO técnico web (06/12/2026): `robots.txt`, `sitemap.xml` (105 URLs + hreflang), OG/Twitter/canonical/JSON-LD landing+wiki+sims, `og-default.png`, headers Vercel — ranking Google no garantizado
 - [x] Repo `Projects/Espura` con git (carpeta histórica; identidad pública **sin marca-producto**)
 - [x] Memory bank completo
 - [x] Informe Científico General Espura/TUEP (`Informe_Cientifico_General_Espura_TUEP.*`; sin nº de versión; rev. 03/12/2026)
@@ -55,6 +56,7 @@
 - [x] Modelo 3D secuestrado elástico (`sequestration3d` / Poisson grafo): tests + consola CONST (06/12/2026)
 - [x] Vista malla 3D pintada por ψ (`sequestrationMeshView`) + lista de huecos para G_eff→1 en CONST (06/12/2026)
 - [x] Pipeline G_eff: ρ gauss, fit imagen Dirichlet, Green k, sweep capas×r_core, UI dual crudo/empalmado (06/12/2026)
+- [x] Wiki filosofía «¿Por qué existe el Espacio?» ES+EN + FAQ q3 + glosario + rebuild (06/12/2026)
 - [x] Wiki grupo **Filosofía / ontología** (6 fichas ES+EN + `ph-layers`; paso 7 del índice)
 - [x] Wiki contraste **Tetraedros en GQ** (LQG / Regge / CDT / Irwin vs disfenoides rígido; ES+EN + landing `#fuentes`)
 - [x] Ruta **Lorentz efectivo + σ** (nota + wiki + §12.1 informe v3.1 + PDF; unificación local vs vacío isótropo)

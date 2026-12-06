@@ -29,7 +29,7 @@ Eso suena a metafísica antigua (el instante cósmico) y choca con el consenso r
 
 ## Dónde encaja
 
-Tras [Sustancia única](sustancia-unica.md). El ancla técnica son los axiomas III–V. Sigue: [Determinismo y azar](determinismo-y-azar.md).
+Tras [Sustancia única](sustancia-unica.md) y [¿Por qué existe el Espacio?](por-que-el-espacio.md). El ancla técnica son los axiomas III–V. Sigue: [Determinismo y azar](determinismo-y-azar.md).
 
 ## Desarrollo
 

@@ -1,9 +1,9 @@
 (() => {
   const STRINGS = {
     es: {
-      "meta.title": "TUEP — Hipótesis de espacio cuantizado",
+      "meta.title": "TUEP — Teoría Unificada del Espacio Puro | Hipótesis de espacio cuantizado",
       "meta.description":
-        "TUEP (Teoría Unificada del Espacio Puro): hipótesis formalizada de espacio cuantizado en disfenoides (malla rígida; dinámica = tensión/distensión). Investigación independiente; no teoría validada.",
+        "TUEP (ES) / TUPS (EN): hipótesis formalizada de espacio cuantizado en disfenoides — malla rígida, tensión/distensión, luz, materia y gravedad. Wiki, simulaciones e informe. Investigación independiente; no teoría validada.",
       "nav.start": "Empieza",
       "nav.foundations": "Idea",
       "nav.physics": "Física",
@@ -336,7 +336,7 @@
         "El tetraedro regular no puede llenar el espacio euclídeo sin huecos. El disfenoides tetragonal sí forma un panal monohedral cerrado (cara–cara). Por eso TUEP lo elige como ladrillo: coherencia geométrica bajo los axiomas, no un gusto estético.",
       "faq.q3": "¿Por qué existe el Espacio?",
       "faq.a3":
-        "TUEP no lo explica: el Espacio es el punto de partida (Axioma I), no una conclusión. La teoría describe cómo sería un universo hecho solo de Espacio; no por qué hay algo en lugar de nada.",
+        "TUEP <strong>no</strong> aporta una causa anterior al Espacio: este es punto de partida axiomático (Axioma I), no conclusión derivada. La razón operativa es la capacidad de diferenciación interna (tensión/distensión) sin segundo sustrato — necesidad estructural del monismo, no teleología demostrada. «Siempre» no denota eternidad métrica: el tiempo es el índice τ del Presente Global <em>sobre</em> la malla. El formalismo precisa <em>qué se afirma</em> bajo monismo espacial; no cierra <em>por qué hay algo</em> en lugar de nada. Véase <a href=\"wiki/pages/por-que-el-espacio.html\">¿Por qué existe el Espacio?</a> y <a href=\"wiki/pages/sentido-humano.html\">Sentido humano</a>.",
       "faq.q4": "¿De dónde sale el «latido» o ciclo τ (el tiempo)?",
       "faq.a4":
         "Tampoco hay cosmogonía del metrónomo. El cambio se indexa por τ ∈ ℕ (Presente global); Δτ se calibra con c ≡ ℓ<sub>P</sub>/Δτ. El pulso es la gramática del cambio, no un objeto engendrado dentro de la foto.",
@@ -503,9 +503,9 @@
       "footer.github": "Clonar el repositorio en GitHub",
     },
     en: {
-      "meta.title": "TUPS — Quantized-space hypothesis",
+      "meta.title": "TUPS — Theory of Unified Pure Space | Quantized-space hypothesis",
       "meta.description":
-        "TUPS (Theory of Unified Pure Space): a formalized hypothesis of space quantized into disphenoids (rigid mesh; dynamics = tension/distension). Independent research; not a validated theory.",
+        "TUPS (EN) / TUEP (ES): formalized hypothesis of space quantized into disphenoids — rigid mesh, tension/distension, light, matter and gravity. Wiki, simulations and report. Independent research; not a validated theory.",
       "nav.start": "Start",
       "nav.foundations": "Idea",
       "nav.physics": "Physics",
@@ -839,7 +839,7 @@
         "A regular tetrahedron cannot fill Euclidean space without gaps. The tetragonal disphenoid does form a closed monohedral honeycomb (face-to-face). That is why TUPS chooses it as the brick: geometric coherence under the axioms, not aesthetic taste.",
       "faq.q3": "Why does Space exist?",
       "faq.a3":
-        "TUPS does not explain that: Space is the starting point (Axiom I), not a conclusion. The theory describes what a universe made only of Space would be like; not why there is something rather than nothing.",
+        "TUPS does <strong>not</strong> supply a cause prior to Space: Space is an axiomatic starting point (Axiom I), not a derived conclusion. The operational reason is internal differentiation (tension/distension) without a second substrate — structural necessity of monism, not demonstrated teleology. “Always” does not denote metric eternity: time is the Global Present index τ <em>on</em> the mesh. The formalism specifies <em>what is claimed</em> under spatial monism; it does not close <em>why there is something</em> rather than nothing. See <a href=\"wiki/en/pages/por-que-el-espacio.html\">Why does Space exist?</a> and <a href=\"wiki/en/pages/sentido-humano.html\">Human meaning</a>.",
       "faq.q4": "Where does the “heartbeat” or cycle τ (time) come from?",
       "faq.a4":
         "There is no cosmogony of the metronome either. Change is indexed by τ ∈ ℕ (global Present); Δτ is calibrated with c ≡ ℓ<sub>P</sub>/Δτ. The pulse is the grammar of change, not an object born inside the frame.",
@@ -1011,6 +1011,12 @@
   const supported = Object.keys(STRINGS);
 
   function detectLang() {
+    try {
+      const q = new URLSearchParams(location.search).get("lang");
+      if (q && supported.includes(q)) return q;
+    } catch (_) {
+      /* ignore */
+    }
     const stored = localStorage.getItem(STORAGE_KEY);
     if (stored && supported.includes(stored)) return stored;
     const nav = (navigator.language || "es").slice(0, 2).toLowerCase();
@@ -1025,6 +1031,26 @@
       document.title = dict["meta.title"];
       const meta = document.querySelector('meta[name="description"]');
       if (meta) meta.setAttribute("content", dict["meta.description"]);
+      const ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle) ogTitle.setAttribute("content", dict["meta.title"]);
+      const ogDesc = document.querySelector('meta[property="og:description"]');
+      if (ogDesc) ogDesc.setAttribute("content", dict["meta.description"]);
+      const twTitle = document.querySelector('meta[name="twitter:title"]');
+      if (twTitle) twTitle.setAttribute("content", dict["meta.title"]);
+      const twDesc = document.querySelector('meta[name="twitter:description"]');
+      if (twDesc) twDesc.setAttribute("content", dict["meta.description"]);
+      const canonical = document.querySelector('link[rel="canonical"]');
+      if (canonical && location.origin) {
+        const base = `${location.origin}/`;
+        canonical.setAttribute("href", lang === "en" ? `${base}?lang=en` : base);
+      }
+      const ogLocale = document.querySelector('meta[property="og:locale"]');
+      if (ogLocale) ogLocale.setAttribute("content", lang === "en" ? "en_US" : "es_ES");
+      const ogUrl = document.querySelector('meta[property="og:url"]');
+      if (ogUrl && location.origin) {
+        const base = `${location.origin}/`;
+        ogUrl.setAttribute("content", lang === "en" ? `${base}?lang=en` : base);
+      }
     }
 
         document.querySelectorAll("[data-i18n]").forEach((el) => {

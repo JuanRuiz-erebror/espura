@@ -27,7 +27,8 @@ Working vocabulary of TUPS in plain language. Formal definitions live in Appendi
 
 ### Ontology and geometry
 
-- **Space:** the sole postulated substance; no absolute vacuum.
+- **Space:** the sole postulated substance; no absolute vacuum. “Why does it exist?” has no prior cause in TUPS: see [Why does Space exist?](por-que-el-espacio.html) (minimal ontology, not teleology).
+- **Ground / figure (meaning):** ontological distinction between Space (substance, ground) and finite configurations —organisms, structures— (figure). See [Human meaning](sentido-humano.html).
 - **Disphenoid:** minimal cell (a special tetrahedron) that tiles volume; public copy says *disphenoids* without hedging tags.
 - **Rigid mesh:** vertices do not move; only tension on faces and edges changes.
 - **Face–face / edge–edge coupling:** closed tessellation; dynamics propagate between neighbouring cells.

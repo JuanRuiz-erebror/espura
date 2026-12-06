@@ -30,7 +30,7 @@ That shifts the meaning of “being.” We do not first ask *what objects sit in
 
 ## Where it sits
 
-First card of **Philosophy / ontology**. Read the [technical path](../00-indice.md) and [Axiom I](../axiomas/I-sustancialidad.md) first. Next: [Global present](presente-global.md).
+First card of **Philosophy / ontology**. Read the [technical path](../00-indice.md) and [Axiom I](../axiomas/I-sustancialidad.md) first. Next: [Why does Space exist?](por-que-el-espacio.md), then [Global present](presente-global.md).
 
 ![Scientific path and philosophical layer](../../web/img/illustrations/ph-layers.en.svg)
 

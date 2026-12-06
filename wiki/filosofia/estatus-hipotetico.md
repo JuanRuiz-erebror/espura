@@ -30,7 +30,7 @@ La capa filosófica aclara *qué se afirma*. El camino científico exige *cómo 
 
 ## Dónde encaja
 
-Cierra el grupo filosofía. Vuelve al [índice](../00-indice.md), a [F1–F6](../apartados/11-falsabilidad-F1-F6.md) y a [limitaciones](../apartados/12-limitaciones-contraste.md).
+Cierra el grupo filosofía (tras [Sentido humano](sentido-humano.md)). Vuelve al [índice](../00-indice.md), a [F1–F6](../apartados/11-falsabilidad-F1-F6.md) y a [limitaciones](../apartados/12-limitaciones-contraste.md).
 
 ![Dos capas](../../web/img/illustrations/ph-layers.svg)
 

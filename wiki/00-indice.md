@@ -69,14 +69,16 @@ Empieza por la [comparación TUEP ↔ Modelo Estándar](comparacion-espura-model
 
 ### Paso 7 — Filosofía (capa aparte)
 
-No demuestra TUEP: aclara sustancia, tiempo, azar, Bell, la palabra «éter» y el [estatus hipotético](estatus-hipotetico.html).
+No demuestra TUEP: aclara sustancia, tiempo, azar, Bell, la palabra «éter», el [sentido humano](sentido-humano.html), el [estatus hipotético](estatus-hipotetico.html) y la pregunta abierta [¿por qué existe el Espacio?](por-que-el-espacio.html).
 
 22. [Sustancia única](sustancia-unica.html)  
-23. [Presente global](presente-global.html)  
-24. [Determinismo y azar](determinismo-y-azar.html)  
-25. [Bell y localidad](bell-y-localidad.html)  
-26. [Éter vs sustancia](eter-vs-sustancia.html)  
-27. [Estatus hipotético](estatus-hipotetico.html)  
+23. [¿Por qué existe el Espacio?](por-que-el-espacio.html)  
+24. [Presente global](presente-global.html)  
+25. [Determinismo y azar](determinismo-y-azar.html)  
+26. [Bell y localidad](bell-y-localidad.html)  
+27. [Éter vs sustancia](eter-vs-sustancia.html)  
+28. [Sentido humano](sentido-humano.html)  
+29. [Estatus hipotético](estatus-hipotetico.html)  
 
 ### Fuentes citadas
 

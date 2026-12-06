@@ -372,6 +372,15 @@ entries:
     demo: null
     fig: ../img/illustrations/ph-layers.svg
 
+  - id: ph-porque
+    path: filosofia/por-que-el-espacio.md
+    title: "Filosofía · ¿Por qué existe el Espacio?"
+    group: filosofia
+    status: complete
+    report: "§3"
+    demo: null
+    fig: ../img/illustrations/idea-1.svg
+
   - id: ph-presente
     path: filosofia/presente-global.md
     title: "Filosofía · Presente global"
@@ -403,6 +412,15 @@ entries:
     status: complete
     report: "§1–3, §6"
     demo: null
+
+  - id: ph-sentido
+    path: filosofia/sentido-humano.md
+    title: "Filosofía · Sentido humano"
+    group: filosofia
+    status: complete
+    report: "§3"
+    demo: null
+    fig: ../img/illustrations/eq-presente-film.svg
 
   - id: ph-estatus
     path: filosofia/estatus-hipotetico.md

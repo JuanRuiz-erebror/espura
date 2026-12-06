@@ -27,7 +27,8 @@ Vocabulario operativo de TUEP en lenguaje llano. Las definiciones formales y ref
 
 ### Ontología y geometría
 
-- **Espacio:** única sustancia postulada; sin vacío absoluto.
+- **Espacio:** única sustancia postulada; sin vacío absoluto. La pregunta «¿por qué existe?» no tiene causa anterior en TUEP: véase [¿Por qué existe el Espacio?](por-que-el-espacio.html) (ontología mínima, no teleología).
+- **Fondo / figura (sentido):** distinción ontológica entre Espacio (sustancia, fondo) y configuraciones finitas —organismos, estructuras— (figura). Véase [Sentido humano](sentido-humano.html).
 - **Disfenoides:** celda mínima (tetraedro especial) que tesela el volumen; en copy pública se dice *disfenoides*, sin coletillas.
 - **Malla rígida:** los vértices no se mueven; solo cambia la tensión en caras y aristas.
 - **Acoplamiento cara–cara / arista–arista:** teselación cerrada; la dinámica se propaga entre celdas vecinas.

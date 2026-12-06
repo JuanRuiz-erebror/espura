@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parent
 WEB = REPO / "web" / "wiki"
 META_PATH = ROOT / "_meta.yaml"
+SITE = "https://espura.vercel.app"
 
 
 def asset_v(rel_under_web_wiki: str) -> str:
@@ -38,7 +39,7 @@ from lib_md import load_meta_yaml, md_to_html, parse_frontmatter  # noqa: E402
 UI = {
     "es": {
         "html_lang": "es",
-        "meta_desc": "Wiki TUEP: {title}. Hipótesis formalizada; no validación empírica.",
+        "meta_desc": "{title} — wiki TUEP (Teoría Unificada del Espacio Puro). Hipótesis formalizada de espacio cuantizado; no validación empírica.",
         "hub_desc": "Wiki didáctica de TUEP: axiomas, apartados y contraste con la física aceptada (Modelo Estándar, RG, experimentos).",
         "hub_title": "Wiki TUEP",
         "hub_h1": "Wiki TUEP",
@@ -74,7 +75,7 @@ UI = {
     },
     "en": {
         "html_lang": "en",
-        "meta_desc": "TUPS wiki: {title}. Formalized hypothesis; not empirical validation.",
+        "meta_desc": "{title} — TUPS wiki (Theory of Unified Pure Space). Formalized quantized-space hypothesis; not empirical validation.",
         "hub_desc": "Didactic TUPS wiki: axioms, sections, and contrast with accepted physics (Standard Model, GR, experiments).",
         "hub_title": "Wiki TUPS",
         "hub_h1": "Wiki TUPS",
@@ -357,6 +358,45 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title} — {wiki_label}</title>
   <meta name="description" content="{meta_desc}" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="{canonical}" />
+  <link rel="alternate" hreflang="es" href="{url_es}" />
+  <link rel="alternate" hreflang="en" href="{url_en}" />
+  <link rel="alternate" hreflang="x-default" href="{url_es}" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="TUEP / TUPS" />
+  <meta property="og:locale" content="{og_locale}" />
+  <meta property="og:url" content="{canonical}" />
+  <meta property="og:title" content="{title} — {wiki_label}" />
+  <meta property="og:description" content="{meta_desc}" />
+  <meta property="og:image" content="https://espura.vercel.app/og-default.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{title} — {wiki_label}" />
+  <meta name="twitter:description" content="{meta_desc}" />
+  <meta name="twitter:image" content="https://espura.vercel.app/og-default.png" />
+  <link rel="icon" href="{favicon}" type="image/svg+xml" />
+  <script type="application/ld+json">
+  {{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "{title}",
+    "description": "{meta_desc}",
+    "inLanguage": "{html_lang}",
+    "url": "{canonical}",
+    "isPartOf": {{
+      "@type": "WebSite",
+      "name": "TUEP / TUPS",
+      "url": "https://espura.vercel.app/"
+    }},
+    "publisher": {{
+      "@type": "Organization",
+      "name": "TUEP / TUPS",
+      "url": "https://espura.vercel.app/"
+    }},
+    "image": "https://espura.vercel.app/og-default.png",
+    "creativeWorkStatus": "Incomplete"
+  }}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
@@ -419,6 +459,23 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{hub_title}</title>
   <meta name="description" content="{hub_desc}" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="{canonical}" />
+  <link rel="alternate" hreflang="es" href="{url_es}" />
+  <link rel="alternate" hreflang="en" href="{url_en}" />
+  <link rel="alternate" hreflang="x-default" href="{url_es}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TUEP / TUPS" />
+  <meta property="og:locale" content="{og_locale}" />
+  <meta property="og:url" content="{canonical}" />
+  <meta property="og:title" content="{hub_title}" />
+  <meta property="og:description" content="{hub_desc}" />
+  <meta property="og:image" content="https://espura.vercel.app/og-default.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{hub_title}" />
+  <meta name="twitter:description" content="{hub_desc}" />
+  <meta name="twitter:image" content="https://espura.vercel.app/og-default.png" />
+  <link rel="icon" href="{favicon}" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
@@ -519,10 +576,19 @@ def build_lang(lang: str, entries: list[dict]) -> int:
         pdf_hint = "Each entry in the index also has its own PDF."
         hub_css_for_header = "../css/wiki.css"
     pdf_all_link_body = pdf_anchor(pdf_all_href, ui["pdf_all"], cls="wiki-pdf-btn")
+    hub_url_es = f"{SITE}/wiki/"
+    hub_url_en = f"{SITE}/wiki/en/"
+    hub_canonical = hub_url_es if lang == "es" else hub_url_en
+    hub_favicon = "../favicon.svg" if lang == "es" else "../../favicon.svg"
     hub_html = INDEX_TEMPLATE.format(
         html_lang=ui["html_lang"],
         hub_title=ui["hub_title"],
         hub_desc=ui["hub_desc"],
+        canonical=hub_canonical,
+        url_es=hub_url_es,
+        url_en=hub_url_en,
+        og_locale="es_ES" if lang == "es" else "en_US",
+        favicon=hub_favicon,
         css=hub_css,
         header_css=header_css_href(hub_css_for_header),
         js=hub_js,
@@ -597,11 +663,20 @@ def build_lang(lang: str, entries: list[dict]) -> int:
 
         page_css = with_v(assets["css"], asset_v("css/wiki.css"))
         page_js = with_v(assets["js"], asset_v("js/wiki.js"))
+        url_es = f"{SITE}/wiki/pages/{slug}.html"
+        url_en = f"{SITE}/wiki/en/pages/{slug}.html"
+        canonical = url_es if lang == "es" else url_en
+        favicon = "../../favicon.svg" if lang == "es" else "../../../favicon.svg"
         page = PAGE_TEMPLATE.format(
             html_lang=ui["html_lang"],
             title=html.escape(str(title)),
             wiki_label=html.escape(ui["wiki_label"]),
             meta_desc=html.escape(ui["meta_desc"].format(title=title)),
+            canonical=canonical,
+            url_es=url_es,
+            url_en=url_en,
+            og_locale="es_ES" if lang == "es" else "en_US",
+            favicon=favicon,
             demo=html.escape(str(demo or "")),
             css=page_css,
             header_css=header_css_href(assets["css"]),
@@ -654,6 +729,13 @@ def main() -> int:
         build_search()
     except Exception as exc:  # noqa: BLE001
         print(f"WARN search-index: {exc}", file=sys.stderr)
+
+    try:
+        from build_sitemap import main as build_sitemap
+
+        build_sitemap()
+    except Exception as exc:  # noqa: BLE001
+        print(f"WARN sitemap: {exc}", file=sys.stderr)
 
     return 0
 

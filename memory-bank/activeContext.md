@@ -18,6 +18,9 @@ Lab numérico **G_eff** (`runGeffLab`): nudo subpresión → Laplace grafo (sin 
 - **Honestidad ondas:** PARCIAL = Eq.7 exacta en params; dibujo = campo continuo, no σ por cara
 
 ## Reciente
+- **SEO técnico (06/12/2026):** `robots.txt`, `sitemap.xml` (+ builder), OG/Twitter/canonical/hreflang/JSON-LD en landing+wiki+sims, `og-default.png`, `?lang=en` en i18n, headers Vercel. No garantiza ranking #1.
+- **Ficha filosofía «Sentido humano» (06/12/2026):** ES+EN `sentido-humano` (fondo/figura); índice + glosario.
+- **Ficha filosofía «¿Por qué existe el Espacio?» (06/12/2026):** ES+EN `por-que-el-espacio` (+ § «siempre»); FAQ q3; rebuild wiki.
 - **Pipeline G_eff completo (06/12/2026):** ρ gauss/top-hat multi-celda · ajuste imagen Dirichlet (1/r−1/R) · factor Green k calibrado en ref. fija · barrido capas×r_core en CONST; dual G_eff crudo (~65%) / empalmado (~0.9–1.1); malla 3D pintada; sin forzar 100%.
 - **Malla 3D pintada + gap G_eff (06/12/2026):** vista Three.js en CONST (`sequestrationMeshView.js`) colorea disfenoides por ψ del Poisson + núcleo ρ.
 - **Secuestrado 3D (06/12/2026):** `sequestration3d.js` — Poisson grafo cara–cara; G no entra; hueco = discretización/borde/ρ.

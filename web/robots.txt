@@ -1,0 +1,9 @@
+# TUEP / TUPS — https://espura.vercel.app/
+User-agent: *
+Allow: /
+
+# Evitar indexar utilidades internas / ruido
+Disallow: /simulations/js/vendor/
+Disallow: /search-index.json
+
+Sitemap: https://espura.vercel.app/sitemap.xml

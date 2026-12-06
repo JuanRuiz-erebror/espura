@@ -30,7 +30,7 @@ The philosophical layer clarifies *what is claimed*. The scientific path demands
 
 ## Where it sits
 
-Closes the philosophy group. Return to the [index](../00-indice.md), to [F1–F6](../apartados/11-falsabilidad-F1-F6.md) and to [limitations](../apartados/12-limitaciones-contraste.md).
+Closes the philosophy group (after [Human meaning](sentido-humano.md)). Return to the [index](../00-indice.md), to [F1–F6](../apartados/11-falsabilidad-F1-F6.md) and to [limitations](../apartados/12-limitaciones-contraste.md).
 
 ![Two layers](../../web/img/illustrations/ph-layers.en.svg)
 

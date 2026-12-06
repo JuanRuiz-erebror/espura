@@ -30,7 +30,7 @@ Eso cambia el sentido de la palabra «ser». No preguntamos primero *qué objeto
 
 ## Dónde encaja
 
-Primera ficha de **Filosofía / ontología**. Conviene haber leído el [camino técnico](../00-indice.md) y el [Axioma I](../axiomas/I-sustancialidad.md). Sigue: [Presente global](presente-global.md).
+Primera ficha de **Filosofía / ontología**. Conviene haber leído el [camino técnico](../00-indice.md) y el [Axioma I](../axiomas/I-sustancialidad.md). Sigue: [¿Por qué existe el Espacio?](por-que-el-espacio.md), luego [Presente global](presente-global.md).
 
 ![Camino científico y capa filosófica](../../web/img/illustrations/ph-layers.svg)
 

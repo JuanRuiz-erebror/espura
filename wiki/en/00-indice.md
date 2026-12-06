@@ -69,14 +69,16 @@ Start with the [TUPS ↔ Standard Model comparison](comparacion-espura-modelo-es
 
 ### Step 7 — Philosophy (a separate layer)
 
-This does not prove TUPS: it clarifies substance, time, chance, Bell, the word “ether”, and [hypothetical status](estatus-hipotetico.html).
+This does not prove TUPS: it clarifies substance, time, chance, Bell, the word “ether”, [human meaning](sentido-humano.html), [hypothetical status](estatus-hipotetico.html), and the open question [why does Space exist?](por-que-el-espacio.html).
 
 22. [Single substance](sustancia-unica.html)  
-23. [Global present](presente-global.html)  
-24. [Determinism and chance](determinismo-y-azar.html)  
-25. [Bell and locality](bell-y-localidad.html)  
-26. [Ether vs substance](eter-vs-sustancia.html)  
-27. [Hypothetical status](estatus-hipotetico.html)  
+23. [Why does Space exist?](por-que-el-espacio.html)  
+24. [Global present](presente-global.html)  
+25. [Determinism and chance](determinismo-y-azar.html)  
+26. [Bell and locality](bell-y-localidad.html)  
+27. [Ether vs substance](eter-vs-sustancia.html)  
+28. [Human meaning](sentido-humano.html)  
+29. [Hypothetical status](estatus-hipotetico.html)  
 
 ### Cited sources
 
