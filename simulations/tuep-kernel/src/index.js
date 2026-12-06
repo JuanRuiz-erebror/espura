@@ -1,5 +1,5 @@
 /**
- * @espura/tuep-kernel — API pública
+ * @tuep/tuep-kernel — API pública
  * Hipótesis formalizada — no validación empírica.
  */
 export { META, C, HBAR, L_P, E_P, E_P_GEV, GPC, PC, DELTA_TAU, G_NEWTON } from "./constants.js";

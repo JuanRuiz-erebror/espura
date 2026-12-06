@@ -44,7 +44,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://espura.vercel.app/public/informe-espura-tuep.pdf</loc>
+    <loc>https://espura.vercel.app/public/informe-tuep.pdf</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -500,22 +500,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://espura.vercel.app/wiki/pages/masa-energia.html" />
   </url>
   <url>
-    <loc>https://espura.vercel.app/wiki/pages/comparacion-espura-modelo-estandar.html</loc>
+    <loc>https://espura.vercel.app/wiki/pages/comparacion-tuep-modelo-estandar.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/comparacion-espura-modelo-estandar.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://espura.vercel.app/wiki/en/pages/comparacion-espura-modelo-estandar.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://espura.vercel.app/wiki/pages/comparacion-espura-modelo-estandar.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/comparacion-tuep-modelo-estandar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://espura.vercel.app/wiki/en/pages/comparacion-tuep-modelo-estandar.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://espura.vercel.app/wiki/pages/comparacion-tuep-modelo-estandar.html" />
   </url>
   <url>
-    <loc>https://espura.vercel.app/wiki/en/pages/comparacion-espura-modelo-estandar.html</loc>
+    <loc>https://espura.vercel.app/wiki/en/pages/comparacion-tuep-modelo-estandar.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/comparacion-espura-modelo-estandar.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://espura.vercel.app/wiki/en/pages/comparacion-espura-modelo-estandar.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://espura.vercel.app/wiki/pages/comparacion-espura-modelo-estandar.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/comparacion-tuep-modelo-estandar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://espura.vercel.app/wiki/en/pages/comparacion-tuep-modelo-estandar.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://espura.vercel.app/wiki/pages/comparacion-tuep-modelo-estandar.html" />
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/correlacion-newton-planck-maxwell-einstein.html</loc>

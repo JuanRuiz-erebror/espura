@@ -1007,7 +1007,7 @@
     },
   };
 
-  const STORAGE_KEY = "espura-lang";
+  const STORAGE_KEY = "tuep-lang";
   const supported = Object.keys(STRINGS);
 
   function detectLang() {
@@ -1104,7 +1104,7 @@
     });
 
     localStorage.setItem(STORAGE_KEY, lang);
-    window.dispatchEvent(new CustomEvent("espura:lang", { detail: { lang } }));
+    window.dispatchEvent(new CustomEvent("tuep:lang", { detail: { lang } }));
   }
 
   function init() {
@@ -1120,11 +1120,10 @@
   });
 
   window.TUEP_I18N = STRINGS;
-  window.ESPURA_I18N = STRINGS; // alias legacy (contact.js, cascade-embed)
+  window.TUPS_I18N = STRINGS; // alias EN
   window.PURESPACE_I18N = STRINGS; // alias legacy — no marca pública
   window.applyTuepLang = apply;
   window.applyTUPSLang = apply;
-  window.applyEspuraLang = apply;
   window.applyPureSpaceLang = apply; // alias legacy
 
   if (document.readyState === "loading") {

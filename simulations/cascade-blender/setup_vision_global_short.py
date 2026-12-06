@@ -9,11 +9,11 @@ Hace:
   - preset render Short 1080×1920 EEVEE, world espacio
 
 Uso:
-  blender --python setup_vision_global_short.py -- ~/Descargas/espura-vision-global-blender.json
+  blender --python setup_vision_global_short.py -- ~/Descargas/tuep-vision-global-blender.json
 
 O Scripting → Open → Run Script (busca JSON en Descargas / carpeta local).
 
-Estatus: hipotético / didáctico (Espura · TUEP).
+Estatus: hipotético / didáctico (TUEP).
 """
 from __future__ import annotations
 
@@ -30,9 +30,9 @@ except ImportError as e:  # pragma: no cover
 
 _HERE = Path(__file__).resolve().parent
 JSON_CANDIDATES = [
-    _HERE / "espura-vision-global-blender.json",
-    Path.home() / "Descargas" / "espura-vision-global-blender.json",
-    Path.home() / "Downloads" / "espura-vision-global-blender.json",
+    _HERE / "tuep-vision-global-blender.json",
+    Path.home() / "Descargas" / "tuep-vision-global-blender.json",
+    Path.home() / "Downloads" / "tuep-vision-global-blender.json",
 ]
 
 
@@ -53,7 +53,7 @@ def find_json() -> Path:
         if cand.is_file():
             return cand
     raise SystemExit(
-        "No encuentro espura-vision-global-blender.json.\n"
+        "No encuentro tuep-vision-global-blender.json.\n"
         "Pásalo: blender --python setup_vision_global_short.py -- /ruta/al.json"
     )
 
@@ -194,15 +194,15 @@ def camera_quat(pos: Vector, up: Vector) -> Quaternion:
 
 
 def make_camera(col, meta: dict):
-    existing = bpy.data.objects.get("EspuraVisionCam")
+    existing = bpy.data.objects.get("TuepVisionCam")
     if existing:
         bpy.data.objects.remove(existing, do_unlink=True)
-    cam_data = bpy.data.cameras.new("EspuraVisionCam")
+    cam_data = bpy.data.cameras.new("TuepVisionCam")
     cam_data.lens_unit = "FOV"
     cam_data.angle = math.radians(float(meta.get("cam_fov", 45)))
     cam_data.clip_start = 0.03
     cam_data.clip_end = 2e5
-    cam = bpy.data.objects.new("EspuraVisionCam", cam_data)
+    cam = bpy.data.objects.new("TuepVisionCam", cam_data)
     col.objects.link(cam)
     return cam
 
@@ -255,7 +255,7 @@ def set_hide(obj, hide: bool, frame: int):
 
 def import_glb(path: Path, col):
     if not path.is_file():
-        print(f"[Espura] GLB no encontrado: {path}")
+        print(f"[TUEP] GLB no encontrado: {path}")
         return []
     before = set(bpy.data.objects)
     bpy.ops.import_scene.gltf(filepath=str(path))
@@ -280,14 +280,14 @@ def build_stages(root_col, payload: dict, proxies_col):
             order.append(fr["lod"])
 
     stages = {}
-    mat_label = make_emissive_mat("Espura_Label", (0.95, 0.95, 0.92, 1.0), 2.0)
+    mat_label = make_emissive_mat("Tuep_Label", (0.95, 0.95, 0.92, 1.0), 2.0)
 
     for lod in order:
         col = ensure_collection(f"Stage_{lod}", parent=root_col)
         # limpia si re-run
         clear_collection_objects(col)
         color = hex_rgb(colors.get(lod, "#8899aa"))
-        mat = make_emissive_mat(f"Espura_Mat_{lod}", color, 0.85 if lod == "planet" else 1.3)
+        mat = make_emissive_mat(f"Tuep_Mat_{lod}", color, 0.85 if lod == "planet" else 1.3)
 
         if lod == "planet":
             # proxies Tierra/Luna del GLB si existen
@@ -297,12 +297,12 @@ def build_stages(root_col, payload: dict, proxies_col):
                 unlink_object(earth)
                 col.objects.link(earth)
             else:
-                add_ico("EarthProxy", 1.1, (0, 0, 0), make_principled_mat("Espura_Earth", hex_rgb("#2f6b45")), col)
+                add_ico("EarthProxy", 1.1, (0, 0, 0), make_principled_mat("Tuep_Earth", hex_rgb("#2f6b45")), col)
             if moon:
                 unlink_object(moon)
                 col.objects.link(moon)
             else:
-                add_ico("MoonProxy", 0.35, (2.2, 0, 0), make_principled_mat("Espura_Moon", hex_rgb("#9a9aa0"), 0.9), col)
+                add_ico("MoonProxy", 0.35, (2.2, 0, 0), make_principled_mat("Tuep_Moon", hex_rgb("#9a9aa0"), 0.9), col)
         else:
             # esfera central = “contenido” del LOD en espacio de vista
             radius = {
@@ -340,8 +340,8 @@ def build_stages(root_col, payload: dict, proxies_col):
                 col.objects.link(disk)
                 disk.data.materials.append(mat)
             elif lod == "solar":
-                add_ico("Proxy_sun", 0.55, (-1.6, 0, 0), make_emissive_mat("Espura_Sun", hex_rgb("#ffe0a0"), 4.0), col)
-                add_ico("Proxy_earth_orbit", 0.18, (1.4, 0, 0), make_principled_mat("Espura_TinyEarth", hex_rgb("#3d8b5f")), col)
+                add_ico("Proxy_sun", 0.55, (-1.6, 0, 0), make_emissive_mat("Tuep_Sun", hex_rgb("#ffe0a0"), 4.0), col)
+                add_ico("Proxy_earth_orbit", 0.18, (1.4, 0, 0), make_principled_mat("Tuep_TinyEarth", hex_rgb("#3d8b5f")), col)
             elif lod == "forest":
                 for i, x in enumerate((-0.8, -0.2, 0.5, 1.0)):
                     _ensure_object_mode()
@@ -363,7 +363,7 @@ def build_stages(root_col, payload: dict, proxies_col):
         label = labels.get(lod, lod)
         txt = add_text(f"Label_{lod}", label, (0, 2.35, 0), 0.28, mat_label, col)
         # Track to camera
-        cam = bpy.data.objects.get("EspuraVisionCam")
+        cam = bpy.data.objects.get("TuepVisionCam")
         if cam:
             con = txt.constraints.new(type="TRACK_TO")
             con.target = cam
@@ -414,7 +414,7 @@ def keyframe_stages(stages: dict, frames: list):
 
 
 def setup_world():
-    world = bpy.data.worlds.get("EspuraSpace") or bpy.data.worlds.new("EspuraSpace")
+    world = bpy.data.worlds.get("TuepSpace") or bpy.data.worlds.new("TuepSpace")
     bpy.context.scene.world = world
     world.use_nodes = True
     bg = world.node_tree.nodes.get("Background")
@@ -424,9 +424,9 @@ def setup_world():
 
 
 def setup_light(root_col):
-    light_data = bpy.data.lights.new(name="EspuraKey", type="SUN")
+    light_data = bpy.data.lights.new(name="TuepKey", type="SUN")
     light_data.energy = 2.2
-    light = bpy.data.objects.new("EspuraKey", light_data)
+    light = bpy.data.objects.new("TuepKey", light_data)
     light.rotation_euler = (math.radians(40), math.radians(15), math.radians(25))
     root_col.objects.link(light)
 
@@ -444,7 +444,7 @@ def setup_render(scene, meta: dict):
     scene.render.resolution_y = 1920
     scene.render.resolution_percentage = 100
     scene.render.film_transparent = False
-    scene.render.filepath = "//render/espura_vision_global_"
+    scene.render.filepath = "//render/tuep_vision_global_"
     scene.render.image_settings.file_format = "FFMPEG"
     scene.render.ffmpeg.format = "MPEG4"
     scene.render.ffmpeg.codec = "H264"
@@ -474,14 +474,14 @@ def main():
     if not frames:
         raise SystemExit("JSON sin frames")
 
-    glb = json_path.with_name("espura-vision-global-proxies.glb")
+    glb = json_path.with_name("tuep-vision-global-proxies.glb")
     if not glb.is_file():
         # (1) duplicados de descarga / carpeta local
         for cand in (
-            _HERE / "espura-vision-global-proxies.glb",
-            Path.home() / "Descargas" / "espura-vision-global-proxies.glb",
-            Path.home() / "Downloads" / "espura-vision-global-proxies.glb",
-            _HERE / "espura-vision-global-proxies (1).glb",
+            _HERE / "tuep-vision-global-proxies.glb",
+            Path.home() / "Descargas" / "tuep-vision-global-proxies.glb",
+            Path.home() / "Downloads" / "tuep-vision-global-proxies.glb",
+            _HERE / "tuep-vision-global-proxies (1).glb",
         ):
             if cand.is_file():
                 glb = cand
@@ -490,11 +490,11 @@ def main():
     nuke_default_scene()
 
     # reset colección raíz
-    root = bpy.data.collections.get("Espura_VisionGlobal")
+    root = bpy.data.collections.get("Tuep_VisionGlobal")
     if root:
         clear_collection_objects(root)
     else:
-        root = ensure_collection("Espura_VisionGlobal")
+        root = ensure_collection("Tuep_VisionGlobal")
 
     scene = bpy.context.scene
     setup_render(scene, meta)
@@ -505,7 +505,7 @@ def main():
     scene.camera = cam
     keyframe_camera(cam, frames)
 
-    proxies = ensure_collection("Espura_Proxies", parent=root)
+    proxies = ensure_collection("Tuep_Proxies", parent=root)
     clear_collection_objects(proxies)
     import_glb(glb, proxies)
 
@@ -513,7 +513,7 @@ def main():
     keyframe_stages(stages, frames)
 
     # LOD empties de referencia (ocultos)
-    mark = ensure_collection("Espura_LOD_Markers", parent=root)
+    mark = ensure_collection("Tuep_LOD_Markers", parent=root)
     clear_collection_objects(mark)
     for lod in payload.get("scale_lods", []):
         empty = bpy.data.objects.new(f"LOD_{lod['id']}", None)
@@ -536,13 +536,13 @@ def main():
     scene.frame_set(1)
 
     ranges = lod_ranges(frames)
-    print("[Espura] Setup Visión Global listo (hipotético / didáctico).")
-    print(f"[Espura] JSON: {json_path}")
-    print(f"[Espura] Cámara: {cam.name} · frames {scene.frame_start}-{scene.frame_end} @ {scene.render.fps} fps")
-    print(f"[Espura] Stages: {', '.join(s for s,_,_ in ranges)}")
-    print("[Espura] Numpad 0 = cámara · Espacio = play · F12 = frame · Ctrl+F12 = animación")
-    print(f"[Espura] Output: {scene.render.filepath} (1080×1920 H264)")
-    print("[Espura] Sustituye Proxy_* por tus assets reales dentro de cada Stage_<lod>.")
+    print("[TUEP] Setup Visión Global listo (hipotético / didáctico).")
+    print(f"[TUEP] JSON: {json_path}")
+    print(f"[TUEP] Cámara: {cam.name} · frames {scene.frame_start}-{scene.frame_end} @ {scene.render.fps} fps")
+    print(f"[TUEP] Stages: {', '.join(s for s,_,_ in ranges)}")
+    print("[TUEP] Numpad 0 = cámara · Espacio = play · F12 = frame · Ctrl+F12 = animación")
+    print(f"[TUEP] Output: {scene.render.filepath} (1080×1920 H264)")
+    print("[TUEP] Sustituye Proxy_* por tus assets reales dentro de cada Stage_<lod>.")
 
 
 if __name__ == "__main__":

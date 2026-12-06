@@ -1,11 +1,11 @@
 # Memoria técnica — Apartado 10 · Correlaciones cuánticas
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 10  
 **Pareja oral:** [`guion.md`](guion.md)  
 **Fuente canónica:** informe v3 §13  
-**Marca / formalismo:** Espura / TUEP
+**Marca / formalismo:** TUEP
 
 ---
 

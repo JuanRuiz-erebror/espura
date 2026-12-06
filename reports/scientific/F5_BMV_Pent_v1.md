@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |-------|--------|
-| Proyecto | **Espura** / formalismo **TUEP** |
+| Proyecto | **TUEP** / formalismo **TUEP** |
 | Estatus | **Hipótesis formalizada** — no validación empírica |
 | Fecha | 2026-12-01 |
 | Prueba | F5 (Bose–Marletto–Vedral y afines) |
@@ -29,7 +29,7 @@ Se distinguen dos ramas internas:
 | **σ-cuántica** | Fluctuaciones / operadores de tensión capaces de mediar fase coherente | **Sí** (P5) |
 | **P-clásica** | Solo valor medio hidrostático | **No** |
 
-Espura adopta como predicción operativa v1 la rama **σ-cuántica**, porque la unificación en $\sigma_{ij}$ y la lectura ondulatoria de la materia ya tratan el campo de tensión como portador de fase. La rama P-clásica se declara **alternativa excluible** por un BMV positivo.
+TUEP adopta como predicción operativa v1 la rama **σ-cuántica**, porque la unificación en $\sigma_{ij}$ y la lectura ondulatoria de la materia ya tratan el campo de tensión como portador de fase. La rama P-clásica se declara **alternativa excluible** por un BMV positivo.
 
 ---
 
@@ -86,7 +86,7 @@ $$
 ## 6. Honestidad metodológica
 
 - Un BMV positivo **no valida** TUEP: también lo esperan otras teorías de gravedad cuántica débil.
-- Un BMV negativo (con control de decoherencia) **sí aprieta** la rama σ-cuántica de Espura.
+- Un BMV negativo (con control de decoherencia) **sí aprieta** la rama σ-cuántica de TUEP.
 - F5 deja de ser «sin predicción»: tiene fórmula (P5), corrección (P5b) y reglas de fallo.
 
 ---
@@ -97,4 +97,4 @@ $$
 - Presente Global: la correlación $\Psi_{AB}$ no exige señal FTL dentro de un ciclo $\Delta\tau$; el testigo BMV sigue siendo un observable de laboratorio en tiempo de laboratorio $\tau_{\mathrm{int}}$.  
 - Consola F1–F6: F5 pasa de «gap» puro a «predicción en espera de experimento».
 
-*Espura / TUEP · F5_BMV_Pent_v1 · hipótesis formalizada.*
+*TUEP · F5_BMV_Pent_v1 · hipótesis formalizada.*

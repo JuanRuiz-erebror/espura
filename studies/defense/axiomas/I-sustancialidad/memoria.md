@@ -1,11 +1,11 @@
 # Memoria técnica — Axioma I · Sustancialidad única
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Axioma I  
 **Pareja oral:** [`guion.md`](guion.md)  
 **Fuente canónica:** informe v3 §3, §1–2  
-**Marca / formalismo:** Espura / TUEP
+**Marca / formalismo:** TUEP
 
 ---
 
@@ -29,7 +29,7 @@
 Unificar fuerzas multiplicando zoos de partículas y campos es costoso. Reducir la ontología a un medio espacial es la apuesta de TUEP.
 
 ### Intuición vs formalismo
-SpaXium inspira la idea de Espacio-sustancia. Espura / TUEP la convierte en axioma cerrado, sin presentar SpaXium como prueba experimental.
+SpaXium inspira la idea de Espacio-sustancia. TUEP la convierte en axioma cerrado, sin presentar SpaXium como prueba experimental.
 
 ### Qué se descarta
 Vacío absoluto; partículas puntuales como sustancia primaria; campos «de otra pasta» que no sean estados del Espacio.
@@ -58,7 +58,7 @@ Identificar *todos* los campos del Modelo Estándar con modos del mapa de esfuer
 |-------|------------------|
 | Éter clásico | Analogía histórica; Michelson–Morley no prueba lo mismo que «no hay medio». |
 | Vacío de campos cuánticos | Afinidad («no hay nada vacío»); no es la misma teoría. |
-| LQG / Shape Dynamics | Préstamos o afinidades; no aval institucional a Espura. |
+| LQG / Shape Dynamics | Préstamos o afinidades; no aval institucional a TUEP. |
 
 ## 7. Riesgos y trabajo abierto
 
@@ -73,4 +73,4 @@ Identificar *todos* los campos del Modelo Estándar con modos del mapa de esfuer
 
 ## 9. Referencias
 
-- Informe Espura / TUEP v3, §§1–3, §14.
+- Informe TUEP v3, §§1–3, §14.

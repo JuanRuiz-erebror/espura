@@ -28,7 +28,7 @@ Esta página es un mapa de **correlación**. Para cada autor se mira: qué se **
 
 ## Dónde encaja en el camino
 
-Tras el núcleo (axiomas + apartados) y junto a la [comparación TUEP ↔ Modelo Estándar](comparacion-espura-modelo-estandar.html). Complementa [masa–energía](masa-energia.html), [$c$ y relatividad](velocidad-luz-relatividad.html), [ondas hertzianas](04-ondas-hertzianas.html) y [gravedad por subpresión](08-gravedad-subpresion.html). En la landing, el mismo hilo aparece en la sección de unificación (Newton → Maxwell → Planck → Einstein).
+Tras el núcleo (axiomas + apartados) y junto a la [comparación TUEP ↔ Modelo Estándar](comparacion-tuep-modelo-estandar.html). Complementa [masa–energía](masa-energia.html), [$c$ y relatividad](velocidad-luz-relatividad.html), [ondas hertzianas](04-ondas-hertzianas.html) y [gravedad por subpresión](08-gravedad-subpresion.html). En la landing, el mismo hilo aparece en la sección de unificación (Newton → Maxwell → Planck → Einstein).
 
 ## Desarrollo
 
@@ -251,5 +251,5 @@ Detalle: [06 · Ecuación maestra](06-ecuacion-maestra.html), [masa–energía](
 ## Referencias
 
 - Informe científico v3 / PDF v3.1 (§3, §6–7, §9–12).  
-- [Comparación TUEP ↔ Modelo Estándar](comparacion-espura-modelo-estandar.html); [07 · Unificación](07-unificacion-fuerzas.html); [12 · Limitaciones](12-limitaciones-contraste.html).  
+- [Comparación TUEP ↔ Modelo Estándar](comparacion-tuep-modelo-estandar.html); [07 · Unificación](07-unificacion-fuerzas.html); [12 · Limitaciones](12-limitaciones-contraste.html).  
 - Landing TUEP · sección «Una posible teoría de unificación» (timeline Newton–Maxwell–Planck–Einstein).

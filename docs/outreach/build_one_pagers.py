@@ -5,8 +5,8 @@ Uso (desde la raíz del repo):
   python3 docs/outreach/build_one_pagers.py
 
 Salida (nombre de fichero histórico; título visible = TUEP/TUPS):
-  web/public/outreach/Espura_TUEP_one_pager_{en,es}.pdf
-  reports/scientific/Espura_TUEP_one_pager_{en,es}.pdf  (espejo)
+  web/public/outreach/TUEP_one_pager_{en,es}.pdf
+  reports/scientific/TUEP_one_pager_{en,es}.pdf  (espejo)
 """
 
 from __future__ import annotations
@@ -22,8 +22,8 @@ OUT_WEB = REPO / "web" / "public" / "outreach"
 OUT_REP = REPO / "reports" / "scientific"
 
 PAGES = [
-    ("one_pager_en.html", "Espura_TUEP_one_pager_en.pdf"),
-    ("one_pager_es.html", "Espura_TUEP_one_pager_es.pdf"),
+    ("one_pager_en.html", "TUEP_one_pager_en.pdf"),
+    ("one_pager_es.html", "TUEP_one_pager_es.pdf"),
 ]
 
 

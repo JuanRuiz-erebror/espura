@@ -1,8 +1,8 @@
-# Estrategia de envío — Espura / TUEP
+# Estrategia de envío — TUEP
 
 | | |
 |--|--|
-| **Proyecto** | Espura |
+| **Proyecto** | TUEP |
 | **Formalismo** | TUEP (Teoría Unificada del Espacio Puro) |
 | **Estatus** | Hipótesis formalizada · **no** teoría validada |
 | **Firma** | Investigación independiente |
@@ -18,7 +18,7 @@ Conseguir **revisión crítica** (coherencia interna, falsabilidad operativa, ca
 
 ## 2. Posicionamiento (frase útil)
 
-> Espura formaliza una hipótesis auditable sobre espacio cuantizado en disfenoides. Pedimos rechazo o seguimiento según reglas explícitas (F1–F6, P1–P3), no un sello de validez.
+> TUEP formaliza una hipótesis auditable sobre espacio cuantizado en disfenoides. Pedimos rechazo o seguimiento según reglas explícitas (F1–F6, P1–P3), no un sello de validez.
 
 SpaXium / Mágnum Astron = **inspiración citada**, nunca marca ni aval.
 

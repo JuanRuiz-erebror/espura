@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |-------|--------|
-| Proyecto | **Espura** |
+| Proyecto | **TUEP** |
 | Formalismo | **TUEP** (Teoría Unificada del Espacio Puro) |
 | Estatus | **Hipótesis formalizada** — no validación empírica |
 | Fecha | 2026-12-01 |
@@ -194,4 +194,4 @@ $$
 
 ---
 
-*Documento v1 · Espura / TUEP · para contrastar con el informe v3.1 y el apartado wiki 11.*
+*Documento v1 · TUEP · para contrastar con el informe v3.1 y el apartado wiki 11.*

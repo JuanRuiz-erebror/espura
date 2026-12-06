@@ -1,11 +1,11 @@
 # Memoria técnica — Axioma VI · Unificación por presión espacial
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Axioma VI  
 **Pareja oral:** [`guion.md`](guion.md)  
 **Fuente canónica:** informe v3 §3, §10  
-**Marca / formalismo:** Espura / TUEP
+**Marca / formalismo:** TUEP
 
 ---
 

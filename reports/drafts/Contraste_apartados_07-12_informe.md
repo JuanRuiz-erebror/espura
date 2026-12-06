@@ -4,7 +4,7 @@
 |-------|--------|
 | Estatus | Auditoría interna (hipótesis; no validación) |
 | Fecha | 2026-12-04 |
-| Informe | `Informe_Cientifico_General_Espura_TUEP` (rev. 03/12/2026) |
+| Informe | `Informe_Cientifico_General_TUEP` (rev. 03/12/2026) |
 
 ## Veredicto
 

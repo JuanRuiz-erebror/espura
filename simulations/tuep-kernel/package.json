@@ -1,5 +1,5 @@
 {
-  "name": "@espura/tuep-kernel",
+  "name": "@tuep/tuep-kernel",
   "version": "0.6.1",
   "private": true,
   "type": "module",

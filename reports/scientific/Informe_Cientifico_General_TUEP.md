@@ -1,12 +1,12 @@
-# Teoría Unificada del Espacio Puro (TUEP) — proyecto Espura — Informe Científico General
+# Teoría Unificada del Espacio Puro (TUEP) — investigación independiente TUEP — Informe Científico General
 
-**Documento para comité científico** · **revisión 3 de diciembre de 2026**  
-**Proyecto:** Espura · **Formalismo:** TUEP  
+**Documento para comité científico** · **revisión 6 de diciembre de 2026**  
+**Proyecto:** investigación independiente · **Formalismo:** TUEP  
 **Inspiración citada:** SpaXium / Mágnum Astron (no marca del proyecto)  
 **Ecuación maestra:** $E=\mathcal{T}(l_P/\Delta\tau)^2 \equiv \mathcal{T} c^2$  
 **Ladrillo primordial:** disfenoides tetragonal
 
-> Nota: Markdown canónico alineado con el HTML tipográfico. PDF: `Informe_Cientifico_General_Espura_TUEP.pdf` (espejo `web/public/informe-espura-tuep.pdf`). Addenda: `Ruta_Lorentz_efectivo_sigma_v1.md`, `Mecanica_red_disfenoides_v1.md` (v1.1).
+> Nota: Markdown canónico alineado con el HTML tipográfico. PDF: `Informe_Cientifico_General_TUEP.pdf` (espejo `web/public/informe-tuep.pdf`). Addenda: `Ruta_Lorentz_efectivo_sigma_v1.md`, `Mecanica_red_disfenoides_v1.md` (v1.1).
 
 ---
 
@@ -14,38 +14,40 @@
 
 | Campo | Valor |
 |-------|--------|
-| Documento | **Informe Científico General** Espura / TUEP (rev. 03/12/2026: mecánica de red, Lorentz efectivo, dualidad / rejilla, $P_0$ vs vacío QFT) |
-| Proyecto / formalismo | **Espura** · **TUEP** |
+| Documento | **Informe Científico General** TUEP (rev. 06/12/2026: §16 criterios de victoria para comité; base 03/12: mecánica de red, Lorentz, dualidad / $P_0$) |
+| Proyecto / formalismo | **TUEP** · **TUEP** |
 | Clasificación | Propuesta teórica hipotética para análisis y falsabilidad experimental |
 | Inspiración citada | SpaXium / Mágnum Astron — ontología del Espacio-sustancia; *no* afiliación ni marca |
 | Unidad primordial | Disfenoides tetragonal |
 | Ecuación maestra | $E=\mathcal{T}\,(l_P/\Delta\tau)^2 \equiv \mathcal{T}\,c^2$ |
 | Estado | Memoria formal para revisión; no constituye resultado experimental validado |
 
-**Nota metodológica.** Este informe pertenece a **Espura** y formaliza **TUEP**. Se inspira en SpaXium (Espacio como sustancia única) pero no la copia como dogma: la actualiza y la traduce a axiomas, geometría, dinámica y F1–F6 para estudiar su validez frente al avance científico en física, cosmología y cosmogonía. Consistencia interna ≠ validación empírica. Resultados académicos (LQG, CDT, Bell, LIGO, Fermi-LAT) = contraste o préstamo, no aval a SpaXium.
+**Nota metodológica.** Este informe pertenece a **TUEP** y formaliza **TUEP**. Se inspira en SpaXium (Espacio como sustancia única) pero no la copia como dogma: la actualiza y la traduce a axiomas, geometría, dinámica y F1–F6 para estudiar su validez frente al avance científico en física, cosmología y cosmogonía. Consistencia interna ≠ validación empírica. Resultados académicos (LQG, CDT, Bell, LIGO, Fermi-LAT) = contraste o préstamo, no aval a SpaXium.
 
 ## Resumen ejecutivo
 
-Se presenta el formalismo **TUEP** del proyecto **Espura**: red rígida de disfenoides tetragonales a escala $l_P$; dinámica solo tensión (+) / distensión (−); Presente Global $\tau\in\mathbb{N}$; $c\equiv l_P/\Delta\tau$; materia = solitones $\mathcal{T}$; luz = trenes dipolares; gravedad = subpresión + $h_+,h_\times$; unificación en $\sigma_{ij}$.
+Se presenta el formalismo **TUEP** del proyecto **TUEP**: red rígida de disfenoides tetragonales a escala $l_P$; dinámica solo tensión (+) / distensión (−); Presente Global $\tau\in\mathbb{N}$; $c\equiv l_P/\Delta\tau$; materia = solitones $\mathcal{T}$; luz = trenes dipolares; gravedad = subpresión + $h_+,h_\times$; unificación en $\sigma_{ij}$.
 
 $$E=\mathcal{T}\left(\frac{l_P}{\Delta\tau}\right)^{2}\equiv\mathcal{T}\,c^{2}$$
 
-**Candidatura (fundamento, no probabilidad medida):** economía ontológica; continuidad con Newton/Planck/Maxwell/Einstein; F1–F6; gravedad en la misma red. Si otro marco cumple mejor esos filtros, Espura cede el puesto. Estatus: hipótesis formalizada.
+**Candidatura (fundamento, no probabilidad medida):** economía ontológica; continuidad con Newton/Planck/Maxwell/Einstein; F1–F6; gravedad en la misma red. Si otro marco cumple mejor esos filtros, TUEP cede el puesto. Estatus: hipótesis formalizada.
 
-**Novedades de esta revisión (03/12/2026):** (i) demostración numérica auditable de la Eq. 6 en panal BCC (§6.5; cúmulo→tren); (ii) ruta Lorentz efectivo + $\sigma$ con contrato P6 (§12.1); (iii) lectura honesta de la dualidad onda–partícula / rejilla (§7.5); (iv) $P_0$ ≠ vacío QFT del ME (§15); (v) contraste geométrico con tetraedros en GQ (LQG/Regge/CDT) en material wiki auxiliar.
+**Novedades (03/12/2026):** (i) Eq. 6 auditable en panal BCC (§6.5); (ii) ruta Lorentz + P6 (§12.1); (iii) dualidad / rejilla (§7.5); (iv) $P_0$ ≠ vacío QFT (§15); (v) contraste tetraedros GQ (wiki).
 
-**Palabras clave:** Espura; TUEP; disfenoides; SpaXium (fuente citada); $\sigma_{ij}$; F1–F6; Lorentz efectivo; mecánica de red.
+**Novedades (06/12/2026):** §16 — **criterios de victoria y programa de contraste** para que un comité sepa qué exigiría a TUEP para «ganar» frente a RG+ME/ΛCDM/SME (entrada al ring vs victoria empírica); enlaces a notas $A_L$/$\chi$, predicciones P1–P3 y huecos cosmológicos.
+
+**Palabras clave:** TUEP; TUEP; disfenoides; SpaXium (fuente citada); $\sigma_{ij}$; F1–F6; Lorentz efectivo; criterios de victoria; mecánica de red.
 
 ## Índice
 
 1. Introducción, motivación, alcance y candidatura  
 2. Estado del arte y antecedentes científicos  
 3. Marco axiomático completo (Axiomas I–VI)  
-4–13. (como en HTML)  
-14. Correspondencia con la MQ aceptada  
-15. Falsabilidad F1–F6  
-16. Limitaciones y contraste  
-17. Conclusiones  
+4–13. Geometría, dinámica, ondas, materia, $\sigma_{ij}$, gravedad, dilatación, correlaciones  
+14. Falsabilidad experimental F1–F6  
+15. Limitaciones, riesgos y contraste con el consenso  
+16. Criterios de victoria y programa de contraste (comité)  
+17. Conclusiones y recomendaciones al comité  
 
 Apéndices A–E.
 
@@ -57,9 +59,9 @@ La física fundamental describe tres fuerzas (ME) y la gravedad (RG) con marcos 
 
 En paralelo, SpaXium (Mágnum Astron / Hernán Vélez) y la tradición del éter sostienen: el vacío absoluto no existe; el Espacio es sustancia; materia y luz son estados de ese medio. Esa intuición resurge en formas modernas (vacío QFT, gravedad emergente, LQG, CDT, Shape Dynamics).
 
-### 1.2 De SpaXium a Espura / TUEP
+### 1.2 De SpaXium a TUEP
 
-**Espura** se inspira en SpaXium: no la adopta como doctrina ni como marca. La **actualiza** y le da forma en **TUEP** (axiomas I–VI, disfenoides, ecuación maestra, $\sigma_{ij}$, F1–F6) para *estudiar su validez* frente al avance científico. SpaXium = fuente citada; Espura = laboratorio (informe, wiki, sims).
+**TUEP** se inspira en SpaXium: no la adopta como doctrina ni como marca. La **actualiza** y le da forma en **TUEP** (axiomas I–VI, disfenoides, ecuación maestra, $\sigma_{ij}$, F1–F6) para *estudiar su validez* frente al avance científico. SpaXium = fuente citada; TUEP = laboratorio (informe, wiki, sims).
 
 ### 1.3 Objetivo de esta memoria
 
@@ -78,7 +80,7 @@ No reivindicar SpaXium como teoría cerrada, sino:
 
 ### 1.5 Por qué TUEP es candidata a la unificación
 
-| Filtro | Lectura TUEP / Espura | Contraste típico |
+| Filtro | Lectura TUEP / TUEP | Contraste típico |
 |--------|------------------------|------------------|
 | Economía ontológica | Una sustancia; un $\sigma_{ij}$ | Cuerdas, branas, paisaje |
 | Continuidad con lo medido | Límites Newton / Planck / Maxwell / Einstein | Contacto aplazado a baja energía |
@@ -114,7 +116,7 @@ No reivindicar SpaXium como teoría cerrada, sino:
 
   
 
-  Aclaración: no existe, a fecha de este informe, publicación revisada por pares que valide la obra SpaXium como teoría física. TUEP (proyecto Espura) es una formalización matemática independiente inspirada en esa ontología: la actualiza, la hace auditable y la somete a F1–F6; no hereda aval institucional ni identidad de marca.
+  Aclaración: no existe, a fecha de este informe, publicación revisada por pares que valide la obra SpaXium como teoría física. TUEP (investigación independiente TUEP) es una formalización matemática independiente inspirada en esa ontología: la actualiza, la hace auditable y la somete a F1–F6; no hereda aval institucional ni identidad de marca.
 
 ## 3. Marco axiomático completo (Axiomas I–VI)
 
@@ -379,7 +381,7 @@ $$\Psi_{n\ell m}(r,\theta,\phi)=R_{n\ell}(r)\,Y_\ell^{m}(\theta,\phi)$$
 $$E=\mathcal{T}\,c^{2}=\mathcal{T}\left(\frac{l_P}{\Delta\tau}\right)^{2}=\kappa\,\tau_{\mathrm{nudo}}\,\frac{l_P^{2}}{\Delta\tau^{2}}$$
 (Eq. 1 · reiterada · síntesis)
 
-  | | Cantidad | En Einstein / RG–QFT | En Espura / TUEP 
+  | | Cantidad | En Einstein / RG–QFT | En TUEP 
 
   
     | Masa $m$ | Carga inercial / gravitatoria | $\mathcal{T}$ — tensión confinada en disfenoides 
@@ -570,7 +572,7 @@ El tiempo no se dilata: el oscilador completa menos ciclos internos por pulso gl
 
 ## 15. Limitaciones, riesgos teóricos y contraste con el consenso
 
-  | | Aspecto | Espura / TUEP | Consenso actual 
+  | | Aspecto | TUEP | Consenso actual 
 
   
     | Espacio | Sustancia / red de disfenoides | Geometría dinámica + vacío QFT 
@@ -607,9 +609,62 @@ Riesgos internos del formalismo:
 
   - Propagar trenes y átomos como cascada $\sigma$ cara–cara **EXACTA** (hoy PARCIAL en la UI didáctica; Eq. 6 sí es EXACTA en el kernel elástico).
 
+## 16. Criterios de victoria y programa de contraste (para el comité)
+
+**Definición operativa.** «Ganar» no significa coherencia interna ni «aún no excluido». Significa: (i) reproducir lo que RG + Modelo Estándar + ΛCDM / cotas SME ya aciertan en el régimen medido, y (ii) aportar al menos un contraste **alcanzable** donde TUEP difiera del consenso y el dato favorezca TUEP — o, en su defecto, cerrar con rigor los umbrales que harían caer la hipótesis (F1–F6, §14).
+
+Estatus de este §: **contrato de evaluación** propuesto al comité; no implica que los ítems estén cumplidos.
+
+### 16.1 Entrada al ring (mínimo para ser candidata seria)
+
+| # | Exigencia | ¿Es calculable / factible en principio? | Estado TUEP (rev. 06/12/2026) | Notas / entregables |
+|---|-----------|------------------------------------------|-------------------------------|---------------------|
+| E1 | Cálculo geométrico cerrado de $A_L$ (o $A_\ast$) y de $\chi$; mapa a coeficientes SME a leading order | **Sí (cálculo):** Fourier / expansión de $\Lambda(\mathbf{k})$ sobre aristas del panal Kuhn–BCC; $\chi=(N_L-N_R)/(N_L+N_R)$. Estabilidad dinámica de $\chi=0$ en 3D = programa más duro, no solo álgebra | **Parcial.** Lema $\omega(\mathbf{k})=\omega(-\mathbf{k})$ bajo centrosimetría; $A_L=\mathcal{O}(1)$ y diccionario SME **pendientes** | `Dispersion_3D_red_disfenoides_v1` · `F6_Lorentz_quiralidad_v1` · `Ruta_Lorentz_efectivo_sigma_v1` |
+| E2 | Límite continuo: cinemática efectiva ≈ SR a $\lambda\gg\ell_P$; gravedad débil ≈ Einstein–Hilbert (o desvío **medible** y no excluido) | **En principio sí como programa de investigación**; no hay teorema hoy. Analogías (sine-Gordon 1D, subpresión, $h_+/h_\times$) ≠ derivación EH 3D | **No cerrado.** Prop. 2 / puente 1D; EH y post-newtonianos abiertos | §11–§12.1; `Mecanica_red_disfenoides_v1` |
+| E3 | Al menos **una predicción diferencial alcanzable**: número en rango de laboratorio o astrofísica próxima donde TUEP $\neq$ consenso (no solo «compatible con cota nula») | **Sí definir;** **difícil acertar** sin nueva física en ventana experimental. P1–P3 actuales están órdenes bajo resolución típica | **Débil / no discriminante aún.** P1–P3 documentadas; el propio texto admite poco poder de discriminación | `Predicciones_diferenciales_TUEP_v1` |
+| E4 | Publicación o note con revisión externa (arXiv + journal / proceedings) que fije estatus, F1–F6 y huecos | **Sí (proceso editorial),** independiente del cierre teórico | **Pendiente.** Informe + web propios ≠ revisión por pares | Este informe; `Informe_arbitro_TUEP_breve_v1` |
+
+**Lectura para el comité.** Sin E1–E4, TUEP permanece en la categoría *hipótesis formalizada / laboratorio conceptual*. Cumplir E1–E4 no prueba la teoría; solo la hace **auditable en igualdad de condiciones** con otras líneas de gravedad cuántica / unificación.
+
+### 16.2 Victoria empírica (desplazar o complementar el consenso)
+
+| Frente | Qué validar | Relación con F1–F6 |
+|--------|-------------|---------------------|
+| Luz / Lorentz | Isotropía de $c$ y ausencia de LIV lineal **derivadas** de la red; residual cuártico acotado o medido como fija $A_L$ | F1, F2, F6 |
+| Gravedad | $G$, lensing, Shapiro, formas de onda $h_+/h_\times$ desde $\sigma$ (no solo $G_{\mathrm{eff}}$ numérico empalmado) | F4; §11 |
+| Cosmología | CMB / expansión / estructura: ΛCDM como límite o rival con mejor ajuste en un observable tenso | Frente abierto (§15; informe árbitro §6) |
+| Cuántica | Bell / contextualidad sin solo reinterpretación verbal; al menos un sector con amplitudes efectivas | §13; F5 en construcción |
+| Partículas / unificación | Ratios o reglas falsables desde $\alpha,\beta,\ell_P$; $\sigma_{ij}$ deja de ser taxonomía | §10; §7.6 Maxwell de red |
+
+**Criterio práctico de victoria.** Existe un experimento u observación $\mathcal{O}$ tal que: TUEP predice $X$, el consenso predice no-$X$ (o $Y\neq X$), $\mathcal{O}$ está al alcance, y el resultado es $X$ sin ajuste fino por canal.
+
+**Criterio de derrota (ya en §14).** Incompatibilidad inequívoca con relatividad observada / cotas SME sin emergencia controlada; o imposibilidad matemática de isotropía emergente + $\chi=0$ (§12.1).
+
+### 16.3 Qué **no** cuenta como victoria
+
+- Coherencia ontológica o economía de sustancias.  
+- Sims Three.js / demos didácticas (pedagogía ≠ evidencia).  
+- Predicciones muchos órdenes bajo la resolución experimental («aún no excluido» trivial).  
+- $G_{\mathrm{eff}}$ ajustado en laboratorio numérico sin primer principio.  
+- Reinterpretaciones de Bell o del éter sin cálculo nuevo contrastable.
+
+### 16.4 Orden de trabajo sugerido al comité / autores
+
+1. Cerrar **E1** ($A_L$, $\chi$, mapa SME) — entregable de cálculo geométrico.  
+2. Exigir o producir **E3** con ventana experimental realista; si no existe, documentar el techo de discriminación.  
+3. Programa **E2** (continuo SR → EH) en hitos auditables (lema → coeficiente → test post-newtoniano).  
+4. Esbozo cosmológico mínimo (por qué la red fija no destroza el CMB) o declaración de no-candidatura cosmológica.  
+5. **E4** note de limitaciones + F6 (comunicación científica estándar).
+
+### 16.5 Respuestas cortas a las tres exigencias de entrada (E1–E3)
+
+1. **¿Se puede calcular $A_L/\chi$ + SME?** Sí como cálculo de red (dispersión + conteo de enantiómeros + proyección a operadores SME). Hoy: lema de paridad sí; número $A_L$ y diccionario SME no.  
+2. **¿Se puede el límite continuo → Einstein–Hilbert?** Como programa: sí se puede *intentar* con métodos de materia condensada / gravedad emergente; como resultado cerrado de TUEP: **aún no**. Alternativa aceptable: refutación explícita con predicción distinta medible.  
+3. **¿Qué es la «predicción diferencial alcanzable»?** Un número $X$ en un experimento u observación factible donde TUEP y el consenso **no digieren lo mismo**. Ejemplo de lo que *no* basta: $\Delta t\sim 10^{-19}\,\mathrm{s}$ en GRB (P1) frente a resolución de milisegundos. Ejemplo de lo que *sí* contaría: anisotropía o modo extra en el rango de cotas actuales/próximas, o un desvío post-newtoniano no excluido.
+
 ## 17. Conclusiones y recomendaciones al comité
 
-  - Marca y fuente: proyecto **Espura**; formalismo **TUEP**; SpaXium = inspiración citada (§1.2).
+  - Marca y fuente: proyecto **TUEP**; formalismo **TUEP**; SpaXium = inspiración citada (§1.2).
 
   - Coherencia interna: Bajo los Axiomas I–VI, el disfenoides tetragonal, la dinámica de tensión/distensión, las ondas hertzianas, la materia solitónica y la unificación por $\sigma_{ij}$ forman un sistema matemático cerrado. La ruta Lorentz efectivo (§12.1) fija lemas parciales (paridad, P6) sin cerrar aún la emergencia 3D. La mecánica de red (§6.5) hace auditable la Eq. 6 en panal BCC.
 
@@ -619,11 +674,13 @@ Riesgos internos del formalismo:
 
   - Candidatura (§1.5): fundamento (economía, continuidad, F1–F6, gravedad en la misma red) justifica examinar TUEP como candidata; no sustituye el contraste experimental.
 
+  - **Victoria (§16):** el comité dispone de criterios E1–E4 (entrada) y frentes de victoria empírica; ninguno está cerrado a fecha de esta revisión.
+
   - Estatus científico: TUEP es una propuesta hipotética formalizada, útil como laboratorio conceptual y computacional, no una teoría validada.
 
-  - Recomendación: El comité puede (a) solicitar predicciones cuantitativas diferenciales; (b) auditar el kernel `elasticMesh` y F1–F6 en consola; (c) contrastar §7.5 / §12.1 / §15 con el consenso; (d) no confundir elegancia ontológica ni argumento de candidatura con evidencia empírica.
+  - Recomendación: El comité puede (a) auditar §16 como lista de exigibles; (b) solicitar avance en E1 y E3; (c) auditar el kernel `elasticMesh` y F1–F6 en consola; (d) contrastar §7.5 / §12.1 / §15 con el consenso; (e) no confundir elegancia ontológica ni argumento de candidatura con evidencia empírica.
 
-  En una frase: Espura toma la intuición de SpaXium, la formaliza como TUEP y la pone a prueba; si el universo fuera solo Espacio rígido en disfenoides que se tensionan y distensionan, estas ecuaciones muestran cómo podrían emerger luz, átomos y gravedad — y F1–F6 dirán si ese «si» es real.
+  En una frase: TUEP toma la intuición de SpaXium, la formaliza como TUEP y la pone a prueba; si el universo fuera solo Espacio rígido en disfenoides que se tensionan y distensionan, estas ecuaciones muestran cómo podrían emerger luz, átomos y gravedad — F1–F6 y §16 dirán si ese «si» es real o cuándo debe abandonarse.
 
 ## Apéndice A — Notación
 
@@ -750,6 +807,6 @@ Riesgos internos del formalismo:
 
   - Coxeter, H. S. M. — Regular Polytopes / honeycombs; panal de disfenoides tetragonales.
 
-  Fin del Informe Científico General Espura / TUEP · Documento preparado para análisis por comité científico ·
+  Fin del Informe Científico General TUEP · Documento preparado para análisis por comité científico ·
   Las simulaciones interactivas 3D asociadas (malla de disfenoides, trenes de onda, átomos) y el kernel numérico son material auxiliar — auditable donde se marca EXACTO — y no constituyen validación empírica ·
   Generado el 28/11/2026.

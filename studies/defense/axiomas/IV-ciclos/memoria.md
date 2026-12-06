@@ -1,11 +1,11 @@
 # Memoria técnica — Axioma IV · Ciclos discretos
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Axioma IV  
 **Pareja oral:** [`guion.md`](guion.md)  
 **Fuente canónica:** informe v3 §3, §6  
-**Marca / formalismo:** Espura / TUEP
+**Marca / formalismo:** TUEP
 
 ---
 

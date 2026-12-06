@@ -1,11 +1,11 @@
 # Memoria técnica — Apartado 12 · Limitaciones y contraste
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 12  
 **Pareja oral:** [`guion.md`](guion.md)  
 **Fuente canónica:** informe v3 §§15–16  
-**Marca / formalismo:** Espura / TUEP
+**Marca / formalismo:** TUEP
 
 ---
 

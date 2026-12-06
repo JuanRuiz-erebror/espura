@@ -1,4 +1,4 @@
-# Catálogo de la Wiki TUEP / TUPS (carpeta histórica Espura)
+# Catálogo de la Wiki TUEP / TUPS (carpeta histórica TUEP)
 # status: complete | stub
 # demo: null | substance | present | disphenoid3d | wave | tension | quantize | knot | master | gravity | dilation
 
@@ -236,8 +236,8 @@ entries:
     fig: ../img/illustrations/eq-master.svg
 
   - id: ct-cmp-sm
-    path: contraste/comparacion-espura-modelo-estandar.md
-    title: "Comparación Espura ↔ Modelo Estándar"
+    path: contraste/comparacion-tuep-modelo-estandar.md
+    title: "Comparación TUEP ↔ Modelo Estándar"
     group: contraste
     status: complete
     report: "§1–2, §8, §10–11, §15–16"
@@ -245,7 +245,7 @@ entries:
 
   - id: ct-npme
     path: contraste/correlacion-newton-planck-maxwell-einstein.md
-    title: "Correlación Espura ↔ Newton · Planck · Maxwell · Einstein"
+    title: "Correlación TUEP ↔ Newton · Planck · Maxwell · Einstein"
     group: contraste
     status: complete
     report: "§3, §6–7, §9–12"

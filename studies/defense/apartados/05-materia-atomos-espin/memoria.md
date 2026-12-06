@@ -1,11 +1,11 @@
 # Memoria técnica — Apartado 05 · Materia y orbitales
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 05  
 **Pareja oral:** [`guion.md`](guion.md)  
 **Fuente canónica:** informe v3 §8  
-**Marca / formalismo:** Espura / TUEP
+**Marca / formalismo:** TUEP
 
 ---
 

@@ -6,10 +6,10 @@
     "from_email": "espura.tuep@gmail.com",
     "web": "https://espura.vercel.app/",
     "github": "https://github.com/JuanRuiz-erebror/espura",
-    "one_pager_en": "web/public/outreach/Espura_TUEP_one_pager_en.pdf",
-    "one_pager_es": "web/public/outreach/Espura_TUEP_one_pager_es.pdf",
-    "one_pager_en_url": "https://espura.vercel.app/public/outreach/Espura_TUEP_one_pager_en.pdf",
-    "one_pager_es_url": "https://espura.vercel.app/public/outreach/Espura_TUEP_one_pager_es.pdf"
+    "one_pager_en": "web/public/outreach/TUEP_one_pager_en.pdf",
+    "one_pager_es": "web/public/outreach/TUEP_one_pager_es.pdf",
+    "one_pager_en_url": "https://espura.vercel.app/public/outreach/TUEP_one_pager_en.pdf",
+    "one_pager_es_url": "https://espura.vercel.app/public/outreach/TUEP_one_pager_es.pdf"
   },
   "contacts": [
     {

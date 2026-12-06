@@ -17,7 +17,7 @@ DB = Path(__file__).resolve().parents[1] / "data" / "contact.db"
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Listar contactos Espura")
+    parser = argparse.ArgumentParser(description="Listar contactos TUEP")
     parser.add_argument("--full", action="store_true", help="Incluir mensaje completo")
     parser.add_argument("--db", type=Path, default=DB, help=f"Ruta SQLite (default: {DB})")
     args = parser.parse_args()

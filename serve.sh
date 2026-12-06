@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Arranca la web Espura desde la raíz del repo (estáticos + API contacto / SQLite).
+# Arranca la web TUEP desde la raíz del repo (estáticos + API contacto / SQLite).
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"

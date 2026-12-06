@@ -40,7 +40,7 @@ def urls() -> list[tuple[str, str, str, str]]:
     add("wiki/en/", "weekly", "0.9")
     add("simulations/", "weekly", "0.8")
     add("kernel/", "monthly", "0.6")
-    add("public/informe-espura-tuep.pdf", "monthly", "0.7")
+    add("public/informe-tuep.pdf", "monthly", "0.7")
 
     meta = load_meta_yaml(META_PATH)
     entries = meta.get("entries") or []

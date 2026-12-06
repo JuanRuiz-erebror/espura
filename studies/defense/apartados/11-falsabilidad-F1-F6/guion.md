@@ -1,6 +1,6 @@
 # Guión de defensa — Apartado 11 · Falsabilidad F1–F6
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 11  
 **Duración orientativa:** 10–15 min  
@@ -72,5 +72,5 @@ F1 isotropía c; F2 GRB; F3 Holometer; F4 LIGO; F5 BMV; F6 unidireccionalidad.
 
 ## 8. Cierre
 
-**Frase de cierre:** Si F1–F6 matan el formalismo, cae: esa es la seriedad de Espura.  
+**Frase de cierre:** Si F1–F6 matan el formalismo, cae: esa es la seriedad de TUEP.  
 **Qué no afirmamos:** No afirmamos superar hoy todos los Fi.

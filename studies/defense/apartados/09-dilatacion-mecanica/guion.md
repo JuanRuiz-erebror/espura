@@ -1,6 +1,6 @@
 # Guión de defensa — Apartado 09 · Dilatación mecánica
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 09  
 **Duración orientativa:** 10–15 min  

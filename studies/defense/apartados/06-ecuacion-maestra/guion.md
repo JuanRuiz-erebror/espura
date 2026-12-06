@@ -1,6 +1,6 @@
 # Guión de defensa — Apartado 06 · Ecuación maestra
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 06  
 **Duración orientativa:** 10–15 min  

@@ -1,6 +1,6 @@
 # Guión de defensa — Apartado 07 · Unificación de fuerzas
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 07  
 **Duración orientativa:** 10–15 min  

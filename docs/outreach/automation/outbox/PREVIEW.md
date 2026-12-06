@@ -1,4 +1,4 @@
-# Preview campaña Espura / TUEP
+# Preview campaña TUEP
 
 Generado: `2026-12-04T09:46:40Z`  
 From: `espura.tuep@gmail.com`  

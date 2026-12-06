@@ -562,7 +562,7 @@ def build_lang(lang: str, entries: list[dict]) -> int:
         hub_css, hub_js = with_v("css/wiki.css", css_ver), with_v("js/wiki.js", js_ver)
         hub_base = "../"
         hub_lang_es, hub_lang_en = "#", "en/index.html"
-        pdf_all_href = "pdf/Espura_TUEP_Wiki_completa.pdf"
+        pdf_all_href = "pdf/TUEP_Wiki_completa.pdf"
         pdf_hint = "También hay un PDF en cada entrada del índice."
         hub_css_for_header = "css/wiki.css"
     else:
@@ -572,7 +572,7 @@ def build_lang(lang: str, entries: list[dict]) -> int:
         )
         hub_base = "../../"
         hub_lang_es, hub_lang_en = "../index.html", "#"
-        pdf_all_href = "../pdf/en/Espura_TUEP_Wiki_completa.pdf"
+        pdf_all_href = "../pdf/en/TUEP_Wiki_completa.pdf"
         pdf_hint = "Each entry in the index also has its own PDF."
         hub_css_for_header = "../css/wiki.css"
     pdf_all_link_body = pdf_anchor(pdf_all_href, ui["pdf_all"], cls="wiki-pdf-btn")

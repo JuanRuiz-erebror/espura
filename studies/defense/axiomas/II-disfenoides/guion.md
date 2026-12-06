@@ -1,6 +1,6 @@
 # Guión de defensa — Axioma II · Disfenoides rígidos
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Axioma II  
 **Duración orientativa:** 8–12 min  
@@ -29,7 +29,7 @@ Si quieres un «ladrillo» del Espacio, tiene que poder rellenar el volumen sin 
 
 Un **disfenoides** es un tetraedro «especial» (cuatro caras triangulares iguales en un sentido preciso) que sí permite un panal sin huecos.
 
-Regla de oro de Espura: **los vértices no se mueven**. Cuando ves una onda en las simulaciones, no se estira la geometría: se enciende y apaga la tensión de las caras.
+Regla de oro de TUEP: **los vértices no se mueven**. Cuando ves una onda en las simulaciones, no se estira la geometría: se enciende y apaga la tensión de las caras.
 
 ### Mini-glosario de esta pieza
 

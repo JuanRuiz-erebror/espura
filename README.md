@@ -1,10 +1,10 @@
-# Espura
+# TUEP / TUPS
 
 Proyecto de investigación y divulgación sobre el **Espacio como sustancia única** y su formalización **TUEP** (Teoría Unificada del Espacio Puro).
 
 > **Estatus:** hipótesis formalizada para análisis y falsabilidad. No es una teoría empíricamente validada.
 >
-> **Marca:** Espura. SpaXium / Mágnum Astron y otras líneas se citan como fuentes o inspiración, no como nombre del proyecto.
+> **Identidad:** formalismo TUEP/TUPS (sin marca-producto). SpaXium / Mágnum Astron y otras líneas se citan como fuentes o inspiración, no como nombre del proyecto.
 
 ## Estructura
 

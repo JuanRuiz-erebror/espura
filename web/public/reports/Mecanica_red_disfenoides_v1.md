@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |-------|--------|
-| Proyecto | **Espura** / formalismo **TUEP** |
+| Proyecto | **TUEP** / formalismo **TUEP** |
 | Estatus | **Hipótesis formalizada** — no validación empírica |
 | Fecha | 2026-12-03 (v1.1) |
 | Código | `simulations/tuep-kernel/src/elasticMesh.js` · consola `web/simulations/js/elasticDisphenoidSim.js` |
@@ -151,4 +151,4 @@ Consola: `/simulations/#min` → **Red elástica** · `/simulations/#bridges` �
 
 ---
 
-*Espura / TUEP · Mecanica_red_disfenoides_v1.1 · hipótesis formalizada.*
+*TUEP · Mecanica_red_disfenoides_v1.1 · hipótesis formalizada.*

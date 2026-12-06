@@ -46,7 +46,7 @@ def split_subject_body(text: str) -> tuple[str, str]:
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Preparar borradores de outreach Espura")
+    ap = argparse.ArgumentParser(description="Preparar borradores de outreach TUEP")
     ap.add_argument("--wave", type=int, default=None, help="Filtrar por oleada (1=ES, 2=EN…)")
     ap.add_argument("--ids", type=str, default="", help="IDs separados por coma")
     ap.add_argument("--only-approved", action="store_true", help="Solo contactos approved=true")
@@ -134,7 +134,7 @@ subject: {subject}
         )
         print(f"draft → {out_path.relative_to(ROOT)}")
 
-    preview = f"""# Preview campaña Espura / TUEP
+    preview = f"""# Preview campaña TUEP
 
 Generado: `{now}`  
 From: `{meta["from_email"]}`  

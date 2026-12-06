@@ -1,11 +1,11 @@
 # Memoria técnica — Apartado 08 · Gravedad por subpresión
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 08  
 **Pareja oral:** [`guion.md`](guion.md)  
 **Fuente canónica:** informe v3 §11  
-**Marca / formalismo:** Espura / TUEP
+**Marca / formalismo:** TUEP
 
 ---
 

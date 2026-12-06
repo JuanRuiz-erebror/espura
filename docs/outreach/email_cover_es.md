@@ -1,14 +1,14 @@
 # Carta / email — ES (comité o confianza)
 
-**De:** Espura / TUEP \<espura.tuep@gmail.com\>  
+**De:** TUEP \<espura.tuep@gmail.com\>  
 **Para:** {NOMBRE}  
-**Adjunto (opcional):** `Espura_TUEP_one_pager_es.pdf`
+**Adjunto (opcional):** `TUEP_one_pager_es.pdf`
 
 ---
 
 ## Asunto (elige uno)
 
-1. `Solicitud de revisión crítica: hipótesis Espura/TUEP (falsabilidad)`
+1. `Solicitud de revisión crítica: hipótesis TUEP (falsabilidad)`
 2. `¿10 minutos para valorar si P1–P3 son un mínimo de predicción diferencial justo?`
 3. `{HOOK_CORTO}: nota independiente TUEP — coherencia / falsabilidad, no aval`
 
@@ -21,12 +21,12 @@ Hola {NOMBRE},
 
 {HOOK}
 
-Te escribo como investigación independiente sobre Espura / TUEP: una hipótesis formalizada según la cual el Espacio físico es una red rígida de disfenoides tetragonales cuya única dinámica es tensión / distensión (vértices fijos). Estatus: hipótesis — no teoría empíricamente validada. SpaXium se cita como inspiración, no como afiliación ni marca.
+Te escribo como investigación independiente sobre TUEP: una hipótesis formalizada según la cual el Espacio físico es una red rígida de disfenoides tetragonales cuya única dinámica es tensión / distensión (vértices fijos). Estatus: hipótesis — no teoría empíricamente validada. SpaXium se cita como inspiración, no como afiliación ni marca.
 
 No pido aval. Pido lectura de coherencia interna y de si el paquete F1–F6 / P1–P3 es una vía mínima razonable para rechazar o continuar la idea.
 
 One-pager (1 página):
-https://espura.vercel.app/public/outreach/Espura_TUEP_one_pager_es.pdf
+https://espura.vercel.app/public/outreach/TUEP_one_pager_es.pdf
 
 Web (informe + consola didáctica):
 https://espura.vercel.app/
@@ -40,7 +40,7 @@ Gracias por el tiempo.
 
 Un saludo,
 {TU_NOMBRE}
-Espura / TUEP — investigación independiente
+TUEP — investigación independiente
 espura.tuep@gmail.com
 https://espura.vercel.app/
 ```
@@ -54,9 +54,9 @@ https://espura.vercel.app/
 ```text
 Hola {NOMBRE},
 
-Te dejo un seguimiento corto sobre Espura / TUEP (hipótesis; paquete de falsabilidad). No hace falta una respuesta larga: incluso «no es mi área» o «insuficiente tal como está» ayuda.
+Te dejo un seguimiento corto sobre TUEP (hipótesis; paquete de falsabilidad). No hace falta una respuesta larga: incluso «no es mi área» o «insuficiente tal como está» ayuda.
 
-One-pager: https://espura.vercel.app/public/outreach/Espura_TUEP_one_pager_es.pdf
+One-pager: https://espura.vercel.app/public/outreach/TUEP_one_pager_es.pdf
 
 Un saludo,
 {TU_NOMBRE}

@@ -1,6 +1,6 @@
 # Guión de defensa — Axioma I · Sustancialidad única
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Axioma I  
 **Duración orientativa:** 8–12 min  
@@ -22,7 +22,7 @@ Si el mundo está hecho de muchas clases de «cosas fundamentales», unificar es
 | Capa | Qué dice |
 |------|----------|
 | Intuición (SpaXium) | El vacío absoluto no existe; el Espacio es sustancia; materia y luz son estados del medio. |
-| Formalismo TUEP (Espura) | Hay una sola sustancia espacial en 3D. Todo lo que «existe» físicamente es un patrón de esa sustancia. |
+| Formalismo TUEP | Hay una sola sustancia espacial en 3D. Todo lo que «existe» físicamente es un patrón de esa sustancia. |
 | Consenso experimental | La teoría cuántica de campos ya llena el «vacío» de campos. Michelson–Morley mató el éter arrastrable, no la pregunta de si hay medio. TUEP debe cuadrar con la isotropía de la velocidad de la luz (pruebas F1 y F6). |
 
 ## 4. En castellano primero

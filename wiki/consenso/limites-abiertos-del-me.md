@@ -23,7 +23,7 @@ El ME es extraordinariamente bueno en su dominio… y **calla** fuera de él. No
 - Materia oscura / energía oscura: fenomenología cosmológica; sin candidato ME obligatorio.
 - Masas y mezclas: parámetros libres; neutrinos añadidos a mano.
 - Jerarquía del Higgs, CP fuerte, bariogénesis completa: abiertos.
-- TUEP puede *aspirar* a unificar ontológicamente; hoy **no** resuelve estos puntos con números → [Comparación](../contraste/comparacion-espura-modelo-estandar.md), [12 · Limitaciones](../apartados/12-limitaciones-contraste.md).
+- TUEP puede *aspirar* a unificar ontológicamente; hoy **no** resuelve estos puntos con números → [Comparación](../contraste/comparacion-tuep-modelo-estandar.md), [12 · Limitaciones](../apartados/12-limitaciones-contraste.md).
 
 ## Dónde encaja
 
@@ -78,4 +78,4 @@ Cualquier teoría nueva (cuerdas, SUSY, LQG, TUEP, …) debe **reproducir** el M
 ## Referencias
 
 - PDG; informes de física de partículas y cosmología observacional.
-- [Qué dice hoy](modelo-estandar-hoy.md); [ME + gravedad](../contraste/modelo-estandar-gravedad.md); [Comparación TUEP ↔ ME](../contraste/comparacion-espura-modelo-estandar.md); [12 · Limitaciones](../apartados/12-limitaciones-contraste.md).
+- [Qué dice hoy](modelo-estandar-hoy.md); [ME + gravedad](../contraste/modelo-estandar-gravedad.md); [Comparación TUEP ↔ ME](../contraste/comparacion-tuep-modelo-estandar.md); [12 · Limitaciones](../apartados/12-limitaciones-contraste.md).

@@ -23,7 +23,7 @@ export const GPC = 1e9 * PC;
 export const DELTA_TAU = L_P / C;
 
 export const META = {
-  project: "Espura",
+  project: "TUEP",
   formalism: "TUEP",
   status: "hipótesis formalizada — no validación empírica",
   report: "v3.1",

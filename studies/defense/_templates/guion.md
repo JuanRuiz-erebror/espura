@@ -1,6 +1,6 @@
 # Guión de defensa — [TÍTULO]
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** [axioma / apartado]  
 **Duración orientativa:** 8–15 min  
@@ -22,7 +22,7 @@
 | Capa | Qué dice |
 |------|----------|
 | Intuición (p. ej. SpaXium) | … |
-| Formalismo TUEP (Espura) | … |
+| Formalismo TUEP | … |
 | Consenso experimental | … |
 
 ## 4. En castellano primero

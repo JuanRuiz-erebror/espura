@@ -1,6 +1,6 @@
 # Guión de defensa — Axioma V · Un salto por ciclo (origen de c)
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Axioma V  
 **Duración orientativa:** 8–12 min  

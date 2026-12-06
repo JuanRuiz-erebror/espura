@@ -115,4 +115,4 @@ $$
 
 ## Referencias
 
-- Informe v3 §1–2, §10–11; [Comparación TUEP ↔ Modelo Estándar](comparacion-espura-modelo-estandar.html); [07 · Unificación](07-unificacion-fuerzas.html); [08 · Gravedad](08-gravedad-subpresion.html); [Axioma VI](VI-tensor-sigma.html).
+- Informe v3 §1–2, §10–11; [Comparación TUEP ↔ Modelo Estándar](comparacion-tuep-modelo-estandar.html); [07 · Unificación](07-unificacion-fuerzas.html); [08 · Gravedad](08-gravedad-subpresion.html); [Axioma VI](VI-tensor-sigma.html).

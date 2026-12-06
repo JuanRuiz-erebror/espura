@@ -1,6 +1,6 @@
 # Guión de defensa — Apartado 03 · Dinámica de tensión
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 03  
 **Duración orientativa:** 10–15 min  
@@ -15,7 +15,7 @@ La malla no se mueve: lo que evoluciona es la tensión. Cada ciclo, cada celda m
 
 ## 2. Por qué importa (1–2 min)
 
-Es la regla de oro de las simulaciones Espura: vértices fijos; el campo pulsa.
+Es la regla de oro de las simulaciones TUEP: vértices fijos; el campo pulsa.
 
 ## 3. Tres capas (no confundir)
 

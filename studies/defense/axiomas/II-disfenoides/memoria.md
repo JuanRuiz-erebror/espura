@@ -1,11 +1,11 @@
 # Memoria técnica — Axioma II · Disfenoides rígidos
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Axioma II  
 **Pareja oral:** [`guion.md`](guion.md)  
 **Fuente canónica:** informe v3 §3–4  
-**Marca / formalismo:** Espura / TUEP
+**Marca / formalismo:** TUEP
 
 ---
 

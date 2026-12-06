@@ -1,13 +1,14 @@
 # Progress — TUEP / TUPS
 
 ## Qué funciona
+- [x] Informe general §16 + árbitro §8: criterios de victoria E1–E4 para comité (06/12/2026); PDFs regenerados + espejo `informe-tuep.pdf`
 - [x] SEO técnico web (06/12/2026): `robots.txt`, `sitemap.xml` (105 URLs + hreflang), OG/Twitter/canonical/JSON-LD landing+wiki+sims, `og-default.png`, headers Vercel — ranking Google no garantizado
 - [x] Repo `Projects/Espura` con git (carpeta histórica; identidad pública **sin marca-producto**)
 - [x] Memory bank completo
-- [x] Informe Científico General Espura/TUEP (`Informe_Cientifico_General_Espura_TUEP.*`; sin nº de versión; rev. 03/12/2026)
+- [x] Informe Científico General TUEP (`Informe_Cientifico_General_TUEP.*`; sin nº de versión; rev. 03/12/2026)
 - [x] Borradores v1/v2 en `reports/drafts/`
 - [x] Web pública TUEP/TUPS (investigación independiente) con recorrido didáctico (axiomas, cuantización, luz/gravedad)
-- [x] PDF servible en `web/public/informe-espura-tuep.pdf` (legacy `informe-tuep-v3.1.pdf`)
+- [x] PDF servible en `web/public/informe-tuep.pdf` (legacy `informe-tuep-v3.1.pdf`)
 - [x] Stubs de simulations/ y studies/
 - [x] README, AGENTS.md, WORKFLOW, .cursorrules
 - [x] Consola admin de simulaciones (`web/simulations/`)
@@ -24,7 +25,7 @@
 - [x] Átomo / ondas / gravedad / BN / MO / gwaves sobre la misma red
 - [x] Ilustraciones SVG en landing (`web/img/illustrations/`: ax-1…6, idea-1…4, q-discrete, eq-master)
 - [x] Tipografía base web 112.5%; axiomas I–VI redibujados (didáctica + tamaño)
-- [x] Wiki Espura (`wiki/` → `web/wiki/`, 30 HTML + PDF por entrada)
+- [x] Wiki TUEP (`wiki/` → `web/wiki/`, 30 HTML + PDF por entrada)
 - [x] Mini-demos wiki (mesh, tension, wave, gravity, knot)
 
 ## Fuente SpaXium
@@ -39,8 +40,8 @@
 - [x] Wiki física de contraste completa + sin «SpaXium vs TUEP»
 - [x] Pedagogía wiki completa: camino + «La idea simple» (axiomas/apartados ES+EN)
 - [x] Wiki voz ES+EN completa (90 MD): axiomas, 01–12, consenso/contraste/filosofía/SpaXium, índice/glosario — prosa natural, mirada llana; PureSpace + TUEP (ES) / TUPS (EN); HTML rebuild (04/12/2026)
-- [x] Wiki comparación exhaustiva Espura ↔ Modelo Estándar (ES+EN)
-- [x] Wiki correlación Espura ↔ Newton · Planck · Maxwell · Einstein (ES+EN)
+- [x] Wiki comparación exhaustiva TUEP ↔ Modelo Estándar (ES+EN)
+- [x] Wiki correlación TUEP ↔ Newton · Planck · Maxwell · Einstein (ES+EN)
 - [x] Wiki EM: Maxwell completo + modos TUEP + fenomenología cotidiana (ES+EN, HTML+PDF)
 - [x] Wiki: fórmulas largas sin scroll horizontal (columna + zoom KaTeX + ?v= cache-bust)
 - [x] Wiki sección **Modelo Estándar (consenso)** (3 páginas ES+EN); contraste = grupo 4
@@ -122,7 +123,7 @@
 
 ## Pendiente
 - [ ] Cablear Maxwell DEC al panal de disfenoides (hoy: lab cúbico/cadena)
-- [ ] Regenerar PDF `web/public/informe-espura-tuep.pdf` con §7.6
+- [x] Regenerar PDF `web/public/informe-tuep.pdf` (rev. 06/12/2026, §16 victoria; incluye §7.6 previo)
 - [x] Toque académico tipográfico (04/12/2026): Source Serif 4 + Sans 3; header/hero/CTAs dossier; wiki+panel tokens; cache-bust acad1
 - [x] Look sobrio oscuro académico (landing + wiki + sims; malla 2D conservada)
 - [x] Wiki ES: reescritura de claridad (idea simple / en una mirada / menos plantilla IA); HTML rebuild
@@ -130,7 +131,7 @@
 - [x] Copy pública sin PureSpace (search/sims/uni.t5/F1–F6 cota≠pred); PDFs wiki banner TUEP/TUPS
 - [x] Glosario complete + PDF `\ell`/𝒯 + one-pagers/firma sin PureSpace + §07–12 contraste + Lorentz post-P6 UI (04/12/2026)
 - [ ] Push + redeploy Vercel — commit local `f0c4ef2` listo; falta auth GitHub/SSH en este entorno
-- [ ] Propagar renombre de ficheros PDF legacy `Espura_*` / dominio si se pide (títulos ya TUEP/TUPS)
+- [x] Purge nombre Espura de textos/PDF/wiki (06/12/2026); pendiente opcional: carpeta disco, dominio Vercel, repo GitHub, email
 - [ ] Envío manual del pack outreach (gmail; no automatizar spam)
 - [ ] Ampliar informe (BN, materia oscura) si se pide
 - [ ] Demostración fina χ=0 / A_L / diccionario SME (trabajo post-P6)

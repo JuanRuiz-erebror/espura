@@ -28,7 +28,7 @@ This page is a **correlation map**. For each author we look at: what is **adopte
 
 ## Where it sits on the path
 
-After the core (axioms + sections) and next to the [TUPS ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html). Complements [mass–energy](masa-energia.html), [$c$ and relativity](velocidad-luz-relatividad.html), [Hertzian waves](04-ondas-hertzianas.html) and [gravity from underpressure](08-gravedad-subpresion.html). On the landing page, the same thread appears in the unification section (Newton → Maxwell → Planck → Einstein).
+After the core (axioms + sections) and next to the [TUPS ↔ Standard Model comparison](comparacion-tuep-modelo-estandar.html). Complements [mass–energy](masa-energia.html), [$c$ and relativity](velocidad-luz-relatividad.html), [Hertzian waves](04-ondas-hertzianas.html) and [gravity from underpressure](08-gravedad-subpresion.html). On the landing page, the same thread appears in the unification section (Newton → Maxwell → Planck → Einstein).
 
 ## Development
 
@@ -251,5 +251,5 @@ Detail: [06 · Master equation](06-ecuacion-maestra.html), [mass–energy](masa-
 ## References
 
 - Scientific report v3 / PDF v3.1 (§3, §6–7, §9–12).  
-- [TUPS ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html); [07 · Unification](07-unificacion-fuerzas.html); [12 · Limitations](12-limitaciones-contraste.html).  
+- [TUPS ↔ Standard Model comparison](comparacion-tuep-modelo-estandar.html); [07 · Unification](07-unificacion-fuerzas.html); [12 · Limitations](12-limitaciones-contraste.html).  
 - TUPS landing · “A possible unification theory” section (Newton–Maxwell–Planck–Einstein timeline).

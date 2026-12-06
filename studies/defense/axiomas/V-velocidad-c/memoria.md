@@ -1,11 +1,11 @@
 # Memoria técnica — Axioma V · Origen de c
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Axioma V  
 **Pareja oral:** [`guion.md`](guion.md)  
 **Fuente canónica:** informe v3 §3, §§6–7  
-**Marca / formalismo:** Espura / TUEP
+**Marca / formalismo:** TUEP
 
 ---
 

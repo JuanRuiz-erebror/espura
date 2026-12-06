@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |-------|--------|
-| Proyecto | **Espura** |
+| Proyecto | **TUEP** |
 | Formalismo | **TUEP** |
 | Estatus | **Hipótesis formalizada** — no validación empírica |
 | Fecha | 2026-12-01 |
@@ -106,7 +106,7 @@ Un término impar requiere romper la hipótesis 2, por ejemplo:
 - fase geométrica / quiralidad de empaquetado de disfenoides que sobreviva al promedio angular;
 - acoplos a un campo externo que fije un eje (entonces F1/F6 ya están en tensión).
 
-**Estado v1:** Espura **no** adopta la rama B como predicción. Queda como **hueco controlado**: si un cálculo geométrico fino del panal de Kuhn demostrara quiralidad residual no promediable, habría que publicar un coeficiente $\eta$ en
+**Estado v1:** TUEP **no** adopta la rama B como predicción. Queda como **hueco controlado**: si un cálculo geométrico fino del panal de Kuhn demostrara quiralidad residual no promediable, habría que publicar un coeficiente $\eta$ en
 
 $$
 \Delta t_{\mathrm{B}}\approx\eta\frac{D}{c}\frac{E}{E_P}
@@ -142,4 +142,4 @@ El término $\propto(k_x^{4}+k_y^{4}+k_z^{4})$ implica pequeña dependencia dire
 
 ---
 
-*Espura / TUEP · Dispersion_3D_red_disfenoides_v1 · hipótesis formalizada.*
+*TUEP · Dispersion_3D_red_disfenoides_v1 · hipótesis formalizada.*

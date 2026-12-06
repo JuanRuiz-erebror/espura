@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |-------|--------|
-| Proyecto | **Espura** / formalismo **TUEP** |
+| Proyecto | **TUEP** / formalismo **TUEP** |
 | Estatus | **Hipótesis formalizada** — no validación empírica |
 | Fecha | 2026-12-01 |
 | Prueba | F6 (marco de reposo / unidireccionalidad de $c$) |
@@ -172,4 +172,4 @@ Hasta (1)–(3), P6 es **hipótesis de emergencia**, no teorema.
 
 ---
 
-*Espura / TUEP · F6_Lorentz_quiralidad_v1 · hipótesis formalizada.*
+*TUEP · F6_Lorentz_quiralidad_v1 · hipótesis formalizada.*

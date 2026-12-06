@@ -1,6 +1,6 @@
 # Guión de defensa — Axioma III · Sin tiempo dimensional
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Axioma III  
 **Duración orientativa:** 8–12 min  

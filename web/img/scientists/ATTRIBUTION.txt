@@ -1,4 +1,4 @@
-Public-domain / CC portraits (Wikimedia Commons), cropped for Espura web UI:
+Public-domain / CC portraits (Wikimedia Commons), cropped for TUEP web UI:
 - newton.jpg — Godfrey Kneller, Isaac Newton (1689)
 - maxwell.jpg — James Clerk Maxwell gravure (Fergus of Greenock)
 - planck.jpg — Max Planck, Nobel portrait 1918 (AB Lagrelius & Westphal / Les Prix Nobel)

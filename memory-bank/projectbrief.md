@@ -25,7 +25,7 @@ Gestionar en un solo repositorio:
 - Formalización hipotética y material educativo/visual.
 - Criterios de falsabilidad explícitos.
 - **No** presentar TUEP/TUPS como teoría empíricamente cerrada.
-- Identidad: solo formalismo TUEP/TUPS; carpeta histórica aún `Espura`; SpaXium solo como fuente citada.
+- Identidad: solo formalismo TUEP/TUPS; carpeta histórica aún `TUEP`; SpaXium solo como fuente citada.
 
 ## Éxito medible
 - Estructura de proyecto usable por el agente y por el autor.

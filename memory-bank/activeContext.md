@@ -8,7 +8,7 @@ Lab numérico **G_eff** (`runGeffLab`): nudo subpresión → Laplace grafo (sin 
 - Identidad pública: **sin marca** · solo formalismo **TUEP** (ES) / **TUPS**/EN
 - Ladrillo = disfenoides tetragonal
 - SpaXium / Mágnum Astron = fuentes citadas, no marca
-- Informe canónico: **Informe Científico General** (`reports/scientific/Informe_Cientifico_General_Espura_TUEP.*`; PDF público `web/public/informe-espura-tuep.pdf`; rev. 03/12/2026)
+- Informe canónico: **Informe Científico General** (`reports/scientific/Informe_Cientifico_General_TUEP.*`; PDF público `web/public/informe-tuep.pdf`; rev. 06/12/2026, §16 victoria)
 - **Dos capas de sim:** (1) `web/simulations/` + Three.js / `fieldMesh.js` = didáctica; (2) `simulations/tuep-kernel/` = fórmulas + tests Node (no validación empírica)
 - **Una sola malla** en consola (`worldMesh.js` + `lattice.js`): InstancedMesh BCC esférico; ẋ_v=0
 - Campo = uniforms/shader (`FieldMode`); dinamicas solo tensión/distensión
@@ -18,6 +18,8 @@ Lab numérico **G_eff** (`runGeffLab`): nudo subpresión → Laplace grafo (sin 
 - **Honestidad ondas:** PARCIAL = Eq.7 exacta en params; dibujo = campo continuo, no σ por cara
 
 ## Reciente
+- **Purge marca Espura (06/12/2026):** copy/reports/wiki/PDFs/outreach → TUEP/TUPS; `Informe_Cientifico_General_TUEP.*`; `informe-tuep.pdf`; `comparacion-tuep-…`. Quedan solo rutas técnicas (carpeta, vercel.app, email/GitHub).
+- **Informe §16 criterios de victoria (06/12/2026):** E1–E4; árbitro §8; PDFs regenerados (`Informe_Cientifico_General_TUEP.pdf`, espejo `web/public/informe-tuep.pdf`).
 - **SEO técnico (06/12/2026):** `robots.txt`, `sitemap.xml` (+ builder), OG/Twitter/canonical/hreflang/JSON-LD en landing+wiki+sims, `og-default.png`, `?lang=en` en i18n, headers Vercel. No garantiza ranking #1.
 - **Ficha filosofía «Sentido humano» (06/12/2026):** ES+EN `sentido-humano` (fondo/figura); índice + glosario.
 - **Ficha filosofía «¿Por qué existe el Espacio?» (06/12/2026):** ES+EN `por-que-el-espacio` (+ § «siempre»); FAQ q3; rebuild wiki.
@@ -44,16 +46,16 @@ Lab numérico **G_eff** (`runGeffLab`): nudo subpresión → Laplace grafo (sin 
 - **Sims fidelidad trenes EXACTO (04/12/2026):** travel/radial/stand usan leapfrog cara–cara (`injectWaveTrain` / Gaussian / `injectStandingWave`); sello EXACTO; coil = METÁFORA GPU. Átomo ψ multipunto; AH α en tick; Cascada Planck+bosque; título consola TUEP.
 - **Cierre huecos web/wiki/sims (04/12/2026):** PureSpace residual (search/sims title/uni.t5); glosario fuera de stub ES+EN; F1–F6 cota vs predicción; PDF banner TUEP/TUPS; wiki rebuild.
 - **Toque académico web (04/12/2026):** Source Serif 4 (display/brand) + Source Sans 3 (cuerpo); Outfit retirado del chrome; acento cian-slate primario / ámbar solo CTA·disfenoides; hero/header más quietos (onda atenuada, sin top-line-drift); CTAs menos pill; wiki rebuild + `?v=acad1` / hash CSS.
-- **Sin marca-producto (04/12/2026):** PureSpace retirado de hero/nav/i18n/wiki/outreach; lead = TUEP/TUPS + «investigación independiente». Repo/GitHub/carpeta pueden seguir `espura`.
+- **Sin marca-producto (04/12/2026):** PureSpace retirado de hero/nav/i18n/wiki/outreach; lead = TUEP/TUPS + «investigación independiente». URL/host/carpeta pueden seguir rutas históricas `tuep` hasta renombrar.
 - **Ilustraciones wiki pase amplio (04/12/2026):** auditoría de densidad; huecos en filosofía/consenso/contraste/SpaXium cubiertos (nuevos: `eq-me-vs-tuep`, `eq-me-open`, `eq-ether-vs-substance`, `eq-determinism-layers`, `eq-lorentz-layers`, `eq-three-registers`, `eq-presente-film` + reuso). Rebuild 90 páginas. Índice/glosario siguen sin figs (no hace falta).
 - **Ilustraciones contraste LQG/CDT (04/12/2026):** ficha `tetraedros-gravedad-cuantica` ES+EN con 4 esquemas nuevos (`eq-tetra-compare`, `eq-lqg-spinnet`, `eq-regge-cdt`, `eq-crystal-lorentz`) + espectro área; wiki rebuild; figs más anchas (`max-width: 36rem`).
 - **Pase anti-gurú copy (04/12/2026):** hero/meta/candidato/estatus ES+EN → hipótesis de trabajo + examen crítico (sin «mejor candidato» ni «teoría de unificación» en lead); one-pagers PureSpace/TUEP·TUPS; firma+emails PureSpace; borradores outbox regenerados. Física intacta. **No enviar** hasta OK humano.
 - **Ilustraciones ámbar (04/12/2026):** en `web/img/illustrations/` + `web/wiki/img/` restaurado acento `#d4a35a` (antes slate `#8aa4b5` del pase sobrio); cian estructural `#7eb6c9` conservado. CSS `--accent` sigue `#c4a06a`.
-- **Wiki voz ES+EN completa (04/12/2026):** 90 MD (45 ES + 45 EN) reescritos — prosa más natural, mirada llana, menos fórmulas tempranas; PureSpace + TUEP (ES) / TUPS (EN); sin Espura en cuerpo EN; HTML regenerado (90 páginas).
+- **Wiki voz ES+EN completa (04/12/2026):** 90 MD (45 ES + 45 EN) reescritos — prosa más natural, mirada llana, menos fórmulas tempranas; PureSpace + TUEP (ES) / TUPS (EN); sin TUEP en cuerpo EN; HTML regenerado (90 páginas).
 - **Wiki voz EN lotes:** axiomas+índice+glosario; apartados 01–12; consenso/contraste/filosofía/SpaXium.
 - **Wiki voz ES:** misma barra (`I-sustancialidad`); fix listas HTML en `lib_md.py`.
 - **Look sobrio (04/12/2026):** tokens slate-cyan (`#8aa4b5` / `#6f93a6`); sin Turret/ámbar litúrgico; tet estático; onda título fría; wiki+panel alineados; SVGs de acento actualizados.
-- **Rebrand PureSpace (04/12/2026):** web hero/header/i18n/FAQ; ES=TUEP, EN=TUPS; PDFs/wiki legacy aún pueden decir Espura.
+- **Rebrand PureSpace (04/12/2026):** web hero/header/i18n/FAQ; ES=TUEP, EN=TUPS; PDFs/wiki legacy aún pueden decir TUEP.
 - **Informe Científico General** (sin v3.1): §6.5 mecánica, §7.5 dualidad/rejilla, §8.5 orbital/carga, §12.1 Lorentz, §16 P₀≠QFT; PDF regenerado.
 - **Buscador global:** header (`site-search.js` + `search-index.json`) en web/wiki/sims; dropdown → wiki, FAQ, secciones, sims.
 - **FAQ q34:** rejilla/doble rendija = onda, no «solo onda»; dualidad MQ; TUEP relee tren (wiki 04).

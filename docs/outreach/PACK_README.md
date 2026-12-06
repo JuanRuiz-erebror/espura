@@ -16,8 +16,8 @@ Código: **https://github.com/JuanRuiz-erebror/espura**
 ## Mail 1 — primera toma
 
 **Adjuntar (elige uno):**
-- EN: `web/public/outreach/Espura_TUEP_one_pager_en.pdf`
-- ES: `web/public/outreach/Espura_TUEP_one_pager_es.pdf`
+- EN: `web/public/outreach/TUEP_one_pager_en.pdf`
+- ES: `web/public/outreach/TUEP_one_pager_es.pdf`
 
 **Enlazar siempre:**
 - https://espura.vercel.app/
@@ -37,7 +37,7 @@ Adjuntar o enlazar:
 
 ## Mail 3 — profundidad
 
-- Informe científico general: https://espura.vercel.app/public/informe-espura-tuep.pdf
+- Informe científico general: https://espura.vercel.app/public/informe-tuep.pdf
 - F3 / F5 / F6 / dispersión 3D bajo `public/reports/`
 
 ## Fuentes editables

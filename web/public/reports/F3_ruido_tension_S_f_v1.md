@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |-------|--------|
-| Proyecto | **Espura** / formalismo **TUEP** |
+| Proyecto | **TUEP** / formalismo **TUEP** |
 | Estatus | **Hipótesis formalizada** — no validación empírica |
 | Fecha | 2026-12-01 |
 | Prueba | F3 (Holometer / ruido de «pixelación») |
@@ -93,4 +93,4 @@ La misma centrosimetría que impide LIV lineal (nota dispersión 3D) hace que el
 - **Ahora:** P4 (nula posicional) + P4b (cota $S_L$ irrisoria a kHz).  
 - **Honestidad:** no se reclama que Holometer «apoye» TUEP; solo que TUEP no afirmaba lo excluido, y que el canal de tensión queda acotado por debajo de lo medible hoy.
 
-*Espura / TUEP · F3_ruido_tension_S_f_v1 · hipótesis formalizada.*
+*TUEP · F3_ruido_tension_S_f_v1 · hipótesis formalizada.*

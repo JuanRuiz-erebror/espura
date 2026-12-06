@@ -1,6 +1,6 @@
 # Guión de defensa — Apartado 04 · Ondas hertzianas (luz)
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 04  
 **Duración orientativa:** 10–15 min  

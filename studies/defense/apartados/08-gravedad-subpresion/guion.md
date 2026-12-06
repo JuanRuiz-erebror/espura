@@ -1,6 +1,6 @@
 # Guión de defensa — Apartado 08 · Gravedad por subpresión
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 08  
 **Duración orientativa:** 10–15 min  

@@ -1,7 +1,7 @@
-# Espura / TUEP — One-pager (ES)
+# TUEP — One-pager (ES)
 
 **Estatus:** Hipótesis formalizada · **no** teoría empíricamente validada  
-**Proyecto:** Espura · **Formalismo:** TUEP (Teoría Unificada del Espacio Puro)  
+**Proyecto:** investigación independiente · **Formalismo:** TUEP (Teoría Unificada del Espacio Puro)  
 **Investigación independiente** · espura.tuep@gmail.com · https://espura.vercel.app/  
 **Código:** https://github.com/JuanRuiz-erebror/espura
 

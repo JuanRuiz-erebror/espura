@@ -1158,7 +1158,7 @@ export function createFalsifyPanel(root) {
     mountBody(true);
   }
 
-  window.addEventListener("espura:lang", relang);
+  window.addEventListener("tuep:lang", relang);
   window.addEventListener("resize", () => {
     if (visible) {
       meshView?.resize?.();

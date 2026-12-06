@@ -6,7 +6,7 @@ Uso:
 
 Salida:
   studies/defense/pdf/piezas/…/*.pdf
-  studies/defense/pdf/Espura_TUEP_Bateria_Defensa_completa.pdf
+  studies/defense/pdf/TUEP_Bateria_Defensa_completa.pdf
 """
 
 from __future__ import annotations
@@ -20,13 +20,13 @@ from fpdf import FPDF
 ROOT = Path(__file__).resolve().parent
 PDF_ROOT = ROOT / "pdf"
 PIEZAS = PDF_ROOT / "piezas"
-COMBINED = PDF_ROOT / "Espura_TUEP_Bateria_Defensa_completa.pdf"
+COMBINED = PDF_ROOT / "TUEP_Bateria_Defensa_completa.pdf"
 
 FONT_REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
 
-BANNER = "Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica."
+BANNER = "Estatus: hipótesis formalizada (TUEP). No constituye validación empírica."
 
 ORDER = [
     "axiomas/I-sustancialidad",
@@ -99,7 +99,7 @@ class DefensePDF(FPDF):
         self.set_y(-12)
         self.set_font("Body", "", 8)
         self.set_text_color(110, 120, 130)
-        self.cell(0, 8, f"Espura / TUEP · defensa · {self.page_no()}", align="C")
+        self.cell(0, 8, f"TUEP · defensa · {self.page_no()}", align="C")
 
     def header_banner(self):
         self.set_font("Body", "", 8)
@@ -282,7 +282,7 @@ def write_combined(sources: list[tuple[str, Path]]) -> Path:
     pdf.header_banner()
     pdf.ln(20)
     pdf.set_font("Body", "B", 22)
-    pdf.multi_cell(0, 10, "Espura / TUEP", align="C")
+    pdf.multi_cell(0, 10, "TUEP", align="C")
     pdf.ln(4)
     pdf.set_font("Body", "B", 14)
     pdf.multi_cell(0, 7, "Batería de estudios de defensa", align="C")

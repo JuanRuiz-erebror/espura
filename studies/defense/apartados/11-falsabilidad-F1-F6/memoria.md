@@ -1,11 +1,11 @@
 # Memoria técnica — Apartado 11 · Falsabilidad F1–F6
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 11  
 **Pareja oral:** [`guion.md`](guion.md)  
 **Fuente canónica:** informe v3 §14  
-**Marca / formalismo:** Espura / TUEP
+**Marca / formalismo:** TUEP
 
 ---
 

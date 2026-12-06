@@ -1,8 +1,8 @@
-# Informe breve para árbitro — Espura / TUEP (v1)
+# Informe breve para árbitro — TUEP (v1)
 
 | | |
 |--|--|
-| **Proyecto** | Espura |
+| **Proyecto** | TUEP |
 | **Formalismo** | TUEP — Teoría Unificada del Espacio Puro |
 | **Estatus** | Hipótesis formalizada · **no** teoría validada |
 | **Documento** | Resumen auditable (~15 pp equivalentes) |
@@ -19,7 +19,7 @@
 
 ## 1. Resumen ejecutivo (1 página)
 
-Espura formaliza una hipótesis: el universo es **una sola sustancia espacial** cuantizada en **disfenoides tetragonales** rígidos (vértices fijos). La dinámica es solo **tensión (+) / distensión (−)** en caras y aristas. El tiempo no es dimensión física: hay un Presente Global indexado por $\tau\in\mathbb{N}$. La velocidad de la luz es el salto máximo de una celda por ciclo, $c\equiv\ell_P/\Delta\tau$. Masa y energía se condensan en $E=\mathcal{T}\,c^{2}$.
+TUEP formaliza una hipótesis: el universo es **una sola sustancia espacial** cuantizada en **disfenoides tetragonales** rígidos (vértices fijos). La dinámica es solo **tensión (+) / distensión (−)** en caras y aristas. El tiempo no es dimensión física: hay un Presente Global indexado por $\tau\in\mathbb{N}$. La velocidad de la luz es el salto máximo de una celda por ciclo, $c\equiv\ell_P/\Delta\tau$. Masa y energía se condensan en $E=\mathcal{T}\,c^{2}$.
 
 Las cuatro interacciones se leen como **regímenes** de un mismo tensor $\sigma_{ij}$ (presión + cizalladura $h_{+},h_{\times}$ + modos dipolares). SpaXium / Mágnum Astron se citan como **inspiración**, no como marca ni aval.
 
@@ -144,25 +144,36 @@ Detalle numérico: `Predicciones_diferenciales_TUEP_v1.md` y `web/simulations/js
 
 ---
 
-## 8. Preguntas concretas al árbitro
+## 8. Criterios de victoria (resumen; detalle en informe general §16)
 
-1. ¿Es P1–P3 un mínimo aceptable de «predicción diferencial», o exige usted al menos un observable donde TUEP y el consenso **difieran dentro del alcance experimental próximo**?
-2. ¿Considera la rama emergente de F1 (P3) una hipótesis legítima, o un ajuste verbal hasta el cálculo 3D?
-3. ¿Priorizar siguiente entregable: (A) dispersión 3D, (B) $S(f)$ F3, (C) número BMV F5, (D) demostración de Lorentz efectivo?
+| Código | Exigencia de entrada | ¿Factible? | Estado |
+|--------|----------------------|------------|--------|
+| E1 | $A_L$/$\chi$ + mapa SME | Cálculo de red: sí | Parcial (lema sí; número no) |
+| E2 | Continuo → SR + EH (o desvío medible) | Programa: sí; cerrado: no | Abierto |
+| E3 | Predicción diferencial **alcanzable** (TUEP ≠ consenso en ventana real) | Definible; P1–P3 aún no discriminan | Débil |
+| E4 | Note con revisión externa | Editorial: sí | Pendiente |
+
+Victoria empírica = al menos un observable $\mathcal{O}$ donde TUEP diga $X$, el consenso diga otra cosa, y salga $X$. Cosmología CMB / espectro de potencias: frente abierto (§6 de este breve). Lista completa y exclusiones: **Informe general §16** (rev. 06/12/2026).
+
+## 9. Preguntas concretas al árbitro
+
+1. ¿Es P1–P3 un mínimo aceptable de «predicción diferencial», o exige usted al menos un observable donde TUEP y el consenso **difieran dentro del alcance experimental próximo** (E3)?
+2. ¿Considera la rama emergente de F1 (P3) una hipótesis legítima, o un ajuste verbal hasta el cálculo 3D de $A_L$ (E1)?
+3. ¿Priorizar siguiente entregable: (A) E1 dispersión/$A_L$/SME, (B) $S(f)$ F3, (C) número BMV F5, (D) hito E2 Lorentz→EH, (E) note E4?
 
 ---
 
-## 9. Recomendación de uso
+## 10. Recomendación de uso
 
 | Audiencia | Documento |
 |-----------|-----------|
 | Árbitro / comité corto | **Este breve** + predicciones v1 |
 | Profundización | Informe v3.1 |
-| Didáctica | Wiki Espura + consola |
+| Didáctica | Wiki TUEP + consola |
 | Código | GitHub `JuanRuiz-erebror/espura` |
 
 **Frase de cierre.** Si el universo fuera solo Espacio rígido en disfenoides que se tensionan y distensionan, estas ecuaciones dicen cómo podrían emerger luz, materia y gravedad — y P1–P3 + F1–F6 dicen cómo se caería esa idea. Hoy no está demostrada; está **expuesta**.
 
 ---
 
-*Espura / TUEP · Informe_arbitro_TUEP_breve_v1 · hipótesis formalizada.*
+*TUEP · Informe_arbitro_TUEP_breve_v1 · hipótesis formalizada.*

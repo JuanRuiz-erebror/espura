@@ -5,7 +5,7 @@ Dry-run (solo lista qué se enviaría):
   python3 docs/outreach/automation/scripts/send_campaign.py
 
 Enviar de verdad (Gmail SMTP + App Password):
-  1. Copia .env.example → .env y rellena ESPURA_SMTP_*
+  1. Copia .env.example → .env y rellena TUEP_SMTP_*
   2. Marca approved=true en contacts.json
   3. python3 docs/outreach/automation/scripts/prepare_campaign.py --only-approved
   4. python3 docs/outreach/automation/scripts/send_campaign.py --send --i-confirm-send
@@ -121,7 +121,7 @@ def build_message(d: dict, from_email: str, from_name: str) -> EmailMessage:
     plain = d["body"]
     msg.set_content(plain)
 
-    sig_html_path = AUTO / os.environ.get("ESPURA_SIGNATURE_HTML", "templates/signature.html")
+    sig_html_path = AUTO / os.environ.get("TUEP_SIGNATURE_HTML", "templates/signature.html")
     sig_html = sig_html_path.read_text(encoding="utf-8") if sig_html_path.exists() else None
 
     # Icono inline (CID) para que se vea sin depender de Vercel
@@ -129,7 +129,7 @@ def build_message(d: dict, from_email: str, from_name: str) -> EmailMessage:
     if sig_html and icon_path.exists():
         sig_html = sig_html.replace(
             "https://espura.vercel.app/public/outreach/disphenoid-icon.png",
-            "cid:espura-disphenoid",
+            "cid:tuep-disphenoid",
         )
 
     msg.add_alternative(body_to_html(plain, sig_html), subtype="html")
@@ -140,7 +140,7 @@ def build_message(d: dict, from_email: str, from_name: str) -> EmailMessage:
                 icon_path.read_bytes(),
                 maintype="image",
                 subtype="png",
-                cid="espura-disphenoid",
+                cid="tuep-disphenoid",
             )
 
     attach = d.get("attachment", "")
@@ -202,16 +202,16 @@ def main() -> None:
         print("  4) python3 .../send_campaign.py --send --i-confirm-send")
         return
 
-    from_email = os.environ.get("ESPURA_SMTP_USER") or os.environ.get("ESPURA_FROM_EMAIL")
-    from_pass = os.environ.get("ESPURA_SMTP_PASS")
-    from_name = os.environ.get("ESPURA_FROM_NAME", "Espura / TUEP")
-    host = os.environ.get("ESPURA_SMTP_HOST", "smtp.gmail.com")
-    port = int(os.environ.get("ESPURA_SMTP_PORT", "587"))
+    from_email = os.environ.get("TUEP_SMTP_USER") or os.environ.get("TUEP_FROM_EMAIL")
+    from_pass = os.environ.get("TUEP_SMTP_PASS")
+    from_name = os.environ.get("TUEP_FROM_NAME", "TUEP")
+    host = os.environ.get("TUEP_SMTP_HOST", "smtp.gmail.com")
+    port = int(os.environ.get("TUEP_SMTP_PORT", "587"))
     if not from_email or not from_pass:
-        raise SystemExit("Faltan ESPURA_SMTP_USER / ESPURA_SMTP_PASS en .env")
+        raise SystemExit("Faltan TUEP_SMTP_USER / TUEP_SMTP_PASS en .env")
     if "PEGAR_AQUI" in from_pass or from_pass.startswith("xxxx"):
         raise SystemExit(
-            "ESPURA_SMTP_PASS sigue siendo placeholder.\n"
+            "TUEP_SMTP_PASS sigue siendo placeholder.\n"
             "Crea un App Password en https://myaccount.google.com/apppasswords\n"
             "y pégalo en docs/outreach/automation/.env"
         )

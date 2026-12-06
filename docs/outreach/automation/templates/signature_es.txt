@@ -4,4 +4,4 @@ Investigación independiente · hipótesis formalizada (no teoría validada)
 espura.tuep@gmail.com
 https://espura.vercel.app/
 https://github.com/JuanRuiz-erebror/espura
-One-pager: https://espura.vercel.app/public/outreach/Espura_TUEP_one_pager_es.pdf
+One-pager: https://espura.vercel.app/public/outreach/TUEP_one_pager_es.pdf

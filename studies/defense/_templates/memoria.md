@@ -1,11 +1,11 @@
 # Memoria técnica — [TÍTULO]
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** [axioma / apartado]  
 **Pareja oral:** [`guion.md`](guion.md)  
 **Fuente canónica:** informe científico v3 §§…  
-**Marca / formalismo:** Espura / TUEP
+**Marca / formalismo:** TUEP
 
 ---
 
@@ -54,4 +54,4 @@
 
 ## 9. Referencias
 
-- Informe Espura / TUEP v3, §…
+- Informe TUEP v3, §…

@@ -1,11 +1,11 @@
 # Memoria técnica — Apartado 04 · Ondas hertzianas
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 04  
 **Pareja oral:** [`guion.md`](guion.md)  
 **Fuente canónica:** informe v3 §7  
-**Marca / formalismo:** Espura / TUEP
+**Marca / formalismo:** TUEP
 
 ---
 

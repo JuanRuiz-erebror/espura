@@ -12,7 +12,7 @@ Flujo seguro por defecto: **siempre dry-run**. No se manda nada sin `--send --i-
 | `scripts/send_campaign.py` | Dry-run / envío SMTP |
 | `.env.example` | Credenciales Gmail (copiar a `.env`) |
 
-One-pagers: `web/public/outreach/Espura_TUEP_one_pager_{en,es}.pdf`
+One-pagers: `web/public/outreach/TUEP_one_pager_{en,es}.pdf`
 
 ## Firma
 
@@ -26,7 +26,7 @@ Ya existe `docs/outreach/automation/.env` (gitignored). Solo falta el **App Pass
 1. https://myaccount.google.com/ con `espura.tuep@gmail.com`
 2. 2FA activo
 3. https://myaccount.google.com/apppasswords → crear clave
-4. Pegar en `ESPURA_SMTP_PASS=....`
+4. Pegar en `TUEP_SMTP_PASS=....`
 
 ## Paso a paso
 

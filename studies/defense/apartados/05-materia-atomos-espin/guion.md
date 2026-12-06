@@ -1,6 +1,6 @@
 # Guión de defensa — Apartado 05 · Materia, átomos y espín
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 05  
 **Duración orientativa:** 10–15 min  

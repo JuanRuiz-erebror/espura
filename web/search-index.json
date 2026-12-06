@@ -3222,7 +3222,7 @@
       "title": "Comparación TUEP ↔ Modelo Estándar",
       "kind": "wiki",
       "group": "Wiki · Contraste",
-      "href": "wiki/pages/comparacion-espura-modelo-estandar.html",
+      "href": "wiki/pages/comparacion-tuep-modelo-estandar.html",
       "keywords": [
         "campos",
         "cmp",
@@ -3238,7 +3238,6 @@
         "el",
         "es",
         "espacio",
-        "espura",
         "estandar",
         "fuerzas",
         "gravedad",
@@ -7376,7 +7375,7 @@
       "title": "TUPS ↔ Standard Model comparison",
       "kind": "wiki",
       "group": "Wiki · Contrast",
-      "href": "wiki/en/pages/comparacion-espura-modelo-estandar.html",
+      "href": "wiki/en/pages/comparacion-tuep-modelo-estandar.html",
       "keywords": [
         "cmp",
         "comparacion",
@@ -7386,7 +7385,6 @@
         "distension",
         "does",
         "dynamics",
-        "espura",
         "estandar",
         "field",
         "forces",
@@ -7411,6 +7409,7 @@
         "the",
         "theory",
         "three",
+        "tuep",
         "tups"
       ]
     },

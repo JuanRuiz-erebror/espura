@@ -6,9 +6,9 @@ Uso:
 
 Salida:
   web/wiki/pdf/<slug>.pdf
-  web/wiki/pdf/Espura_TUEP_Wiki_completa.pdf
+  web/wiki/pdf/TUEP_Wiki_completa.pdf
   web/wiki/pdf/en/<slug>.pdf
-  web/wiki/pdf/en/Espura_TUEP_Wiki_completa.pdf
+  web/wiki/pdf/en/TUEP_Wiki_completa.pdf
 
 Requisitos: fpdf2, matplotlib (fórmulas), ImageMagick `convert` (figuras SVG→PNG).
 """
@@ -43,7 +43,7 @@ FONT_ITAL = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Oblique.ttf"
 
 BANNER = "Estatus: hipótesis formalizada (TUEP / TUPS). No constituye validación empírica."
 
-COMBINED_NAME = "Espura_TUEP_Wiki_completa.pdf"
+COMBINED_NAME = "TUEP_Wiki_completa.pdf"
 
 
 def _png_size(path: Path) -> tuple[int, int]:
@@ -125,7 +125,7 @@ def extract_display_math(buf_lines: list[str]) -> str:
 
 
 _IMG_OK = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
-_FIG_CACHE = Path(tempfile.gettempdir()) / "espura-wiki-figs"
+_FIG_CACHE = Path(tempfile.gettempdir()) / "tuep-wiki-figs"
 _FIG_CACHE.mkdir(parents=True, exist_ok=True)
 
 
@@ -159,7 +159,7 @@ def rasterize_for_pdf(path: Path, dpi: int = 180) -> Path | None:
     out = _FIG_CACHE / f"{key}.png"
     if out.exists() and out.stat().st_size > 0:
         return out
-    # ImageMagick (disponible en el entorno Espura)
+    # ImageMagick (disponible en el entorno TUEP)
     try:
         r = subprocess.run(
             ["convert", "-density", str(dpi), "-background", "white", str(path), str(out)],

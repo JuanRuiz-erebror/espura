@@ -97,7 +97,7 @@ export function buildCascadeBlenderPayload(cw, opts = {}) {
 
   return {
     meta: {
-      project: "Espura",
+      project: "TUEP",
       formalismo: "TUEP",
       title: "Visión Global",
       status: "hipotético / didáctico",
@@ -143,7 +143,7 @@ export function buildCascadeBlenderPayload(cw, opts = {}) {
   };
 }
 
-export function downloadJson(payload, filename = "espura-vision-global-blender.json") {
+export function downloadJson(payload, filename = "tuep-vision-global-blender.json") {
   const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
@@ -165,7 +165,7 @@ export function downloadJson(payload, filename = "espura-vision-global-blender.j
  */
 export function buildProxyScene(cw, payload) {
   const root = new THREE.Group();
-  root.name = "EspuraVisionGlobalProxies";
+  root.name = "TuepVisionGlobalProxies";
 
   const em = payload.anchors.find((a) => a.id === "planet") ?? payload.anchors.find((a) => a.id === "moonbound");
   const logEm = em?.log10_m ?? Math.log10(1.4e7);
@@ -221,7 +221,7 @@ export function buildProxyScene(cw, payload) {
  * @param {THREE.Object3D} root
  * @param {string} [filename]
  */
-export function downloadGltf(root, filename = "espura-vision-global-proxies.glb") {
+export function downloadGltf(root, filename = "tuep-vision-global-proxies.glb") {
   return new Promise((resolve, reject) => {
     const exporter = new GLTFExporter();
     exporter.parse(

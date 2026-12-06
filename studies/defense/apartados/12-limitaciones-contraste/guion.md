@@ -1,6 +1,6 @@
 # Guión de defensa — Apartado 12 · Limitaciones y contraste
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 12  
 **Duración orientativa:** 10–15 min  

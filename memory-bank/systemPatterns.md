@@ -1,8 +1,8 @@
-# System Patterns — TUEP / TUPS (carpeta histórica Espura)
+# System Patterns — TUEP / TUPS (carpeta histórica TUEP)
 
 ## Arquitectura del repositorio
 ```
-Espura/
+TUEP/
   memory-bank/     # contexto persistente del agente
   reports/         # informes formales (scientific/, drafts/)
   simulations/     # demos y motores numéricos
@@ -16,7 +16,7 @@ Espura/
 ## Wiki
 - Fuente editable: `wiki/**/*.md` + `wiki/_meta.yaml`
 - Build: `python3 wiki/build_wiki.py` → `web/wiki/pages/` + índice
-- PDF: `python3 wiki/build_pdfs.py` → `web/wiki/pdf/<slug>.pdf` + `Espura_TUEP_Wiki_completa.pdf` (fórmulas vía mathtext)
+- PDF: `python3 wiki/build_pdfs.py` → `web/wiki/pdf/<slug>.pdf` + `TUEP_Wiki_completa.pdf` (fórmulas vía mathtext)
 - Una URL por apartado; KaTeX + demos opcionales; estatus hipotético obligatorio
 
 ## Patrones de contenido

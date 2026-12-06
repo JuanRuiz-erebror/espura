@@ -18,7 +18,7 @@ python3 -m pip install --user --break-system-packages fpdf2 matplotlib
 # ImageMagick: convert (apt: imagemagick)
 ```
 
-Salida: `web/wiki/pdf/<slug>.pdf` (cada apartado) y `web/wiki/pdf/Espura_TUEP_Wiki_completa.pdf` (wiki entera; también en `pdf/en/`).
+Salida: `web/wiki/pdf/<slug>.pdf` (cada apartado) y `web/wiki/pdf/TUEP_Wiki_completa.pdf` (wiki entera; también en `pdf/en/`).
 
 ## Editar
 

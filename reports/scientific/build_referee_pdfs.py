@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""PDF tipográfico del paquete árbitro Espura / TUEP (fpdf2 + mathtext).
+"""PDF tipográfico del paquete árbitro TUEP (fpdf2 + mathtext).
 
 Uso (desde la raíz del repo):
   python3 reports/scientific/build_referee_pdfs.py
@@ -25,7 +25,7 @@ OUT_WEB = REPO / "web" / "public" / "reports"
 WIKI = REPO / "wiki"
 
 sys.path.insert(0, str(WIKI))
-os.environ.setdefault("MPLCONFIGDIR", str(Path(tempfile.gettempdir()) / "espura-mpl"))
+os.environ.setdefault("MPLCONFIGDIR", str(Path(tempfile.gettempdir()) / "tuep-mpl"))
 Path(os.environ["MPLCONFIGDIR"]).mkdir(parents=True, exist_ok=True)
 
 from lib_math_pdf import render_display_png, replace_inline_math  # noqa: E402
@@ -35,9 +35,10 @@ FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_ITAL = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Oblique.ttf"
 FONT_MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
 
-BANNER = "Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica."
+BANNER = "Estatus: hipótesis formalizada (TUEP). No constituye validación empírica."
 
 DOCS = [
+    "Informe_Cientifico_General_TUEP.md",
     "Informe_arbitro_TUEP_breve_v1.md",
     "Predicciones_diferenciales_TUEP_v1.md",
     "Dispersion_3D_red_disfenoides_v1.md",

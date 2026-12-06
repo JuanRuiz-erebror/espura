@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "name": "TUEP / TUPS",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.git": true
+    }
+  }
+}

@@ -16,7 +16,7 @@ _CACHE_DIR: Path | None = None
 def _cache_dir() -> Path:
     global _CACHE_DIR
     if _CACHE_DIR is None:
-        base = Path(tempfile.gettempdir()) / "espura-wiki-math"
+        base = Path(tempfile.gettempdir()) / "tuep-wiki-math"
         base.mkdir(parents=True, exist_ok=True)
         os.environ.setdefault("MPLCONFIGDIR", str(base / "mplconfig"))
         (base / "mplconfig").mkdir(exist_ok=True)

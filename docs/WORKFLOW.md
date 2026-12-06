@@ -1,4 +1,4 @@
-# Flujo de trabajo Espura
+# Flujo de trabajo TUEP
 
 ## Informes
 1. Editar fuente en `reports/scientific/*.html` (o `.md`).

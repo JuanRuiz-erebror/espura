@@ -10,7 +10,7 @@ demo: null
 # Standard Model · what it says today
 
 > Status of **this** page: summary of **experimental consensus** (accepted physics). Not a TUPS hypothesis.  
-> TUPS is set against this map in [TUPS ↔ SM comparison](../contraste/comparacion-espura-modelo-estandar.md); it does not replace it.
+> TUPS is set against this map in [TUPS ↔ SM comparison](../contraste/comparacion-tuep-modelo-estandar.md); it does not replace it.
 
 ## The simple idea
 
@@ -31,7 +31,7 @@ It does not include gravity. It does not claim to be a “theory of everything�
 
 ## Where it sits
 
-**Standard Model (consensus)** section. Read it **before** the TUPS↔SM contrast if you want the accepted map without mixing hypotheses. Next: [Particles and forces](particulas-y-fuerzas.md) → [Open limits](limites-abiertos-del-me.md) → [TUPS ↔ SM comparison](../contraste/comparacion-espura-modelo-estandar.md).
+**Standard Model (consensus)** section. Read it **before** the TUPS↔SM contrast if you want the accepted map without mixing hypotheses. Next: [Particles and forces](particulas-y-fuerzas.md) → [Open limits](limites-abiertos-del-me.md) → [TUPS ↔ SM comparison](../contraste/comparacion-tuep-modelo-estandar.md).
 
 ## Development
 
@@ -101,7 +101,7 @@ $$
 | Ontology | Fields on spacetime | Space-as-substance on a lattice |
 | Gravity | Outside | 4th regime of \(\sigma_{ij}\) (proposal) |
 
-Side-by-side table: [TUPS ↔ SM comparison](../contraste/comparacion-espura-modelo-estandar.md).
+Side-by-side table: [TUPS ↔ SM comparison](../contraste/comparacion-tuep-modelo-estandar.md).
 
 ## Falsifiability and communication risks
 

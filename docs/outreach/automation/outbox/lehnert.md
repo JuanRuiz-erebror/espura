@@ -9,7 +9,7 @@ affiliation: Indiana University (IUCSS)
 source: https://physics.indiana.edu/about/directory/all-faculty-scientists/lehnhert-ralf.html
 approved: false
 status: draft
-attachment: /home/erebror/Projects/Espura/web/public/outreach/Espura_TUEP_one_pager_en.pdf
+attachment: /home/erebror/Projects/Espura/web/public/outreach/TUEP_one_pager_en.pdf
 generated_at: 2026-12-04T09:46:40Z
 subject: Request for critical review: lattice-space hypothesis (TUPS) — falsifiability pack
 ---
@@ -23,7 +23,7 @@ I am an independent researcher developing TUPS (Theory of Unified Pure Space): a
 I am not asking for endorsement. I am asking whether the formalism is internally coherent and whether the F1–F6 / P1–P3 pack is a fair minimal route to reject or continue the idea.
 
 One-pager (1 page):
-https://espura.vercel.app/public/outreach/Espura_TUEP_one_pager_en.pdf
+https://espura.vercel.app/public/outreach/TUEP_one_pager_en.pdf
 
 Site (report + didactic console):
 https://espura.vercel.app/
@@ -42,4 +42,4 @@ Independent research · formalized hypothesis (not a validated theory)
 espura.tuep@gmail.com
 https://espura.vercel.app/
 https://github.com/JuanRuiz-erebror/espura
-One-pager: https://espura.vercel.app/public/outreach/Espura_TUEP_one_pager_en.pdf
+One-pager: https://espura.vercel.app/public/outreach/TUEP_one_pager_en.pdf

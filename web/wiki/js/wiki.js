@@ -166,7 +166,7 @@
       const name =
         a.getAttribute("download") ||
         decodeURIComponent(href.split("/").pop().split("?")[0]) ||
-        "espura.pdf";
+        "tuep.pdf";
       fetch(a.href)
         .then((r) => {
           if (!r.ok) throw new Error(String(r.status));

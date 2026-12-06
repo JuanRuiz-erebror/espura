@@ -3,7 +3,7 @@
  * El placeholder se mantiene hasta que el embed avisa que la cascada ya pinta
  * (postMessage), no solo hasta el load del documento iframe.
  */
-const READY_TYPE = "espura-cascade-ready";
+const READY_TYPE = "tuep-cascade-ready";
 const FALLBACK_MS = 14000;
 
 function mountCascadeEmbed(root = document) {
@@ -26,7 +26,7 @@ function mountCascadeEmbed(root = document) {
   const setLabel = (wrap, key, fallback) => {
     const label = wrap.querySelector("[data-cascade-ph-label]");
     if (!label) return;
-    const dict = window.ESPURA_I18N?.[document.documentElement.lang || "es"];
+    const dict = window.TUEP_I18N?.[document.documentElement.lang || "es"];
     label.textContent = (dict && dict[key]) || fallback;
   };
 
@@ -63,7 +63,7 @@ function mountCascadeEmbed(root = document) {
     frames.forEach((wrap) => {
       const iframe = wrap.querySelector(".cascade-frame__iframe");
       if (!iframe || iframe.dataset.loaded !== "1") return;
-      // Mismo origen o mensaje genérico del embed Espura
+      // Mismo origen o mensaje genérico del embed TUEP
       if (ev.source && iframe.contentWindow && ev.source !== iframe.contentWindow) return;
       markReady(wrap);
     });

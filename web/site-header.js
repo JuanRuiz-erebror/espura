@@ -143,7 +143,7 @@ export function mountSiteHeader(el, opts = {}) {
   }
 
   // Si i18n ya corrió (o el idioma guardado ≠ el del mount), sincronizar textos del header.
-  const applyLang = typeof window.applyEspuraLang === "function" ? window.applyEspuraLang : null;
+  const applyLang = typeof window.applyTuepLang === "function" ? window.applyTuepLang : null;
   if (applyLang) {
     const current = document.documentElement.lang || lang;
     applyLang(current);
@@ -267,7 +267,7 @@ function initPdfForceDownload() {
     const name =
       a.getAttribute("download") ||
       filenameFrom(href) ||
-      "espura.pdf";
+      "tuep.pdf";
     fetch(a.href)
       .then((r) => {
         if (!r.ok) throw new Error(String(r.status));

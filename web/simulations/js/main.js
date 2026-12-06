@@ -1522,7 +1522,7 @@ function applyGlobal() {
             cascade.setAutoPlay(true);
             syncCascadePlayBtn();
           }
-          console.info("[Espura] Export Blender:", out.jsonName, out.glbName);
+          console.info("[TUEP] Export Blender:", out.jsonName, out.glbName);
           setSimLegend(
             `Exportado: ${out.jsonName} + ${out.glbName || "—"}. Ver simulations/cascade-blender/README.md`
           );
@@ -1550,7 +1550,7 @@ function applyGlobal() {
     // Avisa a la landing: el iframe ya no basta; la cascada está montada.
     const ping = () => {
       try {
-        window.parent?.postMessage({ type: "espura-cascade-ready" }, "*");
+        window.parent?.postMessage({ type: "tuep-cascade-ready" }, "*");
       } catch {
         /* ignore */
       }
@@ -1978,8 +1978,8 @@ engine.setFrame((t, tau, meta = {}) => {
 /* Tour · toast · números plegados · franja de color                   */
 /* ------------------------------------------------------------------ */
 
-const TOUR_KEY = "espura-sim-tour-v1";
-const LIVE_FOLD_KEY = "espura-live-fold-v1";
+const TOUR_KEY = "tuep-sim-tour-v1";
+const LIVE_FOLD_KEY = "tuep-live-fold-v1";
 const secTour = document.getElementById("sec-tour");
 const tourKicker = document.getElementById("tour-kicker");
 const tourText = document.getElementById("tour-text");
@@ -2183,7 +2183,7 @@ if (kernelBadge) {
 }
 
 // Cambio de idioma: re-pintar todo el copy dinámico (chips, HUD, leyenda, submenús).
-window.addEventListener("espura:lang", () => {
+window.addEventListener("tuep:lang", () => {
   syncColorStrip();
   syncLiveFoldUi();
   syncTourChrome();

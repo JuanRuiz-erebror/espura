@@ -23,7 +23,7 @@ The SM is extraordinarily good in its domain… and **silent** outside it. It do
 - Dark matter / dark energy: cosmological phenomenology; no mandatory SM candidate.
 - Masses and mixings: free parameters; neutrinos added by hand.
 - Higgs hierarchy, strong \(CP\), full baryogenesis: open.
-- TUPS may *aspire* to ontological unification; today it does **not** solve these points with numbers → [Comparison](../contraste/comparacion-espura-modelo-estandar.md), [12 · Limitations](../apartados/12-limitaciones-contraste.md).
+- TUPS may *aspire* to ontological unification; today it does **not** solve these points with numbers → [Comparison](../contraste/comparacion-tuep-modelo-estandar.md), [12 · Limitations](../apartados/12-limitaciones-contraste.md).
 
 ## Where it sits
 
@@ -78,4 +78,4 @@ Any new theory (strings, SUSY, LQG, TUPS, …) must **reproduce** the SM in the 
 ## References
 
 - PDG; particle physics and observational cosmology reports.
-- [What it says today](modelo-estandar-hoy.md); [SM + gravity](../contraste/modelo-estandar-gravedad.md); [TUPS ↔ SM comparison](../contraste/comparacion-espura-modelo-estandar.md); [12 · Limitations](../apartados/12-limitaciones-contraste.md).
+- [What it says today](modelo-estandar-hoy.md); [SM + gravity](../contraste/modelo-estandar-gravedad.md); [TUPS ↔ SM comparison](../contraste/comparacion-tuep-modelo-estandar.md); [12 · Limitations](../apartados/12-limitaciones-contraste.md).

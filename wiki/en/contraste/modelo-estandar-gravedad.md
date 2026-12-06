@@ -115,4 +115,4 @@ $$
 
 ## References
 
-- Report v3 §1–2, §10–11; [TUPS ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html); [07 · Unification](07-unificacion-fuerzas.html); [08 · Gravity](08-gravedad-subpresion.html); [Axiom VI](VI-tensor-sigma.html).
+- Report v3 §1–2, §10–11; [TUPS ↔ Standard Model comparison](comparacion-tuep-modelo-estandar.html); [07 · Unification](07-unificacion-fuerzas.html); [08 · Gravity](08-gravedad-subpresion.html); [Axiom VI](VI-tensor-sigma.html).

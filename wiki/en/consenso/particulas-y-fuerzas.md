@@ -23,7 +23,7 @@ In the SM, matter comes in **three families** (generations) that look almost ali
 - Gauge bosons: eight gluons, W±, Z and the photon.
 - One observed scalar Higgs (~125 GeV).
 - Charges: colour, weak isospin, hypercharge → electric charge.
-- Another ontology (TUPS): [05 · Matter](../apartados/05-materia-atomos-espin.md); side by side: [Comparison](../contraste/comparacion-espura-modelo-estandar.md).
+- Another ontology (TUPS): [05 · Matter](../apartados/05-materia-atomos-espin.md); side by side: [Comparison](../contraste/comparacion-tuep-modelo-estandar.md).
 
 ## Where it sits
 

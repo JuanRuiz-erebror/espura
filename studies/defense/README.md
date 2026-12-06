@@ -1,6 +1,6 @@
-# Estudios de defensa — Espura / TUEP
+# Estudios de defensa — TUEP
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 Material dual para **discurso oral** y **memoria técnica**, anclado al informe científico v3 / PDF v3.1.
 
@@ -29,7 +29,7 @@ Requisito: `fpdf2` (`python3 -m pip install --user --break-system-packages fpdf2
 
 | Salida | Ruta |
 |--------|------|
-| Volumen completo | [`pdf/Espura_TUEP_Bateria_Defensa_completa.pdf`](pdf/Espura_TUEP_Bateria_Defensa_completa.pdf) |
+| Volumen completo | [`pdf/TUEP_Bateria_Defensa_completa.pdf`](pdf/TUEP_Bateria_Defensa_completa.pdf) |
 | Piezas sueltas | [`pdf/piezas/`](pdf/piezas/) (36 PDF: guión + memoria) |
 | Espejo web | [`../../web/public/bateria-defensa-tuep.pdf`](../../web/public/bateria-defensa-tuep.pdf) |
 

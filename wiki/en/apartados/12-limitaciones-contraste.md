@@ -222,4 +222,4 @@ Glossary: **Status** = formalized hypothesis; **internal success** = axiomatic c
 - Rovelli, C. (2004). *Quantum Gravity.* Cambridge University Press.
 - Ambjørn, J., Jurkiewicz, J. & Loll, R. — Causal Dynamical Triangulations.
 - Mágnum Astron / Vélez, H. — *SpaXium: Teoría Global del Universo* (conceptual reference work, not peer reviewed).
-- Related entries: [TUPS ↔ Standard Model comparison](comparacion-espura-modelo-estandar.html), [07](07-unificacion-fuerzas.html), [08](08-gravedad-subpresion.html), [09](09-dilatacion-mecanica.html), [10](10-correlaciones-cuanticas.html), [11](11-falsabilidad-F1-F6.html).
+- Related entries: [TUPS ↔ Standard Model comparison](comparacion-tuep-modelo-estandar.html), [07](07-unificacion-fuerzas.html), [08](08-gravedad-subpresion.html), [09](09-dilatacion-mecanica.html), [10](10-correlaciones-cuanticas.html), [11](11-falsabilidad-F1-F6.html).

@@ -1,5 +1,5 @@
 """
-Importa espura-vision-global-blender.json → cámara animada en Blender.
+Importa tuep-vision-global-blender.json → cámara animada en Blender.
 
 Uso (Blender 3.6+ / 4.x):
   1. Abre Blender → Scripting → Open este archivo
@@ -10,7 +10,7 @@ O desde terminal:
   blender --background --python import_vision_global.py -- /ruta/al.json
 
 Espacio: Y-up, igual que Three.js. lookAt origen (0,0,0).
-Estatus: hipotético / didáctico (Espura · TUEP).
+Estatus: hipotético / didáctico (TUEP).
 """
 from __future__ import annotations
 
@@ -27,8 +27,8 @@ except ImportError as e:  # pragma: no cover
 
 # Default: mismo directorio / Descargas típicas
 _HERE = Path(__file__).resolve().parent
-JSON_PATH = _HERE / "espura-vision-global-blender.json"
-GLB_PATH = _HERE / "espura-vision-global-proxies.glb"
+JSON_PATH = _HERE / "tuep-vision-global-blender.json"
+GLB_PATH = _HERE / "tuep-vision-global-proxies.glb"
 
 
 def _argv_json() -> Path | None:
@@ -58,13 +58,13 @@ def clear_collection(col):
 
 
 def make_camera(col, meta: dict):
-    cam_data = bpy.data.cameras.new("EspuraVisionCam")
+    cam_data = bpy.data.cameras.new("TuepVisionCam")
     cam_data.lens_unit = "FOV"
     fov_deg = float(meta.get("cam_fov", 45))
     cam_data.angle = math.radians(fov_deg)
     cam_data.clip_start = 0.03
     cam_data.clip_end = 2e5
-    cam = bpy.data.objects.new("EspuraVisionCam", cam_data)
+    cam = bpy.data.objects.new("TuepVisionCam", cam_data)
     col.objects.link(cam)
     return cam
 
@@ -112,7 +112,7 @@ def import_glb_if_present(path: Path, col):
     for obj in bpy.data.objects:
         if obj in before:
             continue
-        # mover a colección Espura
+        # mover a colección TUEP
         for c in list(obj.users_collection):
             c.objects.unlink(obj)
         col.objects.link(obj)
@@ -124,8 +124,8 @@ def main():
         # intentar Descargas del usuario
         home = Path.home()
         for cand in (
-            home / "Downloads" / "espura-vision-global-blender.json",
-            home / "Descargas" / "espura-vision-global-blender.json",
+            home / "Downloads" / "tuep-vision-global-blender.json",
+            home / "Descargas" / "tuep-vision-global-blender.json",
             path,
         ):
             if cand.is_file():
@@ -150,7 +150,7 @@ def main():
     scene.frame_start = 1
     scene.frame_end = max(1, int(round(duration * fps)) + 1)
 
-    col = ensure_collection("Espura_VisionGlobal")
+    col = ensure_collection("Tuep_VisionGlobal")
     clear_collection(col)
 
     cam = make_camera(col, meta)
@@ -163,7 +163,7 @@ def main():
 
     add_markers(col, payload)
 
-    glb = path.with_name("espura-vision-global-proxies.glb")
+    glb = path.with_name("tuep-vision-global-proxies.glb")
     if not glb.is_file():
         glb = GLB_PATH
     import_glb_if_present(glb, col)
@@ -177,11 +177,11 @@ def main():
                 kp.handle_right_type = "AUTO_CLAMPED"
 
     print(
-        f"[Espura] Cámara '{cam.name}' · {len(frames)} keys · "
+        f"[TUEP] Cámara '{cam.name}' · {len(frames)} keys · "
         f"{fps} fps · {duration}s · JSON={path}"
     )
-    print("[Espura] Siguiente: Texturas NASA / filamento / bosque; render EEVEE o Cycles.")
-    print("[Espura] Estatus: hipotético / didáctico.")
+    print("[TUEP] Siguiente: Texturas NASA / filamento / bosque; render EEVEE o Cycles.")
+    print("[TUEP] Estatus: hipotético / didáctico.")
 
 
 if __name__ == "__main__":

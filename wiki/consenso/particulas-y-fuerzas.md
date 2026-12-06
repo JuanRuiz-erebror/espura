@@ -23,7 +23,7 @@ En el ME la materia viene en **tres familias** (generaciones) casi iguales, cada
 - Bosones gauge: ocho gluones, W±, Z y el fotón.
 - Un Higgs escalar observado (~125 GeV).
 - Cargas: color, isospín débil, hipercarga → carga eléctrica.
-- Otra ontología (TUEP): [05 · Materia](../apartados/05-materia-atomos-espin.md); cara a cara: [Comparación](../contraste/comparacion-espura-modelo-estandar.md).
+- Otra ontología (TUEP): [05 · Materia](../apartados/05-materia-atomos-espin.md); cara a cara: [Comparación](../contraste/comparacion-tuep-modelo-estandar.md).
 
 ## Dónde encaja
 

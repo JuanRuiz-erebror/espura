@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Servidor local Espura: estáticos en web/ + POST /api/contact → SQLite.
+"""Servidor local TUEP: estáticos en web/ + POST /api/contact → SQLite.
 
 Base de datos:
   /home/erebror/Projects/Espura/data/contact.db
@@ -85,7 +85,7 @@ def json_response(handler: SimpleHTTPRequestHandler, status: int, payload: dict)
     handler.wfile.write(body)
 
 
-class EspuraHandler(SimpleHTTPRequestHandler):
+class TuepHandler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(WEB), **kwargs)
 
@@ -244,8 +244,8 @@ def main() -> None:
         print(f"No existe {WEB}", file=sys.stderr)
         sys.exit(1)
     init_db()
-    server = ThreadingHTTPServer(("127.0.0.1", PORT), EspuraHandler)
-    print(f"Espura → http://127.0.0.1:{PORT}/")
+    server = ThreadingHTTPServer(("127.0.0.1", PORT), TuepHandler)
+    print(f"TUEP → http://127.0.0.1:{PORT}/")
     print(f"  wiki  → http://127.0.0.1:{PORT}/wiki/")
     print(f"  sims  → http://127.0.0.1:{PORT}/simulations/")
     print(f"  kernel→ http://127.0.0.1:{PORT}/kernel/viz/")

@@ -1,11 +1,11 @@
 # Memoria técnica — Apartado 06 · Ecuación maestra
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 06  
 **Pareja oral:** [`guion.md`](guion.md)  
 **Fuente canónica:** informe v3 §9  
-**Marca / formalismo:** Espura / TUEP
+**Marca / formalismo:** TUEP
 
 ---
 

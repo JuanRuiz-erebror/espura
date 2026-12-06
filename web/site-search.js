@@ -32,7 +32,7 @@ function searchLabels(lang) {
 
 function resolveLang(preferred) {
   try {
-    const stored = localStorage.getItem("espura-lang");
+    const stored = localStorage.getItem("tuep-lang");
     if (stored === "es" || stored === "en") return stored;
   } catch {
     /* ignore */
@@ -219,7 +219,7 @@ export function mountSiteSearch(host, opts = {}) {
   });
 
   if (!lockLang) {
-    window.addEventListener("espura:lang", (e) => {
+    window.addEventListener("tuep:lang", (e) => {
       const next = e?.detail?.lang || resolveLang(lang);
       if (next !== "es" && next !== "en") return;
       if (next === lang) return;

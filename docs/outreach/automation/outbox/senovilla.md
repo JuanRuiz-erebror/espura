@@ -9,7 +9,7 @@ affiliation: UPV/EHU
 source: https://www.ehu.eus/es/web/zientzia-teknologia-fakultatea/fi07
 approved: false
 status: draft
-attachment: /home/erebror/Projects/Espura/web/public/outreach/Espura_TUEP_one_pager_es.pdf
+attachment: /home/erebror/Projects/Espura/web/public/outreach/TUEP_one_pager_es.pdf
 generated_at: 2026-12-04T09:46:40Z
 subject: Solicitud de revisión crítica: hipótesis TUEP (falsabilidad)
 ---
@@ -23,7 +23,7 @@ Te escribo como investigación independiente sobre TUEP (Teoría Unificada del E
 No pido aval. Pido lectura de coherencia interna y de si el paquete F1–F6 / P1–P3 es una vía mínima razonable para rechazar o continuar la idea.
 
 One-pager (1 página):
-https://espura.vercel.app/public/outreach/Espura_TUEP_one_pager_es.pdf
+https://espura.vercel.app/public/outreach/TUEP_one_pager_es.pdf
 
 Web (informe + consola didáctica):
 https://espura.vercel.app/
@@ -42,4 +42,4 @@ Investigación independiente · hipótesis formalizada (no teoría validada)
 espura.tuep@gmail.com
 https://espura.vercel.app/
 https://github.com/JuanRuiz-erebror/espura
-One-pager: https://espura.vercel.app/public/outreach/Espura_TUEP_one_pager_es.pdf
+One-pager: https://espura.vercel.app/public/outreach/TUEP_one_pager_es.pdf

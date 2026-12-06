@@ -10,7 +10,7 @@ demo: null
 # Modelo Estándar · qué dice hoy
 
 > Estatus de **esta** página: resumen del **consenso experimental** (física aceptada). No es una hipótesis TUEP.  
-> TUEP se confronta con este mapa en [Comparación TUEP ↔ ME](../contraste/comparacion-espura-modelo-estandar.md); no lo sustituye.
+> TUEP se confronta con este mapa en [Comparación TUEP ↔ ME](../contraste/comparacion-tuep-modelo-estandar.md); no lo sustituye.
 
 ## La idea simple
 
@@ -31,7 +31,7 @@ No incluye la gravedad. No pretende ser «la teoría de todo». Es la teoría qu
 
 ## Dónde encaja
 
-Sección **Modelo Estándar (consenso)**. Léela **antes** del contraste TUEP↔ME si quieres el mapa aceptado sin mezclar hipótesis. Después: [Partículas y fuerzas](particulas-y-fuerzas.md) → [Límites abiertos](limites-abiertos-del-me.md) → [Comparación TUEP ↔ ME](../contraste/comparacion-espura-modelo-estandar.md).
+Sección **Modelo Estándar (consenso)**. Léela **antes** del contraste TUEP↔ME si quieres el mapa aceptado sin mezclar hipótesis. Después: [Partículas y fuerzas](particulas-y-fuerzas.md) → [Límites abiertos](limites-abiertos-del-me.md) → [Comparación TUEP ↔ ME](../contraste/comparacion-tuep-modelo-estandar.md).
 
 ## Desarrollo
 
@@ -101,7 +101,7 @@ $$
 | Ontología | Campos sobre espacio-tiempo | Espacio-sustancia en red |
 | Gravedad | Fuera | 4.º régimen de \(\sigma_{ij}\) (propuesta) |
 
-Tabla cara a cara: [Comparación TUEP ↔ ME](../contraste/comparacion-espura-modelo-estandar.md).
+Tabla cara a cara: [Comparación TUEP ↔ ME](../contraste/comparacion-tuep-modelo-estandar.md).
 
 ## Falsabilidad y riesgos (de comunicación)
 

@@ -9,7 +9,7 @@
     if (!status) return;
     status.dataset.kind = kind || "";
     status.dataset.i18n = key;
-    const dict = window.ESPURA_I18N;
+    const dict = window.TUEP_I18N;
     const lang = document.documentElement.lang || "es";
     const text =
       (dict && dict[lang] && dict[lang][key]) ||

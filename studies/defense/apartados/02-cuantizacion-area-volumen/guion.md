@@ -1,6 +1,6 @@
 # Guión de defensa — Apartado 02 · Área y volumen cuantizados
 
-> Estatus: hipótesis formalizada (Espura / TUEP). No constituye validación empírica.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica.
 
 **Pieza:** Apartado 02  
 **Duración orientativa:** 10–15 min  
