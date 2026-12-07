@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-hidden="true">
+  <title>D2a · energía E_B[ψ] en bloque fijo</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
+  <text x="180" y="20" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="12" font-weight="600">D2a · E_B[ψ] · ẋᵥ = 0</text>
+
+  <!-- block of cells -->
+  <g transform="translate(28 48)">
+    <rect x="0" y="0" width="132" height="100" rx="6" fill="none" stroke="#3a5163" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <g stroke="#8aa4b5" stroke-width="1">
+      <line x1="22" y1="12" x2="22" y2="88"/><line x1="44" y1="12" x2="44" y2="88"/>
+      <line x1="66" y1="12" x2="66" y2="88"/><line x1="88" y1="12" x2="88" y2="88"/>
+      <line x1="110" y1="12" x2="110" y2="88"/>
+      <line x1="12" y1="28" x2="120" y2="28"/><line x1="12" y1="50" x2="120" y2="50"/>
+      <line x1="12" y1="72" x2="120" y2="72"/>
+    </g>
+    <!-- wave crest highlight -->
+    <circle cx="44" cy="50" r="5" fill="rgba(196,160,106,0.35)" stroke="#c4a06a" stroke-width="1.2"/>
+    <circle cx="66" cy="50" r="7" fill="rgba(126,182,201,0.4)" stroke="#7eb6c9" stroke-width="1.3"/>
+    <circle cx="88" cy="50" r="5" fill="rgba(196,160,106,0.35)" stroke="#c4a06a" stroke-width="1.2"/>
+    <text x="66" y="118" text-anchor="middle" fill="#8aa4b5" font-size="9" font-family="system-ui,sans-serif">bloque B · N celdas</text>
+  </g>
+
+  <!-- formulas -->
+  <g font-family="system-ui,sans-serif">
+    <text x="200" y="70" fill="#c4a06a" font-size="11" font-weight="650">E_B = Σ ½(Δτψ)² + Σ ¼κ(Δψ)²</text>
+    <text x="200" y="92" fill="#7eb6c9" font-size="11">ρ̂_ψ = E_B / (N ρ₀)</text>
+    <text x="200" y="118" fill="#8aa4b5" font-size="10">ondas / trenes ≠ nudos 𝒯</text>
+    <text x="200" y="140" fill="#6a7f92" font-size="9.5">no deriva H² ∝ ρ · solo numerador</text>
+  </g>
+
+  <text x="180" y="185" text-anchor="middle" fill="#6a7f92" font-size="9.5" font-family="system-ui,sans-serif">Hipótesis · monitor leapfrog · P₀ ≠ T_CMB</text>
+</svg>

@@ -84,12 +84,18 @@ Proponen medir si dos masas pequeñas en superposición se entrelazan solo por i
 
 *Fallo:* resultado experimental que contradiga la predicción, una vez formulada.
 
-**F6 — Unidireccionalidad de \(c\).**
-Una red fija define un «marco de reposo» posible. Cualquier velocidad de la luz que dependa de la dirección absoluta contradice la relatividad observada.
+**F6 — Marco de reposo de la red (no «medir \(c\)» a secas).**
+Una red fija define un «marco de reposo» posible. Cualquier *viento detectable* de la luz respecto a ese marco contradice la relatividad observada.
 
-*Para TUEP:* es la **amenaza crítica**. Matiz importante: la velocidad **de ida** de la luz no puede medirse independientemente de una convención de sincronización de relojes; las teorías tipo Lorentz con marco privilegiado son empíricamente equivalentes a la relatividad especial en lo que se puede medir (la velocidad de ida y vuelta, F1). Por tanto F6 corre el riesgo de ser **no falsable en sentido estricto** si TUEP reproduce exactamente toda la cinemática de la RE. La falsabilidad real descansa entonces en F1/F2 y en desviaciones de Lorentz, no en detectar un marco privilegiado con un test directo.
+*Para TUEP:* es la **amenaza crítica**, pero el matiz didáctico (y de la consola) importa:
 
-*Fallo:* detección de un marco preferente con efectos físicos reales, o imposibilidad de ocultarlo.
+1. **Medir la misma \(c\) en dos labs no niega un marco oculto.** Si los metros y relojes del observador móvil escalan con \(\beta\) (\(\nu/\nu_0\), \(L/L_0\)), ambos labs pueden *leer* \(c\) aunque exista un reposo de malla (lectura neo-lorentziana / P6). Lo que el laboratorio mata es el **viento detectable**: instrumentos congelados (ignoran \(\beta\)) → delante \(\neq\) detrás.
+2. **Doppler ≠ cambio de \(c\).** Desde el lab en reposo, la luz de la nave se ve comprimida *delante* del movimiento (azul) y estirada *detrás* (rojo); los frentes siguen expandiéndose a \(c\). Eso es desplazamiento de frecuencia, no dos velocidades de propagación.
+3. **\(c\) de ida ingenua no basta.** La velocidad de ida depende de la sincronización de relojes; las teorías tipo Lorentz con marco privilegiado pueden ser empíricamente equivalentes a la RE en lo medible (ida y vuelta ≈ F1). La falsabilidad operativa de F6 corre por **F1 / SME / birrefringencia / firma de dirección**, no por un foco a \(0{,}99c\) leído a ojo.
+
+*Consola (hipótesis / didáctica):* dos vistas — **ojos lab reposo** (patrón Doppler a \(c\) constante) y **los dos labs** (ondas isótropas a la misma \(c\), sin dibujo Doppler). Abrir [F1–F6 · F6](../../web/simulations/index.html#falsify).
+
+*Fallo:* detección de un marco preferente con efectos físicos reales (SME/\(\Delta c/c\), \(\chi\neq 0\), …), o imposibilidad de ocultarlo sin reproducir exactamente RG+QFT.
 
 ### 3. Criterio de rechazo (informe §14)
 
@@ -189,7 +195,7 @@ Para **comprobar lo comprobable** sin fingir validación, la consola de simulaci
 | **F3** | P4 \(S_x=0\); P4b \(S_L\lesssim\ell_P^4/(c L)\) | Holometer excluyó pixelación simple | Prefactor geométrico exacto |
 | **F4** | Fracción escalar vs tensorial en \(\sigma_{ij}\) | Preferencia multidetector por espín 2 (cota blanda didáctica) | Acoplo cuantitativo de la presión espacial |
 | **F5** | P5 \(\phi=Gm_1m_2\tau/(\hbar d)\); P5b \((\ell_P/d)^2\) | Experimento BMV en construcción | Discriminar vs otras QG a LO |
-| **F6** | P6 \(\varepsilon_L\); P6b SME; P6c \(\chi=0\) | Cotas F1 / SME | Demostración fina de emergencia / \(A_L\) |
+| **F6** | Demo: misma \(c\) ≠ no-marco; Doppler (reposo) vs isótropa (ambos labs); P6 \(\varepsilon_L\); P6b SME; P6c \(\chi=0\) | Cotas F1 / SME | Demostración fina de emergencia / \(A_L\) |
 
 **Lectura correcta:** las curvas TUEP son **hipótesis formales**; las cotas son **datos de consenso** usados como muro. Si la predicción propia supera la cota → la rama queda falsada. Si no hay predicción → el hueco se declara, no se maquilla.
 
@@ -282,18 +288,25 @@ Cada ficha fija: **efecto buscado · observable · cota · predicción TUEP · r
 
 ### F6 — Marco de reposo de la red
 
-![F6 · marco preferente de la red](../../web/img/illustrations/f-f6-frame.svg)
+![F6 · misma c · Doppler · viento](../../web/img/illustrations/f-f6-frame.svg)
 
 | Campo | Contenido |
 |-------|-----------|
-| Efecto | Marco absoluto de la red (éter discreto) |
-| Observable | **No** la \(c\) de ida aislada (sincronización); sí efectos físicos de **dirección** |
+| Efecto | Marco absoluto de la red (éter discreto) *ocultable* si los medidores del móvil dependen de \(\beta\) |
+| Observable | **No** la \(c\) de ida aislada (sincronización); **no** «ambos leen \(c\)» a solas; sí efectos físicos de **dirección** (SME, \(\Delta c/c\), \(\chi\)) |
 | Cota | SR observada + cotas SME / F1–F2; marco no detectado |
-| Predicción TUEP | **P6–P6c:** Lorentz efectivo \(\varepsilon_L\lesssim A_L(\ell_P/\lambda)^2\); sin eje lab; \(\chi=0\) en vacío Kuhn |
-| Fallo | SME/\(\Delta c/c\) ≳ cota, \(\chi\neq 0\) con firma impar, o imposibilidad de emergencia |
-| Cómo | F1+SME+birrefringencia; nota `F6_Lorentz_quiralidad_v1` (no solo \(c\) de ida) |
+| Predicción TUEP | **P6–P6c:** Lorentz efectivo \(\varepsilon_L\lesssim A_L(\ell_P/\lambda)^2\); sin eje lab; \(\chi=0\) en vacío Kuhn. Didáctica: misma \(c\) local si \(\nu/\nu_0\) y \(L/L_0\) escalan con \(\beta\); Doppler de reposo a \(c\) constante |
+| Fallo | SME/\(\Delta c/c\) ≳ cota, \(\chi\neq 0\) con firma impar, viento detectable (instrumentos congelados), o imposibilidad de emergencia |
+| Cómo | Consola F6 (vista Doppler vs ambos labs); F1+SME+birrefringencia; nota `F6_Lorentz_quiralidad_v1` |
 
-**Cómo se podría «demostrar» F6 en la práctica:** (1) anisotropía \(\Delta c/c\) o de relojes con eje cósmico; (2) coeficientes SME de dirección ≠ 0 predichos por TUEP; (3) dispersión/birrefringencia anisótropa de la red 3D; (4) efectos no cinemáticos del marco que no se escondan en un reescalado a SR. Un test ingenuo de \(c\) solo de ida **no basta**.
+**Lectura de la consola (esquema, no certificado de lab):**
+
+| Vista | Qué muestra | Qué no muestra |
+|-------|-------------|----------------|
+| **Ojos lab reposo** | Patrón Doppler: comprime delante del movimiento (azul), estira detrás (rojo); frentes a \(c\) | Un cambio de la velocidad de propagación |
+| **Los dos labs** | Ambos emiten ondas isótropas a la misma \(c\) | El Doppler (eso es del reposo); tampoco «prueba» la ausencia de marco |
+
+**Cómo se podría «demostrar» F6 en la práctica:** (1) anisotropía \(\Delta c/c\) o de relojes con eje cósmico; (2) coeficientes SME de dirección ≠ 0 predichos por TUEP; (3) dispersión/birrefringencia anisótropa de la red 3D; (4) efectos no cinemáticos del marco que no se escondan en un reescalado a SR. Un test ingenuo de \(c\) solo de ida **no basta**; tampoco basta ver que dos focos «leen \(c\)».
 
 ## Contraste con lo aceptado
 

@@ -963,7 +963,8 @@ function clearOpts() {
     "dock-opts--orbitals",
     "dock-opts--macro",
     "dock-opts--bridges",
-    "dock-opts--min"
+    "dock-opts--min",
+    "dock-opts--falsify"
   );
 }
 
@@ -1748,12 +1749,22 @@ function applyFalsify() {
   clearOpts();
   const splitLabels = document.getElementById("split-labels");
   if (splitLabels) splitLabels.hidden = true;
-  if (hudTitle) hudTitle.closest(".hud")?.setAttribute("hidden", "");
+  if (hudTitle) hudTitle.closest(".hud")?.removeAttribute("hidden");
   if (engine.controls) engine.controls.enabled = false;
+  const colorStrip = document.getElementById("color-strip");
+  if (colorStrip) colorStrip.hidden = true;
+  setOptsVisible(true, ui().optsFalsify);
+  dockOpts.classList.add("dock-opts--falsify");
+  falsify.bindSidebar({
+    opts: dockOpts,
+    extras: bridgeSubOpts,
+    extrasKicker: bridgeSubKicker,
+    extrasHint: bridgeSubHint,
+    setExtrasVisible: setBridgeSubVisible,
+  });
   falsify.show();
   setHud(ui().falsifyTitle, ui().falsifyLine);
-  setHudMore("");
-  // El panel F1–F6 ya trae su propia explicación; ocultamos la leyenda flotante
+  setHudMore(ui().falsifyMore || "");
   setSimLegend(null);
   setLiveEq(null);
 }
@@ -1857,6 +1868,8 @@ function activate(scale) {
     falsify.hide();
     hudTitle?.closest(".hud")?.removeAttribute("hidden");
     if (engine.controls) engine.controls.enabled = true;
+    const colorStrip = document.getElementById("color-strip");
+    if (colorStrip) colorStrip.hidden = false;
   }
   if (scale !== "macro") {
     fog.hide();
@@ -2179,7 +2192,7 @@ if (!tourDismissed() && !isCascadeEmbed() && initial === "min") {
 
 const kernelBadge = document.getElementById("kernel-badge");
 if (kernelBadge) {
-  kernelBadge.hidden = false;
+  kernelBadge.hidden = true;
 }
 
 // Cambio de idioma: re-pintar todo el copy dinámico (chips, HUD, leyenda, submenús).

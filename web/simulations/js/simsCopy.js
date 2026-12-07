@@ -352,6 +352,7 @@ export function ui() {
     optsMacro: S("Modo", "Mode"),
     optsGlobal: S("Visión global", "Global view"),
     optsBridges: S("Idea a mostrar", "Idea to show"),
+    optsFalsify: S("Elegir prueba", "Choose test"),
     reset: S("Reiniciar", "Reset"),
     play: S("Play", "Play"),
     pause: S("Pausa", "Pause"),
@@ -445,6 +446,10 @@ export function ui() {
     falsifyLine: S(
       "Comparativa: lo medido · qué dice TUEP · encaja / pendiente / tensión",
       "Compare: measured · what TUPS says · fits / pending / tension"
+    ),
+    falsifyMore: S(
+      "Elige F1–F6 o constantes en la columna izquierda. La vista muestra el diagrama y el contraste con lo medido.",
+      "Pick F1–F6 or constants in the left column. The view shows the diagram and the contrast with measured data."
     ),
     /** Tooltip del chip de orbital. */
     orbitalChipTitle(spectro, protons, electrons) {

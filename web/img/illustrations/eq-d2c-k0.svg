@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-hidden="true">
+  <title>D2c · modo k=0 no da Friedmann</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
+  <text x="180" y="20" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="12" font-weight="600">D2c · k → 0 · Eq. 6 / continuo</text>
+
+  <!-- dispersion sketch -->
+  <g transform="translate(40 45)" font-family="system-ui,sans-serif">
+    <line x1="10" y1="90" x2="120" y2="90" stroke="#3a5163" stroke-width="1.2"/>
+    <line x1="10" y1="90" x2="10" y2="20" stroke="#3a5163" stroke-width="1.2"/>
+    <path d="M10 90 L100 30" stroke="#7eb6c9" stroke-width="2" fill="none"/>
+    <circle cx="10" cy="90" r="4" fill="#c4a06a"/>
+    <text x="18" y="104" fill="#c4a06a" font-size="9">k=0</text>
+    <text x="70" y="28" fill="#7eb6c9" font-size="9">ω ≈ c|k|</text>
+    <text x="65" y="118" text-anchor="middle" fill="#8aa4b5" font-size="9">dispersión de red</text>
+  </g>
+
+  <!-- verdict boxes -->
+  <g font-family="system-ui,sans-serif">
+    <text x="175" y="58" fill="#8aa4b5" font-size="10">modo homogéneo:</text>
+    <text x="175" y="76" fill="#e8eef4" font-size="11">∂²ψ̄ / ∂τ² = 0</text>
+    <text x="175" y="96" fill="#6a7f92" font-size="9.5">(lineal) · o péndulo SG (no lineal)</text>
+
+    <text x="175" y="128" fill="#c4a06a" font-size="11" font-weight="650">≠ H² ∝ ρ</text>
+    <text x="175" y="148" fill="#8aa4b5" font-size="10">D1 = ansatz pedagógico</text>
+  </g>
+
+  <text x="180" y="185" text-anchor="middle" fill="#6a7f92" font-size="9.5" font-family="system-ui,sans-serif">Corte útil · no «Friedmann desde disfenoides» vía Eq. 6</text>
+</svg>

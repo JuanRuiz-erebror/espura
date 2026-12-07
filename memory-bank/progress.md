@@ -1,6 +1,19 @@
 # Progress — TUEP / TUPS
 
 ## Qué funciona
+- [x] Cosmología de red v1.8 (07/12/2026): demo P1–P5 kernel (`cosmosPerturb`, sello PEDAGOGIA); 114 tests; esfera 2D/ligadura abiertas
+- [x] Cosmología de red v1.7 (07/12/2026): programa P1–P5 hacia \(C_\ell\) (mapa)
+- [x] Cosmología de red v1.6 (07/12/2026): D2d \(\kappa_H\) libre + balance; mapa D2a–d cerrado
+- [x] Cosmología de red v1.5 (07/12/2026): D2c \(\mathbf{k}\to0\) no deriva \(H^2\propto\rho\); D1 = pedagogía
+- [x] Cosmología de red v1.4 (07/12/2026): D2b dilución R1/R2/R3; \(a^{-4}\) solo con R2
+- [x] Cosmología de red v1.3 (07/12/2026): D2a \(E_B[\psi]\) + \(f_e(a)\) logística + ejemplo \(\tau_{\mathrm{dec}}\)
+- [x] Cosmología de red v1.2 (07/12/2026): \(\Gamma_{\mathrm{int}}\) esquemático + \(\tau_{\mathrm{dec}}\) + mapa D2; sin \(C_\ell\)
+- [x] Cosmología de red v1.1 (07/12/2026): dilución D0 + ansatz \(H^2=\kappa^2\hat\rho\) (un knob); D2/espectro abiertos
+- [x] Cosmología de red v1 (07/12/2026): escala efectiva \(a(\tau)\) + esbozo desacoplo; sin espectro CMB
+- [x] Wiki CMB (07/12/2026): ficha contraste ES+EN + cota isotropía
+- [x] F1–F5 hero (07/12/2026): animaciones grandes fieles al contraste (isotropía, dispersión E², Holometer/malla rígida, polarizaciones GW, BMV pendiente) + readouts vivos
+- [x] F6 Doppler (07/12/2026): vista lab reposo — azul+comprime al acercarse, rojo+estira al alejarse; misma c de expansión que ondas del reposo; botones de cámara compactos
+- [x] F6 consola: hero SVG ancho + medidores HTML `c = c` (reposo vs nave); caption sin corte (06/12/2026)
 - [x] Informe general §16 + árbitro §8: criterios de victoria E1–E4 para comité (06/12/2026); PDFs regenerados + espejo `informe-tuep.pdf`
 - [x] SEO técnico web (06/12/2026): `robots.txt`, `sitemap.xml` (105 URLs + hreflang), OG/Twitter/canonical/JSON-LD landing+wiki+sims, `og-default.png`, headers Vercel — ranking Google no garantizado
 - [x] Repo `Projects/Espura` con git (carpeta histórica; identidad pública **sin marca-producto**)

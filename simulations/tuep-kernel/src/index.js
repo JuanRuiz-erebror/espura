@@ -219,6 +219,19 @@ export {
   cosmosContrast,
 } from "./cosmos.js";
 export {
+  COSMOS_PERTURB_STATUS,
+  feLogistic,
+  hubbleAnsatz,
+  gammaInt,
+  findADec,
+  seedGaussianRing,
+  evolveTightCoupling,
+  projectDecoupling,
+  ringPowerSpectrum,
+  contrastChecks,
+  runPerturbDemo,
+} from "./cosmosPerturb.js";
+export {
   createCollision1d,
   stepCollision,
   splitCentroids,

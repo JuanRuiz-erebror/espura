@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-hidden="true">
+  <title>D2b · dilución bajo a(τ)</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
+  <text x="180" y="20" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="12" font-weight="600">D2b · lecturas R1 / R2 · Eq.6 no conoce a</text>
+
+  <!-- fixed block -->
+  <g transform="translate(36 55)">
+    <rect x="0" y="0" width="88" height="72" rx="5" fill="none" stroke="#3a5163" stroke-width="1.2"/>
+    <circle cx="28" cy="36" r="6" fill="none" stroke="#7eb6c9" stroke-width="1.4"/>
+    <circle cx="52" cy="36" r="6" fill="none" stroke="#7eb6c9" stroke-width="1.4"/>
+    <circle cx="76" cy="28" r="5" fill="#c4a06a" opacity="0.85"/>
+    <text x="44" y="92" text-anchor="middle" fill="#8aa4b5" font-size="9" font-family="system-ui,sans-serif">B fijo · N celdas</text>
+  </g>
+
+  <!-- arrows to two readings -->
+  <path d="M140 85 L168 60" stroke="#6a7f92" stroke-width="1.2" fill="none" marker-end="url(#arr)"/>
+  <path d="M140 95 L168 130" stroke="#6a7f92" stroke-width="1.2" fill="none"/>
+
+  <defs>
+    <marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#6a7f92"/>
+    </marker>
+  </defs>
+
+  <!-- R1 -->
+  <g font-family="system-ui,sans-serif">
+    <text x="178" y="52" fill="#8aa4b5" font-size="10" font-weight="650">R1 · solo volumen</text>
+    <text x="178" y="70" fill="#e8eef4" font-size="11">ρ_op ∝ E / a³ → a⁻³</text>
+    <text x="178" y="86" fill="#6a7f92" font-size="9">OK nudos · NO radiación</text>
+
+    <text x="178" y="118" fill="#c4a06a" font-size="10" font-weight="650">R2 · volumen + rojo</text>
+    <text x="178" y="136" fill="#e8eef4" font-size="11">⟨E⟩_op ∝ a⁻¹ → ρ_γ ∝ a⁻⁴</text>
+    <text x="178" y="152" fill="#6a7f92" font-size="9">diccionario §3.4 · no leapfrog solo</text>
+  </g>
+
+  <text x="180" y="185" text-anchor="middle" fill="#6a7f92" font-size="9.5" font-family="system-ui,sans-serif">Hipótesis · D0 coherente · Friedmann aún no</text>
+</svg>

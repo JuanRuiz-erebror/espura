@@ -84,12 +84,18 @@ These propose measuring whether two small masses in superposition become entangl
 
 *Failure:* an experimental result that contradicts the prediction, once formulated.
 
-**F6 — One-way speed of \(c\).**
-A fixed lattice defines a possible “rest frame”. Any speed of light that depends on absolute direction contradicts observed relativity.
+**F6 — Lattice rest frame (not bare “measure \(c\)”).**
+A fixed lattice defines a possible “rest frame”. Any *detectable wind* of light relative to that frame contradicts observed relativity.
 
-*For TUPS:* this is the **critical threat**. An important nuance: the **one-way** speed of light cannot be measured independently of a clock-synchronization convention; Lorentz-type theories with a privileged frame are empirically equivalent to special relativity in what can be measured (the round-trip speed, F1). F6 therefore risks being **non-falsifiable in the strict sense** if TUPS reproduces the whole kinematics of SR exactly. Real falsifiability then rests on F1/F2 and on Lorentz deviations, not on detecting a privileged frame with a direct test.
+*For TUPS:* this is the **critical threat**, but the didactic (and console) nuance matters:
 
-*Failure:* detection of a preferred frame with real physical effects, or the impossibility of hiding it.
+1. **Both labs reading the same \(c\) does not deny a hidden frame.** If the moving observer’s rods and clocks scale with \(\beta\) (\(\nu/\nu_0\), \(L/L_0\)), both labs can still *read* \(c\) even with a mesh rest frame (neo-Lorentzian / P6 reading). What the laboratory kills is a **detectable wind**: frozen instruments (ignore \(\beta\)) → forward \(\neq\) back.
+2. **Doppler ≠ a change of \(c\).** From the rest lab, ship light looks compressed *ahead* of the motion (blue) and stretched *behind* (red); wavefronts still expand at \(c\). That is a frequency shift, not two propagation speeds.
+3. **Naive one-way \(c\) is not enough.** One-way speed depends on clock synchronization; Lorentz-type theories with a privileged frame can be empirically equivalent to SR in what is measurable (round-trip ≈ F1). Operational F6 falsifiability runs through **F1 / SME / birefringence / direction signatures**, not through eyeballing a lamp at \(0.99c\).
+
+*Console (hypothesis / didactic):* two views — **rest-lab eyes** (Doppler pattern at constant \(c\)) and **both labs** (isotropic waves at the same \(c\), no Doppler drawing). Open [F1–F6 · F6](../../../web/simulations/index.html#falsify).
+
+*Failure:* detection of a preferred frame with real physical effects (SME/\(\Delta c/c\), \(\chi\neq 0\), …), or the impossibility of hiding it without reproducing GR+QFT exactly.
 
 ### 3. Rejection criterion (report §14)
 
@@ -189,7 +195,7 @@ To **test what can be tested** without pretending validation, the simulation con
 | **F3** | P4 \(S_x=0\); P4b \(S_L\lesssim\ell_P^4/(c L)\) | Holometer excluded simple pixelation | Exact geometric prefactor |
 | **F4** | Scalar vs tensor fraction in \(\sigma_{ij}\) | Multi-detector preference for spin 2 (soft didactic bound) | Quantitative coupling of spatial pressure |
 | **F5** | P5 \(\phi=Gm_1m_2\tau/(\hbar d)\); P5b \((\ell_P/d)^2\) | BMV experiment under construction | Discriminate vs other QG at LO |
-| **F6** | P6 \(\varepsilon_L\); P6b SME; P6c \(\chi=0\) | F1 / SME bounds | Fine demonstration of emergence / \(A_L\) |
+| **F6** | Demo: same \(c\) ≠ no-frame; Doppler (rest) vs isotropic (both labs); P6 \(\varepsilon_L\); P6b SME; P6c \(\chi=0\) | F1 / SME bounds | Fine demonstration of emergence / \(A_L\) |
 
 **Correct reading:** TUPS curves are **formal hypotheses**; bounds are **consensus data** used as a wall. If a home prediction exceeds the bound → that branch is falsified. If there is no prediction → the gap is declared, not papered over.
 
@@ -282,18 +288,25 @@ Each card fixes: **effect sought · observable · bound · TUPS prediction · fa
 
 ### F6 — Lattice rest frame
 
-![F6 · preferred lattice frame](../../../web/img/illustrations/f-f6-frame.en.svg)
+![F6 · same c · Doppler · wind](../../../web/img/illustrations/f-f6-frame.en.svg)
 
 | Field | Content |
 |-------|---------|
-| Effect | Absolute lattice frame (discrete ether) |
-| Observable | **Not** bare one-way \(c\) (sync); **direction-tied** physical effects |
+| Effect | Absolute lattice frame (discrete ether) *hideable* if the moving observer’s meters depend on \(\beta\) |
+| Observable | **Not** bare one-way \(c\) (sync); **not** “both read \(c\)” alone; **direction-tied** physical effects (SME, \(\Delta c/c\), \(\chi\)) |
 | Bound | Observed SR + SME / F1–F2 bounds; frame undetected |
-| TUPS prediction | **P6–P6c:** effective Lorentz \(\varepsilon_L\lesssim A_L(\ell_P/\lambda)^2\); no lab axis; \(\chi=0\) in Kuhn vacuum |
-| Failure | SME/\(\Delta c/c\) ≳ bound, \(\chi\neq 0\) with odd signature, or emergence impossible |
-| How | F1+SME+birefringence; note `F6_Lorentz_quiralidad_v1` (not one-way \(c\) alone) |
+| TUPS prediction | **P6–P6c:** effective Lorentz \(\varepsilon_L\lesssim A_L(\ell_P/\lambda)^2\); no lab axis; \(\chi=0\) in Kuhn vacuum. Didactic: same local \(c\) if \(\nu/\nu_0\) and \(L/L_0\) scale with \(\beta\); rest-lab Doppler at constant \(c\) |
+| Failure | SME/\(\Delta c/c\) ≳ bound, \(\chi\neq 0\) with odd signature, detectable wind (frozen instruments), or emergence impossible |
+| How | F6 console (Doppler vs both-labs view); F1+SME+birefringence; note `F6_Lorentz_quiralidad_v1` |
 
-**How F6 could be “shown” in practice:** (1) \(\Delta c/c\) or clock anisotropy with a cosmic axis; (2) SME direction coefficients ≠ 0 predicted by TUPS; (3) anisotropic 3D-lattice dispersion/birefringence; (4) non-kinematic frame effects that cannot be hidden in a rescaling to SR. A naive one-way-\(c\) test **is not enough**.
+**Console reading (schematic, not a lab certificate):**
+
+| View | What it shows | What it does not show |
+|------|---------------|------------------------|
+| **Rest-lab eyes** | Doppler pattern: compress ahead of motion (blue), stretch behind (red); wavefronts at \(c\) | A change of propagation speed |
+| **Both labs** | Both emit isotropic waves at the same \(c\) | Doppler (that belongs to rest); nor a “proof” that no frame exists |
+
+**How F6 could be “shown” in practice:** (1) \(\Delta c/c\) or clock anisotropy with a cosmic axis; (2) SME direction coefficients ≠ 0 predicted by TUPS; (3) anisotropic 3D-lattice dispersion/birefringence; (4) non-kinematic frame effects that cannot be hidden in a rescaling to SR. A naive one-way-\(c\) test **is not enough**; neither is watching two lamps “read \(c\)”.
 
 ## Contrast with accepted physics
 

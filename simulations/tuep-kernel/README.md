@@ -55,6 +55,7 @@ Pestañas: onda 1D/2D, Eq. 7, Prop. 2, mecánica de red, **Maxwell · h₊**, á
 | `src/atom.js` | Orbitales $R_{n\ell}Y_{\ell m}$ en centroides |
 | `src/entangle.js` | Bell Φ⁺ / CHSH |
 | `src/cosmos.js` | Contraste $a_{\mathrm{red}}\equiv1$ vs $a_{\mathrm{FLRW}}$ |
+| `src/cosmosPerturb.js` | Demo P1–P5 hacia $C_\ell$ (anillo; sello PEDAGOGÍA) |
 | `src/collide.js` | Colisión 1D de paquetes (malla rígida) |
 | `src/invariants.js` | Vértices fijos, $c=\ell_P/\Delta\tau$ |
 | `viz/` | Canvas 2D sobre el mismo `src/` |

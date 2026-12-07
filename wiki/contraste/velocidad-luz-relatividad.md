@@ -52,6 +52,8 @@ La objeción natural es: «una red fija rompe Lorentz». TUEP responde en dos ca
 
 Lo que **aún no está cerrado**: derivación completa del grupo de Lorentz desde la red **3D**; coeficiente $A_L$ geométrico; F6 operativo vía F1+SME (no «$c$ de ida» ingenua).
 
+**Matiz F6 (consola / wiki 11):** que dos labs lean la misma $c$ **no** demuestra la ausencia de marco de malla. Si metros/relojes del móvil escalan con $\beta$, ambos pueden leer $c$ (neo-lorentziano). El lab mata el *viento detectable*. El Doppler visto desde el reposo (comprime delante, estira detrás) sigue siendo propagación a $c$. Ver [11 · F6](../apartados/11-falsabilidad-F1-F6.md#f6--marco-de-reposo-de-la-red) y la pestaña [F1–F6](../../web/simulations/index.html#falsify).
+
 ## Fórmulas
 
 $$

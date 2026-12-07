@@ -18,6 +18,24 @@ Lab numérico **G_eff** (`runGeffLab`): nudo subpresión → Laplace grafo (sin 
 - **Honestidad ondas:** PARCIAL = Eq.7 exacta en params; dibujo = campo continuo, no σ por cara
 
 ## Reciente
+- **Cosmología de red v1.8 (07/12/2026):** demo P1–P5 en kernel `cosmosPerturb.js` / `runPerturbDemo` (anillo 1D, sello PEDAGOGIA); 114 tests; wiki CMB §13. Abierto: esfera 2D, \(f_e\) de red, ligadura post-elástica.
+- **Cosmología de red v1.7 (07/12/2026):** programa perturbaciones P1–P5; SVG `eq-cl-program`; wiki CMB §12.
+- **Cosmología de red v1.6 (07/12/2026):** D2d — \(\kappa_H\neq\kappa_{\mathrm{LF}}\), knob libre \(\mathcal{O}(1)\) (demos \(\kappa_H=1\)); balance D2a–d **cerrado**; SVG `eq-d2d-kappa`; wiki CMB §11.
+- **Cosmología de red v1.5 (07/12/2026):** D2c — continuo \(\mathbf{k}=0\) de Eq.6 ⇒ \(\partial_\tau^2\bar\psi=0\) (o péndulo SG); **no** \(H^2\propto\rho\); D1 degradado a ansatz pedagógico; SVG `eq-d2c-k0`; wiki CMB §10.
+- **Cosmología de red v1.4 (07/12/2026):** D2b dilución — Eq.6 no conoce \(a\); R1 ⇒ \(a^{-3}\) (nudos OK; trenes no); R2 ⇒ \(\rho_\gamma\propto a^{-4}\) por diccionario §3.4; R3 desaconsejado; SVG `eq-d2b-dilution`; wiki CMB §9.
+- **Cosmología de red v1.3 (07/12/2026):** D2a \(E_B[\psi]\)=`elasticEnergy`, \(\hat\rho_\psi=E_B/(N\rho_0)\), dos sectores (ondas≠nudos); \(f_e(a)\) logística; ejemplo algebraico \(\tau_{\mathrm{dec}}\) (no \(z\sim1100\)); SVG `eq-e-psi-block`; wiki CMB §8.
+- **Cosmología de red v1.2 (07/12/2026):** \(\Gamma_{\mathrm{int}}=n_e\sigma_{\mathrm{eff}}c\), criterio \(\tau_{\mathrm{dec}}\), profundidad óptica; mapa D2a–D2d; cadena \(a\to H\to\Gamma\to\tau_{\mathrm{dec}}\).
+- **Cosmología de red v1.1 (07/12/2026):** dilución D0 + ansatz D1 \(H^2=\kappa^2\hat\rho\) (un knob); wiki CMB §7.
+- **Cosmología de red v1 (07/12/2026):** nota `Cosmologia_red_escala_efectiva_v1` — \(L=a(\tau)\chi\ell_P\), rojo \(1+z\), desacoplo \(\Gamma_{\mathrm{int}}\) cualitativo; wiki CMB ampliada.
+- **Wiki CMB + cosmología de red (07/12/2026):** ficha `cmb-cosmologia-red` ES+EN; CMB = cota isotropía / programa abierto; \(a(\tau)\) efectivo sin \(\dot x_v\neq0\); rebuild 100 páginas.
+- **Wiki F6 actualizada (07/12/2026):** apartado 11 ES+EN + velocidad-luz + SVG `f-f6-frame`; misma c ≠ no-marco; Doppler vs isótropa; rebuild 98 páginas.
+- **F6 vistas separadas (07/12/2026):** reposo = Doppler (azul comprime delante del movimiento, rojo estira detrás, expansión a c); dual = ondas isótropas misma c sin Doppler; `?v=f6-views4`.
+- **F1–F5 hero visuals (07/12/2026):** SVGs 880×420 didácticos (resonador/red, GRB+fantasma LIV, Holometer vs ẋ_v=0, h₊/hₓ/escalar, BMV φ); layout `falsify-hero`; sync en vivo con sliders; `?v=f1f5-hero1`.
+- **F6 Doppler vista reposo (07/12/2026):** colores discretos alejarse=#ff3b4a / acercarse=#2f9bff + scaleX estira/comprime sync al movimiento; misma rx 16→100/2.4s que lab reposo; botones «Ojos lab reposo» / «Los dos labs» compactos y marcados; default vista = rest; `?v=f6-doppler2`.
+- **F1–F6 sidebar (07/12/2026):** sidebar left + chips estilo otras sims; controles en bridge-sub; F6 lab reposo+nave emiten ondas con la misma c (mismo expand).
+- **F6 mecanismo β (06/12/2026):** copy/cadena 1·malla ingenua (c±v) → 2·instrumentos nave (ν/ν₀,L/L₀) → 3·lectura c; misma c = metros/relojes dependen de β, no prueba anti-marco.
+- **F6 layout grande (06/12/2026):** hero SVG 880×420 a ancho completo; medidores HTML `Lab reposo mide c = Lab nave mide c`; caption fuera del SVG (sin corte); modos misma-c vs viento.
+- **F6 consola ilustrativa (06/12/2026):** foco móvil + ondas en todas direcciones; copy: medir c ≠ niega marco oculto; modos invisible vs viento detectable; β anima el recorrido.
 - **Purge marca Espura (06/12/2026):** copy/reports/wiki/PDFs/outreach → TUEP/TUPS; `Informe_Cientifico_General_TUEP.*`; `informe-tuep.pdf`; `comparacion-tuep-…`. Quedan solo rutas técnicas (carpeta, vercel.app, email/GitHub).
 - **Informe §16 criterios de victoria (06/12/2026):** E1–E4; árbitro §8; PDFs regenerados (`Informe_Cientifico_General_TUEP.pdf`, espejo `web/public/informe-tuep.pdf`).
 - **SEO técnico (06/12/2026):** `robots.txt`, `sitemap.xml` (+ builder), OG/Twitter/canonical/hreflang/JSON-LD en landing+wiki+sims, `og-default.png`, `?lang=en` en i18n, headers Vercel. No garantiza ranking #1.
@@ -74,8 +92,8 @@ Lab numérico **G_eff** (`runGeffLab`): nudo subpresión → Laplace grafo (sin 
 - Cascada / Planck / Amazonia / filamento / export Blender: ver historial en progress.
 
 ## Siguiente
-1. Estabilizar k Green con derivación geométrica (sin calibrar a A_need) si se quiere menos «empalme»
-2. Cablear operadores DEC Maxwell al panal de disfenoides (post lab cúbico/cadena)
-3. Regenerar PDF informe / wiki HTML si se publica el lab en outreach
+1. Esfera 2D / HEALPix pedagógico, o esbozo de ligadura global post-elástica; \(f_e\) sigue input
+2. Estabilizar k Green con derivación geométrica (sin calibrar a A_need) si se quiere menos «empalme»
+3. Cablear operadores DEC Maxwell al panal de disfenoides (post lab cúbico/cadena)
 4. Outbox outreach solo con OK humano
 5. `git push` + redeploy cuando haya commit explícito

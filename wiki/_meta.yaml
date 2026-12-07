@@ -328,6 +328,15 @@ entries:
     report: "§10, §12, §15–16"
     demo: tension
 
+  - id: ct-cmb
+    path: contraste/cmb-cosmologia-red.md
+    title: "CMB y cosmología de red"
+    group: contraste
+    status: complete
+    report: "§15–16; árbitro §6"
+    demo: null
+    fig: ../img/illustrations/eq-cmb-lattice.svg
+
   # Fuentes citadas (inspiración; no contraste del modelo)
   - id: sx-ontologia
     path: spaxium/ontologia-espacio-sustancia.md

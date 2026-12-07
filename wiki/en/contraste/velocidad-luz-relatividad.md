@@ -52,6 +52,8 @@ The natural objection is: “a fixed lattice breaks Lorentz”. TUPS answers in 
 
 Still open: full derivation of the Lorentz group from the **3D** network; geometric $A_L$; operational F6 via F1+SME (not a naive one-way $c$).
 
+**F6 nuance (console / entry 11):** both labs reading the same $c$ does **not** prove there is no lattice frame. If the moving observer’s rods/clocks scale with $\beta$, both can still read $c$ (neo-Lorentzian). The lab kills a *detectable wind*. Rest-lab Doppler (compress ahead, stretch behind) is still propagation at $c$. See [11 · F6](../apartados/11-falsabilidad-F1-F6.md#f6--lattice-rest-frame) and the [F1–F6](../../../web/simulations/index.html#falsify) tab.
+
 ## Formulas
 
 $$

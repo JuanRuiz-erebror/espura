@@ -109,7 +109,6 @@ export function mountSiteHeader(el, opts = {}) {
       <a href="${link("", "contacto")}" data-i18n="nav.contact">${labels.contact}</a>
       <a href="${link("wiki/")}"${cls("wiki")} data-i18n="nav.wiki">${labels.wiki}</a>
       <a href="${link("simulations/")}"${cls("sims")} data-i18n="nav.sims">${labels.sims}</a>
-      <a href="${link("kernel/")}"${cls("kernel")} data-i18n="nav.kernel">${labels.kernel}</a>
     </nav>
     <div class="top-tools">
       <div class="site-search-host" data-search-host></div>

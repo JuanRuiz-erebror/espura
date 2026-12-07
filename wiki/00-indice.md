@@ -65,7 +65,7 @@ Antes de contrastar TUEP, conviene recordar qué dice **hoy** la física aceptad
 
 ### Paso 6 — Contraste con experimentos
 
-Empieza por la [comparación TUEP ↔ Modelo Estándar](comparacion-tuep-modelo-estandar.html) y la [correlación con Newton · Planck · Maxwell · Einstein](correlacion-newton-planck-maxwell-einstein.html). Para electricidad y luz en detalle: [Maxwell completo y modos TUEP](electromagnetismo-maxwell-tuep.html) y [electromagnetismo cotidiano](electromagnetismo-cotidiano.html). Luego constantes, Michelson–Morley, c, Bell, LIGO, [tetraedros en gravedad cuántica](tetraedros-gravedad-cuantica.html) y la [ruta Lorentz efectivo + σ](lorentz-efectivo-sigma.html). Sirven para no confundir **hipótesis** con **hecho medido**.
+Empieza por la [comparación TUEP ↔ Modelo Estándar](comparacion-tuep-modelo-estandar.html) y la [correlación con Newton · Planck · Maxwell · Einstein](correlacion-newton-planck-maxwell-einstein.html). Para electricidad y luz en detalle: [Maxwell completo y modos TUEP](electromagnetismo-maxwell-tuep.html) y [electromagnetismo cotidiano](electromagnetismo-cotidiano.html). Luego constantes, Michelson–Morley, c, Bell, LIGO, [tetraedros en gravedad cuántica](tetraedros-gravedad-cuantica.html), la [ruta Lorentz efectivo + σ](lorentz-efectivo-sigma.html) y el [CMB · cosmología de red](cmb-cosmologia-red.html) (frente abierto). Sirven para no confundir **hipótesis** con **hecho medido**.
 
 ### Paso 7 — Filosofía (capa aparte)
 

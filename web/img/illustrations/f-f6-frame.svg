@@ -1,22 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-hidden="true">
-  <title>F6 · marco preferente de la red</title>
+  <title>F6 · misma c · Doppler · viento</title>
   <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
-  <text x="180" y="22" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600">F6 · marco preferente de la red</text>
-  <g stroke="#2a3a48" stroke-width="1">
-    <line x1="50" y1="55" x2="50" y2="155"/><line x1="90" y1="55" x2="90" y2="155"/>
-    <line x1="130" y1="55" x2="130" y2="155"/><line x1="170" y1="55" x2="170" y2="155"/>
-    <line x1="210" y1="55" x2="210" y2="155"/><line x1="250" y1="55" x2="250" y2="155"/>
-    <line x1="40" y1="70" x2="260" y2="70"/><line x1="40" y1="105" x2="260" y2="105"/>
-    <line x1="40" y1="140" x2="260" y2="140"/>
+  <text x="180" y="20" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="12" font-weight="600">F6 · misma c ≠ no-marco</text>
+
+  <!-- rest lab (left) -->
+  <g transform="translate(52 100)">
+    <circle cx="0" cy="-14" r="7" fill="rgba(126,182,201,0.35)" stroke="#7eb6c9" stroke-width="1.4"/>
+    <line x1="0" y1="-6" x2="0" y2="16" stroke="#7eb6c9" stroke-width="1.5"/>
+    <line x1="-10" y1="4" x2="10" y2="4" stroke="#7eb6c9" stroke-width="1.3"/>
+    <ellipse cx="0" cy="0" rx="18" ry="18" fill="none" stroke="#7eb6c9" stroke-width="1.1" opacity="0.55">
+      <animate attributeName="rx" values="8;28" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="ry" values="8;28" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0" dur="2.4s" repeatCount="indefinite"/>
+    </ellipse>
+    <text x="0" y="44" text-anchor="middle" fill="#7eb6c9" font-size="9" font-family="system-ui,sans-serif">lab reposo</text>
   </g>
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="0 0; 18 0; 0 0" dur="3.5s" repeatCount="indefinite"/>
-    <circle cx="90" cy="105" r="10" fill="rgba(138,164,181,0.25)" stroke="#d4a35a" stroke-width="1.6"/>
-    <text x="90" y="109" text-anchor="middle" fill="#d4a35a" font-size="10" font-family="system-ui,sans-serif">lab</text>
+
+  <!-- Ship approaching lab (←): ahead=left=blue compress · behind=right=red stretch -->
+  <g transform="translate(210 100)">
+    <!-- Solo se acerca al lab (←): azul delante queda a la izquierda todo el ciclo -->
+    <animateTransform attributeName="transform" type="translate" values="240 100; 170 100" dur="3.2s" repeatCount="indefinite"/>
+
+    <!-- BEHIND (right, away from lab): red + stretched -->
+    <g>
+      <ellipse cx="22" cy="0" rx="34" ry="16" fill="none" stroke="#ff3b4a" stroke-width="2.2" opacity="0.9">
+        <animate attributeName="rx" values="18;40" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.95;0.15" dur="2.2s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="18" cy="0" rx="22" ry="14" fill="none" stroke="#ff3b4a" stroke-width="1.6" opacity="0.55">
+        <animate attributeName="rx" values="10;30" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.8;0" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+
+    <!-- AHEAD (left, toward lab): blue + compressed -->
+    <g>
+      <ellipse cx="-16" cy="0" rx="14" ry="16" fill="none" stroke="#2f9bff" stroke-width="2.4" opacity="0.95">
+        <animate attributeName="rx" values="8;18" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.98;0.15" dur="2.2s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="-12" cy="0" rx="9" ry="13" fill="none" stroke="#2f9bff" stroke-width="1.8" opacity="0.7">
+        <animate attributeName="rx" values="5;14" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.85;0" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+
+    <circle cx="0" cy="0" r="8" fill="#f2e6c8" stroke="#c4a06a" stroke-width="1.5"/>
+    <!-- motion arrow toward lab -->
+    <path d="M12 -28 L-6 -28" stroke="#c4a06a" stroke-width="1.6" fill="none" marker-end="url(#f6arr)"/>
+    <defs>
+      <marker id="f6arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+        <path d="M0,0 L7,3.5 L0,7 Z" fill="#c4a06a"/>
+      </marker>
+    </defs>
+    <text x="0" y="44" text-anchor="middle" fill="#c4a06a" font-size="9" font-family="system-ui,sans-serif">nave → lab</text>
   </g>
-  <defs><marker id="f6arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#e85a9a"/></marker></defs>
-  <path d="M280 105 L320 105" stroke="#e85a9a" stroke-width="2" marker-end="url(#f6arr)"/>
-  <text x="300" y="90" text-anchor="middle" fill="#e85a9a" font-size="10" font-family="system-ui,sans-serif">¿reposo?</text>
-  <text x="180" y="178" text-anchor="middle" fill="#8aa0b4" font-size="10.5" font-family="system-ui,sans-serif">Ocultar sin romper SR · amenaza abierta</text>
+
+  <text x="300" y="72" text-anchor="middle" fill="#2f9bff" font-size="9" font-family="system-ui,sans-serif" font-weight="650">azul = delante</text>
+  <text x="300" y="86" text-anchor="middle" fill="#2f9bff" font-size="8.5" font-family="system-ui,sans-serif">(hacia el lab)</text>
+  <text x="300" y="108" text-anchor="middle" fill="#ff3b4a" font-size="9" font-family="system-ui,sans-serif" font-weight="650">rojo = detrás</text>
+  <text x="300" y="122" text-anchor="middle" fill="#8aa4b5" font-size="10" font-family="system-ui,sans-serif" font-weight="650">c = c</text>
+
+  <text x="180" y="168" text-anchor="middle" fill="#9eb3c4" font-size="10" font-family="system-ui,sans-serif">Al acercarse: azul comprime · rojo estira · frentes a c</text>
+  <text x="180" y="186" text-anchor="middle" fill="#6a7f92" font-size="9.5" font-family="system-ui,sans-serif">Fallo = viento detectable / SME · no «ambos leen c»</text>
 </svg>

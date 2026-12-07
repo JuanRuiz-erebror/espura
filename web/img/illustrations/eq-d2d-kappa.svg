@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-hidden="true">
+  <title>D2d · κ_H ≠ κ_LF</title>
+  <rect width="100%" height="100%" fill="#0c141c" rx="10"/>
+  <text x="180" y="20" text-anchor="middle" fill="#e8eef4" font-family="system-ui,sans-serif" font-size="12" font-weight="600">D2d · dos kappas · no mezclar</text>
+
+  <!-- kappa_LF box -->
+  <g transform="translate(24 48)">
+    <rect width="140" height="88" rx="8" fill="none" stroke="#7eb6c9" stroke-width="1.4"/>
+    <text x="70" y="24" text-anchor="middle" fill="#7eb6c9" font-size="12" font-weight="650" font-family="system-ui,sans-serif">κ_LF</text>
+    <text x="70" y="44" text-anchor="middle" fill="#e8eef4" font-size="10" font-family="system-ui,sans-serif">leapfrog · Eq. 6</text>
+    <text x="70" y="62" text-anchor="middle" fill="#8aa4b5" font-size="9.5" font-family="system-ui,sans-serif">≈ 0,2 c² · CFL</text>
+    <text x="70" y="78" text-anchor="middle" fill="#6a7f92" font-size="9" font-family="system-ui,sans-serif">acoplo de grafo</text>
+  </g>
+
+  <!-- not equal -->
+  <text x="180" y="95" text-anchor="middle" fill="#c4a06a" font-size="18" font-weight="700" font-family="system-ui,sans-serif">≠</text>
+
+  <!-- kappa_H box -->
+  <g transform="translate(196 48)">
+    <rect width="140" height="88" rx="8" fill="none" stroke="#c4a06a" stroke-width="1.4"/>
+    <text x="70" y="24" text-anchor="middle" fill="#c4a06a" font-size="12" font-weight="650" font-family="system-ui,sans-serif">κ_H</text>
+    <text x="70" y="44" text-anchor="middle" fill="#e8eef4" font-size="10" font-family="system-ui,sans-serif">ansatz D1 · H²</text>
+    <text x="70" y="62" text-anchor="middle" fill="#8aa4b5" font-size="9.5" font-family="system-ui,sans-serif">knob libre O(1)</text>
+    <text x="70" y="78" text-anchor="middle" fill="#6a7f92" font-size="9" font-family="system-ui,sans-serif">demos: κ_H = 1</text>
+  </g>
+
+  <text x="180" y="165" text-anchor="middle" fill="#8aa4b5" font-size="10" font-family="system-ui,sans-serif">mapa D2a–d cerrado · sin κ_H(ω)</text>
+  <text x="180" y="185" text-anchor="middle" fill="#6a7f92" font-size="9.5" font-family="system-ui,sans-serif">Hipótesis · pedagogía · no constante de red</text>
+</svg>
