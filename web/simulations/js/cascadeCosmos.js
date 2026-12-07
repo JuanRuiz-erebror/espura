@@ -4,8 +4,8 @@
  * Hipótesis formalizada / didáctico.
  */
 import * as THREE from "three";
-import { rng } from "./cascadeTex.js";
-import { R_EARTH, R_MOON, D_EM } from "./cascadeTerrain.js";
+import { rng } from "./cascadeTex.js?v=cascade-planck-wide2";
+import { R_EARTH, R_MOON, D_EM } from "./cascadeTerrain.js?v=cascade-planck-wide2";
 
 /** Mismos picos que scaleLadder (locales → evita cache de re-exports). */
 export const LOG10_UNIVERSE = Math.log10(3.2e26);

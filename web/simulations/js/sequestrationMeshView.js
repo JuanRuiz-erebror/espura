@@ -5,7 +5,7 @@
  */
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
-import { FACES } from "./kernelBridge.js";
+import { FACES } from "./kernelBridge.js?v=ladder-focus1";
 
 const SCALE = 0.48;
 

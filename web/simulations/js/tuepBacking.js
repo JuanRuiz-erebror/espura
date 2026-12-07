@@ -29,7 +29,7 @@ import {
   lightSpeedFromLattice,
   maxCellsPerCycle,
   gwDispersionDvOverC,
-} from "./kernelBridge.js";
+} from "./kernelBridge.js?v=ladder-focus1";
 
 /** Parámetros de onda Planck (consola min) — k libre; ω, v_g desde Eq. 7 */
 export const MIN_WAVE_K = {

@@ -8,7 +8,7 @@
  */
 import * as THREE from "three";
 import { C, G_NEWTON } from "./vendor/tuep-kernel/constants.js";
-import { R_EARTH, D_EM, ORBIT_TILT } from "./cascadeTerrain.js";
+import { R_EARTH, D_EM, ORBIT_TILT } from "./cascadeTerrain.js?v=cascade-planck-wide2";
 
 const Y = -R_EARTH;
 const M_EARTH = 5.972e24;

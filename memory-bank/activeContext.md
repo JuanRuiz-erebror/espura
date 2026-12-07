@@ -18,6 +18,9 @@ Lab numérico **G_eff** (`runGeffLab`): nudo subpresión → Laplace grafo (sin 
 - **Honestidad ondas:** PARCIAL = Eq.7 exacta en params; dibujo = campo continuo, no σ por cara
 
 ## Reciente
+- **Cascada hiperespacio (07/12/2026):** rayos finos; enciende con mucho zoom en átomo (~10⁻¹¹·⁵), no al entrar; átomo se oculta tras gapProg; `?v=cascade-planck-wide2`.
+- **Cascada fin Planck (07/12/2026):** tren crece/desaparece → **solo panal amplio** zoom continuo → 2–3 disfenoides; `?v=cascade-planck-wide2`.
+- **Cascada look+Planck (07/12/2026):** dwell + arrastre lento; ACES; sol + sombras; textura suelo bosque aclarada (`cascade-forest11`).
 - **Cosmología de red v1.8 (07/12/2026):** demo P1–P5 en kernel `cosmosPerturb.js` / `runPerturbDemo` (anillo 1D, sello PEDAGOGIA); 114 tests; wiki CMB §13. Abierto: esfera 2D, \(f_e\) de red, ligadura post-elástica.
 - **Cosmología de red v1.7 (07/12/2026):** programa perturbaciones P1–P5; SVG `eq-cl-program`; wiki CMB §12.
 - **Cosmología de red v1.6 (07/12/2026):** D2d — \(\kappa_H\neq\kappa_{\mathrm{LF}}\), knob libre \(\mathcal{O}(1)\) (demos \(\kappa_H=1\)); balance D2a–d **cerrado**; SVG `eq-d2d-kappa`; wiki CMB §11.

@@ -18,7 +18,7 @@ import {
   elasticEnergy,
   faceTensionFromCell,
   FACES,
-} from "./kernelBridge.js";
+} from "./kernelBridge.js?v=ladder-focus1";
 
 const SCALE = 0.42;
 /** Frames entre cada salto τ. */

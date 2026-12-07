@@ -14,7 +14,7 @@ import {
   makeForestFloorTexture,
   makeDotTexture,
   rng,
-} from "./cascadeTex.js";
+} from "./cascadeTex.js?v=cascade-planck-wide2";
 
 /* ───────────────────────── constantes compartidas ───────────────────────── */
 
@@ -127,15 +127,15 @@ function cylBetween(a, b, r0, r1, seg = 6) {
 
 /* ───────────────────────── BOSQUE (unidad = 1 m) ───────────────────────── */
 
-function makeForestTreeGeometry() {
-  const parts = [];
+/** Tronco y copa por separado — color en el material (sin vertexColor/merge frágil). */
+function makeForestTrunkGeometry() {
   const trunk = new THREE.CylinderGeometry(0.2, 0.38, 6.6, 7, 1);
   trunk.translate(0, 3.3, 0);
-  parts.push(
-    colorize(trunk, (c, x, y) => {
-      c.setRGB(0.26 + 0.05 * hash3(x, y, 1), 0.19, 0.12);
-    })
-  );
+  return trunk;
+}
+
+function makeForestCrownGeometry() {
+  const parts = [];
   const crowns = [
     [0, 7.5, 0, 2.7, 1],
     [0.8, 9.2, 0.3, 2.0, 2],
@@ -144,13 +144,7 @@ function makeForestTreeGeometry() {
   for (const [x, y, z, r, seed] of crowns) {
     const g = lumpy(new THREE.IcosahedronGeometry(r, 1), 0.16, seed);
     g.translate(x, y, z);
-    parts.push(
-      colorize(g, (c, px, py, pz) => {
-        const h = THREE.MathUtils.clamp((py - 5.5) / 6, 0, 1);
-        const n = hash3(px * 2.1, py * 2.1, pz * 2.1);
-        c.setRGB(0.06 + 0.12 * h + 0.05 * n, 0.2 + 0.2 * h + 0.07 * n, 0.05 + 0.05 * h);
-      })
-    );
+    parts.push(g.index ? g.toNonIndexed() : g);
   }
   return mergeGeometries(parts, false);
 }
@@ -162,42 +156,91 @@ export function buildForestLod() {
   const R_MAX = 320;
   const rand = rng(2024);
 
-  // suelo = dosel verde tipo mapa Tierra (sin disco negro / hueco)
+  // Suelo = ANILLOS (agujero central): el protagonista vive en r≲12 m; un disco lleno lo tapaba.
+  const ground = new THREE.Group();
+  ground.name = "forestGround";
+  const R_HOLE = 12.5;
+
+  // bajo: verde medio (Lambert recibe sombra; color claro para no ir a negro con ACES)
+  const canopyUnder = new THREE.Mesh(
+    new THREE.RingGeometry(R_HOLE, R_MAX * 1.55, 80),
+    new THREE.MeshLambertMaterial({
+      color: 0x3a6e2c,
+      side: THREE.DoubleSide,
+      fog: false,
+      polygonOffset: true,
+      polygonOffsetFactor: 1,
+      polygonOffsetUnits: 1,
+    })
+  );
+  canopyUnder.rotation.x = -Math.PI / 2;
+  canopyUnder.position.y = -0.1;
+  canopyUnder.name = "forestCanopyUnder";
+  canopyUnder.renderOrder = -5;
+  canopyUnder.receiveShadow = true;
+  ground.add(canopyUnder);
+
+  // textura hojarasca/musgo: color×mapa = blanco×tex (sin tint oscuro)
   const floorTex = makeForestFloorTexture();
-  floorTex.repeat.set(22, 22);
-  const floorMat = new THREE.MeshBasicMaterial({
+  floorTex.repeat.set(18, 18);
+  const floorMat = new THREE.MeshStandardMaterial({
     map: floorTex,
-    color: 0x356f30,
-    transparent: true,
-    opacity: 0.94,
-    depthWrite: false,
+    color: 0xffffff,
+    roughness: 0.95,
+    metalness: 0,
+    side: THREE.DoubleSide,
+    fog: false,
+    emissive: 0x1a3a14,
+    emissiveIntensity: 0.22,
+    polygonOffset: true,
+    polygonOffsetFactor: 1,
+    polygonOffsetUnits: 1,
   });
-  const floor = new THREE.Mesh(new THREE.CircleGeometry(R_MAX * 1.2, 72), floorMat);
+  const floor = new THREE.Mesh(new THREE.RingGeometry(R_HOLE, R_MAX * 1.1, 72), floorMat);
   floor.rotation.x = -Math.PI / 2;
   floor.position.y = -0.06;
   floor.name = "forestFloor";
-  g.add(floor);
-  // anillo de fundido con la textura polar Amazonia (menos hueco negro)
+  floor.renderOrder = -4;
+  floor.receiveShadow = true;
+  ground.add(floor);
+
   const blend = new THREE.Mesh(
-    new THREE.RingGeometry(R_MAX * 0.78, R_MAX * 1.55, 72),
+    new THREE.RingGeometry(R_MAX * 0.78, R_MAX * 1.7, 80),
     new THREE.MeshBasicMaterial({
-      color: 0x245528,
+      color: 0x2a5520,
       transparent: true,
-      opacity: 0.68,
+      opacity: 0.45,
       depthWrite: false,
       side: THREE.DoubleSide,
+      polygonOffset: true,
+      polygonOffsetFactor: 1,
+      polygonOffsetUnits: 1,
     })
   );
   blend.rotation.x = -Math.PI / 2;
   blend.position.y = -0.05;
-  g.add(blend);
+  blend.renderOrder = -4;
+  ground.add(blend);
+  g.add(ground);
 
-  const geo = makeForestTreeGeometry();
-  const mat = new THREE.MeshStandardMaterial({
-    vertexColors: true,
+  const trees = new THREE.Group();
+  trees.name = "forestTrees";
+  const trunkGeo = makeForestTrunkGeometry();
+  const crownGeo = makeForestCrownGeometry();
+  // Standard + color fijo: sombreado por luces del lab; fog off (Cascada apaga fog de escena)
+  const trunkMat = new THREE.MeshStandardMaterial({
+    color: 0x6b4428,
     roughness: 0.92,
     metalness: 0,
     flatShading: true,
+    fog: false,
+  });
+  const crownMat = new THREE.MeshStandardMaterial({
+    color: 0x2f8a32,
+    roughness: 0.85,
+    metalness: 0,
+    flatShading: true,
+    fog: false,
   });
   const spots = [];
   const step = 9.5;
@@ -206,7 +249,6 @@ export function buildForestLod() {
       const x = (ix + (rand() - 0.5) * 0.9) * step;
       const z = (iz + (rand() - 0.5) * 0.9) * step;
       const r = Math.hypot(x, z);
-      // borde irregular: densidad cae con ruido angular
       const ang = Math.atan2(z, x);
       const rLim = R_MAX * (0.72 + 0.3 * Math.sin(ang * 3.1 + 1.2) * Math.cos(ang * 1.7));
       if (r > rLim || r < 14) continue;
@@ -214,12 +256,14 @@ export function buildForestLod() {
       spots.push([x, z, r, rLim]);
     }
   }
-  const inst = new THREE.InstancedMesh(geo, mat, spots.length);
+  const trunkInst = new THREE.InstancedMesh(trunkGeo, trunkMat, spots.length);
+  const crownInst = new THREE.InstancedMesh(crownGeo, crownMat, spots.length);
   const m = new THREE.Matrix4();
   const q = new THREE.Quaternion();
   const e = new THREE.Euler();
   const sc = new THREE.Vector3();
-  const col = new THREE.Color();
+  const colT = new THREE.Color();
+  const colC = new THREE.Color();
   spots.forEach(([x, z, r, rLim], i) => {
     const fade = 1 - THREE.MathUtils.smoothstep(r, rLim * 0.55, rLim);
     const s = (0.75 + rand() * 0.75) * fade;
@@ -227,14 +271,45 @@ export function buildForestLod() {
     q.setFromEuler(e);
     sc.set(s * (0.9 + rand() * 0.25), s, s * (0.9 + rand() * 0.25));
     m.compose(new THREE.Vector3(x, 0, z), q, sc);
-    inst.setMatrixAt(i, m);
-    col.setRGB(0.85 + rand() * 0.3, 0.85 + rand() * 0.3, 0.85 + rand() * 0.3);
-    inst.setColorAt(i, col);
+    trunkInst.setMatrixAt(i, m);
+    crownInst.setMatrixAt(i, m);
+    colT.setRGB(0.85 + rand() * 0.2, 0.75 + rand() * 0.15, 0.55 + rand() * 0.15);
+    colC.setRGB(0.65 + rand() * 0.25, 0.9 + rand() * 0.1, 0.55 + rand() * 0.2);
+    trunkInst.setColorAt(i, colT);
+    crownInst.setColorAt(i, colC);
   });
-  inst.instanceMatrix.needsUpdate = true;
-  if (inst.instanceColor) inst.instanceColor.needsUpdate = true;
-  inst.frustumCulled = false;
-  g.add(inst);
+  trunkInst.instanceMatrix.needsUpdate = true;
+  crownInst.instanceMatrix.needsUpdate = true;
+  if (trunkInst.instanceColor) trunkInst.instanceColor.needsUpdate = true;
+  if (crownInst.instanceColor) crownInst.instanceColor.needsUpdate = true;
+  trunkInst.frustumCulled = false;
+  crownInst.frustumCulled = false;
+  trunkInst.castShadow = true;
+  crownInst.castShadow = true;
+  trees.add(trunkInst, crownInst);
+  g.add(trees);
+
+  g.userData.trees = trees;
+  g.userData.ground = ground;
+  // suelo visible en dosel→bosque; se retira al entrar en la hoja (no en el árbol)
+  g.userData.setGroundFade = (f) => {
+    const ff = Math.min(1, Math.max(0, f));
+    ground.visible = ff > 0.02;
+    ground.traverse((o) => {
+      if (!o.material) return;
+      const mats = Array.isArray(o.material) ? o.material : [o.material];
+      for (const mat of mats) {
+        if (mat.userData._baseOpacity == null) {
+          mat.userData._baseOpacity = mat.opacity;
+          mat.userData._baseTransparent = mat.transparent;
+        }
+        if (mat.userData._baseTransparent) {
+          mat.opacity = mat.userData._baseOpacity * ff;
+        }
+      }
+    });
+  };
+
   return g;
 }
 
@@ -245,23 +320,48 @@ export function buildTreeLod() {
   const bark = makeBarkTexture();
   bark.repeat.set(3, 2);
 
-  // tronco
+  // suelo local (anillo del bosque deja agujero; un solo disco opaco — sin z-fight)
+  const plotTex = makeForestFloorTexture();
+  plotTex.repeat.set(4, 4);
+  const plot = new THREE.Mesh(
+    new THREE.CircleGeometry(10.5, 48),
+    new THREE.MeshStandardMaterial({
+      map: plotTex,
+      color: 0xffffff,
+      roughness: 0.95,
+      metalness: 0,
+      fog: false,
+      emissive: 0x1a3a14,
+      emissiveIntensity: 0.2,
+      polygonOffset: true,
+      polygonOffsetFactor: 1,
+      polygonOffsetUnits: 1,
+    })
+  );
+  plot.rotation.x = -Math.PI / 2;
+  plot.position.y = -0.05;
+  plot.name = "treePlot";
+  plot.renderOrder = -3;
+  plot.receiveShadow = true;
+  g.add(plot);
+
+  // tronco / raíces / ramas con sombreado (Standard)
   const trunkGeo = new THREE.CylinderGeometry(0.2, 0.34, 5.8, 16, 8);
   trunkGeo.translate(0, 2.9, 0);
   const trunk = new THREE.Mesh(
     trunkGeo,
-    new THREE.MeshStandardMaterial({ map: bark, roughness: 0.95, metalness: 0, color: 0xd8c4a8 })
+    new THREE.MeshStandardMaterial({ map: bark, color: 0xc4a882, roughness: 0.95, metalness: 0, fog: false })
   );
+  trunk.castShadow = true;
   g.add(trunk);
-  // raíces
   const flare = new THREE.Mesh(
     new THREE.ConeGeometry(0.62, 0.8, 12, 1, true),
-    new THREE.MeshStandardMaterial({ map: bark, roughness: 1, color: 0xc8b090 })
+    new THREE.MeshStandardMaterial({ map: bark, color: 0xb89870, roughness: 1, metalness: 0, fog: false })
   );
   flare.position.y = 0.35;
+  flare.castShadow = true;
   g.add(flare);
 
-  // ramas
   const rand = rng(31);
   const branchGeos = [];
   for (let i = 0; i < 12; i++) {
@@ -278,18 +378,32 @@ export function buildTreeLod() {
   g.add(
     new THREE.Mesh(
       mergeGeometries(branchGeos.map((b) => b.toNonIndexed()).map((b) => (b.deleteAttribute("uv"), b))),
-      new THREE.MeshStandardMaterial({ color: 0x5a4430, roughness: 0.95 })
+      new THREE.MeshStandardMaterial({ color: 0x5a4430, roughness: 0.95, metalness: 0, fog: false })
     )
   );
 
-  // relleno interior de la copa (evita ver el fondo entre hojas)
   const fill = new THREE.Mesh(
     new THREE.SphereGeometry(1, 20, 14),
-    new THREE.MeshStandardMaterial({ color: 0x1d3f19, roughness: 1 })
+    new THREE.MeshStandardMaterial({ color: 0x1f6a22, roughness: 1, metalness: 0, fog: false })
   );
   fill.position.copy(TREE.crownC);
-  fill.scale.copy(TREE.crownR).multiplyScalar(0.8);
+  fill.scale.copy(TREE.crownR).multiplyScalar(0.82);
   g.add(fill);
+  const canopyShell = new THREE.Mesh(
+    lumpy(new THREE.IcosahedronGeometry(1, 1), 0.12, 7),
+    new THREE.MeshStandardMaterial({
+      color: 0x3a9a34,
+      roughness: 0.88,
+      metalness: 0,
+      flatShading: true,
+      fog: false,
+    })
+  );
+  canopyShell.position.copy(TREE.crownC);
+  canopyShell.scale.copy(TREE.crownR).multiplyScalar(0.95);
+  canopyShell.castShadow = true;
+  fill.castShadow = true;
+  g.add(canopyShell);
 
   // hojas (tarjetas con recorte alfa)
   const leafTex = makeLeafCardTexture();
@@ -297,10 +411,11 @@ export function buildTreeLod() {
   cardGeo.translate(0, 0.0465, 0);
   const leafMat = new THREE.MeshStandardMaterial({
     map: leafTex,
-    alphaTest: 0.45,
+    alphaTest: 0.4,
     side: THREE.DoubleSide,
-    roughness: 0.62,
+    roughness: 0.72,
     metalness: 0,
+    fog: false,
   });
   const COUNT = 9000;
   const leaves = new THREE.InstancedMesh(cardGeo, leafMat, COUNT);
@@ -343,6 +458,7 @@ export function buildTreeLod() {
   leaves.instanceMatrix.needsUpdate = true;
   if (leaves.instanceColor) leaves.instanceColor.needsUpdate = true;
   leaves.frustumCulled = false;
+  leaves.castShadow = true;
   g.add(leaves);
 
   g.userData.tick = (t) => {

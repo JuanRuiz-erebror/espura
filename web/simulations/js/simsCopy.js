@@ -863,7 +863,7 @@ export function bridgeScene({ mode, regime = "P", contrast = false }) {
     case "cascade":
       return {
         hudTitle: S("Visión global", "Global view"),
-        hudLine: S("Universo → … → átomo → Planck (un solo zoom)", "Universe → … → atom → Planck (one zoom)"),
+        hudLine: S("Universo → … → átomo → Planck (zoom amplio → 2–3 disfenoides)", "Universe → … → atom → Planck (wide zoom → 2–3 disphenoids)"),
         doing: S(
           "Un viaje continuo de escala: del cosmos a la red mínima.",
           "One continuous scale trip: from the cosmos to the minimal lattice."

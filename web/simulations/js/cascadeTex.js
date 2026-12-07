@@ -258,28 +258,28 @@ export function makeForestFloorTexture() {
   const g = c.getContext("2d");
   const rand = rng(91);
 
-  // base: tierra oscura húmeda
+  // base más clara: se lee con luces bajas / ACES (antes quedaba negro)
   const base = g.createRadialGradient(W * 0.45, H * 0.4, 20, W * 0.5, H * 0.5, W * 0.75);
-  base.addColorStop(0, "#3a2a18");
-  base.addColorStop(0.55, "#2a1c10");
-  base.addColorStop(1, "#1a120a");
+  base.addColorStop(0, "#4a7a32");
+  base.addColorStop(0.45, "#3a6230");
+  base.addColorStop(1, "#2e4e24");
   g.fillStyle = base;
   g.fillRect(0, 0, W, H);
 
-  // manchas de barro / limo
-  for (let i = 0; i < 180; i++) {
+  // manchas de tierra (suaves, sin aplastar a negro)
+  for (let i = 0; i < 140; i++) {
     const x = rand() * W;
     const y = rand() * H;
-    const r = 8 + rand() * 38;
+    const r = 8 + rand() * 34;
     const rg = g.createRadialGradient(x, y, 0, x, y, r);
     const warm = rand() > 0.45;
-    rg.addColorStop(0, warm ? "rgba(92,62,28,0.55)" : "rgba(28,36,18,0.5)");
+    rg.addColorStop(0, warm ? "rgba(140,100,48,0.35)" : "rgba(55,78,40,0.32)");
     rg.addColorStop(1, "rgba(0,0,0,0)");
     g.fillStyle = rg;
     g.fillRect(x - r, y - r, r * 2, r * 2);
   }
 
-  // hojarasca (óvalos marrón-ámbar)
+  // hojarasca (óvalos ámbar / ocre legibles)
   for (let i = 0; i < 520; i++) {
     const x = rand() * W;
     const y = rand() * H;
@@ -288,7 +288,7 @@ export function makeForestFloorTexture() {
     g.save();
     g.translate(x, y);
     g.rotate(rand() * Math.PI * 2);
-    g.fillStyle = `rgba(${90 + rand() * 70 | 0},${55 + rand() * 40 | 0},${20 + rand() * 25 | 0},${0.25 + rand() * 0.45})`;
+    g.fillStyle = `rgba(${140 + rand() * 70 | 0},${95 + rand() * 50 | 0},${35 + rand() * 35 | 0},${0.3 + rand() * 0.45})`;
     g.beginPath();
     g.ellipse(0, 0, len, wid, 0, 0, Math.PI * 2);
     g.fill();
@@ -296,13 +296,13 @@ export function makeForestFloorTexture() {
   }
 
   // musgo / verdín
-  for (let i = 0; i < 260; i++) {
+  for (let i = 0; i < 280; i++) {
     const x = rand() * W;
     const y = rand() * H;
     const r = 4 + rand() * 22;
     const rg = g.createRadialGradient(x, y, 0, x, y, r);
-    rg.addColorStop(0, `rgba(${30 + rand() * 40 | 0},${90 + rand() * 70 | 0},${25 + rand() * 30 | 0},${0.35 + rand() * 0.4})`);
-    rg.addColorStop(1, "rgba(20,60,20,0)");
+    rg.addColorStop(0, `rgba(${55 + rand() * 50 | 0},${130 + rand() * 70 | 0},${45 + rand() * 40 | 0},${0.4 + rand() * 0.4})`);
+    rg.addColorStop(1, "rgba(40,90,35,0)");
     g.fillStyle = rg;
     g.beginPath();
     g.arc(x, y, r, 0, Math.PI * 2);
@@ -314,7 +314,7 @@ export function makeForestFloorTexture() {
   for (let i = 0; i < 70; i++) {
     const x = rand() * W;
     const y = rand() * H;
-    g.strokeStyle = `rgba(${50 + rand() * 40 | 0},${35 + rand() * 25 | 0},${18 + rand() * 15 | 0},${0.35 + rand() * 0.4})`;
+    g.strokeStyle = `rgba(${90 + rand() * 50 | 0},${60 + rand() * 35 | 0},${30 + rand() * 20 | 0},${0.35 + rand() * 0.4})`;
     g.lineWidth = 1 + rand() * 2.2;
     g.beginPath();
     g.moveTo(x, y);
@@ -330,7 +330,7 @@ export function makeForestFloorTexture() {
 
   // grano fino
   for (let i = 0; i < 4000; i++) {
-    g.fillStyle = `rgba(${40 + rand() * 120 | 0},${30 + rand() * 90 | 0},${15 + rand() * 40 | 0},${0.08 + rand() * 0.18})`;
+    g.fillStyle = `rgba(${70 + rand() * 120 | 0},${55 + rand() * 100 | 0},${30 + rand() * 50 | 0},${0.08 + rand() * 0.16})`;
     g.fillRect(rand() * W, rand() * H, 1 + (rand() > 0.85 ? 2 : 1), 1);
   }
 

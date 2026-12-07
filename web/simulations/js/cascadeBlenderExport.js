@@ -10,7 +10,7 @@ import {
   diveUFromLog10,
   dominantLod,
   SCALE_LODS,
-} from "./kernelBridge.js";
+} from "./kernelBridge.js?v=ladder-focus1";
 import { CAM_DIST, CAM_FOV, HALF } from "./cascadeWorld.js";
 import { R_EARTH, R_MOON, D_EM } from "./cascadeTerrain.js";
 import { heroFilamentPath, solarDivePath } from "./cascadeCosmos.js";

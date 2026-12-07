@@ -17,11 +17,11 @@ import {
   createCascadeField,
   createPolDetectField,
   createCosmosField,
-} from "./tuepBridges.js";
+} from "./tuepBridges.js?v=cascade-planck-wide2";
 import { createElasticDisphenoidSim } from "./elasticDisphenoidSim.js";
 import { createMaxwellField } from "./maxwellField.js";
-import { createCascadeScaleHud } from "./cascadeScaleHud.js";
-import { preloadCascadeTextures } from "./cascadeAssets.js";
+import { createCascadeScaleHud } from "./cascadeScaleHud.js?v=cascade-planck-wide2";
+import { preloadCascadeTextures } from "./cascadeAssets.js?v=cascade-planck-wide2";
 preloadCascadeTextures();
 import {
   backingMinWave,

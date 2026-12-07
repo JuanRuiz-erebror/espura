@@ -50,6 +50,11 @@ export {
   LOG10_GALAXY,
   LOG10_SOLAR,
   LOG10_EARTH_MOON,
+  LOG10_PLANK_WIDE,
+  LOG10_PLANK_MID,
+  LOG10_FOCUS_WIDE,
+  LOG10_FOCUS_MID,
+  LOG10_END,
   DECADE_STOPS,
   SCALE_LODS,
   SCALE_ANCHORS,
@@ -122,4 +127,4 @@ export {
   horizonProbe,
   horizonMapFromY,
   refractiveIndex,
-} from "./vendor/tuep-kernel/index.js";
+} from "./vendor/tuep-kernel/index.js?v=ladder-focus1";

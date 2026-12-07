@@ -5,8 +5,8 @@
  * Hipótesis formalizada — no validación empírica.
  */
 import * as THREE from "three";
-import { loadCascadeTexture, getCachedTexture } from "./cascadeAssets.js";
-import { makeMoonTexture } from "./cascadeTex.js";
+import { loadCascadeTexture, getCachedTexture } from "./cascadeAssets.js?v=cascade-planck-wide2";
+import { makeMoonTexture } from "./cascadeTex.js?v=cascade-planck-wide2";
 
 export const R_EARTH = 6.4e6;
 export const R_MOON = 2.0e6;
@@ -194,15 +194,16 @@ void main() {
   float ocean = smoothstep(0.0, 0.12, tex.b - tex.g) * (1.0 - jungleTex * 0.95);
   float ice = smoothstep(0.78, 0.92, min(tex.r, min(tex.g, tex.b)));
   float land = max((1.0 - ocean) * (1.0 - ice), 1.0 - smoothstep(40.0, 400.0, uView));
-  float nearForest = 1.0 - smoothstep(40.0, 700.0, uView);
-  float nearGround = 1.0 - smoothstep(80.0, 1.8e3, uView);
+  float nearForest = 1.0 - smoothstep(60.0, 1.1e3, uView);
+  float nearGround = 1.0 - smoothstep(90.0, 2.4e3, uView);
+  float approachCanopy = 1.0 - smoothstep(4.0e2, 6.0e3, uView);
   float irreg = 0.55 + 0.45 * fbm(p / 420.0 + 2.7);
   float canopyBoost = nearGround * irreg;
   vec3 jungle = vec3(0.08, 0.32, 0.07);
-  vec3 amazonMap = mix(tex * vec3(0.65, 1.2, 0.6), jungle, 0.5);
-  // forzar verde bajo el bosque 3D (nada de «agujero» negro/océano)
-  tex = mix(tex, amazonMap, max(jungleTex * 0.55, nearForest * 0.92));
-  tex = mix(tex, jungle, nearForest * canopyBoost * 0.45);
+  vec3 amazonMap = mix(tex * vec3(0.65, 1.2, 0.6), jungle, 0.55);
+  // forzar verde Amazonia ya en el descenso (empatar con bosque 3D / cielo de selva)
+  tex = mix(tex, amazonMap, max(jungleTex * 0.55, max(nearForest * 0.94, approachCanopy * 0.72)));
+  tex = mix(tex, jungle, max(nearForest * canopyBoost * 0.5, approachCanopy * 0.28));
   vec3 col = tex;
 
   if (land > 0.01 && mpp < 4500.0 && uView < 8.0e3) {
@@ -249,15 +250,16 @@ void main() {
 
   vec3 Vv = normalize(cameraPosition - vWorld);
   float rim = pow(1.0 - max(dot(N, Vv), 0.0), 3.0);
-  float atmK = smoothstep(3.0e5, 3.0e6, uView);
+  // halo azul solo en órbita; cerca del dosel no «contamina» el verde
+  float atmK = smoothstep(8.0e4, 8.0e5, uView) * smoothstep(3.0e5, 3.0e6, uView);
   lit += vec3(0.22, 0.48, 0.95) * rim * atmK * (0.2 + 0.9 * diff);
 
   float dist = length(cameraPosition - vWorld) / max(uK, 1e-30);
-  // neblina verde-cálida cerca del dosel; nunca azul sobre el suelo del bosque
-  float haze = smoothstep(1200.0, 7.0e4, dist) * smoothstep(600.0, 4.0e3, uView) * (1.0 - smoothstep(8.0e4, 6.0e5, uView));
-  haze *= 1.0 - smoothstep(80.0, 500.0, uView) * 0.85;
-  vec3 hazeCol = mix(vec3(0.42, 0.55, 0.38), vec3(0.55, 0.68, 0.78), smoothstep(2.0e3, 2.0e4, uView));
-  lit = mix(lit, hazeCol * (0.4 + 0.6 * max(uSun.y, 0.2)), haze * 0.55);
+  // neblina verde-cálida en el descenso al dosel (mismo tono que cielo de selva)
+  float haze = smoothstep(900.0, 5.5e4, dist) * smoothstep(350.0, 5.0e3, uView) * (1.0 - smoothstep(5.0e4, 4.0e5, uView));
+  haze *= 1.0 - smoothstep(70.0, 420.0, uView) * 0.88;
+  vec3 hazeCol = mix(vec3(0.40, 0.56, 0.36), vec3(0.50, 0.64, 0.72), smoothstep(2.5e3, 2.5e4, uView));
+  lit = mix(lit, hazeCol * (0.4 + 0.6 * max(uSun.y, 0.2)), haze * 0.62);
 
   gl_FragColor = vec4(lit, 1.0);
 }
@@ -450,16 +452,20 @@ void main(){ vXZ = position.xz; gl_Position = projectionMatrix*modelViewMatrix*v
       sheetMat.uniforms.uTime.value = t;
       // hoja local sustituida por cascadeTension (Eq. 13–14 multi-masa)
       sheetMat.uniforms.uAlpha.value = 0;
-      atmMat.uniforms.uAlpha.value = THREE.MathUtils.smoothstep(view_m, 3.0e5, 3.0e6);
-      // Globo en órbita; malla polar toma el relevo al bajar al dosel Amazonia
-      const approach = THREE.MathUtils.smoothstep(view_m, 8e3, 6e4);
-      earthGlobe.visible = view_m > 3e3;
+      // atmósfera azul se apaga antes del dosel (evita fondo azul sobre selva)
+      atmMat.uniforms.uAlpha.value =
+        THREE.MathUtils.smoothstep(view_m, 4.0e4, 2.2e5) *
+        THREE.MathUtils.smoothstep(view_m, 3.0e5, 3.0e6);
+      // Globo en órbita; polar Amazonia toma el relevo más abajo (menos pelea de color)
+      const approach = THREE.MathUtils.smoothstep(view_m, 1.2e4, 9e4);
+      earthGlobe.visible = view_m > 5e3;
       if (earthGlobe.visible) {
         globeMat.transparent = approach < 0.999;
-        globeMat.opacity = Math.min(1, 0.2 + approach * 0.8);
-        globeMat.depthWrite = approach > 0.85;
+        globeMat.opacity = Math.min(1, 0.15 + approach * 0.85);
+        globeMat.depthWrite = approach > 0.88;
       }
-      earth.visible = view_m < 2.5e6;
+      // polar a escala de árbol: precisión/depth → disco gris que tapa el bosque; apagar &lt;~100 m
+      earth.visible = view_m < 2.5e6 && view_m > 100;
       earth.rotation.set(0, 0, 0);
       moon.rotation.y = t * 0.01;
     },

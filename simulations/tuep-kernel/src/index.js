@@ -186,6 +186,11 @@ export {
   LOG10_GALAXY,
   LOG10_SOLAR,
   LOG10_EARTH_MOON,
+  LOG10_PLANK_WIDE,
+  LOG10_PLANK_MID,
+  LOG10_FOCUS_WIDE,
+  LOG10_FOCUS_MID,
+  LOG10_END,
   DECADE_STOPS,
   SCALE_LODS,
   SCALE_ANCHORS,
@@ -198,7 +203,7 @@ export {
   apparentScale,
   formatMeters,
   decadeLabel,
-} from "./scaleLadder.js";
+} from "./scaleLadder.js?v=ladder-focus1";
 export {
   F1_BOUND_DC_OVER_C,
   residualAnisotropy,

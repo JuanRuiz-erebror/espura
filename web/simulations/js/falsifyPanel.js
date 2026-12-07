@@ -17,7 +17,7 @@ import {
   vgOverCFromEnergyGeV,
 } from "./falsifyModels.js";
 import { animSvg, fichaHtml } from "./falsifyAnims.js";
-import { runSequestration3dLab, sweepSequestration3d } from "./kernelBridge.js";
+import { runSequestration3dLab, sweepSequestration3d } from "./kernelBridge.js?v=ladder-focus1";
 import { createSequestrationMeshView } from "./sequestrationMeshView.js";
 
 const COPY = {

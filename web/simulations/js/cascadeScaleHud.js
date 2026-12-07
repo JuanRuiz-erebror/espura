@@ -10,7 +10,7 @@ import {
   diveUFromLog10,
   formatMeters,
   decadeLabel,
-} from "./kernelBridge.js";
+} from "./kernelBridge.js?v=ladder-focus1";
 
 /** Anclas visibles en la pista (etiqueta corta). */
 const TAGS = {

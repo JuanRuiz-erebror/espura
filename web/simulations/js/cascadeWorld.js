@@ -11,9 +11,15 @@
  * pequeños. Hipótesis formalizada, didáctico — no es imagen científica calibrada.
  */
 import * as THREE from "three";
-import { L_P, LOG10_L_P, LOG10_EARTH_MOON } from "./kernelBridge.js";
+import {
+  LOG10_EARTH_MOON,
+  LOG10_PLANK_WIDE,
+  LOG10_L_P,
+  LOG10_FOCUS_WIDE,
+  LOG10_END,
+} from "./kernelBridge.js?v=ladder-focus1";
 import { FieldMode } from "./worldMesh.js";
-import { createPlanetSystem, R_EARTH, D_EM } from "./cascadeTerrain.js";
+import { createPlanetSystem, R_EARTH, D_EM } from "./cascadeTerrain.js?v=cascade-planck-wide2";
 import {
   buildSolarLod,
   buildGalaxyLod,
@@ -30,8 +36,8 @@ import {
   LOG10_UNIVERSE,
   R_CLUSTER,
   R_GAL,
-} from "./cascadeCosmos.js";
-import { createCascadeTension } from "./cascadeTension.js";
+} from "./cascadeCosmos.js?v=cascade-planck-wide2";
+import { createCascadeTension } from "./cascadeTension.js?v=cascade-planck-wide2";
 import {
   TREE,
   LEAF_N,
@@ -49,8 +55,14 @@ import {
   buildChromatinLod,
   buildDnaLod,
   buildMoleculeLod,
-} from "./cascadeBio.js";
-import { buildAtomLod, buildNucleusLod, buildScaleDust } from "./cascadeMicro.js";
+} from "./cascadeBio.js?v=cascade-planck-wide2";
+import {
+  buildAtomLod,
+  buildNucleusLod,
+  buildScaleDust,
+  buildPlanckFocusCluster,
+  buildSubatomicBridge,
+} from "./cascadeMicro.js?v=cascade-planck-wide2";
 
 const V3 = THREE.Vector3;
 export const HALF = 1.905; // tan(fov/2)·D con fov = 45°, D = 4.6
@@ -389,8 +401,8 @@ function buildAnchors(FR) {
     { id: "molecule", V: 6e-10, F: FR.pairCenter.O.clone(), dir: molDir, up: molUp, mode: "lin2" },
     { id: "atom", V: 2e-10, F: FR.atom.O.clone(), dir: atomDir, up: molUp, mode: "lin2" },
     { id: "nucleus", V: 4e-15, F: FR.atom.O.clone(), dir: atomDir, up: molUp, mode: "lin2" },
-    // fin = malla a encuadre (mismo pico Planck; sin seguir micro-arrastrando)
-    { id: "end", V: 10 ** (LOG10_L_P + Math.log10(16)), F: FR.atom.O.clone(), dir: atomDir, up: molUp, mode: "lin2" },
+    // fin = pocos disfenoides a encuadre (tras amplio → medio → cerca)
+    { id: "end", V: 10 ** LOG10_END, F: FR.atom.O.clone(), dir: atomDir, up: molUp, mode: "lin2" },
   ];
   for (const a of A) a.log = Math.log10(a.V);
   return A;
@@ -405,8 +417,8 @@ const WINDOWS = {
   stellar: [4e10, 2e19],
   solar: [1.2e7, 8e13],
   planet: [4.4e-4, 1.2e9],
-  // bosque 3D cerca del dosel; el polar verde Amazonia sigue de fondo
-  forest: [0.04, 220],
+  // bosque 3D desde el descenso al dosel (antes solo <200 m → salto brusco)
+  forest: [0.04, 720],
   tree: [1.2e-3, 900],
   leaf: [4.7e-6, 8],
   cell: [2.8e-9, 5.7e-3],
@@ -437,7 +449,11 @@ function setFade(root, f) {
   root.visible = ff > 0.01;
 }
 
-/** Cielo diurno (solo a nivel de suelo). Sin estrellas de fondo. */
+/**
+ * Cielo diurno cerca del dosel.
+ * IMPORTANTE: debe ir en el pass opaco (transparent:false) con renderOrder bajo.
+ * Si es transparent+depthTest:false, Three lo pinta DESPUÉS y tapa árboles → siluetas grises.
+ */
 function buildSky() {
   const g = new THREE.Group();
   const dome = new THREE.Mesh(
@@ -447,26 +463,35 @@ function buildSky() {
       transparent: false,
       depthWrite: false,
       depthTest: false,
-      uniforms: { uSky: { value: 0 } },
+      uniforms: { uSky: { value: 0 }, uCanopy: { value: 0 } },
       vertexShader: "varying vec3 vP; void main(){ vP = position; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0);} ",
       fragmentShader: `
-varying vec3 vP; uniform float uSky;
+varying vec3 vP; uniform float uSky; uniform float uCanopy;
 void main(){
+  if (uSky < 0.004) discard;
   float h = normalize(vP).y;
-  vec3 hor = vec3(0.62, 0.77, 0.90);
-  vec3 zen = vec3(0.13, 0.30, 0.62);
-  vec3 c = h > 0.0 ? mix(hor, zen, pow(h, 0.55)) : mix(hor, vec3(0.20,0.28,0.30), smoothstep(0.0,-0.25,h));
-  gl_FragColor = vec4(c * uSky, uSky);
+  vec3 horOpen = vec3(0.62, 0.77, 0.90);
+  vec3 zenOpen = vec3(0.13, 0.30, 0.62);
+  vec3 horJung = vec3(0.48, 0.62, 0.42);
+  vec3 zenJung = vec3(0.22, 0.40, 0.48);
+  vec3 hor = mix(horOpen, horJung, uCanopy);
+  vec3 zen = mix(zenOpen, zenJung, uCanopy);
+  vec3 under = mix(vec3(0.20,0.28,0.30), vec3(0.14,0.22,0.12), uCanopy);
+  vec3 c = h > 0.0 ? mix(hor, zen, pow(h, 0.55)) : mix(hor, under, smoothstep(0.0,-0.25,h));
+  // opaco: no usar alpha (evita pass transparente que tapa la geometría)
+  gl_FragColor = vec4(c, 1.0);
 }`,
     })
   );
-  dome.renderOrder = -20;
+  dome.renderOrder = -100;
   dome.frustumCulled = false;
   g.add(dome);
   g.userData.set = (logV, camPos) => {
     g.position.copy(camPos);
-    dome.material.uniforms.uSky.value = smooth(logV, -1.8, 0.2) * (1 - smooth(logV, 4.0, 5.4));
-    dome.visible = dome.material.uniforms.uSky.value > 0.005;
+    const a = smooth(logV, -1.8, 0.2) * (1 - smooth(logV, 3.05, 4.15));
+    dome.material.uniforms.uSky.value = a;
+    dome.material.uniforms.uCanopy.value = smooth(logV, 1.7, 2.95) * (1 - smooth(logV, 3.2, 3.9));
+    dome.visible = a > 0.008;
   };
   return g;
 }
@@ -517,10 +542,16 @@ export function createCascadeWorld({ engine, world = null, atomField = null }) {
     lv.frame.add(lv.group);
     group.add(lv.frame);
   }
-  const dust = buildScaleDust();
+  const dust = buildScaleDust(7200);
   group.add(dust);
+  const bridge = buildSubatomicBridge();
+  group.add(bridge);
   const sky = buildSky();
   group.add(sky);
+  // cierre: panal amplio con zoom continuo hasta 2–3 disfenoides
+  const planckFocus = buildPlanckFocusCluster();
+  group.add(planckFocus);
+  let lastFocusT = null;
 
   const F = new V3();
   const dirOut = new V3();
@@ -653,8 +684,13 @@ export function createCascadeWorld({ engine, world = null, atomField = null }) {
     if (hg) setFade(hg, smooth(V, 1.5e-8, 6e-8));
     // hoja: epidermis translúcida al llegar a escala de célula
     levels.leaf.group.userData.setFade?.(smooth(V, 4e-5, 2.2e-4));
-    // bosque 3D bajo ~200 m; polar Amazonia verde sigue de fondo
-    setFade(levels.forest.group, 1 - smooth(V, 50, 200));
+    // bosque: NO usar setFade en InstancedMesh (transparent → árboles grises)
+    const forestIn = 1 - smooth(V, 90, 580);
+    levels.forest.group.visible = forestIn > 0.05;
+    const trees = levels.forest.group.userData.trees;
+    if (trees) trees.visible = forestIn > 0.05;
+    // suelo anular hasta escala árbol; se retira al acercar a la hoja
+    levels.forest.group.userData.setGroundFade?.(smooth(V, 1.2, 4.5) * forestIn);
 
     // Átomo = atomField (tamaño Cascada < sim átomo; visible y con fade-in)
     const atomOn = V < 2.5e-10 && V > 3e-14;
@@ -728,76 +764,146 @@ export function createCascadeWorld({ engine, world = null, atomField = null }) {
       tension.group.visible = false;
       out.tension = null;
     }
-    // polvo de escala (paralaje en el vacío entre fm y ℓ_P)
-    dust.visible = V < 1.2e-12;
-    if (dust.visible) {
-      dust.position.copy(FR.atom.O).sub(F).multiplyScalar(K);
-      const inA = smooth(logV, -11.6, -12.8);
-      const outA = 1 - 0.55 * smooth(logV, -32, -34.2);
-      dust.userData.setScale(K, inA * outA * 0.9, t);
-    }
-
-    // malla Planck: nace mote y crece al frenar cerca de ℓ_P
-    if (world) {
-      const scPhys = (L_P * K) / 0.4;
-      // ventana más estrecha: la malla «se acerca» cuando la cámara ya va lenta
-      const uPl = 1 - smooth(logV, LOG10_L_P - 0.1, -22.5);
-      const scFrame = HALF * 0.97;
-      // potencia >1 = crece despacio al principio, llena el marco al final
-      const scDidactic = uPl > 0.008 ? 0.04 + (scFrame - 0.04) * Math.pow(uPl, 1.55) : 0;
-      const sc = Math.min(scFrame * 1.05, Math.max(scPhys, scDidactic));
-      out.planckScale = sc;
-      const planckOn = uPl > 0.006 && sc > 0.028;
-      if (planckOn) {
-        const fill = smooth(sc, 0.04, scFrame);
-        // Más contraste temprano: la malla se lee antes de llenar el marco
-        const op = 0.48 + 0.5 * fill;
-        world.setVisible(true);
-        if (engine.world) engine.world.visible = true;
-        if (Math.abs(op - lastOpacity) > 0.002) {
-          world.setField({
-            mode: FieldMode.WAVE_SERPENTINE,
-            amp: 2.0 + 4.2 * fill,
-            k: 1.05 + 1.25 * fill,
-            omega: 2.2 + 1.5 * fill,
-            colorMode: 2,
-            opacity: Math.min(0.98, op),
-            nuclear: 0,
-          });
-          lastOpacity = op;
-        }
-        if (engine.world) {
-          engine.world.scale.setScalar(sc);
-          engine.world.position.set(0, 0, 0);
-          engine.world.quaternion.identity();
-        }
-        if (fill > 0.35) {
+    // hiperespacio Halcón: solo con mucho zoom en el átomo → tren Planck
+    // IMPORTANTE: smooth(edge0,edge1) exige edge0 < edge1 (si no, gapOn=0 siempre)
+    {
+      // átomo ~10^{-10}…10^{-13}; enciende al estar muy metido (~10^{-11.5})
+      const gapIn = 1 - smooth(logV, -12.0, -11.2);
+      const gapOut = smooth(logV, -22.8, -20.5); // apaga al llegar al tren
+      const gapOn = gapIn * gapOut;
+      const gapProg =
+        gapOn > 0.01
+          ? Math.min(1, Math.max(0, (-11.2 - logV) / (-11.2 - -21.0)))
+          : 0;
+      dust.visible = false;
+      try {
+        if (gapOn > 0.02) {
           levels.nucleus.frame.visible = false;
-          if (atomEmbedded) {
-            atomField.hide();
+          // al principio deja ver el átomo; luego lo tapa el salto
+          if (gapProg > 0.28 && atomEmbedded) {
+            atomField?.hide?.();
             atomEmbedded = false;
           }
+          if (gapProg > 0.12) sky.visible = false;
+          // Three.js solo pinta hijos de cámara si la cámara está EN la escena
+          if (engine.scene && engine.camera.parent !== engine.scene) {
+            engine.scene.add(engine.camera);
+          }
+          bridge.userData.setBridge(Math.max(0.55, gapOn), t, gapProg, engine.camera);
+        } else {
+          bridge.userData.hide?.();
         }
-      } else {
-        world.setVisible(false);
-        if (engine.world) {
-          // no apagar el Group padre (rompe la sim Planck al salir)
-          engine.world.scale.setScalar(1);
+      } catch (err) {
+        console.warn("[cascade] hyperspace bridge", err);
+      }
+    }
+
+    // malla Planck: mote → tren → tren ENORME (desaparece) → zoom continuo panal amplio → 2–3 disfenoides
+    {
+      const MESH_BALL_R = 13.5; // sync SCALE_MESH.min.ballR (main.js)
+      const scWide = (HALF * 0.94) / MESH_BALL_R;
+      const scBlow = (HALF * 14) / MESH_BALL_R; // tan grande que el tren «atraviesa» la cámara
+      const logAppear0 = -22.5;
+      const logWide = LOG10_PLANK_WIDE;
+      const logGone = LOG10_FOCUS_WIDE; // tren fuera → arranca zoom amplio
+      const logClose = LOG10_END;
+
+      let sc = 0;
+      let phase = 0; // 0 off · 1 appear→wide · 2 blow · 3 focus amplio continuo
+      let focusApproach = -1; // -1 off · 0 panorama amplio · 1 = 2–3 disfenoides
+      let trainFade = 1; // 1 = tren visible · 0 = desaparecido
+      if (logV <= logAppear0) {
+        if (logV >= logWide) {
+          phase = 1;
+          const u = 1 - smooth(logV, logWide - 0.05, logAppear0);
+          sc = 0.035 + (scWide - 0.035) * Math.pow(Math.max(0, u), 1.35);
+          trainFade = 1;
+        } else if (logV >= logGone) {
+          phase = 2;
+          const u = 1 - smooth(logV, logGone, logWide);
+          sc = scWide + (scBlow - scWide) * Math.pow(u, 1.15);
+          trainFade = 1 - smooth(u, 0.55, 0.98);
+        } else {
+          // tren ido → solo panal amplio acercándose hasta 2–3 celdas
+          phase = 3;
+          sc = scBlow;
+          trainFade = 0;
+          const span = Math.max(1e-6, logGone - logClose);
+          const u = Math.min(1, Math.max(0, (logGone - logV) / span));
+          focusApproach = Math.pow(u, 0.92);
         }
-        lastOpacity = -1;
+      }
+      out.planckScale = sc;
+
+      const dtFocus =
+        lastFocusT == null ? 1 / 30 : Math.min(0.08, Math.max(0, t - lastFocusT));
+      lastFocusT = t;
+      if (focusApproach >= 0) planckFocus.userData.setFocusZoom?.(focusApproach, dtFocus);
+      else planckFocus.userData.hide?.();
+
+      if (world) {
+        const planckOn = phase >= 1 && sc > 0.028 && trainFade > 0.02;
+        if (planckOn || (phase >= 1 && phase <= 2)) {
+          const fill =
+            phase === 1
+              ? smooth(sc, 0.04, scWide)
+              : 0.75 + 0.25 * Math.min(1, (sc - scWide) / Math.max(1e-6, scBlow - scWide));
+          const op = Math.min(0.97, (0.52 + 0.45 * fill) * trainFade);
+          const showBall = op > 0.03;
+          world.setVisible(showBall);
+          if (engine.world) engine.world.visible = true;
+          if (showBall && Math.abs(op - lastOpacity) > 0.002) {
+            world.setField({
+              mode: FieldMode.WAVE_SERPENTINE,
+              amp: 2.4 + 4.0 * fill,
+              k: 1.15 + 1.35 * fill,
+              omega: 2.2 + 1.5 * fill,
+              colorMode: 2,
+              opacity: op,
+              nuclear: 0,
+            });
+            lastOpacity = op;
+          } else if (!showBall) {
+            world.setVisible(false);
+            lastOpacity = -1;
+          }
+          if (engine.world) {
+            engine.world.scale.setScalar(sc);
+            engine.world.position.set(0, 0, 0);
+            engine.world.quaternion.identity();
+          }
+          if (fill > 0.28 || phase >= 2) {
+            levels.nucleus.frame.visible = false;
+            if (atomEmbedded) {
+              atomField.hide();
+              atomEmbedded = false;
+            }
+          }
+        } else {
+          world.setVisible(false);
+          if (engine.world) {
+            // no apagar el Group padre (rompe la sim Planck al salir)
+            engine.world.scale.setScalar(1);
+          }
+          lastOpacity = -1;
+        }
       }
     }
     return out;
   }
 
   function hidePlanck() {
-    if (!world) return;
-    world.setVisible(false);
-    if (engine.world) {
-      engine.world.visible = true;
-      engine.world.scale.setScalar(1);
-      engine.world.position.set(0, 0, 0);
-      engine.world.quaternion.identity();
+    planckFocus.userData.hide?.();
+    bridge.userData.hide?.() || bridge.userData.setBridge?.(0, 0, 0);
+    lastFocusT = null;
+    if (world) {
+      world.setVisible(false);
+      if (engine.world) {
+        engine.world.visible = true;
+        engine.world.scale.setScalar(1);
+        engine.world.position.set(0, 0, 0);
+        engine.world.quaternion.identity();
+      }
     }
     lastOpacity = -1;
   }

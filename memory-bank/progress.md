@@ -1,6 +1,8 @@
 # Progress — TUEP / TUPS
 
 ## Qué funciona
+- [x] Cascada fin Planck (07/12/2026): solo zoom amplio continuo → 2–3 disfenoides; `?v=cascade-planck-wide1`
+- [x] Cascada hiperespacio átomo→Planck (07/12/2026): rayos tipo Halcón visibles; cámara en escena; `?v=cascade-planck-falcon10`
 - [x] Cosmología de red v1.8 (07/12/2026): demo P1–P5 kernel (`cosmosPerturb`, sello PEDAGOGIA); 114 tests; esfera 2D/ligadura abiertas
 - [x] Cosmología de red v1.7 (07/12/2026): programa P1–P5 hacia \(C_\ell\) (mapa)
 - [x] Cosmología de red v1.6 (07/12/2026): D2d \(\kappa_H\) libre + balance; mapa D2a–d cerrado
@@ -119,6 +121,7 @@
 - [x] Glosario wiki ES+EN (status draft; fuera de stub) + rebuild HTML
 - [x] Muestreo ψ átomo (12 puntos) + más polos e⁻; AH α en tick visual reforzado
 - [x] Cascada: contraste malla Planck + suelo bosque (pase 04/12/2026)
+- [x] Cascada Tierra→bosque: cielo/verde Amazonia alineados (`cascade-forest2`, 07/12/2026)
 - [x] Trenes Planck travel/radial/stand → leapfrog cara–cara EXACTO (coil = metáfora GPU)
 - [x] Maxwell de red P1–P4 + shear h₊/hₓ en tuep-kernel (tests verdes) + demo Puentes · Maxwell PARCIAL
 - [x] FAQ q35–37 (voltaje/corriente, imán/B, ¿Maxwell derivado?)

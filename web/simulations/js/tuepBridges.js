@@ -22,15 +22,17 @@ import {
   SCALE_LODS,
   LOG10_L_P,
   LOG10_EARTH_MOON,
+  LOG10_PLANK_WIDE,
+  LOG10_END,
   mostProbableRadius,
   omegaSim,
-} from "./kernelBridge.js";
+} from "./kernelBridge.js?v=ladder-focus1";
 import { backingEntangle } from "./tuepBacking.js";
 import { tensionColor } from "./engine.js";
 import { FieldMode } from "./worldMesh.js";
-import { createCascadeWorld, CAM_DIST, CAM_FOV } from "./cascadeWorld.js";
-import { preloadCascadeTextures } from "./cascadeAssets.js";
-import { exportCascadeForBlender } from "./cascadeBlenderExport.js";
+import { createCascadeWorld, CAM_DIST, CAM_FOV } from "./cascadeWorld.js?v=cascade-planck-wide2";
+import { preloadCascadeTextures } from "./cascadeAssets.js?v=cascade-planck-wide2";
+import { exportCascadeForBlender } from "./cascadeBlenderExport.js?v=cascade-planck-wide2";
 
 /**
  * Puentes TUEP — demos didácticas alineadas al informe (hipotético · no validado).
@@ -1826,6 +1828,13 @@ export function createCascadeField(engine, deps = {}) {
   let lastPaintT = null;
   let autoPlay = true;
   let saved = null;
+  /** Sol didáctico solo en Cascada (sombreado bosque/árbol). */
+  let cascadeSun = null;
+  /** Pausa ~3 s al final: 2–3 disfenoides a cuadro. */
+  let planckHold = 0;
+  let wasInPlanck = false;
+  /** Hold al final del zoom amplio continuo (no al primer mote del tren). */
+  const PLANCK_HOLD_LOG = LOG10_END + Math.log10(1.35);
   let pointerBound = false;
   let yaw = 0;
   let pitch = 0;
@@ -1864,7 +1873,7 @@ export function createCascadeField(engine, deps = {}) {
    * Velocidad autoplay:
    * — ~3 s iniciales (universo) calmados
    * — luego acelera hacia filamento/galaxia
-   * — átomo → núcleo ágil; cerca de ℓ_P se frena (malla disfenoide)
+   * — átomo → núcleo ágil; cerca de ℓ_P muy lento (+ dwell 3 s en paint)
    */
   function diveSpeedAt(log10_m) {
     // primeros ~3 s del ciclo (diveClock en segundos de buceo)
@@ -1874,12 +1883,14 @@ export function createCascadeField(engine, deps = {}) {
     if (log10_m > 23) return 1.55;
     if (log10_m > 20) return 1.3;
     if (log10_m > 17) return 1.15;
-    // llegada a la red Planck: frena al acercarse; no se queda arrastrando
-    if (log10_m < -28) return 0.95;
-    if (log10_m < -22) return 0.42;
-    if (log10_m < -15) return 0.75;
-    // átomo → núcleo: aún ágil
-    if (log10_m < -9.5) return 1.55;
+    // Planck tren → zoom amplio continuo hasta 2–3 disfenoides (dwell 3 s al final)
+    if (log10_m <= PLANCK_HOLD_LOG) return 0.5;
+    if (log10_m <= LOG10_PLANK_WIDE) return 0.75;
+    if (log10_m < -28) return 1.05;
+    // átomo → filamentos → tren: más lento para ver el puente
+    if (log10_m < -21) return 0.55;
+    if (log10_m < -15) return 0.48;
+    if (log10_m < -9.5) return 0.7;
     const d = Math.abs(log10_m - LOG10_EARTH_MOON);
     if (d < 0.12) return 0.62;
     if (d < 0.4) return 0.82;
@@ -1976,9 +1987,21 @@ export function createCascadeField(engine, deps = {}) {
       const dt = Math.min(0.08, Math.max(0, t - lastPaintT));
       lastPaintT = t;
       const peek = log10ViewAlongDive(diveU);
-      diveClock += dt * diveSpeedAt(peek);
-      if (diveClock >= CYCLE) diveClock = diveClock % CYCLE;
-      diveU = diveClock / CYCLE;
+      const inPlanck = peek <= PLANCK_HOLD_LOG;
+      // al cruzar a Planck: detener ~3 s para mirar la malla
+      if (inPlanck && !wasInPlanck) planckHold = 3;
+      wasInPlanck = inPlanck;
+      if (planckHold > 0) {
+        planckHold = Math.max(0, planckHold - dt);
+      } else {
+        diveClock += dt * diveSpeedAt(peek);
+        if (diveClock >= CYCLE) {
+          diveClock = diveClock % CYCLE;
+          wasInPlanck = false;
+          planckHold = 0;
+        }
+        diveU = diveClock / CYCLE;
+      }
     } else {
       lastPaintT = t;
     }
@@ -2041,6 +2064,11 @@ export function createCascadeField(engine, deps = {}) {
           fov: cam.fov,
           near: cam.near,
           far: cam.far,
+          fog: engine.scene?.fog ?? null,
+          toneMapping: engine.renderer.toneMapping,
+          toneMappingExposure: engine.renderer.toneMappingExposure,
+          shadowMap: engine.renderer.shadowMap.enabled,
+          ambientInt: engine.scene?.children?.find((o) => o.isAmbientLight)?.intensity,
           ctl: engine.controls
             ? {
                 enabled: engine.controls.enabled,
@@ -2054,6 +2082,44 @@ export function createCascadeField(engine, deps = {}) {
       cam.near = 0.03;
       cam.far = 2e5;
       cam.updateProjectionMatrix();
+      // look más cinematográfico: ACES + exposición + sombras suaves
+      engine.renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      engine.renderer.toneMappingExposure = 1.12;
+      engine.renderer.shadowMap.enabled = true;
+      engine.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      // niebla del lab off; ambient más bajo → se lee el sol
+      if (engine.scene) engine.scene.fog = null;
+      const amb = engine.scene?.children?.find((o) => o.isAmbientLight);
+      if (amb) amb.intensity = 0.36;
+      planckHold = 0;
+      wasInPlanck = false;
+      // sol lateral + sombras (dosel/árbol)
+      if (!cascadeSun && engine.scene) {
+        cascadeSun = new THREE.DirectionalLight(0xfff2dc, 1.65);
+        cascadeSun.name = "cascadeSun";
+        cascadeSun.position.set(7.5, 4.2, 2.8);
+        cascadeSun.castShadow = true;
+        cascadeSun.shadow.mapSize.set(1024, 1024);
+        cascadeSun.shadow.bias = -0.0008;
+        cascadeSun.shadow.normalBias = 0.04;
+        const sh = cascadeSun.shadow.camera;
+        sh.near = 0.5;
+        sh.far = 48;
+        sh.left = -14;
+        sh.right = 14;
+        sh.top = 14;
+        sh.bottom = -14;
+        engine.scene.add(cascadeSun);
+        const fillSun = new THREE.DirectionalLight(0xc5e0ff, 0.32);
+        fillSun.name = "cascadeFill";
+        fillSun.position.set(-4.5, 2.0, -3.2);
+        cascadeSun.userData.fill = fillSun;
+        engine.scene.add(fillSun);
+        const hemi = new THREE.HemisphereLight(0xb8d8ff, 0x4a6e32, 0.48);
+        hemi.name = "cascadeHemi";
+        cascadeSun.userData.hemi = hemi;
+        engine.scene.add(hemi);
+      }
       if (engine.controls) {
         engine.controls.enabled = false;
         engine.controls.minDistance = 0.001;
@@ -2073,6 +2139,12 @@ export function createCascadeField(engine, deps = {}) {
       bindPointers(false);
       cw.releaseAtomField?.();
       cw.hidePlanck();
+      if (cascadeSun) {
+        engine.scene?.remove(cascadeSun.userData.hemi);
+        engine.scene?.remove(cascadeSun.userData.fill);
+        engine.scene?.remove(cascadeSun);
+        cascadeSun = null;
+      }
       if (saved) {
         const cam = engine.camera;
         cam.fov = saved.fov;
@@ -2080,6 +2152,12 @@ export function createCascadeField(engine, deps = {}) {
         cam.far = saved.far;
         cam.up.set(0, 1, 0);
         cam.updateProjectionMatrix();
+        if (engine.scene) engine.scene.fog = saved.fog;
+        engine.renderer.toneMapping = saved.toneMapping ?? THREE.NoToneMapping;
+        engine.renderer.toneMappingExposure = saved.toneMappingExposure ?? 1;
+        engine.renderer.shadowMap.enabled = !!saved.shadowMap;
+        const amb = engine.scene?.children?.find((o) => o.isAmbientLight);
+        if (amb && saved.ambientInt != null) amb.intensity = saved.ambientInt;
         if (engine.controls && saved.ctl) {
           engine.controls.enabled = saved.ctl.enabled !== false;
           engine.controls.minDistance = saved.ctl.minDistance;
@@ -2088,6 +2166,8 @@ export function createCascadeField(engine, deps = {}) {
         engine.resetCamera?.();
         saved = null;
       }
+      planckHold = 0;
+      wasInPlanck = false;
     },
     reset(t = 0) {
       t0 = t;
@@ -2096,6 +2176,8 @@ export function createCascadeField(engine, deps = {}) {
       lastPaintT = null;
       yaw = 0;
       pitch = 0;
+      planckHold = 0;
+      wasInPlanck = false;
       cw.resetCameraSmooth?.();
       autoPlay = true;
       live.autoPlay = true;

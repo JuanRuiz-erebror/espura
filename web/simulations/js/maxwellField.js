@@ -10,7 +10,7 @@ import {
   shearEnergy,
   MAXWELL_LATTICE_STATUS,
   SHEAR_STATUS,
-} from "./kernelBridge.js";
+} from "./kernelBridge.js?v=ladder-focus1";
 
 /**
  * Puente · sector vectorial EM (1D) + cizalladura h₊.

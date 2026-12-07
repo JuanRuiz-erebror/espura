@@ -10,7 +10,7 @@ import {
   horizonCentroid,
   horizonCrossingAmp,
   horizonProbe,
-} from "./kernelBridge.js";
+} from "./kernelBridge.js?v=ladder-focus1";
 
 /**
  * Agujero negro TUEP — vista partida.

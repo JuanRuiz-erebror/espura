@@ -6,7 +6,7 @@ import {
   sceneShellRadius,
   angularDensity,
   META,
-} from "./kernelBridge.js";
+} from "./kernelBridge.js?v=ladder-focus1";
 
 /**
  * Escala atómica · intuición SpaXium formalizada en TUEP (hipotético):

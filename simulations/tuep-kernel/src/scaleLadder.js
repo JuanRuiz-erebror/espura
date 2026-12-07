@@ -24,8 +24,16 @@ export const LOG10_GALAXY = Math.log10(3.5e20);
 export const LOG10_SOLAR = Math.log10(2.2e10);
 /** Vista Tierra+Luna (distancia comprimida para que ambas se vean) */
 export const LOG10_EARTH_MOON = Math.log10(1.4e7);
-/** Final del buceo: tren de ondas / malla a encuadre (~16 ℓ_P), sin arrastre extra */
-export const LOG10_END = LOG10_L_P + Math.log10(16);
+/** Vista amplia de la red / tren (~docenas de celdas en semialto) */
+export const LOG10_PLANK_WIDE = LOG10_L_P + Math.log10(64);
+/** Vista media del tren (cúmulo de crestas) */
+export const LOG10_PLANK_MID = LOG10_L_P + Math.log10(12);
+/** Tren ya fuera de cuadro → arranca zoom continuo del panal amplio */
+export const LOG10_FOCUS_WIDE = LOG10_L_P + Math.log10(3.6);
+/** (legado) ancla media; el cierre Cascada ya no cambia de tier */
+export const LOG10_FOCUS_MID = LOG10_L_P + Math.log10(2.0);
+/** Final: 2–3 disfenoides del panal amplio a encuadre */
+export const LOG10_END = LOG10_L_P + Math.log10(1.15);
 
 /**
  * Anclas narrativas.
@@ -171,8 +179,8 @@ export const SCALE_LODS = Object.freeze([
   {
     id: "planck",
     metersPerUnit: L_P,
-    // ~16 celdas en el semialto: red legible
-    peakLog: LOG10_L_P + Math.log10(16),
+    // pico HUD en vista media; el buceo sigue hasta LOG10_END (cerca)
+    peakLog: LOG10_PLANK_MID,
     hold: true,
     label_es: "red Planck · disfenoides",
     label_en: "Planck lattice · disphenoids",
@@ -211,9 +219,17 @@ function buildStops() {
       for (let k = 1; k < sub; k++) out.push(a - (span * k) / sub);
     }
   }
-  out.push(LOG10_END);
+  // tren amplio/medio + zoom disfenoides amplio→medio→cerca
+  for (const p of [
+    LOG10_PLANK_WIDE,
+    LOG10_PLANK_MID,
+    LOG10_FOCUS_WIDE,
+    LOG10_FOCUS_MID,
+    LOG10_END,
+  ])
+    out.push(p);
   const mono = [];
-  for (const v of out) {
+  for (const v of out.sort((a, b) => b - a)) {
     if (!mono.length || v < mono[mono.length - 1] - 1e-9) mono.push(v);
     else if (v < mono[mono.length - 1]) mono[mono.length - 1] = v;
   }
@@ -247,9 +263,11 @@ export function log10ViewAlongDive(u) {
     const atEarthMoon = Math.abs(stops[i] - LOG10_EARTH_MOON) < 0.08;
     const atPlanck = stops[i] < LOG10_L_P + 3;
     const atUniverse = stops[i] > LOG10_UNIVERSE - 2;
-    // universo→filamento: más tiempo; Planck: corto (termina al ver el tren)
+    // universo→filamento: más tiempo; hueco átomo→Planck y zooms finales: peso extra
+    const atAtomGap = stops[i] < -9 && stops[i] > LOG10_L_P + 2;
     if (atUniverse) weights.push(2.2);
-    else if (atPlanck) weights.push(1.15);
+    else if (atPlanck) weights.push(1.05);
+    else if (atAtomGap) weights.push(1.65);
     else if (atEarthMoon) weights.push(1.35);
     else weights.push(holds.has(i) ? 1.15 : 1.0);
   }

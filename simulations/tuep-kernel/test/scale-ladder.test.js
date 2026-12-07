@@ -54,14 +54,14 @@ describe("escalera narrativa universo→Planck", () => {
       assert.ok(DECADE_STOPS[i] <= DECADE_STOPS[i - 1] + 1e-9);
     }
     assert.ok(DECADE_STOPS[0] >= LOG10_UNIVERSE - 0.05);
-    assert.ok(DECADE_STOPS.at(-1) <= LOG10_L_P + Math.log10(16) + 0.05, "termina en malla a encuadre");
+    assert.ok(DECADE_STOPS.at(-1) <= LOG10_L_P + Math.log10(1.15) + 0.05, "termina en pocos disfenoides");
   });
 
   it("buceo visita anclas", () => {
     const samples = [];
     for (let i = 0; i <= 200; i++) samples.push(log10ViewAlongDive(i / 200));
     assert.ok(samples[0] > 25);
-    assert.ok(samples.at(-1) <= LOG10_L_P + Math.log10(16) + 0.05);
+    assert.ok(samples.at(-1) <= LOG10_L_P + Math.log10(1.15) + 0.05);
     assert.ok(samples.some((L) => Math.abs(L - LOG10_EARTH_MOON) < 0.8));
     assert.ok(samples.some((L) => Math.abs(L - LOG10_A0) < 1.2));
     const cellPeak = SCALE_LODS.find((l) => l.id === "cell").peakLog;
