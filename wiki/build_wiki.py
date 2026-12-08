@@ -138,7 +138,7 @@ def header_css_href(css_wiki: str) -> str:
 
 
 def header_js_href(css_wiki: str) -> str:
-    return header_asset_href(css_wiki, "site-header.js")
+    return header_asset_href(css_wiki, "site-header.js") + "?v=search-fuzzy1"
 
 
 def rewrite_img_src(body_html: str, img_prefix: str) -> str:

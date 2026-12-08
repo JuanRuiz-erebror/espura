@@ -231,8 +231,130 @@ export function mountSiteSearch(host, opts = {}) {
   }
 }
 
+/** Sinónimos / faltas habituales → formas canónicas del índice */
+const QUERY_SYNONYMS = {
+  plank: ["planck"],
+  planc: ["planck"],
+  planka: ["planck"],
+  planaq: ["planck"],
+  deltat: ["deltatau", "tau", "ciclo"],
+  "delta-tau": ["deltatau", "tau", "ciclo"],
+  tp: ["planck", "deltatau", "tau"],
+  t_p: ["planck", "deltatau", "tau"],
+  disfenoid: ["disfenoides", "disphenoid"],
+  disphenoid: ["disfenoides", "disphenoid"],
+  tetraedro: ["disfenoides", "tetrahedron"],
+  lorenz: ["lorentz"],
+  relativdad: ["relatividad", "relativity"],
+  gravitat: ["gravedad", "gravity"],
+  falsabiliadad: ["falsabilidad", "falsifiability"],
+};
+
+const STOP = new Set([
+  "de",
+  "del",
+  "la",
+  "el",
+  "los",
+  "las",
+  "un",
+  "una",
+  "y",
+  "o",
+  "en",
+  "a",
+  "al",
+  "the",
+  "of",
+  "and",
+  "or",
+  "to",
+  "for",
+  "in",
+  "on",
+]);
+
+function expandQueryParts(query) {
+  const raw = normalize(query)
+    .replace(/[_/]+/g, " ")
+    .split(/\s+/)
+    .filter(Boolean);
+  const parts = [];
+  const seen = new Set();
+  const push = (t) => {
+    if (!t || STOP.has(t) || seen.has(t)) return;
+    seen.add(t);
+    parts.push(t);
+  };
+  for (const p of raw) {
+    push(p);
+    const syn = QUERY_SYNONYMS[p];
+    if (syn) syn.forEach(push);
+  }
+  // “tiempo … plank/planck” → también buscar ciclo / Δτ
+  const joined = raw.join(" ");
+  if (/\btiempo\b/.test(joined) && /\bplanc?k?\b/.test(joined)) {
+    ["planck", "ciclo", "ciclos", "deltatau", "tau", "presente"].forEach(push);
+  }
+  if (/\bplanck\s*time\b|\btime\s*of\s*planck\b/.test(joined)) {
+    ["planck", "cycle", "cycles", "deltatau", "tau"].forEach(push);
+  }
+  return parts.length ? parts : raw.filter((t) => !STOP.has(t));
+}
+
+function editDistance(a, b) {
+  if (a === b) return 0;
+  const n = a.length;
+  const m = b.length;
+  if (!n) return m;
+  if (!m) return n;
+  if (Math.abs(n - m) > 2) return 99;
+  let prev = new Array(m + 1);
+  let cur = new Array(m + 1);
+  for (let j = 0; j <= m; j++) prev[j] = j;
+  for (let i = 1; i <= n; i++) {
+    cur[0] = i;
+    const ca = a.charCodeAt(i - 1);
+    for (let j = 1; j <= m; j++) {
+      const cost = ca === b.charCodeAt(j - 1) ? 0 : 1;
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+    }
+    [prev, cur] = [cur, prev];
+  }
+  return prev[m];
+}
+
+/** 0..1 similitud token↔token (exacto, prefijo, 1–2 erratas) */
+function tokenSimilarity(q, t) {
+  if (!q || !t) return 0;
+  if (q === t) return 1;
+  if (t.startsWith(q) && q.length >= 3) return 0.92;
+  if (q.startsWith(t) && t.length >= 3) return 0.82;
+  if (t.includes(q) && q.length >= 4) return 0.7;
+  if (q.includes(t) && t.length >= 4) return 0.62;
+  const maxLen = Math.max(q.length, t.length);
+  if (maxLen < 4) return 0;
+  const d = editDistance(q, t);
+  if (d === 1 && maxLen >= 4) return 0.78;
+  if (d === 2 && maxLen >= 6) return 0.55;
+  return 0;
+}
+
+function bestTokenHit(queryToken, titleWords, kw) {
+  let best = 0;
+  for (const w of titleWords) {
+    best = Math.max(best, tokenSimilarity(queryToken, w));
+    if (best >= 0.99) return best;
+  }
+  for (const w of kw) {
+    best = Math.max(best, tokenSimilarity(queryToken, w));
+    if (best >= 0.99) return best;
+  }
+  return best;
+}
+
 function searchItems(items, query) {
-  const parts = normalize(query).split(/\s+/).filter(Boolean);
+  const parts = expandQueryParts(query);
   if (!parts.length) return [];
   const scored = [];
   for (const item of items) {
@@ -240,19 +362,32 @@ function searchItems(items, query) {
     const groupN = normalize(item.group || "");
     const kw = (item.keywords || []).map(normalize);
     const hay = [titleN, groupN, ...kw].join(" ");
+    const titleWords = titleN.split(/[^a-z0-9.+]+/).filter(Boolean);
     let score = 0;
-    let ok = true;
+    let matched = 0;
+    let soft = 0;
     for (const p of parts) {
-      if (!hay.includes(p)) {
-        ok = false;
-        break;
+      let hit = 0;
+      if (hay.includes(p)) {
+        if (titleN.startsWith(p) || titleWords.some((w) => w === p)) hit = 1;
+        else if (titleN.includes(p)) hit = 0.9;
+        else if (kw.some((k) => k === p || k.startsWith(p))) hit = 0.8;
+        else hit = 0.65;
+      } else {
+        hit = bestTokenHit(p, titleWords, kw);
       }
-      if (titleN.startsWith(p)) score += 40;
-      else if (titleN.includes(p)) score += 24;
-      else if (kw.some((k) => k.startsWith(p))) score += 16;
-      else score += 8;
+      if (hit >= 0.75) {
+        matched += 1;
+        score += hit >= 0.99 ? 40 : hit >= 0.9 ? 28 : hit >= 0.8 ? 18 : 12;
+      } else if (hit >= 0.55) {
+        soft += 1;
+        score += 6;
+      }
     }
-    if (!ok) continue;
+    // exige la mayoría de términos (o todos si son ≤2); admite 1 blando
+    const need = parts.length <= 2 ? parts.length : Math.ceil(parts.length * 0.66);
+    if (matched + (soft > 0 ? 0.5 : 0) < need && matched < need) continue;
+    if (matched === 0) continue;
     if (item.kind === "wiki") score += 3;
     if (item.kind === "faq") score += 1;
     scored.push({ item, score });

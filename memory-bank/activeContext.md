@@ -78,7 +78,7 @@ Lab numérico **G_eff** (`runGeffLab`): nudo subpresión → Laplace grafo (sin 
 - **Look sobrio (04/12/2026):** tokens slate-cyan (`#8aa4b5` / `#6f93a6`); sin Turret/ámbar litúrgico; tet estático; onda título fría; wiki+panel alineados; SVGs de acento actualizados.
 - **Rebrand PureSpace (04/12/2026):** web hero/header/i18n/FAQ; ES=TUEP, EN=TUPS; PDFs/wiki legacy aún pueden decir TUEP.
 - **Informe Científico General** (sin v3.1): §6.5 mecánica, §7.5 dualidad/rejilla, §8.5 orbital/carga, §12.1 Lorentz, §16 P₀≠QFT; PDF regenerado.
-- **Buscador global:** header (`site-search.js` + `search-index.json`) en web/wiki/sims; dropdown → wiki, FAQ, secciones, sims.
+- **Buscador global:** header (`site-search.js?v=fuzzy1` + `search-index.json`); fuzzy/sinónimos (p. ej. «plank»→Planck, tiempo de Planck→Δτ/ciclos); rebuild `wiki/build_search_index.py`.
 - **FAQ q34:** rejilla/doble rendija = onda, no «solo onda»; dualidad MQ; TUEP relee tren (wiki 04).
 - **FAQ/wiki tensión→onda:** FAQ q25–q34 + wiki 03 §7a; 04/05/08 + éter vs sustancia (fotón, carga, orbital, P₀≠vacío QFT).
 - **Consola guide3:** «Aquí ves…» fijo por escala + chip Repetir tour.

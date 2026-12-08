@@ -434,6 +434,42 @@ def build() -> dict:
                 kw.extend(tokens("lorentz", "relatividad", "relativity", "SME"))
             if "gravedad" in normalize(title) or "gravity" in normalize(title):
                 kw.extend(tokens("gravedad", "gravity", "subpresión", "underpressure", "G"))
+            # Tiempo de Planck ≡ Δτ del ciclo (faltas: plank; EN: planck time)
+            slug_l = normalize(slug)
+            title_l = normalize(title)
+            if any(
+                s in slug_l or s in title_l
+                for s in (
+                    "iv-ciclos",
+                    "ciclos",
+                    "v-velocidad",
+                    "velocidad-luz",
+                    "velocidad-c",
+                    "06-ecuacion",
+                    "ecuacion-maestra",
+                    "iii-sin-tiempo",
+                    "sin-tiempo",
+                    "presente-global",
+                    "constantes-h",
+                    "masa-energia",
+                )
+            ):
+                kw.extend(
+                    tokens(
+                        "tiempo de planck",
+                        "tiempo planck",
+                        "planck time",
+                        "planck",
+                        "plank",
+                        "t_p",
+                        "delta tau",
+                        "deltatau",
+                        "ciclo",
+                        "ciclos",
+                        "tick",
+                        "latido",
+                    )
+                )
             index[lang].append(
                 {
                     "id": f"wiki-{e.get('id') or slug}",

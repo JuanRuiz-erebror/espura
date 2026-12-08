@@ -7,7 +7,7 @@
  *   lang, langEs, langEn     — si hay langEs/langEn → enlaces; si no → botones i18n
  *   pdf, pdfLabel            — enlace PDF (wiki)
  */
-import { mountSiteSearch } from "./site-search.js";
+import { mountSiteSearch } from "./site-search.js?v=fuzzy1";
 
 export function mountSiteHeader(el, opts = {}) {
   if (!el) return;
