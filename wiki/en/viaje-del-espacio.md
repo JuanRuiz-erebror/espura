@@ -9,113 +9,50 @@ demo: null
 
 # The journey of Space — vacuum to F1–F6
 
-> Status: formalized hypothesis (TUPS). Does not constitute empirical validation. This is a **narrative thread** ordering existing cards; it adds no new postulates.
+> Status: formalized hypothesis (TUPS). Does not constitute empirical validation. This is a **story** that orders existing cards; it adds no new postulates.
 
 ## The simple idea
 
-This page is the **fifteen-minute journey**: one continuous thread. Each scene says what emerges, where to read it, and what remains open.
+Imagine being told the universe in one sitting, without hopping card to card. That is this page: a narrative. At the end of each stretch there is a link if you want the detail.
 
-Tags: **consensus** (accepted physics) · **hypothesis** (TUPS) · **open** (program / F1–F6).
+## The story
 
-## At a glance
+Modern physics starts by measuring very well what happens *in* space: waves, particles, curvature. Yet it leaves an awkward question: what *is* that stage? An absolute void where things “happen,” or something out there that holds them up?  
+→ [Ether vs substance](eter-vs-sustancia.html) · [What the Standard Model does not cover](limites-abiertos-del-me.html)
 
-- One thread: vacuum crisis → lattice → light → mass → forces → gravity → Lorentz → Bell → cosmos → falsifiability → meaning (separate layer).
-- The [Cascade](../../simulations/#global) is the same journey as image.
-- Philosophy does **not** prove TUPS; it closes the human arc without claiming physics.
+TUPS answers in one sentence: **there is only Space**. There is no empty warehouse and then “stuff” put inside. Light, mass and gravity would be different ways of *tensioning* that single substance.  
+→ [Axiom I](I-sustancialidad.html)
 
-## Where it sits
+If Space is substance, a minimal brick is needed. In TUPS that brick is the **disphenoid**: pieces that meet face to face. The strange —and decisive— move is that the mesh **does not deform**: vertices stay fixed. No stretchy rubber. Only tension changes: here it presses, there it eases.  
+→ [Axiom II](II-disfenoides.html) · [01 · Geometry](01-geometria-disfenoides.html)
 
-Start here, before or with the [detailed path](00-indice.html). After the journey: axioms and sections. Experimental contrast in step 6 of the index.
+Time, in this story, is not a road you travel. It is the **Global Present**: the “now” of the whole lattice at once, counted in beats — cycle 0, 1, 2… Each beat updates the tension of every cell.  
+→ [Axiom III](III-sin-tiempo.html) · [Axiom IV](IV-ciclos.html)
 
-## The scenes
+From that almost inevitably comes a speed limit: in one cycle a disturbance cannot jump more than one cell. That *is* \(c\): \(c \equiv \ell_P / \Delta\tau\). The measured number for light is adopted; the hypothesis is the mechanism.  
+→ [Axiom V](V-velocidad-c.html)
 
-### 1 · Vacuum crisis *(consensus + question)*
+When tension travels —a train of crests and troughs advancing cell by cell— that is read as **light**. When the train coils and stays trapped in a stable pattern, that is read as **mass**: a knot. Same lattice; different fate of the pattern.  
+→ [04 · Waves](04-ondas-hertzianas.html) · [05 · Matter](05-materia-atomos-espin.html) · [06 · Master equation](06-ecuacion-maestra.html)
 
-Accepted physics describes waves, particles and geometry with precision, yet leaves open: what *is* the vacuum that supports them?  
-→ [Ether vs substance](eter-vs-sustancia.html) · [Standard Model · gaps](limites-abiertos-del-me.html)
+The “four forces” would not be four separate ingredients, but **four readings** of the same tension field \(\sigma_{ij}\): sometimes dipolar (electromagnetism), sometimes pressure, sometimes polarizations \(h_+\) and \(h_\times\). Gravity, specifically, is told as **underpressure**: where much tension piles up, Space “eases” around it and pushes inward — attraction without action at a distance.  
+→ [Axiom VI](VI-tensor-sigma.html) · [07 · Unification](07-unificacion-fuerzas.html) · [08 · Underpressure](08-gravedad-subpresion.html)
 
-### 2 · Only Space *(hypothesis)*
+Here the story tightens. A fixed lattice with axes seems to threaten relativity: wouldn’t there be a preferred frame? TUPS bets that, at scales far larger than a cell, an **effective Lorentz** emerges; and it warns: two labs reading the same \(c\) does **not** prove there is no hidden frame. That is risk F6.  
+→ [09 · Dilation](09-dilatacion-mecanica.html) · [Effective Lorentz](lorentz-efectivo-sigma.html)
 
-TUPS answers: no absolute vacuum; Space is the only substance. Light, mass and gravity would be ways of tensioning it.  
-→ [Axiom I](I-sustancialidad.html)  
-**Bridge:** if only Space exists, a minimal brick is needed.
+Bell-type correlations —two distant sites that “know” each other— are sketched with the Global Present and collective modes, but honestly: there is **not yet** closed CHSH statistics on the lattice. A declared gap, not a verbal miracle.  
+→ [10 · Correlations](10-correlaciones-cuanticas.html)
 
-### 3 · Rigid brick *(hypothesis)*
+The microwave sky (CMB) enters as a judge of isotropy: if the mesh had too strong a preferred axis, the universe would give it away. Full cosmology —how the effective scale \(a(\tau)\) grows— remains a **program**, not a closed TUPS Big Bang.  
+→ [CMB · lattice cosmology](cmb-cosmologia-red.html)
 
-The brick is the **disphenoid**; the mesh does not deform (\(\dot x_v=0\)). Only tension changes.  
-→ [Axiom II](II-disfenoides.html) · [01 · Geometry](01-geometria-disfenoides.html)  
-**Bridge:** without dimensional time, change is counted.
+Then comes the wall that turns story into science: **F1–F6**. Without fall criteria there is only a nice tale. With them, the model can die against experiment — and that is good.  
+→ [11 · Falsifiability](11-falsabilidad-F1-F6.html)
 
-### 4 · Global Present and cycles *(hypothesis)*
-
-The “now” is global (\(\tau\in\mathbb{N}\)); each cycle updates the whole lattice. \(\Delta\tau\) is the tick; with accepted \(\ell_P\) and \(c\) it matches Planck time numerically — by definition, not as an independent prediction.  
-→ [Axiom III](III-sin-tiempo.html) · [Axiom IV](IV-ciclos.html)  
-**Bridge:** if information jumps only cell-to-cell, a speed limit appears.
-
-### 5 · Origin of \(c\) *(hypothesis + consensus value)*
-
-\(c\equiv\ell_P/\Delta\tau\): at most one cell per cycle. The measured value of \(c\) is **adopted**; the hypothesis is the mechanism.  
-→ [Axiom V](V-velocidad-c.html) · [\(c\) and relativity](velocidad-luz-relatividad.html)  
-**Risk:** F1 / F6 if a preferred frame shows up.  
-**Bridge:** the same lattice must carry light, mass and forces.
-
-### 6 · Light = tension train *(hypothesis)*
-
-Hertzian waves are trains of tension/distension advancing at \(\le c\).  
-→ [04 · Waves](04-ondas-hertzianas.html) · [Maxwell · TUPS modes](electromagnetismo-maxwell-tuep.html)  
-**Bridge:** if the train confines, mass appears.
-
-### 7 · Matter = knot *(hypothesis)*
-
-Atoms and mass are read as knots / solitons of \(\mathcal{T}\), not as pellets in vacuum.  
-→ [05 · Matter and spin](05-materia-atomos-espin.html) · [06 · Master equation](06-ecuacion-maestra.html)  
-**Bridge:** one tensor must unify regimes.
-
-### 8 · Four forces = regimes of \(\sigma_{ij}\) *(hypothesis · partial)*
-
-Pressure, \(h_+,h_\times\) and dipolar modes: unification by readings of the same field.  
-→ [Axiom VI](VI-tensor-sigma.html) · [07 · Unification](07-unificacion-fuerzas.html)  
-**Open:** full SM ↔ \(\sigma\) dictionary.  
-**Bridge:** gravity is not action at a distance.
-
-### 9 · Gravity = underpressure *(hypothesis)*
-
-Attraction is read as spatial underpressure; LIGO sees tension waves compatible with \(c\).  
-→ [08 · Underpressure](08-gravedad-subpresion.html) · [LIGO](ligo-ondas-gravitatorias.html)  
-**Risk:** F4 (polarizations).  
-**Bridge:** how is the lattice frame hidden?
-
-### 10 · Effective Lorentz *(hypothesis · P6 contract)*
-
-A fixed lattice threatens F6. The bet: at \(\lambda\gg\ell_P\) effective Lorentz emerges; two labs reading the same \(c\) does **not** prove absence of a frame.  
-→ [09 · Dilation](09-dilatacion-mecanica.html) · [Effective Lorentz + σ](lorentz-efectivo-sigma.html)  
-**Risk:** F6.  
-**Bridge:** quantum correlations without FTL signals.
-
-### 11 · Bell and correlations *(hypothesis · declared gap)*
-
-Global Present and collective modes sketch readings; there is **not yet** CHSH statistics on the lattice.  
-→ [10 · Correlations](10-correlaciones-cuanticas.html) · [Bell](bell-correlaciones.html)  
-**Open:** Born / CHSH.  
-**Bridge:** the microwave sky as an isotropy bound.
-
-### 12 · Lattice cosmos / CMB *(open · bound)*
-
-The CMB squeezes a preferred mesh axis (F1/F6). Cosmology \(a(\tau)\) is a **program**, not a closed TUPS Big Bang.  
-→ [CMB · lattice cosmology](cmb-cosmologia-red.html) · [12 · Limitations](12-limitaciones-contraste.html)  
-**Bridge:** how the model can fall.
-
-### 13 · Falsifiability F1–F6 *(method)*
-
-Without fall criteria there is no scientific theory, only story. F1–F6 are the wall.  
-→ [11 · Falsifiability](11-falsabilidad-F1-F6.html)  
-**Bridge:** human meaning does not replace contrast.
-
-### 14 · Meaning and status *(philosophy · non-physics)*
-
-What it means to live in a Global Present; why status is hypothetical. Does **not** prove TUPS.  
-→ [Global present](presente-global.html) · [Human meaning](sentido-humano.html) · [Hypothetical status](estatus-hipotetico.html)
+At the end, aside, sits the human layer: what it means to live in a Global Present, why status is hypothetical. That does **not** prove TUPS; it only clarifies what is meant by “Space.”  
+→ [Human meaning](sentido-humano.html) · [Hypothetical status](estatus-hipotetico.html)
 
 ## Tip
 
-First pass: this page + Cascade. Second: axioms. Third: F1–F6 and the report.
+Read it once straight through. Then return to the links that caught you. The [Cascade](../../simulations/#global) tells the same journey as image; the [detailed path](00-indice.html) is the full map.

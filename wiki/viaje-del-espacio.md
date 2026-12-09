@@ -9,113 +9,50 @@ demo: null
 
 # El viaje del Espacio — vacío a F1–F6
 
-> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica. Esto es un **hilo narrativo** que ordena fichas ya existentes; no añade postulados nuevos.
+> Estatus: hipótesis formalizada (TUEP). No constituye validación empírica. Esto es un **relato** que ordena fichas ya existentes; no añade postulados nuevos.
 
 ## La idea simple
 
-Esta página es el **viaje en quince minutos**: un solo hilo continuo. Cada escena dice qué emerge, dónde leerlo y qué queda abierto.
+Imagina que te cuentan el universo de un tirón, sin saltar de ficha en ficha. Eso es esta página: una historia. Al final de cada tramo hay un enlace si quieres el detalle.
 
-Sellos: **consenso** (física aceptada) · **hipótesis** (TUEP) · **abierto** (programa / F1–F6).
+## El relato
 
-## En una mirada
+Empieza la física moderna midiendo muy bien lo que pasa *en* el espacio: ondas, partículas, curvaturas. Pero deja una pregunta incómoda: ¿qué *es* ese escenario? ¿Un vacío absoluto donde “suceden” las cosas, o hay algo ahí fuera que las sostiene?  
+→ [Éter vs sustancia](eter-vs-sustancia.html) · [Lo que no cubre el Modelo Estándar](limites-abiertos-del-me.html)
 
-- Un solo hilo: crisis del vacío → red → luz → masa → fuerzas → gravedad → Lorentz → Bell → cosmos → falsabilidad → sentido (capa aparte).
-- La [Cascada](../simulations/#global) es el mismo viaje en imagen.
-- La filosofía **no demuestra** TUEP; cierra el arco humano sin pretender física.
+TUEP responde con una sola frase: **solo hay Espacio**. No hay un almacén vacío y luego “cosas” metidas dentro. Luz, masa y gravedad serían maneras distintas de *tensar* esa única sustancia.  
+→ [Axioma I](I-sustancialidad.html)
 
-## Dónde encaja
+Si el Espacio es sustancia, hace falta un ladrillo mínimo. En TUEP ese ladrillo es el **disfenoides**: piezas que encajan cara con cara. Lo raro —y lo decisivo— es que la malla **no se deforma**: los vértices están fijos. No hay goma que se estire. Solo cambia la tensión: aquí aprieta, allí afloja.  
+→ [Axioma II](II-disfenoides.html) · [01 · Geometría](01-geometria-disfenoides.html)
 
-Empieza aquí, antes o junto al [camino detallado](00-indice.html). Tras el viaje: axiomas y apartados. Contraste experimental en el paso 6 del índice.
+El tiempo, en esta historia, no es una carretera por la que viajas. Es el **Presente Global**: el “ahora” de toda la red a la vez, contado a golpes — ciclo 0, 1, 2… Cada golpe actualiza la tensión de todas las celdas.  
+→ [Axioma III](III-sin-tiempo.html) · [Axioma IV](IV-ciclos.html)
 
-## Las escenas
+De ahí nace un tope de velocidad casi inevitable: en un ciclo, una perturbación no puede saltar más de una celda. Eso *es* \(c\): \(c \equiv \ell_P / \Delta\tau\). El número medido de la luz se adopta; lo hipotético es el mecanismo.  
+→ [Axioma V](V-velocidad-c.html)
 
-### 1 · Crisis del vacío *(consenso + pregunta)*
+Cuando la tensión viaja —un tren de crestas y valles que avanza celda a celda— eso se lee como **luz**. Cuando el tren se enrolla y se queda atrapado en un patrón estable, eso se lee como **masa**: un nudo. Misma red; distinto destino del patrón.  
+→ [04 · Ondas](04-ondas-hertzianas.html) · [05 · Materia](05-materia-atomos-espin.html) · [06 · Ecuación maestra](06-ecuacion-maestra.html)
 
-La física aceptada describe con precisión ondas, partículas y geometría, pero deja abierta la pregunta: ¿qué *es* el vacío que las soporta?  
-→ [Éter vs sustancia](eter-vs-sustancia.html) · [Modelo Estándar · lo que no cubre](limites-abiertos-del-me.html)
+Las “cuatro fuerzas” no serían cuatro ingredientes distintos, sino **cuatro lecturas** del mismo campo de tensión \(\sigma_{ij}\): a veces dipolo (electromagnetismo), a veces presión, a veces polarizaciones \(h_+\) y \(h_\times\). La gravedad, en concreto, se cuenta como **subpresión**: donde hay mucha tensión acumulada, el Espacio “afloja” alrededor y empuja hacia dentro — atracción sin acción a distancia.  
+→ [Axioma VI](VI-tensor-sigma.html) · [07 · Unificación](07-unificacion-fuerzas.html) · [08 · Subpresión](08-gravedad-subpresion.html)
 
-### 2 · Solo hay Espacio *(hipótesis)*
+Aquí la historia se pone tensa. Una red fija con ejes parece amenazar la relatividad: ¿no habría un marco preferente? TUEP apuesta a que, a escalas mucho mayores que una celda, emerge un **Lorentz efectivo**; y avisa: medir la misma \(c\) en dos laboratorios **no** prueba que no haya marco oculto. Ese es el riesgo F6.  
+→ [09 · Dilatación](09-dilatacion-mecanica.html) · [Lorentz efectivo](lorentz-efectivo-sigma.html)
 
-TUEP responde: no hay vacío absoluto; el Espacio es la única sustancia. Luz, masa y gravedad serían modos de tensarlo.  
-→ [Axioma I](I-sustancialidad.html)  
-**Puente:** si solo hay Espacio, hace falta un ladrillo mínimo.
+Las correlaciones tipo Bell —dos sitios lejanos que “saben” el uno del otro— se esbozan con el Presente Global y modos colectivos, pero con honestidad: **aún no hay** una estadística CHSH cerrada sobre la red. Es un hueco declarado, no un milagro verbal.  
+→ [10 · Correlaciones](10-correlaciones-cuanticas.html)
 
-### 3 · Ladrillo rígido *(hipótesis)*
+El cielo de microondas (CMB) entra como juez de isotropía: si la malla tuviera un eje preferente demasiado fuerte, el universo lo delataría. La cosmología completa —cómo crece la escala efectiva \(a(\tau)\)— sigue siendo **programa**, no un Big Bang TUEP cerrado.  
+→ [CMB · cosmología de red](cmb-cosmologia-red.html)
 
-El ladrillo es el **disfenoides**; la malla no se deforma (\(\dot x_v=0\)). Solo cambia la tensión.  
-→ [Axioma II](II-disfenoides.html) · [01 · Geometría](01-geometria-disfenoides.html)  
-**Puente:** sin tiempo dimensional, el cambio se cuenta.
+Y entonces llega el muro que convierte el relato en ciencia: **F1–F6**. Sin criterios de caída, solo hay una historia bonita. Con ellos, el modelo puede morir frente al experimento — y eso es bueno.  
+→ [11 · Falsabilidad](11-falsabilidad-F1-F6.html)
 
-### 4 · Presente Global y ciclos *(hipótesis)*
-
-El «ahora» es global (\(\tau\in\mathbb{N}\)); cada ciclo actualiza toda la red. \(\Delta\tau\) es el tick; con \(\ell_P\) y \(c\) aceptados coincide numéricamente con el tiempo de Planck — por definición, no por predicción.  
-→ [Axioma III](III-sin-tiempo.html) · [Axioma IV](IV-ciclos.html)  
-**Puente:** si la información solo salta de celda en celda, nace un tope de velocidad.
-
-### 5 · Origen de \(c\) *(hipótesis + consenso del valor)*
-
-\(c\equiv\ell_P/\Delta\tau\): como máximo una celda por ciclo. El valor medido de \(c\) se **adopta**; lo hipotético es el mecanismo.  
-→ [Axioma V](V-velocidad-c.html) · [c y relatividad](velocidad-luz-relatividad.html)  
-**Riesgo:** F1 / F6 si aparece marco detectable.  
-**Puente:** la misma red debe portar luz, masa y fuerzas.
-
-### 6 · Luz = tren de tensión *(hipótesis)*
-
-Las ondas hertzianas son trenes de tensión/distensión que avanzan a \(\le c\).  
-→ [04 · Ondas](04-ondas-hertzianas.html) · [Maxwell · modos TUEP](electromagnetismo-maxwell-tuep.html)  
-**Puente:** si el tren se confina, aparece masa.
-
-### 7 · Materia = nudo *(hipótesis)*
-
-Átomos y masa se leen como nudos / solitones de \(\mathcal{T}\), no como bolitas en el vacío.  
-→ [05 · Materia y espín](05-materia-atomos-espin.html) · [06 · Ecuación maestra](06-ecuacion-maestra.html)  
-**Puente:** un solo tensor debe unificar regímenes.
-
-### 8 · Cuatro fuerzas = regímenes de \(\sigma_{ij}\) *(hipótesis · parcial)*
-
-Presión, polarizaciones \(h_+,h_\times\) y modos dipolares: la unificación es por lecturas del mismo campo, no por un quinto bosón mágico.  
-→ [Axioma VI](VI-tensor-sigma.html) · [07 · Unificación](07-unificacion-fuerzas.html)  
-**Abierto:** diccionario completo ME ↔ \(\sigma\).  
-**Puente:** la gravedad no es acción a distancia.
-
-### 9 · Gravedad = subpresión *(hipótesis)*
-
-La atracción se lee como subpresión espacial; LIGO mira ondas de tensión compatibles con \(c\).  
-→ [08 · Subpresión](08-gravedad-subpresion.html) · [LIGO](ligo-ondas-gravitatorias.html)  
-**Riesgo:** F4 (polarizaciones).  
-**Puente:** ¿cómo no se ve el marco de la red?
-
-### 10 · Lorentz efectivo *(hipótesis · contrato P6)*
-
-La red fija amenaza F6. La apuesta: a \(\lambda\gg\ell_P\) emerge Lorentz efectivo; medir la misma \(c\) en dos labs **no** prueba la ausencia de marco.  
-→ [09 · Dilatación](09-dilatacion-mecanica.html) · [Lorentz efectivo + σ](lorentz-efectivo-sigma.html)  
-**Riesgo:** F6.  
-**Puente:** las correlaciones cuánticas sin señal FTL.
-
-### 11 · Bell y correlaciones *(hipótesis · hueco declarado)*
-
-Presente Global y modos colectivos esbozan lecturas; **no hay aún** estadística CHSH en la red.  
-→ [10 · Correlaciones](10-correlaciones-cuanticas.html) · [Bell](bell-correlaciones.html)  
-**Abierto:** Born / CHSH.  
-**Puente:** el cielo de microondas como cota de isotropía.
-
-### 12 · Cosmos de red / CMB *(abierto · cota)*
-
-El CMB aprieta un eje preferente de malla (F1/F6). La cosmología \(a(\tau)\) es **programa**, no Big Bang TUEP cerrado.  
-→ [CMB · cosmología de red](cmb-cosmologia-red.html) · [12 · Limitaciones](12-limitaciones-contraste.html)  
-**Puente:** cómo se cae el modelo.
-
-### 13 · Falsabilidad F1–F6 *(método)*
-
-Sin criterios de caída no hay teoría científica, solo relato. F1–F6 son el muro.  
-→ [11 · Falsabilidad](11-falsabilidad-F1-F6.html)  
-**Puente:** el sentido humano no sustituye el contraste.
-
-### 14 · Sentido y estatus *(filosofía · no-física)*
-
-Qué significa vivir en un Presente Global; por qué el estatus es hipotético. **No** demuestra TUEP.  
-→ [Presente global](presente-global.html) · [Sentido humano](sentido-humano.html) · [Estatus hipotético](estatus-hipotetico.html)
+Al final, aparte, queda la capa humana: qué significa vivir en un Presente Global, por qué el estatus es hipotético. Eso **no demuestra** TUEP; solo aclara de qué se está hablando cuando se dice “Espacio”.  
+→ [Sentido humano](sentido-humano.html) · [Estatus hipotético](estatus-hipotetico.html)
 
 ## Consejo
 
-Primera pasada: esta página + Cascada. Segunda: axiomas. Tercera: F1–F6 e informe.
+Léelo una vez seguido. Luego vuelve a los enlaces que te hayan enganchado. La [Cascada](../simulations/#global) cuenta el mismo viaje en imagen; el [camino detallado](00-indice.html) es el mapa completo.
