@@ -1,6 +1,8 @@
 # Active Context — TUEP / TUPS
 
 ## Foco actual
+**Amplitud narrativa TUEP (09/12/2026):** espina `viaje-del-espacio` (14 escenas ES+EN), puentes en índice + «siguiente escena» en fichas clave, tabla TUL↔TUEP en herencia §3, arco §1.0 + resumen viaje en Informe General, landing `#camino` + Cascada alineados (léxico tren/nudo/subpresión/hiperespacio). Sin diluir F1–F6 ni importar física TUL.
+
 Lab numérico **G_eff** (`runGeffLab`): nudo subpresión → Laplace grafo (sin G) → ajuste δP≈−A/r → G_eff en unidades ℓ_P=c=1; consola F1–F6 · h·G·ℓ_P. No predice CODATA. Abierto: DEC Maxwell→panal; cerrar pipeline ℏ_eff; PDF/outreach.
 
 ## Decisiones activas
@@ -18,6 +20,7 @@ Lab numérico **G_eff** (`runGeffLab`): nudo subpresión → Laplace grafo (sin 
 - **Honestidad ondas:** PARCIAL = Eq.7 exacta en params; dibujo = campo continuo, no σ por cara
 
 ## Reciente
+- **Amplitud narrativa (09/12/2026):** wiki `viaje-del-espacio` + índice con frases puente + CMB antes de F1–F6; bloques «siguiente escena»; herencia §3 amplitud TUL↔TUEP; Informe §1.0 + resumen viaje; `#camino`→viaje/Cascada; labels SCALE_LODS + HUD; rebuild 102 págs.
 - **Cascada hiperespacio (07/12/2026):** rayos finos; enciende con mucho zoom en átomo (~10⁻¹¹·⁵), no al entrar; átomo se oculta tras gapProg; `?v=cascade-planck-wide2`.
 - **Cascada fin Planck (07/12/2026):** tren crece/desaparece → **solo panal amplio** zoom continuo → 2–3 disfenoides; `?v=cascade-planck-wide2`.
 - **Cascada look+Planck (07/12/2026):** dwell + arrastre lento; ACES; sol + sombras; textura suelo bosque aclarada (`cascade-forest11`).

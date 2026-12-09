@@ -209,6 +209,12 @@ Figures are paired with each formula block above; the `knot` demo shows the live
 - **Open work.** Masses and moments; multi-electron antisymmetrization; quantization of the collective modes of the knot; discrete version of $B$.
 - **Failure criteria.** Coherence with F1–F6 (report §14) and with the experimental contrast of sections 04 and 10.
 
+## Next scene of the journey
+
+Knot = mass. One tensor must unify force regimes.  
+→ [07 · Unification](07-unificacion-fuerzas.html) · [06 · Master equation](06-ecuacion-maestra.html) · [journey](viaje-del-espacio.html)  
+**Risk F#:** particle catalogue not yet derived.
+
 ## References
 
 - Scientific report v3, §8 (Eq. 10–11, §8.1–8.4) and §13 (correlations): `reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md`.

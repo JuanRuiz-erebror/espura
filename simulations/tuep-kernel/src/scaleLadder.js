@@ -46,8 +46,8 @@ export const SCALE_LODS = Object.freeze([
     metersPerUnit: 1,
     peakLog: LOG10_UNIVERSE,
     hold: true,
-    label_es: "universo observable",
-    label_en: "observable universe",
+    label_es: "cosmos · red a gran escala",
+    label_en: "cosmos · large-scale lattice",
     color: "#7ec8e0",
   },
   {
@@ -55,8 +55,8 @@ export const SCALE_LODS = Object.freeze([
     metersPerUnit: 1,
     peakLog: LOG10_CLUSTER,
     hold: true,
-    label_es: "filamento cósmico · detalle",
-    label_en: "cosmic filament · close-up",
+    label_es: "filamento · nudos galácticos",
+    label_en: "filament · galactic knots",
     color: "#9ad0f0",
   },
   {
@@ -82,8 +82,8 @@ export const SCALE_LODS = Object.freeze([
     metersPerUnit: 1,
     peakLog: LOG10_EARTH_MOON,
     hold: true,
-    label_es: "Tierra + Luna · espacio tenso (−∇P)",
-    label_en: "Earth + Moon · tensed space (−∇P)",
+    label_es: "Tierra + Luna · subpresión (−∇P)",
+    label_en: "Earth + Moon · underpressure (−∇P)",
     color: "#5ec4e0",
   },
   {
@@ -154,8 +154,8 @@ export const SCALE_LODS = Object.freeze([
     metersPerUnit: A0,
     peakLog: Math.log10(2.0e-10),
     hold: true,
-    label_es: "átomo",
-    label_en: "atom",
+    label_es: "átomo · nudo de 𝒯",
+    label_en: "atom · 𝒯 knot",
     color: "#e8a45a",
   },
   {
@@ -163,8 +163,8 @@ export const SCALE_LODS = Object.freeze([
     metersPerUnit: A0,
     peakLog: Math.log10(6e-11),
     hold: true,
-    label_es: "ondas en el átomo",
-    label_en: "waves in the atom",
+    label_es: "orbitales · tren enrollado",
+    label_en: "orbitals · coiled train",
     color: "#a8d8f0",
   },
   {
@@ -172,8 +172,8 @@ export const SCALE_LODS = Object.freeze([
     metersPerUnit: 1e-15,
     peakLog: Math.log10(4e-15),
     hold: true,
-    label_es: "núcleo atómico",
-    label_en: "atomic nucleus",
+    label_es: "núcleo · puente a la red",
+    label_en: "nucleus · bridge to the lattice",
     color: "#f0a070",
   },
   {
@@ -182,8 +182,8 @@ export const SCALE_LODS = Object.freeze([
     // pico HUD en vista media; el buceo sigue hasta LOG10_END (cerca)
     peakLog: LOG10_PLANK_MID,
     hold: true,
-    label_es: "red Planck · disfenoides",
-    label_en: "Planck lattice · disphenoids",
+    label_es: "Planck · tren / hiperespacio didáctico",
+    label_en: "Planck · train / didactic hyperspace",
     color: "#9ad7ff",
   },
 ]);

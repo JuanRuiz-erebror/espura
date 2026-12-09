@@ -158,6 +158,12 @@ $$
 - If there is no path to \(1/r^2\) and charge conservation, the reading of \(\rho\) and \(V\) stays metaphorical.
 - Pedagogical risk: confusing **map** with **derivation**. This page is the former.
 
+## Next scene of the journey
+
+Maxwell in \(\sigma\) modes links to light as a train.  
+→ [04 · Waves](04-ondas-hertzianas.html) · [journey · light](viaje-del-espacio.html)  
+**Risk F#:** vector sector still a program.
+
 ## References
 
 - Scientific Report, §7 (Hertzian waves), §8.5 (orbital / charge), §10 (tensor \(\sigma_{ij}\)).

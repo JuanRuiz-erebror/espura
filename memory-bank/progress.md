@@ -1,6 +1,7 @@
 # Progress — TUEP / TUPS
 
 ## Qué funciona
+- [x] Amplitud narrativa TUEP (09/12/2026): viaje 14 escenas ES+EN; puentes índice; siguiente escena; tabla TUL↔TUEP; Informe arco §1.0; landing+Cascada léxico alineado; F1–F6 intactos
 - [x] Cascada fin Planck (07/12/2026): solo zoom amplio continuo → 2–3 disfenoides; `?v=cascade-planck-wide1`
 - [x] Cascada hiperespacio átomo→Planck (07/12/2026): rayos tipo Halcón visibles; cámara en escena; `?v=cascade-planck-falcon10`
 - [x] Cosmología de red v1.8 (07/12/2026): demo P1–P5 kernel (`cosmosPerturb`, sello PEDAGOGIA); 114 tests; esfera 2D/ligadura abiertas

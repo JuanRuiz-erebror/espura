@@ -214,6 +214,12 @@ Nota completa: [`Cosmologia_red_escala_efectiva_v1.md`](../../public/reports/Cos
 
 *Fallo cosmológico de la rama:* imposibilidad de definir expansión efectiva sin romper \(\dot x_v=0\) o F1/F6; o predicción de anisotropía de red por encima del CMB/SME.
 
+## Siguiente escena del viaje
+
+El CMB aprieta isotropía; ahora el muro de caída.  
+→ [11 · Falsabilidad F1–F6](11-falsabilidad-F1-F6.html) · [viaje](viaje-del-espacio.html#13--falsabilidad-f1f6-método)  
+**Riesgo F#:** F1 / F6; cosmología \(a(	au)\) abierta.
+
 ## Referencias
 
 - Nota v1.8: [`Cosmologia_red_escala_efectiva_v1.md`](../../public/reports/Cosmologia_red_escala_efectiva_v1.md).

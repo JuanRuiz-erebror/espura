@@ -136,6 +136,12 @@ Until (1)–(4), effective Lorentz is an **emergence hypothesis with partial lem
 - If only exact SR forever, F6 stops discriminating; weight falls on F1–F5 and internal coherence.  
 - Unification without amplitudes/constants remains organisational ([12](12-limitaciones-contraste.html)).
 
+## Next scene of the journey
+
+Same \(c\) ≠ no-frame. Next: correlations and the sky.  
+→ [10 · Correlations](10-correlaciones-cuanticas.html) · [CMB](cmb-cosmologia-red.html) · [journey](viaje-del-espacio.html)  
+**Risk F#:** F6 (Lorentz emergence is not a theorem).
+
 ## References
 
 - Notes `Ruta_Lorentz_efectivo_sigma_v1` · `F6_Lorentz_quiralidad_v1` · `Dispersion_3D_red_disfenoides_v1` · `Mecanica_red_disfenoides_v1` (v1.1: cluster→train, leapfrog $\omega$).

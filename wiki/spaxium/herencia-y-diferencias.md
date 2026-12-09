@@ -62,6 +62,27 @@ Grupo **Fuentes citadas**. Léela con [ontología](ontologia-espacio-sustancia.m
 - Criterios de falsabilidad **F1–F6**.
 - Separación estricta hipótesis / consenso experimental.
 
+### 3. Amplitud narrativa · tratados de medio continuo (p. ej. TUL) ↔ TUEP
+
+Obras de medio continuo (TUL / Pleno deformable y afines) se citan solo como **inspiración de arco**: comparten la crisis del vacío y a menudo gravedad por presión. **No** se adoptan su física (deformación del sustrato, Hopfiones, fatiga de fase, bio-resonancia). Amplitud aquí = cobertura del relato + contraste honesto, no más postulados.
+
+| Escena del arco | Lectura típica en tratados continuum | Lectura TUEP (wiki) | Estado en TUEP |
+|---|---|---|---|
+| Crisis del vacío | Medio / Pleno como sustancia | Solo Espacio; sin vacío absoluto | Hipótesis (Axioma I) |
+| Ladrillo / medio | Continuum deformable | Disfenoides; \(\dot x_v=0\) | Hipótesis; **prohíbe** deformar malla |
+| Luz | Ondas / toros / Hopfión en el medio | Tren de tensión en caras | Hipótesis; Maxwell completo abierto |
+| Materia | Nudo topológico / solitón continuum | Nudo / solitón de \(\mathcal{T}\) en red fija | Hipótesis; espectro ME abierto |
+| Atenuación / «muerte» de la luz | Fatiga de fase u análogos | Atenuación de red **no** modelada | **Programa abierto** (no importar fatiga TUL) |
+| Fuerzas | Modos del medio | Regímenes de \(\sigma_{ij}\) | Hipótesis · parcial |
+| Gravedad | Presión / gradientes del continuum | Subpresión + \(h_+,h_\times\) | Hipótesis; \(G\) desde \(\rho_P\) → \(G_{\mathrm{eff}}\) lab = **programa** |
+| Relatividad | A menudo cinemática del medio | Lorentz **efectivo** (contrato P6) | Hipótesis; F6 en juego |
+| Cuántica / Bell | Lecturas variadas del Pleno | Presente Global + hueco CHSH declarado | Hueco declarado |
+| Cosmos / CMB | A menudo cosmología propia | Cota de isotropía; \(a(\tau)\) abierta | Abierto (sin Big Bang TUEP cerrado) |
+| Falsabilidad | Variable | F1–F6 explícitos | Método (no validación) |
+| Vida / consciencia | A veces capítulo físico | Capa filosófica **marcada no-física** | Fuera del núcleo científico |
+
+Mapa narrativo corto: [El viaje del Espacio](viaje-del-espacio.html).
+
 ## Fórmulas
 
 $$

@@ -136,6 +136,12 @@ Hasta (1)–(4), Lorentz efectivo es **hipótesis de emergencia con lemas parcia
 - Si solo se reproduce SR exacta para siempre, F6 deja de discriminar; el peso cae en F1–F5 y en coherencia interna.  
 - Unificación sin amplitudes/constantes sigue siendo hipótesis organizacional ([12](12-limitaciones-contraste.html)).
 
+## Siguiente escena del viaje
+
+Misma \(c\) ≠ no-marco. Siguiente: correlaciones y cielo.  
+→ [10 · Correlaciones](10-correlaciones-cuanticas.html) · [CMB](cmb-cosmologia-red.html) · [viaje](viaje-del-espacio.html#11--bell-y-correlaciones-hipótesis--hueco-declarado)  
+**Riesgo F#:** F6 (emergencia Lorentz no es teorema).
+
 ## Referencias
 
 - Nota `Ruta_Lorentz_efectivo_sigma_v1` · `F6_Lorentz_quiralidad_v1` · `Dispersion_3D_red_disfenoides_v1` · `Mecanica_red_disfenoides_v1` (v1.1: cúmulo→tren, $\omega$ leapfrog).  

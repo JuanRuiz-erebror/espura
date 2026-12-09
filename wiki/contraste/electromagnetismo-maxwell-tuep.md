@@ -158,6 +158,12 @@ $$
 - Si no hay camino a \(1/r^2\) y conservación de carga, la lectura de \(\rho\) y \(V\) queda metafórica.
 - El riesgo pedagógico: confundir **mapa** con **derivación**. Esta página es lo primero.
 
+## Siguiente escena del viaje
+
+Maxwell en modos de \(\sigma\) conecta con la luz como tren.  
+→ [04 · Ondas](04-ondas-hertzianas.html) · [viaje · escena luz](viaje-del-espacio.html#6--luz--tren-de-tensión-hipótesis)  
+**Riesgo F#:** sector vectorial aún programa (no ME completo).
+
 ## Referencias
 
 - Informe Científico General, §7 (ondas hertzianas), §8.5 (orbital / carga), §10 (tensor \(\sigma_{ij}\)).

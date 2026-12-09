@@ -183,6 +183,12 @@ Glosario: \(P_0\) presión basal; \(P_{\mathrm{esp}}\) presión espacial local; 
 
 **Criterios de caída:** F4 y F5; discrepancia cuantitativa con deflexión de la luz / Shapiro / precesión sin parámetro libre que la repare.
 
+## Siguiente escena del viaje
+
+Subpresión atrae; la red fija amenaza relatividad.  
+→ [09 · Dilatación](09-dilatacion-mecanica.html) · [Lorentz efectivo + σ](lorentz-efectivo-sigma.html) · [viaje](viaje-del-espacio.html#10--lorentz-efectivo-hipótesis--contrato-p6)  
+**Riesgo F#:** F4 (polarizaciones GW).
+
 ## Referencias
 
 - Informe científico v3 (archivo `reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md`): §11 (11.1–11.5), Eq. 13–18; Apéndice C.3; Apéndice D.

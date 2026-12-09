@@ -333,6 +333,12 @@ Cada ficha fija: **efecto buscado · observable · cota · predicción TUEP · r
 7. **Criterio de rechazo débil:** añadir umbrales operativos para que el criterio pueda dispararse.
 8. **Comunicación:** no afirmar nunca validación empírica; la pregunta es qué predice TUEP que no predicen SM+RG, con números.
 
+## Siguiente escena del viaje
+
+Sin F1–F6 solo hay relato. La capa humana no sustituye el contraste.  
+→ [Sentido humano](sentido-humano.html) · [Estatus hipotético](estatus-hipotetico.html) · [viaje](viaje-del-espacio.html#14--sentido-y-estatus-filosofía--no-física)  
+**Método:** F1–F6 son criterios de caída, no medallas.
+
 ## Referencias
 
 - Informe científico v3 (archivo `reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md`): §14 (tabla F1–F6 y criterio de rechazo), §6.4 (Eq. 7), §10 (Eq. 12), §11 (Eq. 16); Apéndice B.

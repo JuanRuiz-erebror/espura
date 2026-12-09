@@ -15,6 +15,14 @@ entries:
     report: null
     demo: null
 
+  - id: viaje
+    path: viaje-del-espacio.md
+    title: El viaje del Espacio · vacío a F1–F6
+    group: meta
+    status: complete
+    report: null
+    demo: null
+
   - id: ax-I
     path: axiomas/I-sustancialidad.md
     title: "Axioma I · Sustancialidad única"

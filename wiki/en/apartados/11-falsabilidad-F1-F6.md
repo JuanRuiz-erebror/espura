@@ -333,6 +333,12 @@ Each card fixes: **effect sought · observable · bound · TUPS prediction · fa
 7. **Weak rejection criterion:** add operational thresholds so that the criterion can actually be triggered.
 8. **Communication:** never claim empirical validation; the question is what TUPS predicts that SM+GR do not, with numbers.
 
+## Next scene of the journey
+
+Without F1–F6 there is only story. The human layer does not replace contrast.  
+→ [Human meaning](sentido-humano.html) · [Hypothetical status](estatus-hipotetico.html) · [journey](viaje-del-espacio.html)  
+**Method:** F1–F6 are fall criteria, not medals.
+
 ## References
 
 - Scientific report v3 (file `reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md`): §14 (F1–F6 table and rejection criterion), §6.4 (Eq. 7), §10 (Eq. 12), §11 (Eq. 16); Appendix B.

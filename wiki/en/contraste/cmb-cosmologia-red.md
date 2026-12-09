@@ -214,6 +214,12 @@ Full note: [`Cosmologia_red_escala_efectiva_v1.md`](../../../public/reports/Cosm
 
 *Cosmological failure of the branch:* impossibility of defining effective expansion without breaking \(\dot x_v=0\) or F1/F6; or a lattice anisotropy prediction above CMB/SME.
 
+## Next scene of the journey
+
+The CMB squeezes isotropy; now the fall wall.  
+→ [11 · Falsifiability F1–F6](11-falsabilidad-F1-F6.html) · [journey](viaje-del-espacio.html)  
+**Risk F#:** F1 / F6; \(a(	au)\) cosmology open.
+
 ## References
 
 - Note v1.8: [`Cosmologia_red_escala_efectiva_v1.md`](../../../public/reports/Cosmologia_red_escala_efectiva_v1.md).

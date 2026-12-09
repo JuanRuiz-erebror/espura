@@ -183,6 +183,12 @@ Glossary: \(P_0\) basal pressure; \(P_{\mathrm{esp}}\) local spatial pressure; \
 
 **Failure criteria:** F4 and F5; quantitative discrepancy with light deflection / Shapiro delay / precession without a free parameter that repairs it.
 
+## Next scene of the journey
+
+Underpressure attracts; a fixed lattice threatens relativity.  
+→ [09 · Dilation](09-dilatacion-mecanica.html) · [Effective Lorentz + σ](lorentz-efectivo-sigma.html) · [journey](viaje-del-espacio.html)  
+**Risk F#:** F4 (GW polarizations).
+
 ## References
 
 - Scientific report v3 (file `reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md`): §11 (11.1–11.5), Eq. 13–18; Appendix C.3; Appendix D.

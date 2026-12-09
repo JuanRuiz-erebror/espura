@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://espura.vercel.app/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/" />
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/?lang=en</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/" />
@@ -21,37 +21,37 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://espura.vercel.app/simulations/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://espura.vercel.app/kernel/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://espura.vercel.app/public/informe-tuep.pdf</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/00-indice.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/00-indice.html" />
@@ -60,7 +60,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/00-indice.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/00-indice.html" />
@@ -68,8 +68,26 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://espura.vercel.app/wiki/pages/00-indice.html" />
   </url>
   <url>
+    <loc>https://espura.vercel.app/wiki/pages/viaje-del-espacio.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/viaje-del-espacio.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://espura.vercel.app/wiki/en/pages/viaje-del-espacio.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://espura.vercel.app/wiki/pages/viaje-del-espacio.html" />
+  </url>
+  <url>
+    <loc>https://espura.vercel.app/wiki/en/pages/viaje-del-espacio.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/viaje-del-espacio.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://espura.vercel.app/wiki/en/pages/viaje-del-espacio.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://espura.vercel.app/wiki/pages/viaje-del-espacio.html" />
+  </url>
+  <url>
     <loc>https://espura.vercel.app/wiki/pages/I-sustancialidad.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/I-sustancialidad.html" />
@@ -78,7 +96,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/I-sustancialidad.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/I-sustancialidad.html" />
@@ -87,7 +105,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/II-disfenoides.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/II-disfenoides.html" />
@@ -96,7 +114,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/II-disfenoides.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/II-disfenoides.html" />
@@ -105,7 +123,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/III-sin-tiempo.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/III-sin-tiempo.html" />
@@ -114,7 +132,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/III-sin-tiempo.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/III-sin-tiempo.html" />
@@ -123,7 +141,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/IV-ciclos.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/IV-ciclos.html" />
@@ -132,7 +150,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/IV-ciclos.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/IV-ciclos.html" />
@@ -141,7 +159,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/V-velocidad-c.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/V-velocidad-c.html" />
@@ -150,7 +168,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/V-velocidad-c.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/V-velocidad-c.html" />
@@ -159,7 +177,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/VI-tensor-sigma.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/VI-tensor-sigma.html" />
@@ -168,7 +186,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/VI-tensor-sigma.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/VI-tensor-sigma.html" />
@@ -177,7 +195,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/01-geometria-disfenoides.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/01-geometria-disfenoides.html" />
@@ -186,7 +204,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/01-geometria-disfenoides.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/01-geometria-disfenoides.html" />
@@ -195,7 +213,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/02-cuantizacion-area-volumen.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/02-cuantizacion-area-volumen.html" />
@@ -204,7 +222,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/02-cuantizacion-area-volumen.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/02-cuantizacion-area-volumen.html" />
@@ -213,7 +231,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/03-dinamica-tension.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/03-dinamica-tension.html" />
@@ -222,7 +240,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/03-dinamica-tension.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/03-dinamica-tension.html" />
@@ -231,7 +249,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/04-ondas-hertzianas.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/04-ondas-hertzianas.html" />
@@ -240,7 +258,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/04-ondas-hertzianas.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/04-ondas-hertzianas.html" />
@@ -249,7 +267,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/05-materia-atomos-espin.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/05-materia-atomos-espin.html" />
@@ -258,7 +276,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/05-materia-atomos-espin.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/05-materia-atomos-espin.html" />
@@ -267,7 +285,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/06-ecuacion-maestra.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/06-ecuacion-maestra.html" />
@@ -276,7 +294,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/06-ecuacion-maestra.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/06-ecuacion-maestra.html" />
@@ -285,7 +303,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/07-unificacion-fuerzas.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/07-unificacion-fuerzas.html" />
@@ -294,7 +312,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/07-unificacion-fuerzas.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/07-unificacion-fuerzas.html" />
@@ -303,7 +321,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/08-gravedad-subpresion.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/08-gravedad-subpresion.html" />
@@ -312,7 +330,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/08-gravedad-subpresion.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/08-gravedad-subpresion.html" />
@@ -321,7 +339,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/09-dilatacion-mecanica.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/09-dilatacion-mecanica.html" />
@@ -330,7 +348,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/09-dilatacion-mecanica.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/09-dilatacion-mecanica.html" />
@@ -339,7 +357,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/10-correlaciones-cuanticas.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/10-correlaciones-cuanticas.html" />
@@ -348,7 +366,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/10-correlaciones-cuanticas.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/10-correlaciones-cuanticas.html" />
@@ -357,7 +375,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/11-falsabilidad-F1-F6.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/11-falsabilidad-F1-F6.html" />
@@ -366,7 +384,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/11-falsabilidad-F1-F6.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/11-falsabilidad-F1-F6.html" />
@@ -375,7 +393,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/12-limitaciones-contraste.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/12-limitaciones-contraste.html" />
@@ -384,7 +402,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/12-limitaciones-contraste.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/12-limitaciones-contraste.html" />
@@ -393,7 +411,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/modelo-estandar-hoy.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/modelo-estandar-hoy.html" />
@@ -402,7 +420,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/modelo-estandar-hoy.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/modelo-estandar-hoy.html" />
@@ -411,7 +429,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/particulas-y-fuerzas.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/particulas-y-fuerzas.html" />
@@ -420,7 +438,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/particulas-y-fuerzas.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/particulas-y-fuerzas.html" />
@@ -429,7 +447,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/limites-abiertos-del-me.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/limites-abiertos-del-me.html" />
@@ -438,7 +456,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/limites-abiertos-del-me.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/limites-abiertos-del-me.html" />
@@ -447,7 +465,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/eter-michelson-morley.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/eter-michelson-morley.html" />
@@ -456,7 +474,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/eter-michelson-morley.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/eter-michelson-morley.html" />
@@ -465,7 +483,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/velocidad-luz-relatividad.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/velocidad-luz-relatividad.html" />
@@ -474,7 +492,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/velocidad-luz-relatividad.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/velocidad-luz-relatividad.html" />
@@ -483,7 +501,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/masa-energia.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/masa-energia.html" />
@@ -492,7 +510,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/masa-energia.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/masa-energia.html" />
@@ -501,7 +519,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/comparacion-tuep-modelo-estandar.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/comparacion-tuep-modelo-estandar.html" />
@@ -510,7 +528,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/comparacion-tuep-modelo-estandar.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/comparacion-tuep-modelo-estandar.html" />
@@ -519,7 +537,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/correlacion-newton-planck-maxwell-einstein.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/correlacion-newton-planck-maxwell-einstein.html" />
@@ -528,7 +546,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/correlacion-newton-planck-maxwell-einstein.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/correlacion-newton-planck-maxwell-einstein.html" />
@@ -537,7 +555,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/electromagnetismo-maxwell-tuep.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/electromagnetismo-maxwell-tuep.html" />
@@ -546,7 +564,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/electromagnetismo-maxwell-tuep.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/electromagnetismo-maxwell-tuep.html" />
@@ -555,7 +573,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/electromagnetismo-cotidiano.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/electromagnetismo-cotidiano.html" />
@@ -564,7 +582,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/electromagnetismo-cotidiano.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/electromagnetismo-cotidiano.html" />
@@ -573,7 +591,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/constantes-h-G-ellP.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/constantes-h-G-ellP.html" />
@@ -582,7 +600,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/constantes-h-G-ellP.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/constantes-h-G-ellP.html" />
@@ -591,7 +609,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/modelo-estandar-gravedad.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/modelo-estandar-gravedad.html" />
@@ -600,7 +618,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/modelo-estandar-gravedad.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/modelo-estandar-gravedad.html" />
@@ -609,7 +627,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/bell-correlaciones.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/bell-correlaciones.html" />
@@ -618,7 +636,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/bell-correlaciones.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/bell-correlaciones.html" />
@@ -627,7 +645,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/ligo-ondas-gravitatorias.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/ligo-ondas-gravitatorias.html" />
@@ -636,7 +654,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/ligo-ondas-gravitatorias.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/ligo-ondas-gravitatorias.html" />
@@ -645,7 +663,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/optica-dispersion.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/optica-dispersion.html" />
@@ -654,7 +672,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/optica-dispersion.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/optica-dispersion.html" />
@@ -663,7 +681,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/tetraedros-gravedad-cuantica.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/tetraedros-gravedad-cuantica.html" />
@@ -672,7 +690,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/tetraedros-gravedad-cuantica.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/tetraedros-gravedad-cuantica.html" />
@@ -681,7 +699,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/lorentz-efectivo-sigma.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/lorentz-efectivo-sigma.html" />
@@ -690,7 +708,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/lorentz-efectivo-sigma.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/lorentz-efectivo-sigma.html" />
@@ -699,7 +717,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/cmb-cosmologia-red.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/cmb-cosmologia-red.html" />
@@ -708,7 +726,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/cmb-cosmologia-red.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/cmb-cosmologia-red.html" />
@@ -717,7 +735,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/ontologia-espacio-sustancia.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/ontologia-espacio-sustancia.html" />
@@ -726,7 +744,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/ontologia-espacio-sustancia.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/ontologia-espacio-sustancia.html" />
@@ -735,7 +753,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/sistema-hexa-numerico.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/sistema-hexa-numerico.html" />
@@ -744,7 +762,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/sistema-hexa-numerico.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/sistema-hexa-numerico.html" />
@@ -753,7 +771,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/herencia-y-diferencias.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/herencia-y-diferencias.html" />
@@ -762,7 +780,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/herencia-y-diferencias.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/herencia-y-diferencias.html" />
@@ -771,7 +789,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/limites-afiliacion.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/limites-afiliacion.html" />
@@ -780,7 +798,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/limites-afiliacion.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/limites-afiliacion.html" />
@@ -789,7 +807,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/sustancia-unica.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/sustancia-unica.html" />
@@ -798,7 +816,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/sustancia-unica.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/sustancia-unica.html" />
@@ -807,7 +825,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/por-que-el-espacio.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/por-que-el-espacio.html" />
@@ -816,7 +834,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/por-que-el-espacio.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/por-que-el-espacio.html" />
@@ -825,7 +843,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/presente-global.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/presente-global.html" />
@@ -834,7 +852,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/presente-global.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/presente-global.html" />
@@ -843,7 +861,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/determinismo-y-azar.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/determinismo-y-azar.html" />
@@ -852,7 +870,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/determinismo-y-azar.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/determinismo-y-azar.html" />
@@ -861,7 +879,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/bell-y-localidad.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/bell-y-localidad.html" />
@@ -870,7 +888,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/bell-y-localidad.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/bell-y-localidad.html" />
@@ -879,7 +897,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/eter-vs-sustancia.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/eter-vs-sustancia.html" />
@@ -888,7 +906,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/eter-vs-sustancia.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/eter-vs-sustancia.html" />
@@ -897,7 +915,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/sentido-humano.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/sentido-humano.html" />
@@ -906,7 +924,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/sentido-humano.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/sentido-humano.html" />
@@ -915,7 +933,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/estatus-hipotetico.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/estatus-hipotetico.html" />
@@ -924,7 +942,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/estatus-hipotetico.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/estatus-hipotetico.html" />
@@ -933,7 +951,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/pages/glosario.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/glosario.html" />
@@ -942,7 +960,7 @@
   </url>
   <url>
     <loc>https://espura.vercel.app/wiki/en/pages/glosario.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://espura.vercel.app/wiki/pages/glosario.html" />

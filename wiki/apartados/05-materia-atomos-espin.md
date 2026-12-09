@@ -209,6 +209,12 @@ Las figuras van emparejadas con cada bloque de fórmulas arriba; la demo `knot` 
 - **Trabajo abierto.** Masas y momentos; antisimetrización multi-electrón; cuantización de modos colectivos del nudo; versión discreta de $B$.
 - **Criterios de caída.** Coherencia con F1–F6 (informe §14) y con el contraste experimental de los apartados 04 y 10.
 
+## Siguiente escena del viaje
+
+Nudo = masa. Un solo tensor debe unificar regímenes de fuerza.  
+→ [07 · Unificación](07-unificacion-fuerzas.html) · [06 · Ecuación maestra](06-ecuacion-maestra.html) · [viaje](viaje-del-espacio.html#8--cuatro-fuerzas--regímenes-de-sigma_ij-hipótesis--parcial)  
+**Riesgo F#:** catálogo de partículas aún no derivado.
+
 ## Referencias
 
 - Informe científico v3, §8 (Eq. 10–11, §8.1–8.4) y §13 (correlaciones): `reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md`.

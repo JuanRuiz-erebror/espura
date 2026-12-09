@@ -201,6 +201,12 @@ Las figuras van emparejadas con cada bloque de fórmulas arriba; la demo `wave` 
 - **Trabajo abierto.** Reglas cuantitativas de emisión y absorción; gauge efectivo $U(1)$; polarización y birrefringencia de la red.
 - **Criterio de caída.** F1–F2: si el modelo de red predice anisotropía o dispersión incompatible con las cotas y no puede ocultarla sin ajustes ad hoc.
 
+## Siguiente escena del viaje
+
+El tren de tensión es la luz. Si se confina, aparece masa.  
+→ [05 · Materia y espín](05-materia-atomos-espin.html) · [viaje completo](viaje-del-espacio.html#7--materia--nudo-hipótesis)  
+**Riesgo F#:** F2 (dispersión).
+
 ## Referencias
 
 - Informe científico v3, §7 (Definición 2, Eq. 8–9, §7.1–7.4): `reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md`.

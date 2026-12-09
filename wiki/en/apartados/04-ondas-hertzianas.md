@@ -201,6 +201,12 @@ Figures are paired with each formula block above; the `wave` demo shows the Hert
 - **Open work.** Quantitative rules for emission and absorption; effective $U(1)$ gauge; polarization and birefringence of the lattice.
 - **Failure criterion.** F1–F2: if the lattice model predicts anisotropy or dispersion incompatible with the bounds and cannot hide it without ad hoc adjustments.
 
+## Next scene of the journey
+
+The tension train is light. If it confines, mass appears.  
+→ [05 · Matter and spin](05-materia-atomos-espin.html) · [full journey](viaje-del-espacio.html)  
+**Risk F#:** F2 (dispersion).
+
 ## References
 
 - Scientific report v3, §7 (Definition 2, Eq. 8–9, §7.1–7.4): `reports/scientific/Informe_Cientifico_Completo_TUEP_SpaXium_v3.md`.

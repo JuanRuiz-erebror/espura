@@ -14,13 +14,13 @@ import {
 
 /** Anclas visibles en la pista (etiqueta corta). */
 const TAGS = {
-  universe: "universo",
+  universe: "cosmos",
   galaxy: "galaxia",
-  planet: "Tierra",
+  planet: "subpresión",
   forest: "bosque",
   cell: "célula",
-  atom: "átomo",
-  planck: "ℓ_P",
+  atom: "nudo",
+  planck: "tren·ℓ_P",
 };
 const ANCHORS = SCALE_LODS.filter((l) => l.id in TAGS).map((l) => ({
   id: l.id,

@@ -26,21 +26,25 @@
 
 ## Resumen ejecutivo
 
-Se presenta el formalismo **TUEP** del proyecto **TUEP**: red rígida de disfenoides tetragonales a escala $l_P$; dinámica solo tensión (+) / distensión (−); Presente Global $\tau\in\mathbb{N}$; $c\equiv l_P/\Delta\tau$; materia = solitones $\mathcal{T}$; luz = trenes dipolares; gravedad = subpresión + $h_+,h_\times$; unificación en $\sigma_{ij}$.
+**Viaje en una página (mismo orden que la wiki *viaje-del-espacio*).** Crisis del vacío → solo Espacio → ladrillo disfenoides con malla rígida ($\dot x_v=0$) → Presente Global $\tau\in\mathbb{N}$ y ciclos → $c\equiv l_P/\Delta\tau$ → luz = tren de tensión → materia = nudo de $\mathcal{T}$ → cuatro fuerzas = regímenes de $\sigma_{ij}$ → gravedad = subpresión + $h_+,h_\times$ → Lorentz efectivo (contrato P6) → correlaciones / Bell (hueco declarado) → cosmos de red / CMB como cota (cosmología $a(\tau)$ abierta) → falsabilidad F1–F6 → capa filosófica marcada *no-física*. Amplitud narrativa = continuidad del hilo + contraste; **no** equivale a validación ni a adoptar física de tratados continuum (TUL / Pleno deformable).
+
+Se presenta el formalismo **TUEP**: red rígida de disfenoides tetragonales a escala $l_P$; dinámica solo tensión (+) / distensión (−); materia = solitones $\mathcal{T}$; luz = trenes dipolares; unificación en $\sigma_{ij}$.
 
 $$E=\mathcal{T}\left(\frac{l_P}{\Delta\tau}\right)^{2}\equiv\mathcal{T}\,c^{2}$$
 
-**Candidatura (fundamento, no probabilidad medida):** economía ontológica; continuidad con Newton/Planck/Maxwell/Einstein; F1–F6; gravedad en la misma red. Si otro marco cumple mejor esos filtros, TUEP cede el puesto. Estatus: hipótesis formalizada.
+**Candidatura (fundamento, no probabilidad medida):** economía ontológica; continuidad con Newton/Planck/Maxwell/Einstein; F1–F6; gravedad en la misma red. Si otro marco cumple mejor esos filtros, TUEP cede el puesto. Estatus: hipótesis formalizada. No se prometen aquí derivaciones cerradas de $\alpha$, $G$ o CMB completo — figuran como *programa* (§15–§16).
 
 **Novedades (03/12/2026):** (i) Eq. 6 auditable en panal BCC (§6.5); (ii) ruta Lorentz + P6 (§12.1); (iii) dualidad / rejilla (§7.5); (iv) $P_0$ ≠ vacío QFT (§15); (v) contraste tetraedros GQ (wiki).
 
 **Novedades (06/12/2026):** §16 — **criterios de victoria y programa de contraste** para que un comité sepa qué exigiría a TUEP para «ganar» frente a RG+ME/ΛCDM/SME (entrada al ring vs victoria empírica); enlaces a notas $A_L$/$\chi$, predicciones P1–P3 y huecos cosmológicos.
 
-**Palabras clave:** TUEP; TUEP; disfenoides; SpaXium (fuente citada); $\sigma_{ij}$; F1–F6; Lorentz efectivo; criterios de victoria; mecánica de red.
+**Novedades (09/12/2026):** arco narrativo explícito (§1.0) alineado con wiki *viaje-del-espacio* y Cascada; mapa de amplitud vs tratados continuum en wiki herencia.
+
+**Palabras clave:** TUEP; disfenoides; SpaXium (fuente citada); $\sigma_{ij}$; F1–F6; Lorentz efectivo; criterios de victoria; mecánica de red; arco narrativo.
 
 ## Índice
 
-1. Introducción, motivación, alcance y candidatura  
+1. Introducción, motivación, alcance y candidatura (incl. §1.0 arco narrativo)  
 2. Estado del arte y antecedentes científicos  
 3. Marco axiomático completo (Axiomas I–VI)  
 4–13. Geometría, dinámica, ondas, materia, $\sigma_{ij}$, gravedad, dilatación, correlaciones  
@@ -52,6 +56,29 @@ $$E=\mathcal{T}\left(\frac{l_P}{\Delta\tau}\right)^{2}\equiv\mathcal{T}\,c^{2}$$
 Apéndices A–E.
 
 ## 1. Introducción, motivación, alcance y candidatura
+
+### 1.0 Arco narrativo del formalismo
+
+Este dossier no inventa un segundo formalismo: **ordena** el ya escrito (§§3–14) como un solo viaje. El lector nuevo puede retener el hilo sin leer trescientas páginas; el comité usa el mismo orden para localizar demos y huecos.
+
+| Escena | Qué emerge | Dónde en este informe | Sello |
+|--------|------------|------------------------|-------|
+| Crisis del vacío | Pregunta ontológica abierta en el consenso | §1.1–§2 | Consenso + pregunta |
+| Solo Espacio | Sustancia única | §3 Axioma I | Hipótesis |
+| Ladrillo rígido | Disfenoides; $\dot x_v=0$ | §3 Axioma II; §4–§5 | Hipótesis |
+| Presente y ciclos | $\tau\in\mathbb{N}$; sin tiempo dimensional | §3 Axiomas III–IV | Hipótesis |
+| Origen de $c$ | $c\equiv l_P/\Delta\tau$ | §3 Axioma V; §7 | Hipótesis + valor adoptado |
+| Luz = tren | Ondas hertzianas / modos dipolares | §7; Maxwell de red | Hipótesis |
+| Materia = nudo | Solitones $\mathcal{T}$; ecuación maestra | §8–§9 | Hipótesis |
+| Fuerzas = $\sigma_{ij}$ | Unificación por regímenes | §3 Axioma VI; §10 | Hipótesis · parcial |
+| Gravedad = subpresión | Gradientes; $h_+,h_\times$ | §11 | Hipótesis |
+| Lorentz efectivo | Contrato P6; amenaza F6 | §12.1 | Hipótesis · contrato |
+| Bell / correlaciones | Presente Global; CHSH abierto | §13 | Hueco declarado |
+| Cosmos / CMB | Isotropía; cosmología abierta | §15; notas CMB wiki | Abierto |
+| F1–F6 | Cómo cae el modelo | §14 | Método |
+| Sentido / estatus | Capa filosófica *no-física* | Fuera del núcleo; wiki filosofía | No-física |
+
+**Contraste de amplitud.** Tratados de medio continuo (p. ej. TUL) a menudo ganan en *sensación* de viaje completo (Hopfión → nudo → fatiga → cosmología propia). TUEP iguala el **arco** reutilizando fichas propias y nombra los huecos (atenuación de red, $G$ desde primer principio, CHSH, $a(\tau)$) como drama científico, **sin** importar esa física. Ver wiki `herencia-y-diferencias` §3 y `viaje-del-espacio`.
 
 ### 1.1 Problema científico
 

@@ -62,6 +62,27 @@ Some intuitions about Space-as-substance, integer jumps and waves in a medium ar
 - Falsifiability criteria **F1–F6**.
 - Strict separation of hypothesis / experimental consensus.
 
+### 3. Narrative amplitude · continuum treatises (e.g. TUL) ↔ TUPS
+
+Continuum treatises (TUL / deformable Plenum and kin) are cited only as **arc inspiration**: they share the vacuum crisis and often pressure-based gravity. Their physics is **not** adopted (substrate deformation, Hopfions, phase fatigue, bio-resonance). Amplitude here = story coverage + honest contrast, not more postulates.
+
+| Arc scene | Typical continuum-treatise reading | TUPS reading (wiki) | Status in TUPS |
+|---|---|---|---|
+| Vacuum crisis | Medium / Plenum as substance | Space alone; no absolute vacuum | Hypothesis (Axiom I) |
+| Brick / medium | Deformable continuum | Disphenoids; \(\dot x_v=0\) | Hypothesis; **forbids** mesh deformation |
+| Light | Waves / tori / Hopfion in the medium | Tension train on faces | Hypothesis; full Maxwell open |
+| Matter | Topological knot / continuum soliton | \(\mathcal{T}\) knot / soliton on fixed lattice | Hypothesis; SM spectrum open |
+| Attenuation / “death” of light | Phase fatigue or analogues | Lattice attenuation **not** modelled | **Open programme** (do not import TUL fatigue) |
+| Forces | Modes of the medium | Regimes of \(\sigma_{ij}\) | Hypothesis · partial |
+| Gravity | Continuum pressure / gradients | Underpressure + \(h_+,h_\times\) | Hypothesis; \(G\) from \(\rho_P\) → lab \(G_{\mathrm{eff}}\) = **programme** |
+| Relativity | Often medium kinematics | **Effective** Lorentz (P6 contract) | Hypothesis; F6 in play |
+| Quantum / Bell | Varied Plenum readings | Global Present + declared CHSH gap | Declared gap |
+| Cosmos / CMB | Often a private cosmology | Isotropy bound; open \(a(\tau)\) | Open (no closed TUPS Big Bang) |
+| Falsifiability | Variable | Explicit F1–F6 | Method (not validation) |
+| Life / consciousness | Sometimes a physics chapter | Philosophical layer **marked non-physics** | Outside the scientific core |
+
+Short narrative map: [The journey of Space](viaje-del-espacio.html).
+
 ## Formulas
 
 $$
