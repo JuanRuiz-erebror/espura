@@ -70,15 +70,15 @@
         "Hipótesis formalizada para revisión crítica. No es teoría experimentalmente validada ni un programa cerrado.",
       "path.title": "Empieza aquí",
       "path.lede":
-        "Un solo viaje: vacío → red → tren (luz) → nudo (masa) → σ → subpresión → Lorentz → Bell → cosmos → F1–F6. Wiki, Cascada, informe y núcleo auditable cuentan el mismo hilo.",
+        "Un solo recorrido: wiki, consola, informe y núcleo numérico auditable.",
       "path.1.title": "Viaje del Espacio · wiki",
       "path.1.body":
         "Catorce escenas con puentes y sellos (consenso / hipótesis / abierto). Luego axiomas y apartados.",
-      "path.2.title": "Cascada · la red en vivo",
+      "path.2.title": "Consola — la red en vivo",
       "path.2.body":
-        "Visión global: cosmos → subpresión → nudo atómico → tren / hiperespacio didáctico → Planck. Didáctico, no un motor completo.",
+        "Malla rígida, tensión, orbitales y ondas. Didáctico, no un motor completo.",
       "path.3.title": "Informe científico",
-      "path.3.body": "Mismo arco en tono dossier: formalismo, F1–F6 y contraste con la física aceptada.",
+      "path.3.body": "Formalismo, falsabilidad F1–F6 y contraste con la física aceptada.",
       "path.4.title": "Núcleo numérico",
       "path.4.body": "Fórmulas auditables + tests npm + viz 2D. Misma fuente que la consola.",
       "vision.title": "Visión global",
@@ -575,15 +575,15 @@
         "A formalized hypothesis for critical review. Not an experimentally validated theory, nor a closed program.",
       "path.title": "Start here",
       "path.lede":
-        "One journey: vacuum → lattice → train (light) → knot (mass) → σ → underpressure → Lorentz → Bell → cosmos → F1–F6. Wiki, Cascade, report, and auditable core tell the same thread.",
+        "One path: wiki, console, report, and auditable numerical core.",
       "path.1.title": "Journey of Space · wiki",
       "path.1.body":
         "Fourteen scenes with bridges and seals (consensus / hypothesis / open). Then axioms and sections.",
-      "path.2.title": "Cascade · the live lattice",
+      "path.2.title": "Console — the live lattice",
       "path.2.body":
-        "Global view: cosmos → underpressure → atomic knot → train / didactic hyperspace → Planck. Didactic, not a full engine.",
+        "Rigid mesh, tension, orbitals, and waves. Didactic, not a full engine.",
       "path.3.title": "Scientific report",
-      "path.3.body": "Same arc in dossier tone: formalism, F1–F6, and contrast with accepted physics.",
+      "path.3.body": "Formalism, falsifiability F1–F6, and contrast with accepted physics.",
       "path.4.title": "Numerical core",
       "path.4.body": "Auditable formulas + npm tests + 2D viz. Same source as the console.",
       "vision.title": "Global vision",

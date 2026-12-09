@@ -1,13 +1,13 @@
 ---
 id: viaje
-title: The journey of Space · vacuum to F1–F6
+title: The journey of Space — vacuum to F1–F6
 status: complete
 group: meta
 report: null
 demo: null
 ---
 
-# The journey of Space · vacuum to F1–F6
+# The journey of Space — vacuum to F1–F6
 
 > Status: formalized hypothesis (TUPS). Does not constitute empirical validation. This is a **narrative thread** ordering existing cards; it adds no new postulates.
 

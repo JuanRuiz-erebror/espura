@@ -1,13 +1,13 @@
 ---
 id: viaje
-title: El viaje del Espacio · vacío a F1–F6
+title: El viaje del Espacio — vacío a F1–F6
 status: complete
 group: meta
 report: null
 demo: null
 ---
 
-# El viaje del Espacio · vacío a F1–F6
+# El viaje del Espacio — vacío a F1–F6
 
 > Estatus: hipótesis formalizada (TUEP). No constituye validación empírica. Esto es un **hilo narrativo** que ordena fichas ya existentes; no añade postulados nuevos.
 
