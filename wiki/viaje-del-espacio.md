@@ -13,7 +13,7 @@ demo: null
 
 ## La idea simple
 
-TUL gana en amplitud porque cuenta *una* historia. TUEP ya tiene casi el mismo mapa, pero a trozos. Esta página es el **viaje en quince minutos**: cada escena dice qué emerge, dónde leerlo y qué queda abierto.
+Esta página es el **viaje en quince minutos**: un solo hilo continuo. Cada escena dice qué emerge, dónde leerlo y qué queda abierto.
 
 Sellos: **consenso** (física aceptada) · **hipótesis** (TUEP) · **abierto** (programa / F1–F6).
 
@@ -115,10 +115,6 @@ Sin criterios de caída no hay teoría científica, solo relato. F1–F6 son el 
 
 Qué significa vivir en un Presente Global; por qué el estatus es hipotético. **No** demuestra TUEP.  
 → [Presente global](presente-global.html) · [Sentido humano](sentido-humano.html) · [Estatus hipotético](estatus-hipotetico.html)
-
-## Contraste rápido con tratados de medio continuo
-
-Obras de medio continuo (p. ej. TUL / Pleno deformable) comparten la pregunta del vacío y la gravedad por presión, pero **mueven** el sustrato. TUEP **prohíbe** deformar la malla. Mapa fino: [Qué se formaliza en TUEP](herencia-y-diferencias.html).
 
 ## Consejo
 

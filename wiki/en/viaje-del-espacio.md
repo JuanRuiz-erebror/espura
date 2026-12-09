@@ -13,7 +13,7 @@ demo: null
 
 ## The simple idea
 
-Broad continuum treatises win on *amplitude* by telling one story. TUPS already has nearly the same map, but in pieces. This page is the **fifteen-minute journey**: each scene says what emerges, where to read it, and what remains open.
+This page is the **fifteen-minute journey**: one continuous thread. Each scene says what emerges, where to read it, and what remains open.
 
 Tags: **consensus** (accepted physics) · **hypothesis** (TUPS) · **open** (program / F1–F6).
 
@@ -115,10 +115,6 @@ Without fall criteria there is no scientific theory, only story. F1–F6 are the
 
 What it means to live in a Global Present; why status is hypothetical. Does **not** prove TUPS.  
 → [Global present](presente-global.html) · [Human meaning](sentido-humano.html) · [Hypothetical status](estatus-hipotetico.html)
-
-## Quick contrast with continuum-medium treatises
-
-Continuum-medium works (e.g. deformable “Fullness” ontologies) share the vacuum question and gravity-as-pressure, but **move** the substrate. TUPS **forbids** mesh deformation. Fine map: [What TUPS formalizes](herencia-y-diferencias.html).
 
 ## Tip
 

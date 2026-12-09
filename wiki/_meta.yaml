@@ -17,7 +17,7 @@ entries:
 
   - id: viaje
     path: viaje-del-espacio.md
-    title: El viaje del Espacio — vacío a F1–F6
+    title: El viaje del Espacio · vacío a F1–F6
     group: meta
     status: complete
     report: null
